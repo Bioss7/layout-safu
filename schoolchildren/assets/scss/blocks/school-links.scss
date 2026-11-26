@@ -1,11 +1,9 @@
 @use "../mixins" as *;
 @use "../vars" as *;
 .school-links__title {
-  max-width: 1009px;
+  max-width: 1032px;
+  letter-spacing: normal;
   margin-bottom: 60px !important;
-}
-.school-links__mobile-break {
-  display: none;
 }
 .school-links__cards {
   display: flex;
@@ -33,7 +31,7 @@
 }
 .school-links__card::before {
   content: "";
-  opacity: 0.2;
+  opacity: 0.1;
 }
 .school-links__card--pupils::before {
   background-image: url("../../img/figma/desktop-card6.png");
@@ -51,6 +49,7 @@
   background-position: center 22.28797%;
 }
 .school-links__card--partners::before {
+  opacity: 0.2;
   background-image: url("../../img/figma/desktop-card9.png");
   background-size: cover;
   background-position: center 8.6237%;
@@ -80,13 +79,14 @@
   margin-top: 12px;
 }
 .school-links__tag {
-  padding: 14px 24px;
+  padding: 14px 16px;
   border-radius: 4px;
   color: #0b2d4e !important;
   background-color: #fff;
   font-size: 16px;
   line-height: 24px;
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: 0.06em;
   transition:
     background-color 300ms ease-in-out,
     color 300ms ease-in-out;
@@ -96,14 +96,26 @@
   background-color: #00aeef;
 }
 @include breakpoint($bp-576) {
-  .school-links__mobile-break {
-    display: block;
-  }
   .school-links__title {
     margin-bottom: 32px !important;
   }
   .school-links__card {
     padding: 16px;
+  }
+  .school-links__cards {
+    gap: 20px;
+  }
+  .school-links__card--pupils {
+    min-height: 328px;
+  }
+  .school-links__card--parents {
+    min-height: 416px;
+  }
+  .school-links__card--teachers {
+    min-height: 440px;
+  }
+  .school-links__card--partners {
+    min-height: 808px;
   }
   .school-links__card::before {
     opacity: 0.1;
@@ -141,12 +153,10 @@
   }
   .school-links__tag {
     width: 100%;
-    font-size: 14px;
-    line-height: 20px;
+    font-size: 16px;
+    line-height: 24px;
     text-align: center;
-  }
-  .school-links__tag--wide-text {
-    padding-inline: 16px;
+    overflow-wrap: anywhere;
   }
 }
 @media (prefers-reduced-motion: reduce) {

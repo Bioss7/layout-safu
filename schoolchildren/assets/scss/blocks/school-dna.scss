@@ -11,10 +11,11 @@
 }
 .school-dna__title,
 .school-links__title {
-  max-width: 978px;
+  max-width: 850px;
+  overflow-wrap: anywhere;
   font-family: var(--second-family);
-  font-size: 40px;
-  line-height: 48px;
+  font-size: 44px;
+  line-height: 60px;
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -24,10 +25,10 @@
   flex-direction: column;
   gap: 16px;
   flex: 0 1 560px;
-  color: #234260;
+  color: rgba(11, 45, 78, 0.7);
   font-size: 18px;
   line-height: 26px;
-  font-weight: 500;
+  font-weight: 400;
 }
 .school-dna__grid {
   display: flex;
@@ -36,9 +37,6 @@
 }
 .school-dna__card {
   flex: 0 1 calc((100% - 60px) / 4);
-}
-.school-dna__card--festival::after {
-  background-color: rgba(11, 45, 78, 0.6);
 }
 @include breakpoint($bp-1200) {
   .school-dna__desktop-break {
@@ -75,7 +73,7 @@
   .school-dna__title,
   .school-links__title {
     font-size: 24px;
-    line-height: 32px;
+    line-height: 28px;
   }
   .school-dna__intro {
     font-size: 16px;
@@ -87,9 +85,6 @@
   }
   .school-dna__grid {
     gap: 16px;
-  }
-  .student-life-card__image--bright {
-    opacity: 1;
   }
   .school-dna__card--festival::after {
     background-color: rgba(11, 45, 78, 0.4);

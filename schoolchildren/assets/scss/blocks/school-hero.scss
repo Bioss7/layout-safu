@@ -1,27 +1,31 @@
 @use "../mixins" as *;
 @use "../vars" as *;
 .school-hero {
-  min-height: 800px;
+  min-height: 890px;
   overflow: hidden;
   background-color: #eaf5fc;
-  background-image: url("../../img/figma/desktop-hero.png");
+  background-image:
+    linear-gradient(90.793deg, #cee5ff 35.068%, rgba(206, 229, 255, 0) 97.8478%),
+    url("../../img/figma/desktop-hero-current.png");
   background-repeat: no-repeat;
-  background-position: center top;
-  background-size: cover;
+  background-position:
+    left center,
+    center bottom;
+  background-size:
+    73.8542% 100%,
+    cover;
 }
 .school-hero::after {
   content: "";
   position: absolute;
-  bottom: 0;
+  bottom: -4px;
   left: 0;
   width: 100%;
-  height: 109px;
-  background-image:
-    url("../../img/figma/desktop-perehod1.svg"), url("../../img/figma/desktop-perehod.svg");
+  height: 77px;
+  background-image: url("../../img/figma/desktop-transition-current.svg");
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
-  transform: scaleX(-1);
   pointer-events: none;
 }
 .school-hero__breadcrumbs {
@@ -72,17 +76,20 @@
   display: none;
 }
 .school-hero__subtitle {
-  margin-top: 8px !important;
-  font-size: 32px;
-  line-height: 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px !important;
+  font-size: 48px;
+  line-height: 56px;
 }
 .school-hero__text {
-  max-width: 819px;
-  margin-top: 24px !important;
+  max-width: 683px;
+  margin-top: 20px !important;
   color: var(--school-muted);
   font-size: 20px;
   font-weight: 500;
-  line-height: 28px;
+  line-height: 1.3;
 }
 .school-hero__actions {
   display: flex;
@@ -115,35 +122,47 @@
 }
 @include breakpoint($bp-576) {
   .school-hero {
-    min-height: 840px;
+    min-height: 1157px;
     background-image: url("../../img/figma/mobile-hero.png");
     background-size: cover;
     background-position: right bottom;
   }
   .school-hero::after {
+    bottom: 0;
     height: 58px;
     background-image:
       url("../../img/figma/mobile-perehod1.svg"), url("../../img/figma/mobile-perehod.svg");
+    transform: scaleX(-1);
+  }
+  .school-hero__breadcrumbs {
+    width: 225px;
+    max-width: 100%;
   }
   .school-hero__title {
-    font-size: 28px;
-    line-height: 40px;
+    font-size: 32px;
+    line-height: 52px;
   }
   .school-hero__title-break {
     display: block;
   }
   .school-hero__subtitle {
-    font-size: 16px;
-    line-height: 24px;
+    gap: 12px;
+    margin-top: 12px !important;
+    font-size: 28px;
+    line-height: 40px;
   }
   .school-hero__text {
     margin-top: 16px !important;
-    font-size: 16px;
-    line-height: 24px;
+    font-size: 20px;
+    line-height: 26px;
   }
   .school-hero__actions {
     flex-direction: column;
     gap: 8px;
-    margin-top: 16px;
+    margin-top: 24px;
+  }
+  .school-hero__actions .button--schoolchildren {
+    padding-block: 14px;
+    line-height: 22px;
   }
 }

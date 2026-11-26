@@ -1,203 +1,268 @@
 {
-  "fileKey": "hFl4eZcqsWHnHq4MlWye0W",
-  "retrievedAt": "2026-10-29",
-  "coordinateSystem": "Frame-local CSS pixels; Figma absolute frame origins: desktop (2,-42), mobile (1982,-42)",
+  "fileKey": "HyolvTQVzG2u7oYVLkwLT5",
+  "retrievedAt": "2026-11-25",
+  "coordinateSystem": "Figma get_metadata, CSS pixels relative to each page frame. Nested node positions add parent offsets without rounding.",
   "tolerance": 1,
   "frames": {
     "390": [
       {
         "selector": ".school-hero",
-        "nodeId": "130:801",
+        "nodeId": "1:988",
         "rect": [
           0,
           0,
           390,
-          840
+          1157
+        ]
+      },
+      {
+        "selector": ".school-hero__breadcrumbs",
+        "nodeId": "1:10844",
+        "rect": [
+          16,
+          144,
+          225,
+          40
+        ]
+      },
+      {
+        "selector": ".school-hero__actions",
+        "nodeId": "1:1010",
+        "rect": [
+          16,
+          646,
+          358,
+          108
         ]
       },
       {
         "selector": ".school-nav__grid",
-        "nodeId": "130:829",
+        "nodeId": "1:1016",
         "rect": [
           16,
-          910,
+          1227,
           358,
-          1594
+          1317
+        ]
+      },
+      {
+        "selector": ".school-nav__card--catalog",
+        "nodeId": "1:1017",
+        "rect": [
+          16,
+          1227,
+          358,
+          366
+        ]
+      },
+      {
+        "selector": ".school-nav__card--olympiads",
+        "nodeId": "7:4163",
+        "rect": [
+          16,
+          1613,
+          358,
+          342
+        ]
+      },
+      {
+        "selector": ".school-nav__card--navigator",
+        "nodeId": "1:1031",
+        "rect": [
+          16,
+          1975,
+          358,
+          569
+        ]
+      },
+      {
+        "selector": ".school-nav__preview",
+        "nodeId": "1:1038",
+        "rect": [
+          32,
+          2377,
+          326,
+          151
         ]
       },
       {
         "selector": ".school-dna__header",
-        "nodeId": "130:853",
+        "nodeId": "1:1040",
         "rect": [
           16,
-          2574,
+          2608,
           358,
-          320
+          306
         ]
       },
       {
         "selector": ".school-dna__grid",
-        "nodeId": "139:9804",
+        "nodeId": "1:1045",
         "rect": [
           16,
-          2926,
+          2946,
           358,
           2976
         ]
       },
       {
         "selector": ".school-links__title",
-        "nodeId": "139:9856",
+        "nodeId": "1:1073",
         "rect": [
           16,
-          5972,
+          5990,
           358,
-          128
+          84
         ]
       },
       {
         "selector": ".school-links__cards",
-        "nodeId": "139:9857",
+        "nodeId": "1:1074",
         "rect": [
           16,
-          6132,
+          6106,
           358,
-          1840
+          2052
+        ]
+      },
+      {
+        "selector": ".school-links__card--partners",
+        "nodeId": "1:1118",
+        "rect": [
+          16,
+          7350,
+          358,
+          808
         ]
       }
     ],
     "1920": [
       {
         "selector": ".school-hero",
-        "nodeId": "130:950",
+        "nodeId": "1:1137",
         "rect": [
           0,
           0,
           1920,
-          800
+          890
         ]
       },
       {
         "selector": ".school-nav__grid",
-        "nodeIds": [
-          "133:8752",
-          "133:9312"
-        ],
-        "method": "Union of the two child rectangles in frame-local coordinates",
+        "nodeId": "1:1192",
         "rect": [
-          100,
-          950,
-          1720,
-          1000
+          99,
+          1040,
+          1721,
+          925
+        ]
+      },
+      {
+        "selector": ".school-nav__card--catalog",
+        "nodeId": "1:1194",
+        "rect": [
+          99,
+          1040,
+          850,
+          490
+        ]
+      },
+      {
+        "selector": ".school-nav__card--olympiads",
+        "nodeId": "1:1201",
+        "rect": [
+          969,
+          1040,
+          850,
+          490
+        ]
+      },
+      {
+        "selector": ".school-nav__card--navigator",
+        "nodeId": "1:1208",
+        "rect": [
+          99,
+          1549,
+          1721,
+          416
         ]
       },
       {
         "selector": ".school-nav__preview",
-        "nodeId": "134:9373",
+        "nodeId": "1:1216",
         "rect": [
-          970,
-          1500,
-          810,
-          410
+          1115,
+          1603,
+          665,
+          308
         ]
       },
       {
         "selector": ".school-dna__header",
-        "nodeId": "130:1025",
+        "nodeId": "1:1218",
         "rect": [
           100,
-          2100,
+          2115,
           1720,
           180
         ]
       },
       {
         "selector": ".school-dna__grid",
-        "nodeId": "130:8486",
+        "nodeId": "1:1223",
         "rect": [
           100,
-          2340,
+          2355,
           1720,
           850
         ]
       },
       {
         "selector": ".school-links__title",
-        "nodeId": "130:1057",
+        "nodeId": "1:9148",
         "rect": [
           100,
-          3340,
-          1009,
-          96
+          3355,
+          1032,
+          120
         ]
       },
       {
         "selector": ".school-links__cards",
-        "nodeId": "130:1058",
+        "nodeId": "1:9149",
         "rect": [
           100,
-          3496,
+          3535,
           1720,
-          1176
+          1112
+        ]
+      },
+      {
+        "selector": ".school-links__card--partners",
+        "nodeId": "1:9176",
+        "rect": [
+          100,
+          4285,
+          1720,
+          362
         ]
       }
     ]
   },
-  "states": {
-    "primary": {
-      "hover": "#00AEEF",
-      "active": "#234260",
-      "source": "133:9006 ON_HOVER→133:9010 ON_PRESS→133:9014"
+  "footer": {
+    "390": {
+      "nodeIds": [
+        "1:1134",
+        "1:1135"
+      ],
+      "height": 1072.6328125
     },
-    "secondarySmall": {
-      "hover": "#234260",
-      "active": "#B6C0CA",
-      "source": "133:9022 ON_HOVER→133:9026 ON_PRESS→133:9030"
-    },
-    "transition": {
-      "seconds": 0.30000001192092896,
-      "easing": "EASE_IN_AND_OUT"
-    },
-    "note": "Small variant names Hover/Pressed are swapped; prototype reactions determine actual behavior.",
-    "secondaryLarge": {
-      "hover": "#00AEEF",
-      "active": "#B6C0CA",
-      "source": "133:9262 main 133:8910 ON_HOVER→133:8914"
+    "1920": {
+      "nodeIds": [
+        "1:9624",
+        "1:9625"
+      ],
+      "height": 416
     }
-  },
-  "headerEffects": {
-    "nodeIds": [
-      "138:9526",
-      "133:8664"
-    ],
-    "fillOpacity": 0.699999988079071,
-    "glassRadius": 10,
-    "css": "backdrop-filter: blur(10px); Figma glass refraction is approximated by a browser backdrop filter"
-  },
-  "linkMobileFills": {
-    "nodeIds": [
-      "139:9858",
-      "139:9918",
-      "139:9939"
-    ],
-    "opacity": 0.10000000149011612,
-    "partnerNodeId": "139:9960",
-    "partnerOpacities": [
-      0.10000000149011612,
-      0.20000000298023224
-    ]
-  },
-  "knownOutOfScope": {
-    "footer": {
-      "mobileExpectedHeight": 1072.6328125,
-      "mobileActualHeight": 1082,
-      "desktopExpectedHeight": 416,
-      "desktopActualHeight": 417
-    }
-  },
-  "imageFit": {
-    "decision": "Per user clarification, decorative images remain CSS backgrounds with cover or auto 100%; preserve image proportions across widths.",
-    "reference": "abiturient/assets/scss/blocks/feature-card.scss; .opportunities-list and .feature-card__image",
-    "note": "Figma stretched imageFill transforms are retained as source data, not applied as nonuniform CSS image stretching."
   }
 }
