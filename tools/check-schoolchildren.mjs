@@ -70,6 +70,21 @@ try {
         images.filter((image) => !image.naturalWidth).map((image) => image.currentSrc),
       );
     assert.deepEqual(broken, []);
+    if ([390, 575, 576, 577, 1920].includes(width)) {
+      const preview = page.locator("picture.school-nav__preview img");
+      await expect(preview).toHaveCount(1);
+      const expectedFile = width <= 576 ? "exam-navigator-mobile.png" : "exam-navigator.png";
+      const selectedFile = await preview.evaluate((image) => new URL(image.currentSrc).pathname);
+      assert.equal(selectedFile, `/schoolchildren/assets/img/${expectedFile}`);
+      if (width <= 576) await expect(preview).toHaveCSS("transform", "none");
+    }
+    if (width === 390) {
+      await expect(page.locator(".school-links__card--partners")).toHaveCSS("padding", "20px");
+      const alignments = await page
+        .locator(".school-links__tag")
+        .evaluateAll((tags) => tags.map((tag) => getComputedStyle(tag).textAlign));
+      assert(alignments.length > 0 && alignments.every((alignment) => alignment === "left"));
+    }
     report.widths.push({ width, scrollWidth });
     if ([577, 768, 992, 1400].includes(width)) {
       await page
@@ -110,6 +125,9 @@ try {
     await expect(page.locator(".student-life-card__title").first()).toHaveCSS("font-size", "20px");
     await expect(page.locator(".student-life-card__arrow").first()).toHaveCSS("width", "48px");
     await page.screenshot({ path: `${output}/${width}-loaded.png`, fullPage: true });
+    await page.locator("picture.school-nav__preview").screenshot({
+      path: `${output}/${width}-navigator-dpr1.png`,
+    });
     const footer = page.locator(".footer");
     const footerToggle = footer.locator(".js-footer-toggle");
     const footerDetails = footer.locator(".js-footer-details");
@@ -171,6 +189,19 @@ try {
   assert.deepEqual(report.errors, []);
   assert.deepEqual(report.assetFailures, []);
   assert.deepEqual(report.geometryFailures, []);
+  const highDensityPage = await browser.newPage({ deviceScaleFactor: 2 });
+  for (const width of [390, 1920]) {
+    await highDensityPage.setViewportSize({ width, height: 1000 });
+    await highDensityPage.goto(`${base}/schoolchildren/`);
+    const preview = highDensityPage.locator("picture.school-nav__preview");
+    await preview.scrollIntoViewIfNeeded();
+    await preview.locator("img").evaluate((image) => image.decode());
+    await preview.screenshot({
+      path: `${output}/${width}-navigator-dpr2.png`,
+      scale: "device",
+    });
+  }
+  await highDensityPage.close();
   console.log(
     `Schoolchildren: ${widths.length} widths, Figma geometry, images, buttons, anchors, focus, menu and footer controls passed.`,
   );

@@ -38,11 +38,11 @@
 }
 
 .school-nav__card--catalog::before {
-  background-image: url("../../img/figma/desktop-cardcatalog.png");
+  background-image: url("../../img/desktop-cardcatalog.png");
 }
 
 .school-nav__card--olympiads::before {
-  background-image: url("../../img/figma/desktop-cardcatalog1.png");
+  background-image: url("../../img/desktop-cardcatalog1.png");
 }
 
 .school-nav__card--navigator {
@@ -114,6 +114,7 @@
 
 .school-nav__preview {
   position: relative;
+  display: block;
   flex: 0 1 665px;
   width: 100%;
   min-width: 0;
@@ -178,6 +179,14 @@
   .school-nav__card--navigator {
     gap: 40px;
     min-height: 0;
+  }
+
+  .school-nav__preview {
+    aspect-ratio: 326 / 151;
+  }
+
+  .school-nav__preview-image {
+    transform: none;
   }
 
   .school-nav__tag {
