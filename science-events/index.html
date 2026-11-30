@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Конференции, семинары и научные мероприятия САФУ" />
+    <title>Каталог научных мероприятий | САФУ</title>
+    <link rel="icon" type="image/png" href="/assets/img/footer/logo.png" />
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/science-events/assets/scss/science-events.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <main id="main" class="science-events-page">
+      <div class="demo-menu-anchor" hidden>
+        <details class="demo-menu js-demo-menu">
+          <summary class="demo-menu__toggle">Тест состояний</summary>
+          <div class="demo-menu__body">
+            <div class="demo-menu__group" role="group" aria-label="Состояния каталога">
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="default"
+                aria-pressed="false"
+              >
+                Пустое поле
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="filled"
+                aria-pressed="false"
+              >
+                Заполненное поле
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="select"
+                aria-pressed="false"
+              >
+                Открытый список
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="results"
+                aria-pressed="false"
+              >
+                Результаты
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="empty"
+                aria-pressed="false"
+              >
+                Пустая выдача
+              </button>
+            </div>
+            <p class="demo-menu__note">Каталог использует демонстрационные данные.</p>
+          </div>
+        </details>
+      </div>
+      <section class="section section--hero hero" aria-labelledby="science-events-title">
+        <div class="container hero__inner">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="../">Главная</a>
+            <img
+              src="/science-events/assets/img/icons/breadcrumb-chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+            <a class="breadcrumbs__link" href="../science/">Наука</a>
+            <img
+              src="/science-events/assets/img/icons/breadcrumb-chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+            <span class="breadcrumbs__current" aria-current="page"
+              >Каталог научных мероприятий</span
+            >
+          </nav>
+          <div class="hero__text">
+            <h1 class="hero__title" id="science-events-title">
+              Каталог<span class="hero__subtitle">научных мероприятий</span>
+            </h1>
+            <p class="hero__description">
+              Актуальные конференции, семинары и научные мероприятия университета в одном каталоге
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section section--catalog" aria-label="Каталог мероприятий">
+        <div class="container catalog js-catalog">
+          <form class="catalog__search js-search-form" role="search" aria-label="Поиск по каталогу">
+            <div class="catalog__search-field">
+              <img
+                src="/science-events/assets/img/icons/search.svg"
+                alt=""
+                width="24"
+                height="24"
+              />
+              <label class="sr-only" for="science-events-search">Поиск по каталогу</label>
+              <input
+                class="catalog__input js-search"
+                id="science-events-search"
+                name="q"
+                type="search"
+                placeholder="Поиск по каталогу"
+                maxlength="200"
+              />
+              <button
+                class="catalog__clear js-search-clear"
+                type="button"
+                aria-label="Очистить поиск"
+                hidden
+              >
+                <img
+                  src="/science-events/assets/img/icons/close.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+              </button>
+            </div>
+            <button class="button button--primary catalog__submit" type="submit">
+              <span class="button__text">Найти</span>
+            </button>
+          </form>
+          <div class="catalog__layout">
+            <aside class="filters" aria-labelledby="science-events-filters">
+              <form class="filters__form js-filters">
+                <div class="filters__heading">
+                  <h2 class="filters__title" id="science-events-filters">Фильтры</h2>
+                  <button class="button button--reset" type="reset">Сбросить</button>
+                </div>
+                <div class="filters__fields">
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="event" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="event-list"
+                      aria-label="Мероприятие"
+                    >
+                      <span class="topic-select__value js-topic-value">Мероприятие</span>
+                      <span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="event-list"
+                      role="listbox"
+                      aria-label="Мероприятие"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="event-arctic"
+                        role="option"
+                        aria-selected="false"
+                        data-value="arctic"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text"
+                          >Арктика и глобальные изменения</span
+                        >
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="event-workshop"
+                        role="option"
+                        aria-selected="false"
+                        data-value="workshop"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Практикум</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="event-lecture"
+                        role="option"
+                        aria-selected="false"
+                        data-value="lecture"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Лекция</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="event-discussion"
+                        role="option"
+                        aria-selected="false"
+                        data-value="discussion"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Дискуссия</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="city" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="city-list"
+                      aria-label="Город"
+                    >
+                      <span class="topic-select__value js-topic-value">Город</span>
+                      <span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="city-list"
+                      role="listbox"
+                      aria-label="Город"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="city-arkhangelsk"
+                        role="option"
+                        aria-selected="false"
+                        data-value="arkhangelsk"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Архангельск</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="city-severodvinsk"
+                        role="option"
+                        aria-selected="false"
+                        data-value="severodvinsk"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Северодвинск</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="city-naryan-mar"
+                        role="option"
+                        aria-selected="false"
+                        data-value="naryan-mar"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Нарьян-Мар</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="topic" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="topic-list"
+                      aria-label="Тематика"
+                    >
+                      <span class="topic-select__value js-topic-value">Тематика</span>
+                      <span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="topic-list"
+                      role="listbox"
+                      aria-label="Тематика"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="topic-arctic"
+                        role="option"
+                        aria-selected="false"
+                        data-value="arctic"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Арктика</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="topic-ecology"
+                        role="option"
+                        aria-selected="false"
+                        data-value="ecology"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Экология</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="topic-engineering"
+                        role="option"
+                        aria-selected="false"
+                        data-value="engineering"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Инженерия</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="topic-history"
+                        role="option"
+                        aria-selected="false"
+                        data-value="history"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">История</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="topic-it"
+                        role="option"
+                        aria-selected="false"
+                        data-value="it"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Цифровые технологии</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="type" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="type-list"
+                      aria-label="Тип мероприятий"
+                    >
+                      <span class="topic-select__value js-topic-value">Тип мероприятий</span>
+                      <span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="type-list"
+                      role="listbox"
+                      aria-label="Тип мероприятий"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="type-conference"
+                        role="option"
+                        aria-selected="false"
+                        data-value="conference"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Конференция</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="type-seminar"
+                        role="option"
+                        aria-selected="false"
+                        data-value="seminar"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Семинар</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="type-lecture"
+                        role="option"
+                        aria-selected="false"
+                        data-value="lecture"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Лекция</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="type-round-table"
+                        role="option"
+                        aria-selected="false"
+                        data-value="round-table"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Круглый стол</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="date" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="date-list"
+                      aria-label="Дата"
+                    >
+                      <span class="topic-select__value js-topic-value">Дата</span>
+                      <span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="date-list"
+                      role="listbox"
+                      aria-label="Дата"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="date-october"
+                        role="option"
+                        aria-selected="false"
+                        data-value="october"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Октябрь</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="date-november"
+                        role="option"
+                        aria-selected="false"
+                        data-value="november"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Ноябрь</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="date-december"
+                        role="option"
+                        aria-selected="false"
+                        data-value="december"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Декабрь</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="audience" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="audience-list"
+                      aria-label="Для кого"
+                    >
+                      <span class="topic-select__value js-topic-value">Для кого</span>
+                      <span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="audience-list"
+                      role="listbox"
+                      aria-label="Для кого"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="audience-all"
+                        role="option"
+                        aria-selected="false"
+                        data-value="all"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Для всех</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="audience-students"
+                        role="option"
+                        aria-selected="false"
+                        data-value="students"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Студенты</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="audience-researchers"
+                        role="option"
+                        aria-selected="false"
+                        data-value="researchers"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Исследователи</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="audience-teachers"
+                        role="option"
+                        aria-selected="false"
+                        data-value="teachers"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span>
+                        <span class="topic-select__option-text">Преподаватели</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </form>
+            </aside>
+            <div class="catalog__results">
+              <div class="catalog__toolbar">
+                <h2 class="sr-only">Результаты поиска</h2>
+                <p class="catalog__count js-catalog-count" role="status" tabindex="-1">
+                  Найдено: <span class="js-catalog-count-value">5</span
+                  ><span class="catalog__count-unit js-catalog-count-unit"> мероприятий</span>
+                </p>
+
+                <div class="topic-select topic-select--sort js-topic">
+                  <input class="js-field-input" type="hidden" name="sort" />
+                  <button
+                    class="topic-select__trigger js-topic-trigger"
+                    type="button"
+                    role="combobox"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    aria-controls="sort-list"
+                    aria-label="Сортировка"
+                  >
+                    <span class="topic-select__value js-topic-value">Сортировка</span>
+                    <img
+                      src="/science-events/assets/img/icons/sort-chevron.svg"
+                      alt=""
+                      width="20"
+                      height="20"
+                    />
+                  </button>
+                  <ul
+                    class="topic-select__list js-topic-list"
+                    id="sort-list"
+                    role="listbox"
+                    aria-label="Сортировка"
+                    hidden
+                  >
+                    <li
+                      class="topic-select__option js-topic-option"
+                      id="sort-date-asc"
+                      role="option"
+                      aria-selected="false"
+                      data-value="date-asc"
+                    >
+                      <span class="topic-select__mark" aria-hidden="true"></span>
+                      <span class="topic-select__option-text">Ранние даты</span>
+                    </li>
+                    <li
+                      class="topic-select__option js-topic-option"
+                      id="sort-date-desc"
+                      role="option"
+                      aria-selected="false"
+                      data-value="date-desc"
+                    >
+                      <span class="topic-select__mark" aria-hidden="true"></span>
+                      <span class="topic-select__option-text">Поздние даты</span>
+                    </li>
+                    <li
+                      class="topic-select__option js-topic-option"
+                      id="sort-title"
+                      role="option"
+                      aria-selected="false"
+                      data-value="title"
+                    >
+                      <span class="topic-select__mark" aria-hidden="true"></span>
+                      <span class="topic-select__option-text">По названию</span>
+                    </li>
+                    <li
+                      class="topic-select__option js-topic-option topic-select__option--reset"
+                      id="sort-reset"
+                      role="option"
+                      aria-selected="false"
+                      data-value="reset"
+                      data-reset
+                    >
+                      <span class="topic-select__option-text">Сбросить</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="catalog__cards js-catalog-cards">
+                <article
+                  class="event-card js-event-card"
+                  data-event="arctic"
+                  data-city="arkhangelsk"
+                  data-topic="arctic"
+                  data-type="conference"
+                  data-audience="all"
+                >
+                  <div class="event-card__schedule">
+                    <div class="event-card__date">
+                      <time datetime="2026-11-24">24–26</time
+                      ><span class="event-card__date-end"
+                        ><time datetime="2026-11-26">ноября</time></span
+                      >
+                    </div>
+                    <p class="event-card__time">По программе</p>
+                  </div>
+                  <div class="event-card__summary">
+                    <h3 class="event-card__title">
+                      Международная конференция «Арктика в&nbsp;условиях глобальных изменений: наука
+                      и&nbsp;технологии»
+                    </h3>
+                    <p class="event-card__location">Кампус САФУ · Главный корпус</p>
+                  </div>
+                  <dl class="event-card__meta">
+                    <div>
+                      <dt class="event-card__label">Тип мероприятия</dt>
+                      <dd class="event-card__value">Конференция</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Организатор</dt>
+                      <dd class="event-card__value">Научно-исследовательское управление</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Лектор</dt>
+                      <dd class="event-card__value">Иванов И. И.</dd>
+                    </div>
+                  </dl>
+                  <a class="button button--primary event-card__action" href="#">
+                    <span class="button__text">Подробнее</span
+                    ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span>
+                  </a>
+                </article>
+                <article
+                  class="event-card js-event-card"
+                  data-event="arctic"
+                  data-city="arkhangelsk"
+                  data-topic="arctic"
+                  data-type="conference"
+                  data-audience="all"
+                >
+                  <div class="event-card__schedule">
+                    <div class="event-card__date">
+                      <time datetime="2026-11-26">26</time
+                      ><span class="event-card__date-end">ноября</span>
+                    </div>
+                    <p class="event-card__time">14:00 - 20:00</p>
+                  </div>
+                  <div class="event-card__summary">
+                    <h3 class="event-card__title">
+                      Международная конференция «Арктика в&nbsp;условиях глобальных изменений: наука
+                      и&nbsp;технологии»
+                    </h3>
+                    <p class="event-card__location">Кампус САФУ · Главный корпус</p>
+                  </div>
+                  <dl class="event-card__meta">
+                    <div>
+                      <dt class="event-card__label">Тип мероприятия</dt>
+                      <dd class="event-card__value">Конференция</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Организатор</dt>
+                      <dd class="event-card__value">Научно-исследовательское управление</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Лектор</dt>
+                      <dd class="event-card__value">Иванов И. И.</dd>
+                    </div>
+                  </dl>
+                  <a class="button button--primary event-card__action" href="#">
+                    <span class="button__text">Подробнее</span
+                    ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span>
+                  </a>
+                </article>
+                <article
+                  class="event-card js-event-card"
+                  data-event="arctic"
+                  data-city="arkhangelsk"
+                  data-topic="arctic"
+                  data-type="conference"
+                  data-audience="all"
+                >
+                  <div class="event-card__schedule">
+                    <div class="event-card__date">
+                      <time datetime="2026-11-24">24–26</time
+                      ><span class="event-card__date-end"
+                        ><time datetime="2026-11-26">ноября</time></span
+                      >
+                    </div>
+                    <p class="event-card__time">По программе</p>
+                  </div>
+                  <div class="event-card__summary">
+                    <h3 class="event-card__title">
+                      Международная конференция «Арктика в&nbsp;условиях глобальных изменений: наука
+                      и&nbsp;технологии»
+                    </h3>
+                    <p class="event-card__location">Кампус САФУ · Главный корпус</p>
+                  </div>
+                  <dl class="event-card__meta">
+                    <div>
+                      <dt class="event-card__label">Тип мероприятия</dt>
+                      <dd class="event-card__value">Конференция</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Организатор</dt>
+                      <dd class="event-card__value">Научно-исследовательское управление</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Лектор</dt>
+                      <dd class="event-card__value">Иванов И. И.</dd>
+                    </div>
+                  </dl>
+                  <a class="button button--primary event-card__action" href="#">
+                    <span class="button__text">Подробнее</span
+                    ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span>
+                  </a>
+                </article>
+                <article
+                  class="event-card js-event-card"
+                  data-event="arctic"
+                  data-city="arkhangelsk"
+                  data-topic="arctic"
+                  data-type="conference"
+                  data-audience="all"
+                >
+                  <div class="event-card__schedule">
+                    <div class="event-card__date event-card__date--cross-month">
+                      <time datetime="2026-10-31">31 окт -</time
+                      ><span class="event-card__date-end"
+                        ><time datetime="2026-11-30">30 ноя</time></span
+                      >
+                    </div>
+                    <p class="event-card__time">По программе</p>
+                  </div>
+                  <div class="event-card__summary">
+                    <h3 class="event-card__title">
+                      <span class="event-card__title-full"
+                        >Международная конференция «Арктика в&nbsp;условиях глобальных изменений:
+                        наука и&nbsp;технологии»</span
+                      >
+                      <span class="event-card__title-excerpt" aria-hidden="true"
+                        >Международная конференция «Арктика в&nbsp;условиях глобальных</span
+                      >
+                    </h3>
+                    <p class="event-card__location">Кампус САФУ · Главный корпус</p>
+                  </div>
+                  <dl class="event-card__meta">
+                    <div>
+                      <dt class="event-card__label">Тип мероприятия</dt>
+                      <dd class="event-card__value">Конференция</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Организатор</dt>
+                      <dd class="event-card__value">Научно-исследовательское управление</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Лектор</dt>
+                      <dd class="event-card__value">Иванов И. И.</dd>
+                    </div>
+                  </dl>
+                  <a class="button button--primary event-card__action" href="#">
+                    <span class="button__text">Подробнее</span
+                    ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span>
+                  </a>
+                </article>
+                <article
+                  class="event-card js-event-card"
+                  data-event="arctic"
+                  data-city="arkhangelsk"
+                  data-topic="arctic"
+                  data-type="conference"
+                  data-audience="all"
+                >
+                  <div class="event-card__schedule">
+                    <div class="event-card__date">
+                      <time datetime="2026-11-26">26</time
+                      ><span class="event-card__date-end">ноября</span>
+                    </div>
+                    <p class="event-card__time">14:00 - 20:00</p>
+                  </div>
+                  <div class="event-card__summary">
+                    <h3 class="event-card__title">Международная конференция</h3>
+                    <p class="event-card__location">Кампус САФУ · Главный корпус</p>
+                  </div>
+                  <dl class="event-card__meta">
+                    <div>
+                      <dt class="event-card__label">Тип мероприятия</dt>
+                      <dd class="event-card__value">Конференция</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Организатор</dt>
+                      <dd class="event-card__value">Научно-исследовательское управление</dd>
+                    </div>
+                    <div>
+                      <dt class="event-card__label">Лектор</dt>
+                      <dd class="event-card__value">Иванов И. И.</dd>
+                    </div>
+                  </dl>
+                  <a class="button button--primary event-card__action" href="#">
+                    <span class="button__text">Подробнее</span
+                    ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span>
+                  </a>
+                </article>
+              </div>
+              <p class="catalog__empty js-catalog-empty" hidden>Мероприятия не найдены</p>
+              <nav class="pagination js-pagination" aria-label="Страницы каталога" hidden>
+                <button
+                  class="pagination__arrow pagination__arrow--prev js-page-prev"
+                  type="button"
+                  aria-label="Предыдущая страница"
+                >
+                  <img
+                    src="/science-events/assets/img/icons/page-chevron.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </button>
+                <div class="pagination__pages js-page-list"></div>
+                <button
+                  class="pagination__arrow js-page-next"
+                  type="button"
+                  aria-label="Следующая страница"
+                >
+                  <img
+                    src="/science-events/assets/img/icons/page-chevron.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </button>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script src="/assets/js/header.js" defer></script>
+    <script src="/assets/js/footer.js" defer></script>
+    <script src="/science-events/assets/js/topic-select.js" defer></script>
+    <script src="/science-events/assets/js/catalog.js" defer></script>
+    <script src="/science-events/assets/js/demo-menu.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+@use "./mixins" as *;
+@use "./vars" as *;
+
+body {
+  margin: 0;
+}
+
+.science-page {
+  --Main-Accent-Accent-100: #{$blue};
+  --Main-Blue-Blue-80: #{$blue-80};
+
+  background-color: #d6eaf8;
+  color: $navy;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.science-page,
+.science-page *,
+.science-page *::before,
+.science-page *::after {
+  box-sizing: border-box;
+}
+
+.science-page :where(h1, h2, h3, p, ul, dl, dd) {
+  margin: 0;
+}
+
+.science-page ul {
+  padding: 0;
+  list-style: none;
+}
+
+.science-page :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.science-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.science-page :focus-visible {
+  outline: 2px solid #0075a8;
+  outline-offset: 3px;
+}
+
+@include breakpoint($bp-768) {
+  .science-page {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .science-page a,
+  .science-page img {
+    transition: none;
+  }
+}

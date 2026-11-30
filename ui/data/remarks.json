@@ -193,6 +193,86 @@
       "description": "На 1920 общий подвал вместе с панелью имеет высоту 417 px вместо 416; на 390 — 1082 px вместо 1072.6328125. Источники Figma: 116:7211 и 117:8274; воспроизведение: начальное свёрнутое состояние /international/ на соответствующей ширине",
       "fallback": "подключён действующий общий подвал без изменения его HTML, SCSS и JavaScript",
       "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "science-shared-header",
+      "page": "science",
+      "block": "Общая шапка",
+      "selector": ".header {",
+      "states": [],
+      "fallback": "использована общая шапка сайта",
+      "description": "Положение и оформление общей шапки расходятся с экземплярами Figma. На 1920 px её высота 168 px вместо 178 px. На 768 и 390 px совпадает высота 112 px, отличается фон. Источники и сравнения: 1:1086, 24:1712, 24:1898, screenshots/science/<ширина>/intro-compare.png",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "science-shared-footer",
+      "page": "science",
+      "block": "Общий подвал",
+      "selector": ".footer {",
+      "states": [],
+      "fallback": "использован общий подвал сайта и его раскрывающийся блок",
+      "description": "Высота общей оболочки на 1920, 768 и 390 px составляет 505, 906 и 1250 px вместо 416, 776 и 1072 px. Отличаются внутренние отступы и переносы. Источники и сравнения: 1:1572, 36:4201, 36:4874, screenshots/science/<ширина>/footer-compare.png",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "science-news-tag-contrast",
+      "page": "science",
+      "block": "Новости науки",
+      "selector": ".life-card--innovation .life-card__tag",
+      "states": [],
+      "fallback": "на ярких градиентах использован тёмный цвет текста",
+      "description": "Для читаемости на трёх ярких градиентах цвет текста метки отличается от белого в Figma. Источники и сравнения: 1:1526, 24:1864, 24:2050, screenshots/science/<ширина>/science-news-compare.png",
+      "file": "science/assets/scss/blocks/life-card.scss"
+    },
+    {
+      "id": "science-events-shared-header",
+      "page": "science-events",
+      "block": "Общая шапка",
+      "selector": ".header {",
+      "states": [],
+      "fallback": "использована общая шапка сайта, крошки и hero выровнены по кадру",
+      "description": "На 1920 px высота общей шапки 168 px вместо 178 px, отличаются позиции логотипа и навигации. На 768 px высота совпадает (112 px), боковые поля составляют 16 px вместо 32 px. Источники 3:5563 и 3:5646, сравнения screenshots/science-events/desktop-compare.png и tablet-compare.png",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "science-events-shared-footer",
+      "page": "science-events",
+      "block": "Общий подвал",
+      "selector": ".footer {",
+      "states": [],
+      "fallback": "использован общий подвал сайта",
+      "description": "Высота подвала на 1920, 768 и 390 px составляет 505, 906 и 1250 px вместо 416, 776 и 1096,63 px. Отличаются ширины колонок, отступы и переносы. Верхняя граница совпадает с y=2428, y=3047 и y=3979 px соответственно. Источники 3:5621, 3:5706 и 3:5847, сравнения в screenshots/science-events/",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "science-services-shared-header",
+      "page": "science-services",
+      "block": "Общая шапка",
+      "selector": ".header",
+      "states": [],
+      "description": "При 1920 px в каталоге подключена общая шапка сайта. В исходном кадре 8:5061 высота 178 px. Положение основного содержимого компенсировано отступом hero.",
+      "fallback": "Подключена общая шапка сайта.",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "science-services-shared-footer",
+      "page": "science-services",
+      "block": "Общий подвал",
+      "selector": ".footer",
+      "states": [],
+      "description": "На 1920, 768 и 390 px используется действующий общий подвал. Положение его внутренних элементов отличается от кадров 8:928, 18:1188, 18:1962.",
+      "fallback": "Подключён общий подвал сайта.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "science-services-mobile-breadcrumbs",
+      "page": "science-services",
+      "block": "Хлебные крошки",
+      "selector": ".breadcrumbs__current",
+      "states": [],
+      "description": "В мобильном узле 20:2483 текущий пункт обозначает детальную услугу «Химический анализ проб воды». В каталоге текущим пунктом указано название каталога из кадров 8:928 и 18:1188.",
+      "fallback": "«Научные услуги и исследования».",
+      "file": "science-services/assets/scss/blocks/breadcrumbs.scss"
     }
   ]
 }

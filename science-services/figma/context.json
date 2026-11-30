@@ -1,0 +1,5609 @@
+{
+  "fileKey": "fbZVl2BggAGbsSfvlK4bUZ",
+  "retrievedAt": "2026-11-30",
+  "source": "Figma Plugin API, локальные координаты относительно родительского узла, без округления",
+  "statePaints": [
+    [
+      "8:4470",
+      [
+        {
+          "id": "8:4470",
+          "name": "State=Default Select",
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4472",
+          "name": "Consent Text",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Область знаний",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4473",
+          "name": "Consent Text",
+          "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "(01)",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:4475",
+      [
+        {
+          "id": "8:4475",
+          "name": "State=Hover",
+          "fillStyleId": "S:51ad6a9729af3c0bbcce00fe62e591f7e54fe73d,231:109",
+          "strokeStyleId": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4476",
+          "name": "Consent Text",
+          "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Область знаний",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:4478",
+      [
+        {
+          "id": "8:4478",
+          "name": "State=Open",
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "8:4480",
+          "name": "Consent Text",
+          "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Область знаний",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4482",
+          "name": "List",
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4483;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4484;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4485;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4486;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:4487",
+      [
+        {
+          "id": "8:4487",
+          "name": "State=Open Select",
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "8:4490",
+          "name": "Consent Text",
+          "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Область знаний",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4491",
+          "name": "Consent Text",
+          "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "(01)",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4493",
+          "name": "List",
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4494;239:9934",
+          "name": "Icon / check-square",
+          "opacity": 1,
+          "visible": true,
+          "fills": [],
+          "main": "8:4251"
+        },
+        {
+          "id": "I8:4494;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4495;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4496;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4497;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Университет",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:4505",
+      [
+        {
+          "id": "8:4505",
+          "name": "State=Open",
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "I8:4506;2011:2297",
+          "name": "Button",
+          "fillStyleId": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Сортировка",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4507",
+          "name": "List",
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4508;239:9934",
+          "name": "Icon / check",
+          "opacity": 1,
+          "visible": true,
+          "fills": [],
+          "main": "8:4233"
+        },
+        {
+          "id": "I8:4508;239:9922",
+          "name": "Университет",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Текст",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4509;2035:2871",
+          "name": "Университет",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Текст",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4510;2035:2871",
+          "name": "Университет",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Текст",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4511;2035:2871",
+          "name": "Университет",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Сбросить",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:4512",
+      [
+        {
+          "id": "8:4512",
+          "name": "State=State3",
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "I8:4513;2011:2297",
+          "name": "Button",
+          "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Текст",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4514",
+          "name": "List",
+          "fillStyleId": "S:1dbdbeba48dac626e15c35ade9f01368d87ac773,2084:22",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.9490196108818054,
+                "g": 0.9843137264251709,
+                "b": 0.9960784316062927
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4515;2035:2871",
+          "name": "Университет",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Архангельск ",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4516;2035:2871",
+          "name": "Университет",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Северодвинск",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4517;2035:2871",
+          "name": "Университет",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Нарьян-Мар",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "20:2603",
+      [
+        {
+          "id": "20:2603",
+          "name": "State=Hover",
+          "fillStyleId": "S:51ad6a9729af3c0bbcce00fe62e591f7e54fe73d,231:109",
+          "strokeStyleId": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2606",
+          "name": "Consent Text",
+          "fillStyleId": "S:b06544d6a6c59f681e51b057cb0400b17527ff3f,231:115",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Поиск программ...",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.699999988079071,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "20:2609",
+      [
+        {
+          "id": "20:2609",
+          "name": "State=Focus",
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2612",
+          "name": "Consent Text",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "|Поиск программ...",
+          "visible": true
+        }
+      ]
+    ],
+    [
+      "20:2615",
+      [
+        {
+          "id": "20:2615",
+          "name": "State=Filled",
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2618",
+          "name": "Consent Text",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Поиск| программ...",
+          "visible": true
+        }
+      ]
+    ],
+    [
+      "20:2621",
+      [
+        {
+          "id": "20:2621",
+          "name": "State=Filled end",
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2624",
+          "name": "Consent Text",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Программа",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:570",
+      [
+        {
+          "id": "8:570",
+          "name": "Size=L, State=Hover, Type=Secondary",
+          "fillStyleId": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:572",
+          "name": "Button",
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Button",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:682",
+      [
+        {
+          "id": "8:682",
+          "name": "Size=S, State=Pressed, Type=Secondary",
+          "fillStyleId": "S:11d225620671a197da763af90dfbd08d9290084c,2084:3",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.13725490868091583,
+                "g": 0.25882354378700256,
+                "b": 0.3764705955982208
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:684",
+          "name": "Button",
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Button",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:975",
+      [
+        {
+          "id": "8:975",
+          "name": "Button Accent",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ],
+          "main": "8:292"
+        },
+        {
+          "id": "I8:975;42:8793",
+          "name": "Button",
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Найти",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:5055",
+      [
+        {
+          "id": "8:5055",
+          "name": "a.related-service__details",
+          "opacity": 1,
+          "visible": true,
+          "main": "8:694"
+        },
+        {
+          "id": "I8:5055;2011:1020",
+          "name": "p.researchers__description",
+          "fillStyleId": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "перейти",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "I8:4743;8:4736",
+      [
+        {
+          "id": "I8:4743;8:4736",
+          "name": "a.researchers__catalog-link",
+          "opacity": 1,
+          "visible": true,
+          "main": "8:694"
+        },
+        {
+          "id": "I8:4743;8:4736;2011:1020",
+          "name": "p.researchers__description",
+          "fillStyleId": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Об услуге ",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ],
+    [
+      "8:5031",
+      [
+        {
+          "id": "8:5031",
+          "name": "main.service-catalog",
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "id": "I8:974;42:10194",
+          "name": "Input Field Panel",
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "opacity": 1,
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:974;42:10196",
+          "name": "Поиск по сайту",
+          "fillStyleId": "S:e000286c6c3c7815db03faed5cfd0294f24d3f11,",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Поиск по каталогу",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.7137255072593689,
+                "g": 0.7529411911964417,
+                "b": 0.7921568751335144
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:975;42:8793",
+          "name": "Button",
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "fontSize": 14,
+          "opacity": 1,
+          "characters": "Найти",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4436",
+          "name": "Subtitle",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 18,
+          "opacity": 1,
+          "characters": "ФИльтры",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4437;239:10198",
+          "name": "Button",
+          "fillStyleId": "S:602930aa4d70bda967197f0f456f95589557321f,231:112",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Сбросить",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.5,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4679;8:4468",
+          "name": "Consent Text",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Категория услуги",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4684;8:4468",
+          "name": "Consent Text",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Научное направление",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4689;8:4468",
+          "name": "Consent Text",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Подразделение-исполнитель",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4694;8:4468",
+          "name": "Consent Text",
+          "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Оборудование",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1002",
+          "name": "Consent Text",
+          "fillStyleId": "S:23e116e0d7f0d523b7e51bd83e62ef1ae3cdf2a2,",
+          "fontSize": 16,
+          "opacity": 0.800000011920929,
+          "characters": "Поиск мероприятия...",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1005",
+          "name": "Найдено: 15 мероприятий",
+          "fillStyleId": "S:23e116e0d7f0d523b7e51bd83e62ef1ae3cdf2a2,",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Найдено: 15 мероприятий",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1008",
+          "name": "Найдено: 86 услуг",
+          "fillStyleId": "S:23e116e0d7f0d523b7e51bd83e62ef1ae3cdf2a2,",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Найдено: 86 услуг",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1011",
+          "name": "Address",
+          "fillStyleId": "S:23e116e0d7f0d523b7e51bd83e62ef1ae3cdf2a2,",
+          "fontSize": 16,
+          "opacity": 1,
+          "characters": "Сортировка",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4743;8:4705;1:3959",
+          "name": "Научный руководитель аспирантов",
+          "fillStyleId": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+          "fontSize": 12,
+          "opacity": 1,
+          "characters": "Анализы и испытания",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4743;8:4711",
+          "name": "profile-name",
+          "fillStyleId": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+          "fontSize": 24,
+          "opacity": 1,
+          "characters": "Анализ донных отложений",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4743;8:4713",
+          "name": "profile-name",
+          "fillStyleId": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+          "fontSize": 18,
+          "opacity": 1,
+          "characters": "ЦКП «Арктика» ",
+          "visible": true,
+          "fills": [
+            [
+              "SOLID",
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    ]
+  ],
+  "measurements": [
+    {
+      "id": "8:929",
+      "nodes": [
+        {
+          "id": "8:929",
+          "name": "section.catalog-hero",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 688,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.20000000298023224
+            ]
+          ]
+        },
+        {
+          "id": "8:936",
+          "name": "div.catalog-hero__container",
+          "visible": true,
+          "x": 100,
+          "y": 320,
+          "w": 919,
+          "h": 196,
+          "itemSpacing": 39,
+          "opacity": 1
+        },
+        {
+          "id": "8:5061",
+          "name": "header.site-header",
+          "visible": true,
+          "x": 1,
+          "y": 0,
+          "w": 1918,
+          "h": 178,
+          "paddingLeft": 100,
+          "paddingTop": 24,
+          "paddingRight": 100,
+          "paddingBottom": 24,
+          "itemSpacing": 16,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:5155",
+          "name": "nav.breadcrumbs",
+          "visible": true,
+          "x": 100,
+          "y": 224,
+          "w": 490,
+          "h": 40,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "8:5048",
+          "name": "a.service-document--price-list",
+          "visible": true,
+          "x": 0,
+          "y": 590,
+          "w": 1920,
+          "h": 98,
+          "paddingLeft": 100,
+          "paddingTop": 24,
+          "paddingRight": 100,
+          "paddingBottom": 24,
+          "itemSpacing": 16,
+          "fillStyleId": "S:cb1ad4920cc41c1cb84277dbc0fcf08e3ca8f539,2084:23",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1a1ec4487935b7b4464e13b94e1f4459bc94b609/8:32"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "8:936",
+      "nodes": [
+        {
+          "id": "8:936",
+          "name": "div.catalog-hero__container",
+          "visible": true,
+          "x": 100,
+          "y": 320,
+          "w": 919,
+          "h": 196,
+          "itemSpacing": 39,
+          "opacity": 1
+        },
+        {
+          "id": "8:937",
+          "name": "div.catalog-hero__content",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 919,
+          "h": 196,
+          "itemSpacing": 16,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:938",
+      "nodes": [
+        {
+          "id": "8:938",
+          "name": "hgroup.catalog-hero__heading",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 905,
+          "h": 124,
+          "itemSpacing": 16,
+          "opacity": 1
+        },
+        {
+          "id": "8:939",
+          "name": "div.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 905,
+          "h": 56,
+          "itemSpacing": 36,
+          "opacity": 1
+        },
+        {
+          "id": "8:941",
+          "name": "p.catalog-hero__subtitle",
+          "visible": true,
+          "x": 0,
+          "y": 72,
+          "w": 905,
+          "h": 52,
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "text": "научных услуг и исследований"
+        }
+      ]
+    },
+    {
+      "id": "8:939",
+      "nodes": [
+        {
+          "id": "8:939",
+          "name": "div.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 905,
+          "h": 56,
+          "itemSpacing": 36,
+          "opacity": 1
+        },
+        {
+          "id": "8:940",
+          "name": "h1.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 340,
+          "h": 56,
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 48,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 56
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "text": "Каталог"
+        }
+      ]
+    },
+    {
+      "id": "8:5031",
+      "nodes": [
+        {
+          "id": "8:5031",
+          "name": "main.service-catalog",
+          "visible": true,
+          "x": 0,
+          "y": 688,
+          "w": 1920,
+          "h": 2128,
+          "paddingLeft": 100,
+          "paddingTop": 60,
+          "paddingRight": 100,
+          "paddingBottom": 60,
+          "itemSpacing": 60,
+          "opacity": 1
+        },
+        {
+          "id": "8:972",
+          "name": "form.catalog-search",
+          "visible": true,
+          "x": 100,
+          "y": 60,
+          "w": 1720,
+          "h": 48,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "8:977",
+          "name": "div.catalog__layout",
+          "visible": true,
+          "x": 100,
+          "y": 168,
+          "w": 1720,
+          "h": 1900,
+          "itemSpacing": 16,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:972",
+      "nodes": [
+        {
+          "id": "8:972",
+          "name": "form.catalog-search",
+          "visible": true,
+          "x": 100,
+          "y": 60,
+          "w": 1720,
+          "h": 48,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "8:973",
+          "name": "div.catalog-search__controls",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 1720,
+          "h": 48,
+          "itemSpacing": 12,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:4432",
+      "nodes": [
+        {
+          "id": "8:4432",
+          "name": "aside.catalog-filters",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 415,
+          "h": 379,
+          "paddingLeft": 24,
+          "paddingTop": 40,
+          "paddingRight": 24,
+          "paddingBottom": 40,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4434",
+          "name": "form.catalog-filters",
+          "visible": true,
+          "x": 24,
+          "y": 40,
+          "w": 367,
+          "h": 299,
+          "itemSpacing": 28,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:4438",
+      "nodes": [
+        {
+          "id": "8:4438",
+          "name": "div.catalog-filters__fields",
+          "visible": true,
+          "x": 0,
+          "y": 71,
+          "w": 367,
+          "h": 228,
+          "itemSpacing": 12,
+          "opacity": 1
+        },
+        {
+          "id": "8:4679",
+          "name": "DropDown фильтры",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 367,
+          "h": 48,
+          "paddingLeft": 16,
+          "paddingTop": 13,
+          "paddingRight": 16,
+          "paddingBottom": 13,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4684",
+          "name": "DropDown фильтры",
+          "visible": true,
+          "x": 0,
+          "y": 60,
+          "w": 367,
+          "h": 48,
+          "paddingLeft": 16,
+          "paddingTop": 13,
+          "paddingRight": 16,
+          "paddingBottom": 13,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4689",
+          "name": "DropDown фильтры",
+          "visible": true,
+          "x": 0,
+          "y": 120,
+          "w": 367,
+          "h": 48,
+          "paddingLeft": 16,
+          "paddingTop": 13,
+          "paddingRight": 16,
+          "paddingBottom": 13,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4694",
+          "name": "DropDown фильтры",
+          "visible": true,
+          "x": 0,
+          "y": 180,
+          "w": 367,
+          "h": 48,
+          "paddingLeft": 16,
+          "paddingTop": 13,
+          "paddingRight": 16,
+          "paddingBottom": 13,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+          "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.05000000074505806,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8:997",
+      "nodes": [
+        {
+          "id": "8:997",
+          "name": "section.catalog-results",
+          "visible": true,
+          "x": 431,
+          "y": 0,
+          "w": 1289,
+          "h": 1900,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "8:998",
+          "name": "div.catalog-results--hidden",
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "w": 1285,
+          "h": 96,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1006",
+          "name": "div.catalog-results__toolbar",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 1289,
+          "h": 64,
+          "paddingLeft": 24,
+          "paddingTop": 16,
+          "paddingRight": 24,
+          "paddingBottom": 16,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1013",
+          "name": "div.catalog-results__content",
+          "visible": true,
+          "x": 0,
+          "y": 96,
+          "w": 1289,
+          "h": 1732,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "24:3511",
+          "name": "Pagination",
+          "visible": true,
+          "x": 462.5,
+          "y": 1860,
+          "w": 364,
+          "h": 40,
+          "itemSpacing": 12,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:1006",
+      "nodes": [
+        {
+          "id": "8:1006",
+          "name": "div.catalog-results__toolbar",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 1289,
+          "h": 64,
+          "paddingLeft": 24,
+          "paddingTop": 16,
+          "paddingRight": 24,
+          "paddingBottom": 16,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1007",
+          "name": "div.catalog-results__summary",
+          "visible": true,
+          "x": 24,
+          "y": 16,
+          "w": 1241,
+          "h": 32,
+          "itemSpacing": 24,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:1013",
+      "nodes": [
+        {
+          "id": "8:1013",
+          "name": "div.catalog-results__content",
+          "visible": true,
+          "x": 0,
+          "y": 96,
+          "w": 1289,
+          "h": 1732,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "8:1014",
+          "name": "div.service-grid__container",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 1289,
+          "h": 1732,
+          "itemSpacing": 40,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:1049",
+      "nodes": [
+        {
+          "id": "8:1049",
+          "name": "section.service-request",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 294,
+          "paddingLeft": 100,
+          "paddingTop": 60,
+          "paddingRight": 100,
+          "paddingBottom": 60,
+          "itemSpacing": 24,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.20000000298023224
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:f1b93d5689f55e0ad1a50a1145f1e173f6ee3dec/6:49"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:05012755e8a62bfa0a85e22591003da611e23767/6:45"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:f1b93d5689f55e0ad1a50a1145f1e173f6ee3dec/6:49"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:05012755e8a62bfa0a85e22591003da611e23767/6:45"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        },
+        {
+          "id": "8:1050",
+          "name": "div.service-request__container",
+          "visible": true,
+          "x": 100,
+          "y": 60,
+          "w": 1720,
+          "h": 174,
+          "itemSpacing": 24,
+          "opacity": 1,
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "8:1035",
+      "nodes": [
+        {
+          "id": "8:1035",
+          "name": "form.request-consent--hidden",
+          "visible": false,
+          "x": 120,
+          "y": 829,
+          "w": 917,
+          "h": 190,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "8:1036",
+          "name": "div.consent-option",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 917,
+          "h": 62,
+          "paddingLeft": 20,
+          "paddingTop": 18,
+          "paddingRight": 20,
+          "paddingBottom": 18,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:b354acab8e0de6d15c92310dcce952b1aff5438c,",
+          "strokeStyleId": "S:1bf14383a623b20b346b143d7cfe7d802a856f5b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1040",
+          "name": "div.consent-option",
+          "visible": true,
+          "x": 0,
+          "y": 66,
+          "w": 917,
+          "h": 62,
+          "paddingLeft": 20,
+          "paddingTop": 18,
+          "paddingRight": 20,
+          "paddingBottom": 18,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:b354acab8e0de6d15c92310dcce952b1aff5438c,",
+          "strokeStyleId": "S:1bf14383a623b20b346b143d7cfe7d802a856f5b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:1044",
+          "name": "div.consent-option",
+          "visible": true,
+          "x": 0,
+          "y": 132,
+          "w": 917,
+          "h": 62,
+          "paddingLeft": 20,
+          "paddingTop": 18,
+          "paddingRight": 20,
+          "paddingBottom": 18,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:b354acab8e0de6d15c92310dcce952b1aff5438c,",
+          "strokeStyleId": "S:1bf14383a623b20b346b143d7cfe7d802a856f5b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.20000000298023224,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8:4743",
+      "nodes": [
+        {
+          "id": "8:4743",
+          "name": "Card услуги",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 418,
+          "h": 418,
+          "paddingLeft": 28,
+          "paddingTop": 28,
+          "paddingRight": 28,
+          "paddingBottom": 28,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I8:4743;8:4704",
+          "name": "TitleText",
+          "visible": true,
+          "x": 28,
+          "y": 28,
+          "w": 362,
+          "h": 292,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "I8:4743;8:4732",
+          "name": "Frame 2131329641",
+          "visible": true,
+          "x": 28,
+          "y": 336,
+          "w": 362,
+          "h": 54,
+          "itemSpacing": 16,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "8:3022",
+      "nodes": [
+        {
+          "id": "8:3022",
+          "name": "card",
+          "visible": true,
+          "x": -3714,
+          "y": -982,
+          "w": 3162,
+          "h": 4180,
+          "cornerRadius": 2,
+          "fills": [
+            [
+              {
+                "r": 0.807692289352417,
+                "g": 0.807692289352417,
+                "b": 0.807692289352417
+              },
+              1,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3023",
+          "name": "Event",
+          "visible": true,
+          "x": 64,
+          "y": 185,
+          "w": 1720,
+          "h": 163,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 32,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            }
+          }
+        },
+        {
+          "id": "8:3044",
+          "name": "Card Study",
+          "visible": true,
+          "x": 75,
+          "y": 1243,
+          "w": 418,
+          "h": 418,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.4000000059604645
+            ],
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.30000001192092896,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3047",
+          "name": "Card",
+          "visible": true,
+          "x": 563,
+          "y": 1266,
+          "w": 418,
+          "h": 186,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.8980392217636108,
+                "g": 0.9058823585510254,
+                "b": 0.9215686321258545
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3080",
+          "name": "Научные направления",
+          "visible": true,
+          "x": 63,
+          "y": 1736,
+          "w": 1720,
+          "h": 122,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 32,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        },
+        {
+          "id": "8:3088",
+          "name": "card",
+          "visible": true,
+          "x": 75,
+          "y": 549,
+          "w": 563,
+          "h": 615,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "fillStyleId": "S:38a8c4e908a725b8f89bbd71ceb798790515677d,7:4",
+          "strokeStyleId": "S:38a8c4e908a725b8f89bbd71ceb798790515677d,7:4",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.6000000238418579,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.6000000238418579,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3125",
+          "name": "Card News",
+          "visible": true,
+          "x": 667,
+          "y": 549,
+          "w": 418,
+          "h": 530,
+          "opacity": 1
+        },
+        {
+          "id": "8:3133",
+          "name": "Header",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 3162,
+          "h": 130,
+          "paddingTop": 36,
+          "paddingBottom": 36,
+          "itemSpacing": 40,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3134",
+          "name": "Card News",
+          "visible": true,
+          "x": 75,
+          "y": 2429,
+          "w": 884,
+          "h": 432.9981689453125,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3155",
+          "name": "Tag",
+          "visible": true,
+          "x": 75,
+          "y": 2209,
+          "w": 1307,
+          "h": 118,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 20,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3179",
+          "name": "Card News Mobile",
+          "visible": true,
+          "x": 1014,
+          "y": 2453,
+          "w": 358,
+          "h": 384,
+          "cornerRadius": 4,
+          "opacity": 1
+        },
+        {
+          "id": "8:3189",
+          "name": "Event",
+          "visible": true,
+          "x": 1813,
+          "y": 185,
+          "w": 358,
+          "h": 484,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 20,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3210",
+          "name": "Научные направления",
+          "visible": true,
+          "x": 75,
+          "y": 1947,
+          "w": 704,
+          "h": 134,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 20,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3218",
+          "name": "Научные направления",
+          "visible": true,
+          "x": 802,
+          "y": 1947,
+          "w": 358,
+          "h": 190,
+          "paddingLeft": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "itemSpacing": 20,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:3255",
+          "name": "Document",
+          "visible": true,
+          "x": 75,
+          "y": 2990,
+          "w": 1720,
+          "h": 98,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1a1ec4487935b7b4464e13b94e1f4459bc94b609/8:32"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        },
+        {
+          "id": "8:3263",
+          "name": "article.publication-card",
+          "visible": true,
+          "x": 75,
+          "y": 3190,
+          "w": 1720,
+          "h": 198,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 32,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a3aeaa6e4c6ede6168a2ee5f9e8db71e0087eb14,2084:33",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            }
+          }
+        },
+        {
+          "id": "8:3285",
+          "name": "article.publication-card",
+          "visible": true,
+          "x": 414,
+          "y": 3617,
+          "w": 358,
+          "h": 300,
+          "paddingLeft": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a3aeaa6e4c6ede6168a2ee5f9e8db71e0087eb14,2084:33",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.5,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4703",
+          "name": "Card услуги",
+          "visible": true,
+          "x": 1134,
+          "y": 549,
+          "w": 418,
+          "h": 418,
+          "paddingLeft": 28,
+          "paddingTop": 28,
+          "paddingRight": 28,
+          "paddingBottom": 28,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8:4447",
+      "nodes": [
+        {
+          "id": "8:4447",
+          "name": "DropDown",
+          "visible": true,
+          "x": -9086,
+          "y": 2048,
+          "w": 964,
+          "h": 1658,
+          "cornerRadius": 2,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.8999999761581421,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4448",
+          "name": "Header",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 964,
+          "h": 130,
+          "paddingTop": 36,
+          "paddingBottom": 36,
+          "itemSpacing": 40,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4449",
+          "name": "DropDown форма",
+          "visible": true,
+          "x": 499,
+          "y": 215,
+          "w": 407,
+          "h": 749,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 26,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              1,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4466",
+          "name": "DropDown фильтры",
+          "visible": true,
+          "x": 53,
+          "y": 215,
+          "w": 407,
+          "h": 822,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 26,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "8:4498",
+          "name": "Сортировка",
+          "visible": true,
+          "x": 53,
+          "y": 1184,
+          "w": 574,
+          "h": 302,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 20,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20:2528",
+      "nodes": [
+        {
+          "id": "20:2528",
+          "name": "Input",
+          "visible": true,
+          "x": -6232,
+          "y": -2150,
+          "w": 964,
+          "h": 806,
+          "cornerRadius": 2,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.8999999761581421,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              0.10000000149011612,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2529",
+          "name": "Header",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 964,
+          "h": 130,
+          "paddingTop": 36,
+          "paddingBottom": 36,
+          "itemSpacing": 40,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2530",
+          "name": "Input",
+          "visible": true,
+          "x": 38,
+          "y": 157,
+          "w": 407,
+          "h": 619,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 29,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              1,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:2596",
+          "name": "Input",
+          "visible": true,
+          "x": 468,
+          "y": 157,
+          "w": 407,
+          "h": 473,
+          "paddingLeft": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "itemSpacing": 29,
+          "cornerRadius": 5,
+          "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "strokes": [
+            [
+              {
+                "r": 0.5411764979362488,
+                "g": 0.21960784494876862,
+                "b": 0.9607843160629272
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18:1188",
+      "nodes": [
+        {
+          "id": "18:1188",
+          "name": "Adaptive / 768",
+          "visible": true,
+          "x": 1803,
+          "y": -982,
+          "w": 768,
+          "h": 3631,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.929411768913269,
+                "g": 0.95686274766922,
+                "b": 0.9803921580314636
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:1189",
+          "name": "form.request-consent--hidden",
+          "visible": false,
+          "x": 120,
+          "y": 829,
+          "w": 917,
+          "h": 190,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "20:2174",
+          "name": "Frame 2131329696",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 582,
+          "opacity": 1
+        },
+        {
+          "id": "18:1220",
+          "name": "main.service-catalog",
+          "visible": true,
+          "x": 0,
+          "y": 582,
+          "w": 768,
+          "h": 1961,
+          "paddingLeft": 32,
+          "paddingTop": 32,
+          "paddingRight": 32,
+          "paddingBottom": 32,
+          "itemSpacing": 24,
+          "opacity": 1
+        },
+        {
+          "id": "18:1268",
+          "name": "div.page-bottom",
+          "visible": true,
+          "x": 0,
+          "y": 2543,
+          "w": 768,
+          "h": 1088,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "20:2100",
+      "nodes": [
+        {
+          "id": "20:2100",
+          "name": "section.catalog-hero",
+          "visible": true,
+          "x": 0,
+          "y": 112,
+          "w": 768,
+          "h": 372,
+          "paddingLeft": 32,
+          "paddingTop": 32,
+          "paddingRight": 32,
+          "paddingBottom": 32,
+          "itemSpacing": 32,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.20000000298023224
+            ]
+          ]
+        },
+        {
+          "id": "20:2102",
+          "name": "nav.breadcrumbs",
+          "visible": true,
+          "x": 32,
+          "y": 32,
+          "w": 704,
+          "h": 40,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "20:2103",
+          "name": "div.catalog-hero__container",
+          "visible": true,
+          "x": 32,
+          "y": 104,
+          "w": 704,
+          "h": 236,
+          "paddingTop": 16,
+          "paddingBottom": 24,
+          "itemSpacing": 39,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "20:2105",
+      "nodes": [
+        {
+          "id": "20:2105",
+          "name": "hgroup.catalog-hero__heading",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 96,
+          "itemSpacing": 16,
+          "opacity": 1
+        },
+        {
+          "id": "20:2106",
+          "name": "div.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 48,
+          "itemSpacing": 36,
+          "opacity": 1
+        },
+        {
+          "id": "20:2108",
+          "name": "p.catalog-hero__subtitle",
+          "visible": true,
+          "x": 0,
+          "y": 64,
+          "w": 704,
+          "h": 32,
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "text": "научных услуг и исследований"
+        }
+      ]
+    },
+    {
+      "id": "20:2106",
+      "nodes": [
+        {
+          "id": "20:2106",
+          "name": "div.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 48,
+          "itemSpacing": 36,
+          "opacity": 1
+        },
+        {
+          "id": "20:2107",
+          "name": "h1.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 48,
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 40,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 48
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "text": "Каталог"
+        }
+      ]
+    },
+    {
+      "id": "18:1220",
+      "nodes": [
+        {
+          "id": "18:1220",
+          "name": "main.service-catalog",
+          "visible": true,
+          "x": 0,
+          "y": 582,
+          "w": 768,
+          "h": 1961,
+          "paddingLeft": 32,
+          "paddingTop": 32,
+          "paddingRight": 32,
+          "paddingBottom": 32,
+          "itemSpacing": 24,
+          "opacity": 1
+        },
+        {
+          "id": "18:1221",
+          "name": "form.catalog-search",
+          "visible": true,
+          "x": 32,
+          "y": 32,
+          "w": 704,
+          "h": 48,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "18:1225",
+          "name": "div.catalog__layout",
+          "visible": true,
+          "x": 32,
+          "y": 104,
+          "w": 704,
+          "h": 1825,
+          "itemSpacing": 24,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1222",
+      "nodes": [
+        {
+          "id": "18:1222",
+          "name": "div.catalog-search__controls",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 48,
+          "itemSpacing": 12,
+          "opacity": 1
+        },
+        {
+          "id": "18:1223",
+          "name": "Input",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 584,
+          "h": 48,
+          "itemSpacing": 16,
+          "opacity": 1
+        },
+        {
+          "id": "18:1224",
+          "name": "Button Accent",
+          "visible": true,
+          "x": 596,
+          "y": 0,
+          "w": 108,
+          "h": 48,
+          "paddingLeft": 16,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18:1226",
+      "nodes": [
+        {
+          "id": "18:1226",
+          "name": "aside.catalog-filters",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 347,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:1227",
+          "name": "form.catalog-filters",
+          "visible": true,
+          "x": 24,
+          "y": 24,
+          "w": 656,
+          "h": 299,
+          "itemSpacing": 28,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1236",
+      "nodes": [
+        {
+          "id": "18:1236",
+          "name": "section.catalog-results",
+          "visible": true,
+          "x": 0,
+          "y": 371,
+          "w": 704,
+          "h": 1454,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "18:1237",
+          "name": "div.catalog-results--hidden",
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "w": 1285,
+          "h": 96,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:1245",
+          "name": "div.catalog-results__toolbar",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 64,
+          "paddingLeft": 24,
+          "paddingTop": 16,
+          "paddingRight": 24,
+          "paddingBottom": 16,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:1252",
+          "name": "div.catalog-results__content",
+          "visible": true,
+          "x": 0,
+          "y": 96,
+          "w": 704,
+          "h": 1286,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "24:3532",
+          "name": "Pagination",
+          "visible": true,
+          "x": 170,
+          "y": 1414,
+          "w": 364,
+          "h": 40,
+          "itemSpacing": 12,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1245",
+      "nodes": [
+        {
+          "id": "18:1245",
+          "name": "div.catalog-results__toolbar",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 64,
+          "paddingLeft": 24,
+          "paddingTop": 16,
+          "paddingRight": 24,
+          "paddingBottom": 16,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:1246",
+          "name": "div.catalog-results__summary",
+          "visible": true,
+          "x": 24,
+          "y": 16,
+          "w": 656,
+          "h": 32,
+          "itemSpacing": 24,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1252",
+      "nodes": [
+        {
+          "id": "18:1252",
+          "name": "div.catalog-results__content",
+          "visible": true,
+          "x": 0,
+          "y": 96,
+          "w": 704,
+          "h": 1286,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "18:1253",
+          "name": "div.service-grid__container",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 704,
+          "h": 1286,
+          "itemSpacing": 40,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1255",
+      "nodes": [
+        {
+          "id": "18:1255",
+          "name": "Card услуги",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 344,
+          "h": 418,
+          "paddingLeft": 24,
+          "paddingTop": 28,
+          "paddingRight": 24,
+          "paddingBottom": 28,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I18:1255;8:4704",
+          "name": "TitleText",
+          "visible": true,
+          "x": 24,
+          "y": 28,
+          "w": 296,
+          "h": 292,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "I18:1255;8:4732",
+          "name": "Frame 2131329641",
+          "visible": true,
+          "x": 24,
+          "y": 336,
+          "w": 296,
+          "h": 54,
+          "itemSpacing": 16,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1269",
+      "nodes": [
+        {
+          "id": "18:1269",
+          "name": "section.service-request",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 312,
+          "paddingLeft": 32,
+          "paddingTop": 32,
+          "paddingRight": 32,
+          "paddingBottom": 32,
+          "itemSpacing": 24,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.20000000298023224
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        },
+        {
+          "id": "18:1270",
+          "name": "div.service-request__container",
+          "visible": true,
+          "x": 32,
+          "y": 32,
+          "w": 704,
+          "h": 248,
+          "itemSpacing": 24,
+          "opacity": 1,
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "18:1962",
+      "nodes": [
+        {
+          "id": "18:1962",
+          "name": "Adaptive / 390",
+          "visible": true,
+          "x": 2695,
+          "y": -982,
+          "w": 390,
+          "h": 4517.6328125,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.929411768913269,
+                "g": 0.95686274766922,
+                "b": 0.9803921580314636
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:1963",
+          "name": "form.request-consent--hidden",
+          "visible": false,
+          "x": 120,
+          "y": 829,
+          "w": 917,
+          "h": 190,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "20:2430",
+          "name": "Frame 2131329697",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 694,
+          "opacity": 1
+        },
+        {
+          "id": "18:1994",
+          "name": "main.service-catalog",
+          "visible": true,
+          "x": 0,
+          "y": 694,
+          "w": 390,
+          "h": 2455,
+          "paddingLeft": 16,
+          "paddingTop": 32,
+          "paddingRight": 16,
+          "paddingBottom": 32,
+          "itemSpacing": 24,
+          "opacity": 1
+        },
+        {
+          "id": "20:3171",
+          "name": "div.research-service-page__bottom",
+          "visible": true,
+          "x": 0,
+          "y": 3149,
+          "w": 390,
+          "h": 1368.6328125,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "20:2356",
+      "nodes": [
+        {
+          "id": "20:2356",
+          "name": "section.catalog-hero",
+          "visible": true,
+          "x": 0,
+          "y": 112,
+          "w": 390,
+          "h": 424,
+          "paddingLeft": 16,
+          "paddingTop": 24,
+          "paddingRight": 16,
+          "paddingBottom": 24,
+          "itemSpacing": 24,
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.20000000298023224
+            ]
+          ]
+        },
+        {
+          "id": "20:2483",
+          "name": "nav.breadcrumbs",
+          "visible": true,
+          "x": 16,
+          "y": 24,
+          "w": 358,
+          "h": 84,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "20:2359",
+          "name": "div.catalog-hero__container",
+          "visible": true,
+          "x": 16,
+          "y": 132,
+          "w": 358,
+          "h": 268,
+          "paddingBottom": 24,
+          "itemSpacing": 39,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "20:2361",
+      "nodes": [
+        {
+          "id": "20:2361",
+          "name": "hgroup.catalog-hero__heading",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 132,
+          "itemSpacing": 8,
+          "opacity": 1
+        },
+        {
+          "id": "20:2362",
+          "name": "div.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 52,
+          "itemSpacing": 36,
+          "opacity": 1
+        },
+        {
+          "id": "20:2364",
+          "name": "p.catalog-hero__subtitle",
+          "visible": true,
+          "x": 0,
+          "y": 60,
+          "w": 358,
+          "h": 72,
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 36
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "text": "научных услуг и исследований"
+        }
+      ]
+    },
+    {
+      "id": "20:2362",
+      "nodes": [
+        {
+          "id": "20:2362",
+          "name": "div.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 52,
+          "itemSpacing": 36,
+          "opacity": 1
+        },
+        {
+          "id": "20:2363",
+          "name": "h1.catalog-hero__title",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 52,
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ],
+          "text": "Каталог"
+        }
+      ]
+    },
+    {
+      "id": "18:1994",
+      "nodes": [
+        {
+          "id": "18:1994",
+          "name": "main.service-catalog",
+          "visible": true,
+          "x": 0,
+          "y": 694,
+          "w": 390,
+          "h": 2455,
+          "paddingLeft": 16,
+          "paddingTop": 32,
+          "paddingRight": 16,
+          "paddingBottom": 32,
+          "itemSpacing": 24,
+          "opacity": 1
+        },
+        {
+          "id": "18:1995",
+          "name": "form.catalog-search",
+          "visible": true,
+          "x": 16,
+          "y": 32,
+          "w": 358,
+          "h": 108,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "18:1999",
+          "name": "div.catalog__layout",
+          "visible": true,
+          "x": 16,
+          "y": 164,
+          "w": 358,
+          "h": 2259,
+          "itemSpacing": 24,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:1996",
+      "nodes": [
+        {
+          "id": "18:1996",
+          "name": "div.catalog-search__controls",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 108,
+          "itemSpacing": 12,
+          "opacity": 1
+        },
+        {
+          "id": "20:2656",
+          "name": "Input",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 48,
+          "itemSpacing": 16,
+          "opacity": 1
+        },
+        {
+          "id": "18:1998",
+          "name": "Button Accent",
+          "visible": true,
+          "x": 0,
+          "y": 60,
+          "w": 358,
+          "h": 48,
+          "paddingLeft": 16,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "itemSpacing": 10,
+          "cornerRadius": 4,
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18:2000",
+      "nodes": [
+        {
+          "id": "18:2000",
+          "name": "aside.catalog-filters",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 347,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:2001",
+          "name": "form.catalog-filters",
+          "visible": true,
+          "x": 24,
+          "y": 24,
+          "w": 310,
+          "h": 299,
+          "itemSpacing": 28,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:2010",
+      "nodes": [
+        {
+          "id": "18:2010",
+          "name": "section.catalog-results",
+          "visible": true,
+          "x": 0,
+          "y": 371,
+          "w": 358,
+          "h": 1888,
+          "itemSpacing": 32,
+          "opacity": 1
+        },
+        {
+          "id": "18:2011",
+          "name": "div.catalog-results--hidden",
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "w": 1285,
+          "h": 96,
+          "paddingLeft": 24,
+          "paddingTop": 24,
+          "paddingRight": 24,
+          "paddingBottom": 24,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:2019",
+          "name": "div.catalog-results__toolbar",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 64,
+          "paddingLeft": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:2028",
+          "name": "ul.service-grid",
+          "visible": true,
+          "x": 0,
+          "y": 96,
+          "w": 358,
+          "h": 1720,
+          "itemSpacing": 16,
+          "opacity": 1
+        },
+        {
+          "id": "24:3595",
+          "name": "Pagination",
+          "visible": true,
+          "x": 0,
+          "y": 1848,
+          "w": 358,
+          "h": 40,
+          "itemSpacing": 12,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:2019",
+      "nodes": [
+        {
+          "id": "18:2019",
+          "name": "div.catalog-results__toolbar",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 64,
+          "paddingLeft": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "itemSpacing": 40,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "18:2020",
+          "name": "div.catalog-results__summary",
+          "visible": true,
+          "x": 16,
+          "y": 16,
+          "w": 326,
+          "h": 32,
+          "itemSpacing": 16,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "18:2029",
+      "nodes": [
+        {
+          "id": "18:2029",
+          "name": "Card услуги",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 358,
+          "h": 418,
+          "paddingLeft": 24,
+          "paddingTop": 28,
+          "paddingRight": 24,
+          "paddingBottom": 28,
+          "itemSpacing": 16,
+          "cornerRadius": 4,
+          "fillStyleId": "S:a4791a841f936af39f41403611e283606dc6365b,",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              1,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "I18:2029;8:4704",
+          "name": "TitleText",
+          "visible": true,
+          "x": 24,
+          "y": 28,
+          "w": 310,
+          "h": 292,
+          "itemSpacing": 20,
+          "opacity": 1
+        },
+        {
+          "id": "I18:2029;8:4732",
+          "name": "Frame 2131329641",
+          "visible": true,
+          "x": 24,
+          "y": 336,
+          "w": 310,
+          "h": 54,
+          "itemSpacing": 16,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "20:3172",
+      "nodes": [
+        {
+          "id": "20:3172",
+          "name": "section.service-request",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 272,
+          "paddingLeft": 16,
+          "paddingTop": 32,
+          "paddingRight": 16,
+          "paddingBottom": 32,
+          "itemSpacing": 24,
+          "fillStyleId": "S:93865af1726d45d0573358fc2777386bfa9650d8,46:49",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              1,
+              {}
+            ],
+            [
+              "IMAGE",
+              0.6000000238418579
+            ]
+          ],
+          "bindings": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        },
+        {
+          "id": "20:3173",
+          "name": "div.service-request__background",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 272,
+          "fillStyleId": "S:05c388f658ac3162ebcb673c3a17f830691e3a6f,2084:38",
+          "opacity": 1,
+          "fills": [
+            [
+              {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              0.5,
+              {}
+            ]
+          ]
+        },
+        {
+          "id": "20:3174",
+          "name": "div.service-request__content",
+          "visible": true,
+          "x": 16,
+          "y": 32,
+          "w": 358,
+          "h": 208,
+          "itemSpacing": 16,
+          "opacity": 1,
+          "bindings": {
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    [
+      "8:4447",
+      [
+        [
+          "8:4447",
+          "DropDown",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4448",
+          "Header",
+          true,
+          "8:1621",
+          [],
+          [
+            [
+              "I8:4448;2101:2830",
+              "DropDown"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:4449",
+          "DropDown форма",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4466",
+          "DropDown фильтры",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4498",
+          "Сортировка",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "I8:4448;2101:2830",
+          "Typography",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4450",
+          "State=Default",
+          true,
+          null,
+          [],
+          [
+            [
+              "8:4451",
+              "Область знаний"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:4453",
+          "State=Select",
+          true,
+          null,
+          [],
+          [
+            [
+              "8:4454",
+              "Общий вопрос"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:4456",
+          "State=Hover",
+          true,
+          null,
+          [],
+          [
+            [
+              "8:4457",
+              "Область знаний"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:4459",
+          "State=Open",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4467",
+          "State=Default",
+          true,
+          null,
+          [],
+          [
+            [
+              "8:4468",
+              "Область знаний"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:4470",
+          "State=Default Select",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4475",
+          "State=Hover",
+          true,
+          null,
+          [],
+          [
+            [
+              "8:4476",
+              "Область знаний"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:4478",
+          "State=Open",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4487",
+          "State=Open Select",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4499",
+          "State=Default",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4505",
+          "State=Open",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:4512",
+          "State=State3",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "20:2528",
+      [
+        [
+          "20:2528",
+          "Input",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2529",
+          "Header",
+          true,
+          "8:1621",
+          [],
+          [
+            [
+              "I20:2529;2101:2830",
+              "Input"
+            ]
+          ],
+          null
+        ],
+        [
+          "20:2530",
+          "Input",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2596",
+          "Input",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "I20:2529;2101:2830",
+          "Typography",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2531",
+          "State=Default",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2542",
+          "State=Hove",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2554",
+          "State=Focus",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2564",
+          "State=Filled",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2574",
+          "State=Filled end",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2584",
+          "State=Error",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2597",
+          "State=Default",
+          true,
+          null,
+          [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "20:2603",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "20:2603",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          [],
+          null
+        ],
+        [
+          "20:2603",
+          "State=Hover",
+          true,
+          null,
+          [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "20:2609",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "20:2609",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          [],
+          null
+        ],
+        [
+          "20:2609",
+          "State=Focus",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2615",
+          "State=Filled",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2621",
+          "State=Filled end",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2627",
+          "State=Error",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "8:1035",
+      [
+        [
+          "8:1035",
+          "form.request-consent--hidden",
+          false,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:1036",
+          "div.consent-option",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:1040",
+          "div.consent-option",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:1044",
+          "div.consent-option",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "8:1055",
+      [
+        [
+          "8:1055",
+          "button.service-request__submit",
+          true,
+          "8:566",
+          [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "8:570",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "8:570",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            },
+            {
+              "action": null,
+              "actions": [],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          [
+            [
+              "I8:1055;2011:892",
+              "Подобрать услугу"
+            ]
+          ],
+          null
+        ],
+        [
+          "I8:1055;2011:892",
+          "Button",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "20:3180",
+      [
+        [
+          "20:3180",
+          "a.service-request__apply-link",
+          true,
+          "8:678",
+          [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "8:682",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "8:682",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            },
+            {
+              "action": null,
+              "actions": [],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          [
+            [
+              "I20:3180;2011:1004",
+              "Подобрать услугу"
+            ]
+          ],
+          null
+        ],
+        [
+          "I20:3180;2011:1004",
+          "span.service-request__label",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "8:1009",
+      [
+        [
+          "8:1009",
+          "button.catalog-sort",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:1010",
+          "span.catalog-sort__label",
+          true,
+          null,
+          [],
+          [
+            [
+              "8:1011",
+              "Сортировка"
+            ]
+          ],
+          null
+        ],
+        [
+          "8:1012",
+          "Chevron icon",
+          true,
+          "8:2",
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "8:929",
+      [
+        [
+          "8:929",
+          "section.catalog-hero",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:936",
+          "div.catalog-hero__container",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "8:5061",
+          "header.site-header",
+          true,
+          "8:2341",
+          [],
+          [],
+          null
+        ],
+        [
+          "8:5155",
+          "nav.breadcrumbs",
+          true,
+          "8:2959",
+          [],
+          [],
+          null
+        ],
+        [
+          "8:5048",
+          "a.service-document--price-list",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "20:2100",
+      [
+        [
+          "20:2100",
+          "section.catalog-hero",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2102",
+          "nav.breadcrumbs",
+          true,
+          "8:2959",
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2103",
+          "div.catalog-hero__container",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ],
+    [
+      "20:2356",
+      [
+        [
+          "20:2356",
+          "section.catalog-hero",
+          true,
+          null,
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2483",
+          "nav.breadcrumbs",
+          true,
+          "20:2439",
+          [],
+          [],
+          null
+        ],
+        [
+          "20:2359",
+          "div.catalog-hero__container",
+          true,
+          null,
+          [],
+          [],
+          null
+        ]
+      ]
+    ]
+  ]
+}

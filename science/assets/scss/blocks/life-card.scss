@@ -1,0 +1,130 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.life-card {
+  display: flex;
+  min-width: 0;
+  min-height: 390px;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: $panel;
+}
+
+.life-card__link {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  transition: background-color 160ms;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+  }
+
+  &:focus-visible {
+    outline-offset: -3px;
+  }
+}
+
+.life-card__image {
+  width: 100%;
+  height: 234px;
+  overflow: hidden;
+}
+
+.life-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 160ms;
+}
+
+.life-card__link:hover .life-card__photo {
+  transform: scale(1.17);
+}
+
+.life-card__content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+}
+
+.life-card__tag {
+  --tag-start: #4c0083;
+  --tag-end: #9100d0;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: $white;
+  background-image: linear-gradient(90deg, var(--tag-start), var(--tag-end));
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+}
+
+.life-card--innovation .life-card__tag {
+  --tag-start: #03f0a0;
+  --tag-end: #00cee6;
+  color: $navy;
+}
+
+.life-card--international .life-card__tag {
+  --tag-start: #1c7ce9;
+  --tag-end: #1ccae9;
+  color: $navy;
+}
+
+.life-card--education .life-card__tag {
+  --tag-start: #ff8109;
+  --tag-end: #ffc736;
+  color: $navy;
+}
+
+.life-card__title {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+}
+
+.life-card__extra {
+  display: none;
+}
+
+.life-card__date {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: auto;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: $blue-80;
+}
+
+@include breakpoint($bp-576) {
+  .life-card {
+    min-height: 384px;
+  }
+
+  .life-card__image {
+    height: 200px;
+  }
+
+  .life-card__content {
+    gap: 16px;
+  }
+
+  .life-card__title {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 16px;
+    line-height: 24px;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+
+  .life-card__extra {
+    display: inline;
+  }
+}

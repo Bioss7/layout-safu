@@ -1,0 +1,46 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.section--hero {
+  padding-block: 56px 74px;
+}
+
+.section--catalog {
+  padding-block: var(--spacing-60);
+}
+
+.section--service-document {
+  padding-block: var(--spacing-24);
+}
+
+.section--service-request {
+  padding-block: var(--spacing-60);
+}
+
+@include breakpoint($bp-768) {
+  .section--hero,
+  .section--catalog,
+  .section--service-request {
+    padding-block: 32px;
+  }
+
+  .container--catalog-hero,
+  .container--service-catalog,
+  .container--service-document,
+  .container--service-request {
+    padding-inline: 16px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .section--hero {
+    padding-block: var(--spacing-24) 48px;
+  }
+
+  .container--catalog-hero,
+  .container--service-catalog,
+  .container--service-document,
+  .container--service-request {
+    padding-inline: 0;
+  }
+}

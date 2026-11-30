@@ -1,0 +1,89 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.research-directions__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.research-direction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 122px;
+  padding: 24px;
+  background-color: $panel;
+}
+
+.research-direction__title {
+  @include display-type(24px, 36px);
+  overflow-wrap: anywhere;
+}
+
+.research-direction__description {
+  margin-top: 8px;
+  color: $muted;
+  font-weight: 400;
+}
+
+.research-direction .button {
+  flex-shrink: 0;
+  align-self: center;
+}
+
+@include breakpoint($bp-768) {
+  .research-direction {
+    align-items: flex-start;
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .research-direction__content {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .research-direction__title {
+    @include display-type(24px, 40px);
+  }
+
+  .research-direction__description {
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .research-direction .button {
+    align-self: flex-start;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .research-directions__list {
+    gap: 16px;
+  }
+
+  .research-direction {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .research-direction__title {
+    @include display-type(16px, 28px);
+  }
+
+  .research-direction .button {
+    align-self: flex-start;
+    padding: 11px 14px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .research-direction .button__icon {
+    flex-basis: 16px;
+    height: 16px;
+  }
+}

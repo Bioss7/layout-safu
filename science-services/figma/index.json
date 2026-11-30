@@ -1,0 +1,77 @@
+{
+  "fileKey": "fbZVl2BggAGbsSfvlK4bUZ",
+  "retrievedAt": "2026-11-30",
+  "context": "context.json",
+  "colors": "../../instructions/science-services-figma-colors.json",
+  "assets": [
+    {
+      "file": "../assets/img/catalog/hero.png",
+      "nodes": ["8:929", "20:2100", "20:2356"],
+      "source": "MCP get_design_context, оригинальная заливка IMAGE",
+      "size": [2172, 1020],
+      "note": "Оригиналы на трёх ширинах побайтно совпадают."
+    },
+    {
+      "file": "../assets/img/catalog/request.png",
+      "nodes": ["8:1049", "18:1269"],
+      "source": "MCP get_design_context, оригинальная заливка IMAGE",
+      "size": [2172, 724]
+    },
+    {
+      "file": "../assets/img/catalog/request-390.png",
+      "nodes": ["20:3172"],
+      "source": "MCP get_design_context, оригинальная заливка IMAGE",
+      "size": [1905, 825]
+    },
+    {
+      "file": "../assets/img/icons/globe.svg",
+      "nodes": ["8:5050", "20:2112", "20:2368"],
+      "source": "MCP get_design_context",
+      "size": [24, 24]
+    }
+  ],
+  "frames": [
+    {
+      "nodeId": "8:928",
+      "width": 1920,
+      "state": "default",
+      "purpose": "Каталог",
+      "localFile": "reference-1920.png"
+    },
+    {
+      "nodeId": "18:1188",
+      "width": 768,
+      "state": "default",
+      "purpose": "Каталог",
+      "localFile": "reference-768.png"
+    },
+    {
+      "nodeId": "18:1962",
+      "width": 390,
+      "state": "default",
+      "purpose": "Каталог",
+      "localFile": "reference-390.png"
+    },
+    {
+      "nodeId": "2102:1720",
+      "width": 1920,
+      "state": "default",
+      "purpose": "Вариант фоновой композиции",
+      "localFile": "context.json"
+    },
+    {
+      "nodeId": "2102:2046",
+      "width": 768,
+      "state": "default",
+      "purpose": "Вариант фоновой композиции",
+      "localFile": "context.json"
+    },
+    {
+      "nodeId": "2102:2069",
+      "width": 390,
+      "state": "default",
+      "purpose": "Вариант фоновой композиции",
+      "localFile": "context.json"
+    }
+  ]
+}

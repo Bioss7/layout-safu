@@ -1,0 +1,4565 @@
+{
+  "mobile390": {
+    "glyphComparison": {
+      "method": "Сравнение строк PNG при viewport 390 px и DPR 1 до поправки",
+      "nodeId": "3:5800",
+      "figmaY": [[317, 331], [349, 367]],
+      "browserY": [[319, 334], [351, 370]],
+      "offset": -2
+    },
+    "method": "Figma Plugin API и get_metadata",
+    "coordinates": "Координаты узлов относительно их родителей. Начало страницы — кадр 3:5777.",
+    "sectionCoordinates": {
+      "header": [
+        0,
+        0,
+        390,
+        112
+      ],
+      "hero": [
+        0,
+        112,
+        390,
+        400
+      ],
+      "main": [
+        0,
+        512,
+        390,
+        3467
+      ],
+      "search": [
+        16,
+        544,
+        358,
+        108
+      ],
+      "filters": [
+        16,
+        676,
+        358,
+        467
+      ],
+      "results": [
+        16,
+        1167,
+        358,
+        2780
+      ],
+      "firstCard": [
+        16,
+        1263,
+        358,
+        860
+      ],
+      "pagination": [
+        16,
+        3907,
+        358,
+        40
+      ],
+      "footer": [
+        0,
+        3979,
+        390,
+        1096.6328125
+      ]
+    },
+    "imageCrop": {
+      "nodeId": "3:5793",
+      "imageHash": "8b0f4ca0fa5c6d13b3f407a8041814c81719e370",
+      "drawWidth": 1200,
+      "drawHeight": 400,
+      "offsetX": -792.2475099563599,
+      "cssPosition": "97.8% center"
+    },
+    "nodes": [
+      {
+        "id": "3:5793",
+        "name": "section.catalog-hero",
+        "x": 0,
+        "y": 112,
+        "w": 390,
+        "h": 400,
+        "style": "",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          },
+          {
+            "type": "IMAGE",
+            "opacity": 0.20000000298023224,
+            "imageHash": "8b0f4ca0fa5c6d13b3f407a8041814c81719e370",
+            "imageTransform": [
+              [
+                0.32499998807907104,
+                0,
+                0.6602062582969666
+              ],
+              [
+                0,
+                1,
+                -0.00044414729927666485
+              ]
+            ],
+            "scaleMode": "CROP"
+          }
+        ],
+        "pad": [
+          24,
+          16,
+          24,
+          16
+        ],
+        "gap": 24,
+        "text": null
+      },
+      {
+        "id": "3:5794",
+        "name": "nav.breadcrumbs",
+        "x": 16,
+        "y": 24,
+        "w": 358,
+        "h": 84,
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 8,
+        "crossGap": 4,
+        "text": null,
+        "children": [
+          [
+            "I3:5794;1:3759",
+            "a.breadcrumbs__home",
+            0,
+            0,
+            73,
+            40
+          ],
+          [
+            "I3:5794;1:3760",
+            "svg.breadcrumbs__chevron-right",
+            81,
+            8,
+            24,
+            24
+          ],
+          [
+            "I3:5794;1:3761",
+            "a.breadcrumbs__science",
+            113,
+            0,
+            55,
+            40
+          ],
+          [
+            "I3:5794;1:3762",
+            "svg.breadcrumbs__chevron-right",
+            176,
+            8,
+            24,
+            24
+          ],
+          [
+            "I3:5794;1:3763",
+            "a.breadcrumbs__services",
+            0,
+            44,
+            268,
+            40
+          ]
+        ]
+      },
+      {
+        "id": "3:5795",
+        "name": "div.catalog-hero__container",
+        "x": 16,
+        "y": 132,
+        "w": 358,
+        "h": 244,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "gap": 39,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3759",
+        "name": "a.breadcrumbs__home",
+        "x": 0,
+        "y": 0,
+        "w": 73,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3760",
+        "name": "svg.breadcrumbs__chevron-right",
+        "x": 81,
+        "y": 8,
+        "w": 24,
+        "h": 24,
+        "style": "S:b66bcac8bb21afcfafd77efb800b8d5a365438a1,46:8",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3761",
+        "name": "a.breadcrumbs__science",
+        "x": 113,
+        "y": 0,
+        "w": 55,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3762",
+        "name": "svg.breadcrumbs__chevron-right",
+        "x": 176,
+        "y": 8,
+        "w": 24,
+        "h": 24,
+        "style": "S:b66bcac8bb21afcfafd77efb800b8d5a365438a1,46:8",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3763",
+        "name": "a.breadcrumbs__services",
+        "x": 0,
+        "y": 44,
+        "w": 268,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:5796",
+        "name": "div.catalog-hero__content",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 220,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3759;1:3753",
+        "name": "span.breadcrumbs__label",
+        "x": 0,
+        "y": 8,
+        "w": 73,
+        "h": 24,
+        "style": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Главная",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:87e5ef19a96314699147dfa352af7be21cbd360b,1:13"
+        ]
+      },
+      {
+        "id": "I3:5794;1:3760;2011:1210",
+        "name": "path.breadcrumbs__shape-01",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "w": 7.99984884262085,
+        "h": 13.999849319458008,
+        "style": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3761;1:3753",
+        "name": "span.breadcrumbs__label",
+        "x": 0,
+        "y": 8,
+        "w": 55,
+        "h": 24,
+        "style": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Наука",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:87e5ef19a96314699147dfa352af7be21cbd360b,1:13"
+        ]
+      },
+      {
+        "id": "I3:5794;1:3762;2011:1210",
+        "name": "path.breadcrumbs__shape-01",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "w": 7.99984884262085,
+        "h": 13.999849319458008,
+        "style": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "I3:5794;1:3763;1:3757",
+        "name": "span.breadcrumbs__label",
+        "x": 0,
+        "y": 8,
+        "w": 268,
+        "h": 24,
+        "style": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Каталог научных мероприятий",
+          {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:c2d5899a1a27a3c7819ca6f727d8b0f08d8f65fc,2084:58"
+        ]
+      },
+      {
+        "id": "3:5797",
+        "name": "hgroup.catalog-hero__heading",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 132,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 8,
+        "text": null
+      },
+      {
+        "id": "3:5801",
+        "name": "Актуальные конференции, семинары и научные мероприятия университета в одном каталоге",
+        "x": 0,
+        "y": 148,
+        "w": 358,
+        "h": 72,
+        "style": "S:a8c6e64c0961cdca2c99afa698342b026e318a77,2084:24",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 0.699999988079071
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Актуальные конференции, семинары и научные мероприятия университета в одном каталоге",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:a81dd73c69683e5d98bffe643d3dbff093878ea4,8:26"
+        ]
+      },
+      {
+        "id": "3:5810",
+        "name": "form.catalog-search",
+        "x": 16,
+        "y": 32,
+        "w": 358,
+        "h": 108,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 32,
+        "text": null
+      },
+      {
+        "id": "3:5811",
+        "name": "div.catalog-search__controls",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 108,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 12,
+        "text": null
+      },
+      {
+        "id": "3:5812",
+        "name": "Input",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 48,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16,
+        "text": null
+      },
+      {
+        "id": "I3:5812;8:2757",
+        "name": "Input Field Panel",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 48,
+        "style": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": [
+          12,
+          10,
+          12,
+          14
+        ],
+        "gap": 8,
+        "text": null
+      },
+      {
+        "id": "3:5813",
+        "name": "Button Accent",
+        "x": 0,
+        "y": 60,
+        "w": 358,
+        "h": 48,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": [
+          14,
+          16,
+          14,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "I3:5813;42:8793",
+        "name": "Button",
+        "x": 141,
+        "y": 14,
+        "w": 76,
+        "h": 20,
+        "style": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Найти",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          14,
+          {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:a7e466814718bdcde56e9dc865c3f0c9c15da833,2084:46"
+        ]
+      },
+      {
+        "id": "3:5815",
+        "name": "aside.catalog-filters",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 467,
+        "style": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "gap": 40,
+        "text": null
+      },
+      {
+        "id": "3:5816",
+        "name": "form.catalog-filters",
+        "x": 24,
+        "y": 24,
+        "w": 310,
+        "h": 419,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 28,
+        "text": null
+      },
+      {
+        "id": "3:5817",
+        "name": "div.catalog-filters__heading",
+        "x": 0,
+        "y": 0,
+        "w": 310,
+        "h": 43,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16,
+        "text": null
+      },
+      {
+        "id": "3:5818",
+        "name": "Subtitle",
+        "x": 0,
+        "y": 3.5,
+        "w": 133,
+        "h": 36,
+        "style": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "ФИльтры",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          18,
+          {
+            "unit": "PIXELS",
+            "value": 36
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:ae7eca317e23b520a15c5f57201dbaea677da0fb,241:3"
+        ]
+      },
+      {
+        "id": "3:5819",
+        "name": "Button Basic",
+        "x": 199,
+        "y": 0,
+        "w": 111,
+        "h": 43,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          11,
+          14,
+          11,
+          14
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "I3:5819;239:10198",
+        "name": "Button",
+        "x": 14,
+        "y": 11,
+        "w": 83,
+        "h": 21,
+        "style": "S:602930aa4d70bda967197f0f456f95589557321f,231:112",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.5
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Сбросить",
+          {
+            "family": "Montserrat",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          16,
+          {
+            "unit": "PERCENT",
+            "value": 129.99999523162842
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:b240ef46d633eccd6aad1ee3b778d67786a8b31f,221:120"
+        ]
+      },
+      {
+        "id": "3:7454",
+        "name": "div.catalog-filters__fields",
+        "x": 0,
+        "y": 71,
+        "w": 310,
+        "h": 348,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 12,
+        "text": null
+      },
+      {
+        "id": "3:7455",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 0,
+        "w": 310,
+        "h": 48,
+        "style": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          13,
+          16,
+          13,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:7456",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 60,
+        "w": 310,
+        "h": 48,
+        "style": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          13,
+          16,
+          13,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:7457",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 120,
+        "w": 310,
+        "h": 48,
+        "style": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          13,
+          16,
+          13,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:7458",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 180,
+        "w": 310,
+        "h": 48,
+        "style": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          13,
+          16,
+          13,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:7459",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 240,
+        "w": 310,
+        "h": 48,
+        "style": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          13,
+          16,
+          13,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:7460",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 300,
+        "w": 310,
+        "h": 48,
+        "style": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          13,
+          16,
+          13,
+          16
+        ],
+        "gap": 10,
+        "text": null
+      },
+      {
+        "id": "3:5834",
+        "name": "div.catalog-results__toolbar",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 64,
+        "style": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "gap": 40,
+        "text": null
+      },
+      {
+        "id": "3:5835",
+        "name": "div.catalog-results__summary",
+        "x": 16,
+        "y": 16,
+        "w": 326,
+        "h": 32,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16,
+        "text": null
+      },
+      {
+        "id": "3:5836",
+        "name": "Найдено: 86 услуг",
+        "x": 0,
+        "y": 4,
+        "w": 153,
+        "h": 24,
+        "style": "S:3727de5d9c4b36f21cecfaa8e754064341761b16,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Найдено: 86 услуг",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:a81dd73c69683e5d98bffe643d3dbff093878ea4,8:26"
+        ]
+      },
+      {
+        "id": "3:5837",
+        "name": "button.catalog-sort",
+        "x": 201,
+        "y": 0,
+        "w": 125,
+        "h": 32,
+        "pad": [
+          4,
+          0,
+          4,
+          0
+        ],
+        "gap": 4,
+        "crossGap": 0,
+        "text": null,
+        "children": [
+          [
+            "3:5838",
+            "span.catalog-sort__label",
+            0,
+            4,
+            101,
+            24
+          ],
+          [
+            "3:5840",
+            "Chevron icon",
+            125,
+            6,
+            20,
+            20
+          ]
+        ]
+      },
+      {
+        "id": "3:5838",
+        "name": "span.catalog-sort__label",
+        "x": 0,
+        "y": 4,
+        "w": 101,
+        "h": 24,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 12,
+        "text": null
+      },
+      {
+        "id": "3:5840",
+        "name": "Chevron icon",
+        "x": 125,
+        "y": 6,
+        "w": 20,
+        "h": 20,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "3:5839",
+        "name": "Address",
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 24,
+        "style": "S:3727de5d9c4b36f21cecfaa8e754064341761b16,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "Сортировка",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:a81dd73c69683e5d98bffe643d3dbff093878ea4,8:26"
+        ]
+      },
+      {
+        "id": "I3:5840;262:769",
+        "name": "Icon (Stroke)",
+        "x": 6.66672945022583,
+        "y": 4.16672945022583,
+        "w": 6.666540622711182,
+        "h": 11.66654109954834,
+        "style": "S:c69edb51ec890a5dee90b837c0d5bd67b026fb84,2084:2",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "3:7479",
+        "name": "Event",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 860,
+        "style": "S:b2415f3145e5626f2f4c7566bd6c4907bdf65f0c,2084:24",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 0.699999988079071
+          }
+        ],
+        "pad": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "gap": 16,
+        "text": null
+      },
+      {
+        "id": "I3:7479;3:4537",
+        "name": "Event Content",
+        "x": 20,
+        "y": 20,
+        "w": 318,
+        "h": 820,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 20,
+        "text": null
+      },
+      {
+        "id": "3:5846",
+        "name": "Pagination",
+        "x": 0,
+        "y": 2740,
+        "w": 358,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 12,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2935",
+        "name": "LeftButton",
+        "x": 40,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2936",
+        "name": "Dots",
+        "x": 52,
+        "y": 0,
+        "w": 254,
+        "h": 40,
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 4,
+        "crossGap": 0,
+        "text": null,
+        "children": [
+          [
+            "I3:5846;8:2937",
+            "Button",
+            0,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5846;8:2938",
+            "Button",
+            44,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5846;8:2939",
+            "Button",
+            88,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5846;8:2940",
+            "Button",
+            132,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5846;8:2941",
+            "Button",
+            176,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5846;8:2942",
+            "Button",
+            220,
+            0,
+            40,
+            40
+          ]
+        ]
+      },
+      {
+        "id": "I3:5846;8:2943",
+        "name": "RightButton",
+        "x": 318,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2935;8:2913",
+        "name": "Icon / chevron-right",
+        "x": 8,
+        "y": 8,
+        "w": 24,
+        "h": 24,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2937",
+        "name": "Button",
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "S:ee95113aee5dd1bd67a249c10ec75a7f1283ecbc,2706:0",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "opacity": 0.15000000596046448
+          }
+        ],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2938",
+        "name": "Button",
+        "x": 44,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2939",
+        "name": "Button",
+        "x": 88,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2940",
+        "name": "Button",
+        "x": 132,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2941",
+        "name": "Button",
+        "x": 176,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2942",
+        "name": "Button",
+        "x": 220,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2943;8:2920",
+        "name": "Icon / chevron-right",
+        "x": 8,
+        "y": 8,
+        "w": 24,
+        "h": 24,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2935;8:2913;262:769",
+        "name": "Icon (Stroke)",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "w": 7.99984884262085,
+        "h": 13.999849319458008,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "I3:5846;8:2937;8:2946",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "01",
+          {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:c2d5899a1a27a3c7819ca6f727d8b0f08d8f65fc,2084:58"
+        ]
+      },
+      {
+        "id": "I3:5846;8:2938;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "02",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5846;8:2939;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "03",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5846;8:2940;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "04",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5846;8:2941;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "05",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5846;8:2942;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "06",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5846;8:2943;8:2920;262:769",
+        "name": "Icon (Stroke)",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "w": 7.99984884262085,
+        "h": 13.999849319458008,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "3:5705",
+        "name": "Pagination",
+        "x": 170,
+        "y": 1924,
+        "w": 364,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 12,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2935",
+        "name": "LeftButton",
+        "x": 40,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2936",
+        "name": "Dots",
+        "x": 52,
+        "y": 0,
+        "w": 260,
+        "h": 40,
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 4,
+        "crossGap": 0,
+        "text": null,
+        "children": [
+          [
+            "I3:5705;8:2937",
+            "Button",
+            0,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5705;8:2938",
+            "Button",
+            44,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5705;8:2939",
+            "Button",
+            88,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5705;8:2940",
+            "Button",
+            132,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5705;8:2941",
+            "Button",
+            176,
+            0,
+            40,
+            40
+          ],
+          [
+            "I3:5705;8:2942",
+            "Button",
+            220,
+            0,
+            40,
+            40
+          ]
+        ]
+      },
+      {
+        "id": "I3:5705;8:2943",
+        "name": "RightButton",
+        "x": 324,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.05000000074505806
+          }
+        ],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2935;8:2913",
+        "name": "Icon / chevron-right",
+        "x": 8,
+        "y": 8,
+        "w": 24,
+        "h": 24,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2937",
+        "name": "Button",
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "S:ee95113aee5dd1bd67a249c10ec75a7f1283ecbc,2706:0",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "opacity": 0.15000000596046448
+          }
+        ],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2938",
+        "name": "Button",
+        "x": 44,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2939",
+        "name": "Button",
+        "x": 88,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2940",
+        "name": "Button",
+        "x": 132,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2941",
+        "name": "Button",
+        "x": 176,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2942",
+        "name": "Button",
+        "x": 220,
+        "y": 0,
+        "w": 40,
+        "h": 40,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          8,
+          3,
+          8,
+          3
+        ],
+        "gap": 6,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2943;8:2920",
+        "name": "Icon / chevron-right",
+        "x": 8,
+        "y": 8,
+        "w": 24,
+        "h": 24,
+        "style": "",
+        "variables": {},
+        "fill": [],
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2935;8:2913;262:769",
+        "name": "Icon (Stroke)",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "w": 7.99984884262085,
+        "h": 13.999849319458008,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "I3:5705;8:2937;8:2946",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "01",
+          {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:c2d5899a1a27a3c7819ca6f727d8b0f08d8f65fc,2084:58"
+        ]
+      },
+      {
+        "id": "I3:5705;8:2938;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "02",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5705;8:2939;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "03",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5705;8:2940;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "04",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5705;8:2941;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "05",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5705;8:2942;8:2948",
+        "name": "24",
+        "x": 3,
+        "y": 8,
+        "w": 34,
+        "h": 24,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": [
+          "06",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ]
+      },
+      {
+        "id": "I3:5705;8:2943;8:2920;262:769",
+        "name": "Icon (Stroke)",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "w": 7.99984884262085,
+        "h": 13.999849319458008,
+        "style": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "variables": {},
+        "fill": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ],
+        "pad": null,
+        "gap": null,
+        "text": null
+      },
+      {
+        "id": "3:5798",
+        "name": "div.catalog-hero__title",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 52,
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 36,
+        "crossGap": 0,
+        "text": null,
+        "children": [
+          [
+            "3:5799",
+            "h1.catalog-hero__title",
+            0,
+            0,
+            358,
+            52
+          ]
+        ]
+      },
+      {
+        "id": "3:5799",
+        "name": "h1.catalog-hero__title",
+        "x": 0,
+        "y": 0,
+        "w": 358,
+        "h": 52,
+        "pad": null,
+        "gap": null,
+        "crossGap": null,
+        "text": [
+          "Каталог",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          32,
+          {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:294f3939458776b401be0ff73d3a278dd8501015,8:3",
+          "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23"
+        ],
+        "children": []
+      },
+      {
+        "id": "3:5800",
+        "name": "p.catalog-hero__subtitle",
+        "x": 0,
+        "y": 60,
+        "w": 358,
+        "h": 72,
+        "pad": null,
+        "gap": null,
+        "crossGap": null,
+        "text": [
+          "научных мероприятий",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          20,
+          {
+            "unit": "PIXELS",
+            "value": 36
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:31bbfbf04402b3f871666e10c72c35a10d1d0183,24:26",
+          "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23"
+        ],
+        "children": []
+      },
+      {
+        "id": "I3:7479;3:4538",
+        "name": "Date",
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 224,
+        "pad": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "gap": 12,
+        "crossGap": 0,
+        "text": null,
+        "children": [
+          [
+            "I3:7479;3:4538;104:4234",
+            "Title",
+            20,
+            54,
+            278,
+            80
+          ],
+          [
+            "I3:7479;3:4538;104:4235",
+            "Time",
+            91.5,
+            146,
+            135,
+            24
+          ]
+        ]
+      },
+      {
+        "id": "I3:7479;3:4540",
+        "name": "Title",
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 224,
+        "pad": null,
+        "gap": null,
+        "crossGap": null,
+        "text": [
+          "Международная конференция «Арктика в условиях глобальных изменений: наука и технологии»",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          20,
+          {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:1c97df519589f61534d95859aff2b3ca41f196f5,85:7",
+          ""
+        ],
+        "children": []
+      }
+    ]
+  },
+  "tablet768": {
+    "method": "Прямое чтение свойств узлов через Figma Plugin API и Figma get_metadata",
+    "coordinates": "Локальные координаты относительно родителя. Кадр 3:5631 является началом координат страницы.",
+    "nodes": [
+      {
+        "nodeId": "3:5541",
+        "name": "1920",
+        "x": -2276,
+        "y": -82,
+        "width": 1920,
+        "height": 2844,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.929411768913269,
+              "g": 0.95686274766922,
+              "b": 0.9803921580314636
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5555",
+        "name": "section.catalog-hero",
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 572,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          },
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 0.20000000298023224,
+            "blendMode": "NORMAL",
+            "scaleMode": "CROP",
+            "scalingFactor": 0.5,
+            "filters": {
+              "exposure": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "temperature": 0,
+              "tint": 0,
+              "highlights": 0,
+              "shadows": 0
+            },
+            "imageTransform": [
+              [
+                1,
+                0,
+                2.5801371521083638E-05
+              ],
+              [
+                0,
+                0.893750011920929,
+                -0.08703557401895523
+              ]
+            ],
+            "imageHash": "8b0f4ca0fa5c6d13b3f407a8041814c81719e370"
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5631",
+        "name": "Adaptive / 768",
+        "x": -256,
+        "y": -82,
+        "width": 768,
+        "height": 3823,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.929411768913269,
+              "g": 0.95686274766922,
+              "b": 0.9803921580314636
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5647",
+        "name": "section.catalog-hero",
+        "x": 0,
+        "y": 112,
+        "width": 768,
+        "height": 344,
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "gap": 32,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          },
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 0.20000000298023224,
+            "blendMode": "NORMAL",
+            "scaleMode": "CROP",
+            "scalingFactor": 0.5,
+            "filters": {
+              "exposure": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "temperature": 0,
+              "tint": 0,
+              "highlights": 0,
+              "shadows": 0
+            },
+            "imageTransform": [
+              [
+                0.7441860437393188,
+                0,
+                0.2559802234172821
+              ],
+              [
+                0,
+                1,
+                0.00043707547592930496
+              ]
+            ],
+            "imageHash": "8b0f4ca0fa5c6d13b3f407a8041814c81719e370"
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5648",
+        "name": "nav.breadcrumbs",
+        "x": 32,
+        "y": 32,
+        "width": 704,
+        "height": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 8
+      },
+      {
+        "nodeId": "3:5649",
+        "name": "div.catalog-hero__container",
+        "x": 32,
+        "y": 104,
+        "width": 704,
+        "height": 208,
+        "padding": [
+          16,
+          0,
+          24,
+          0
+        ],
+        "gap": 39
+      },
+      {
+        "nodeId": "I3:5648;8:2960",
+        "name": "Link",
+        "x": 0,
+        "y": 0,
+        "width": 73,
+        "height": 40,
+        "padding": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "gap": 10
+      },
+      {
+        "nodeId": "I3:5648;8:2960;8:2954",
+        "name": "Link",
+        "x": 0,
+        "y": 8,
+        "width": 73,
+        "height": 24,
+        "text": [
+          "Главная",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ],
+        "fillStyleId": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:5648;8:2961",
+        "name": "Icon / chevron-right",
+        "x": 81,
+        "y": 8,
+        "width": 24,
+        "height": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0
+      },
+      {
+        "nodeId": "I3:5648;8:2961;2011:1210",
+        "name": "Icon (Stroke)",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "width": 7.99984884262085,
+        "height": 13.999849319458008,
+        "fillStyleId": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:5648;8:2962",
+        "name": "Link",
+        "x": 113,
+        "y": 0,
+        "width": 55,
+        "height": 40,
+        "padding": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "gap": 10
+      },
+      {
+        "nodeId": "I3:5648;8:2962;8:2954",
+        "name": "Link",
+        "x": 0,
+        "y": 8,
+        "width": 55,
+        "height": 24,
+        "text": [
+          "Наука",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45"
+        ],
+        "fillStyleId": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:5648;8:2963",
+        "name": "Icon / chevron-right",
+        "x": 176,
+        "y": 8,
+        "width": 24,
+        "height": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0
+      },
+      {
+        "nodeId": "I3:5648;8:2963;2011:1210",
+        "name": "Icon (Stroke)",
+        "x": 8.000075340270996,
+        "y": 5.000075340270996,
+        "width": 7.99984884262085,
+        "height": 13.999849319458008,
+        "fillStyleId": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:5648;8:2964",
+        "name": "Link",
+        "x": 208,
+        "y": 0,
+        "width": 268,
+        "height": 40,
+        "padding": [
+          8,
+          0,
+          8,
+          0
+        ],
+        "gap": 10
+      },
+      {
+        "nodeId": "I3:5648;8:2964;8:2958",
+        "name": "Link",
+        "x": 0,
+        "y": 8,
+        "width": 268,
+        "height": 24,
+        "text": [
+          "Каталог научных мероприятий",
+          {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:c2d5899a1a27a3c7819ca6f727d8b0f08d8f65fc,2084:58"
+        ],
+        "fillStyleId": "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5650",
+        "name": "div.catalog-hero__content",
+        "x": 0,
+        "y": 16,
+        "width": 704,
+        "height": 168,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "3:5651",
+        "name": "hgroup.catalog-hero__heading",
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 96,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "3:5655",
+        "name": "Актуальные конференции, семинары и научные мероприятия университета в одном каталоге",
+        "x": 0,
+        "y": 112,
+        "width": 704,
+        "height": 56,
+        "text": [
+          "Актуальные конференции, семинары и научные мероприятия университета в одном каталоге",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          20,
+          {
+            "unit": "PIXELS",
+            "value": 28
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:86dbd4d920339a55b6bb35f7a8050952f656ba45,8:20",
+          "S:a8c6e64c0961cdca2c99afa698342b026e318a77,2084:24"
+        ]
+      },
+      {
+        "nodeId": "3:5664",
+        "name": "main.service-catalog",
+        "x": 0,
+        "y": 456,
+        "width": 768,
+        "height": 2591,
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "gap": 24
+      },
+      {
+        "nodeId": "3:5665",
+        "name": "form.catalog-search",
+        "x": 32,
+        "y": 32,
+        "width": 704,
+        "height": 48,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 32
+      },
+      {
+        "nodeId": "3:5668",
+        "name": "Button Accent",
+        "x": 596,
+        "y": 0,
+        "width": 108,
+        "height": 48,
+        "padding": [
+          14,
+          16,
+          14,
+          16
+        ],
+        "gap": 10,
+        "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:5668;42:8793",
+        "name": "Button",
+        "x": 16,
+        "y": 14,
+        "width": 76,
+        "height": 20,
+        "text": [
+          "Найти",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          14,
+          {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:a7e466814718bdcde56e9dc865c3f0c9c15da833,2084:46"
+        ],
+        "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5669",
+        "name": "div.catalog__layout",
+        "x": 32,
+        "y": 104,
+        "width": 704,
+        "height": 2455,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 24
+      },
+      {
+        "nodeId": "3:5680",
+        "name": "section.catalog-results",
+        "x": 0,
+        "y": 491,
+        "width": 704,
+        "height": 1964,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 32
+      },
+      {
+        "nodeId": "3:5689",
+        "name": "div.catalog-results__toolbar",
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 64,
+        "padding": [
+          16,
+          24,
+          16,
+          24
+        ],
+        "gap": 40
+      },
+      {
+        "nodeId": "3:5690",
+        "name": "div.catalog-results__summary",
+        "x": 24,
+        "y": 16,
+        "width": 656,
+        "height": 32,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 24
+      },
+      {
+        "nodeId": "3:7447",
+        "name": "Cards",
+        "x": 0,
+        "y": 96,
+        "width": 704,
+        "height": 1796,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "3:7360",
+        "name": "Event",
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 588,
+        "padding": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "3:7389",
+        "name": "Event",
+        "x": 0,
+        "y": 604,
+        "width": 704,
+        "height": 588,
+        "padding": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "3:7418",
+        "name": "Event",
+        "x": 0,
+        "y": 1208,
+        "width": 704,
+        "height": 588,
+        "padding": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "3:5705",
+        "name": "Pagination",
+        "x": 170,
+        "y": 1924,
+        "width": 364,
+        "height": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 12
+      },
+      {
+        "nodeId": "3:5706",
+        "name": "div.page-bottom",
+        "x": 0,
+        "y": 3047,
+        "width": 768,
+        "height": 776,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0
+      },
+      {
+        "nodeId": "3:5670",
+        "name": "aside.catalog-filters",
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 467,
+        "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5671",
+        "name": "form.catalog-filters",
+        "x": 24,
+        "y": 24,
+        "width": 656,
+        "height": 419
+      },
+      {
+        "nodeId": "3:5672",
+        "name": "div.catalog-filters__heading",
+        "x": 0,
+        "y": 0,
+        "width": 656,
+        "height": 43
+      },
+      {
+        "nodeId": "3:5673",
+        "name": "Subtitle",
+        "x": 0,
+        "y": 3.5,
+        "width": 133,
+        "height": 36,
+        "text": {
+          "font": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "size": 18,
+          "line": {
+            "unit": "PIXELS",
+            "value": 36
+          },
+          "letter": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "style": "S:ae7eca317e23b520a15c5f57201dbaea677da0fb,241:3"
+        },
+        "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5674",
+        "name": "Button Basic",
+        "x": 545,
+        "y": 0,
+        "width": 111,
+        "height": 43
+      },
+      {
+        "nodeId": "I3:5674;239:10198",
+        "name": "Button",
+        "x": 14,
+        "y": 11,
+        "width": 83,
+        "height": 21,
+        "text": {
+          "font": {
+            "family": "Montserrat",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "size": 16,
+          "line": {
+            "unit": "PERCENT",
+            "value": 129.99999523162842
+          },
+          "letter": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "style": "S:b240ef46d633eccd6aad1ee3b778d67786a8b31f,221:120"
+        },
+        "fillStyleId": "S:602930aa4d70bda967197f0f456f95589557321f,231:112",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.5,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:7335",
+        "name": "div.catalog-filters__fields",
+        "x": 0,
+        "y": 71,
+        "width": 656,
+        "height": 348
+      },
+      {
+        "nodeId": "3:7336",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 0,
+        "width": 656,
+        "height": 48,
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:7336;8:4468",
+        "name": "Consent Text",
+        "x": 17,
+        "y": 14,
+        "width": 119,
+        "height": 20,
+        "text": {
+          "font": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "size": 16,
+          "line": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letter": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "style": "S:54b7114b261cc6f828dc50ae41d3f70c41991d16,228:106"
+        },
+        "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+        "opacity": 0.800000011920929,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "I3:7336;8:4469",
+        "name": "Icon / chevron-down",
+        "x": 623,
+        "y": 16,
+        "width": 16,
+        "height": 16
+      },
+      {
+        "nodeId": "I3:7336;8:4469;231:6602",
+        "name": "Icon (Stroke)",
+        "x": 3.333383560180664,
+        "y": 5.333383560180664,
+        "width": 9.333232879638672,
+        "height": 5.333232402801514,
+        "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:7337",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 60,
+        "width": 656,
+        "height": 48,
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:7338",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 120,
+        "width": 656,
+        "height": 48,
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:7339",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 180,
+        "width": 656,
+        "height": 48,
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:7340",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 240,
+        "width": 656,
+        "height": 48,
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:7341",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 300,
+        "width": 656,
+        "height": 48,
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "strokeStyleId": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "nodeId": "3:5652",
+        "name": "div.catalog-hero__title",
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 48,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 36
+      },
+      {
+        "nodeId": "3:5653",
+        "name": "h1.catalog-hero__title",
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 48,
+        "text": [
+          "Каталог",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          40,
+          {
+            "unit": "PIXELS",
+            "value": 48
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:085838a0d2b8c347599c556a27c2b8def3c0cb16,8:2",
+          "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23"
+        ]
+      },
+      {
+        "nodeId": "3:5654",
+        "name": "p.catalog-hero__subtitle",
+        "x": 0,
+        "y": 64,
+        "width": 704,
+        "height": 32,
+        "text": [
+          "научных мероприятий",
+          {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          24,
+          {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:66de5e5088a49848d425708976278ca042b06c2c,8:5",
+          "S:074ffe2536f659530e025d2e142c593c39d014ba,2084:23"
+        ]
+      },
+      {
+        "nodeId": "3:5667",
+        "name": "Input",
+        "x": 0,
+        "y": 0,
+        "width": 584,
+        "height": 48,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 16
+      },
+      {
+        "nodeId": "I3:5667;42:10194",
+        "name": "Input Field Panel",
+        "x": 0,
+        "y": 0,
+        "width": 584,
+        "height": 48,
+        "padding": [
+          13,
+          10,
+          13,
+          14
+        ],
+        "gap": 8
+      },
+      {
+        "nodeId": "I3:5667;42:10196",
+        "name": "Поиск по сайту",
+        "x": 46,
+        "y": 12,
+        "width": 528,
+        "height": 24,
+        "text": [
+          "Поиск по каталогу",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+          "S:0255ca66e9b042d47142f0715a3eb82d517bcf31,2084:9"
+        ]
+      },
+      {
+        "nodeId": "3:5691",
+        "name": "Найдено: 86 услуг",
+        "x": 0,
+        "y": 4,
+        "width": 153,
+        "height": 24,
+        "text": [
+          "Найдено: 86 услуг",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:a81dd73c69683e5d98bffe643d3dbff093878ea4,8:26",
+          "S:3727de5d9c4b36f21cecfaa8e754064341761b16,2084:1"
+        ]
+      },
+      {
+        "nodeId": "3:5692",
+        "name": "button.catalog-sort",
+        "x": 531,
+        "y": 0,
+        "width": 125,
+        "height": 32,
+        "padding": [
+          4,
+          0,
+          4,
+          0
+        ],
+        "gap": 4
+      }
+    ],
+    "cssBackground": "Узлы 3:5555 и 3:5647 ссылаются на один imageHash. Для 3:5647 CROP масштабирует изображение до 1032×344 px и смещает его влево примерно на 264 px. В CSS на планшете применены cover и выравнивание вправо.",
+    "colorExport": "../../instructions/science-events-figma-colors.json",
+    "glyphComparison": {
+      "method": "PNG Figma и Chrome при viewport 768 px, DPR 1. Координаты относительно страницы до поправки.",
+      "subtitle": { "nodeId": "3:5654", "figmaY": [301, 323], "browserY": [302, 325], "offset": -1 },
+      "filterTitle": { "nodeId": "3:5673", "figmaY": [601, 613], "browserY": [597, 611], "offset": 3 }
+    },
+    "toolbarDetails": [
+      {
+        "id": "3:5693",
+        "x": 0,
+        "y": 4,
+        "w": 101,
+        "h": 24,
+        "text": null
+      },
+      {
+        "id": "3:5694",
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 24,
+        "text": [
+          "Сортировка",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:3727de5d9c4b36f21cecfaa8e754064341761b16,2084:1"
+        ]
+      },
+      {
+        "id": "3:5694",
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 24,
+        "text": [
+          "Сортировка",
+          {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          16,
+          {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "S:3727de5d9c4b36f21cecfaa8e754064341761b16,2084:1"
+        ]
+      },
+      {
+        "id": "3:5695",
+        "x": 125,
+        "y": 6,
+        "w": 20,
+        "h": 20,
+        "text": null
+      },
+      {
+        "id": "I3:5695;262:769",
+        "x": 6.66672945022583,
+        "y": 4.16672945022583,
+        "w": 6.666540622711182,
+        "h": 11.66654109954834,
+        "text": null
+      }
+    ]
+  },
+  "geometry": {
+    "method": "Figma get_metadata",
+    "coordinates": "Локальные координаты относительно родительского узла",
+    "nodes": [
+      {
+        "nodeId": "3:5541",
+        "name": "1920",
+        "x": -2276,
+        "y": -82,
+        "width": 1920,
+        "height": 2844
+      },
+      {
+        "nodeId": "3:5555",
+        "name": "section.catalog-hero",
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 572
+      },
+      {
+        "nodeId": "3:5573",
+        "name": "main.service-catalog",
+        "x": 0,
+        "y": 572,
+        "width": 1920,
+        "height": 1856
+      },
+      {
+        "nodeId": "3:5574",
+        "name": "form.catalog-search",
+        "x": 100,
+        "y": 60,
+        "width": 1720,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5575",
+        "name": "div.catalog-search__controls",
+        "x": 0,
+        "y": 0,
+        "width": 1720,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5576",
+        "name": "Input",
+        "x": 0,
+        "y": 0,
+        "width": 1600,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5577",
+        "name": "Button Accent",
+        "x": 1612,
+        "y": 0,
+        "width": 108,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5578",
+        "name": "div.catalog__layout",
+        "x": 100,
+        "y": 168,
+        "width": 1720,
+        "height": 1628
+      },
+      {
+        "nodeId": "3:5579",
+        "name": "aside.catalog-filters",
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 499
+      },
+      {
+        "nodeId": "3:5580",
+        "name": "form.catalog-filters",
+        "x": 24,
+        "y": 40,
+        "width": 367,
+        "height": 419
+      },
+      {
+        "nodeId": "3:5581",
+        "name": "div.catalog-filters__heading",
+        "x": 0,
+        "y": 0,
+        "width": 367,
+        "height": 43
+      },
+      {
+        "nodeId": "3:5582",
+        "name": "Subtitle",
+        "x": 0,
+        "y": 3.5,
+        "width": 133,
+        "height": 36
+      },
+      {
+        "nodeId": "3:5583",
+        "name": "Button Basic",
+        "x": 256,
+        "y": 0,
+        "width": 111,
+        "height": 43
+      },
+      {
+        "nodeId": "3:5584",
+        "name": "div.catalog-filters__fields",
+        "x": 0,
+        "y": 71,
+        "width": 367,
+        "height": 348
+      },
+      {
+        "nodeId": "3:5585",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 0,
+        "width": 367,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5586",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 60,
+        "width": 367,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5587",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 120,
+        "width": 367,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5588",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 180,
+        "width": 367,
+        "height": 48
+      },
+      {
+        "nodeId": "3:7315",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 240,
+        "width": 367,
+        "height": 48
+      },
+      {
+        "nodeId": "3:7320",
+        "name": "DropDown фильтры",
+        "x": 0,
+        "y": 300,
+        "width": 367,
+        "height": 48
+      },
+      {
+        "nodeId": "3:5589",
+        "name": "section.catalog-results",
+        "x": 431,
+        "y": 0,
+        "width": 1289,
+        "height": 1628
+      },
+      {
+        "nodeId": "3:5598",
+        "name": "div.catalog-results__toolbar",
+        "x": 0,
+        "y": 0,
+        "width": 1289,
+        "height": 64
+      },
+      {
+        "nodeId": "3:5599",
+        "name": "div.catalog-results__summary",
+        "x": 24,
+        "y": 16,
+        "width": 1241,
+        "height": 32
+      },
+      {
+        "nodeId": "3:5600",
+        "name": "Найдено: 86 услуг",
+        "x": 0,
+        "y": 4,
+        "width": 153,
+        "height": 24
+      },
+      {
+        "nodeId": "3:5601",
+        "name": "button.catalog-sort",
+        "x": 1116,
+        "y": 0,
+        "width": 125,
+        "height": 32
+      },
+      {
+        "nodeId": "3:5602",
+        "name": "span.catalog-sort__label",
+        "x": 0,
+        "y": 4,
+        "width": 101,
+        "height": 24
+      },
+      {
+        "nodeId": "3:5603",
+        "name": "Address",
+        "x": 0,
+        "y": 0,
+        "width": 101,
+        "height": 24
+      },
+      {
+        "nodeId": "3:5604",
+        "name": "Chevron icon",
+        "x": 125,
+        "y": 6,
+        "width": 20,
+        "height": 20
+      },
+      {
+        "nodeId": "3:7115",
+        "name": "Event",
+        "x": 0,
+        "y": 96,
+        "width": 1289,
+        "height": 1460
+      },
+      {
+        "nodeId": "3:7116",
+        "name": "Event",
+        "x": 0,
+        "y": 0,
+        "width": 1289,
+        "height": 272
+      },
+      {
+        "nodeId": "3:7117",
+        "name": "Event",
+        "x": 0,
+        "y": 297,
+        "width": 1289,
+        "height": 272
+      },
+      {
+        "nodeId": "3:7118",
+        "name": "Event",
+        "x": 0,
+        "y": 594,
+        "width": 1289,
+        "height": 272
+      },
+      {
+        "nodeId": "3:7119",
+        "name": "Event",
+        "x": 0,
+        "y": 891,
+        "width": 1289,
+        "height": 272
+      },
+      {
+        "nodeId": "3:7236",
+        "name": "Event",
+        "x": 0,
+        "y": 1188,
+        "width": 1289,
+        "height": 272
+      },
+      {
+        "nodeId": "3:5620",
+        "name": "Pagination",
+        "x": 462.5,
+        "y": 1588,
+        "width": 364,
+        "height": 40
+      },
+      {
+        "nodeId": "3:5621",
+        "name": "div.page-bottom",
+        "x": 0,
+        "y": 2428,
+        "width": 1920,
+        "height": 416
+      },
+      {
+        "nodeId": "3:5705",
+        "name": "Pagination",
+        "x": 170,
+        "y": 1924,
+        "width": 364,
+        "height": 40
+      },
+      {
+        "nodeId": "3:5846",
+        "name": "Pagination",
+        "x": 0,
+        "y": 2740,
+        "width": 358,
+        "height": 40
+      }
+    ]
+  },
+  "mcp": {
+    "method": "Figma get_design_context (вспомогательное представление)",
+    "fragments": [
+      "<div className=\"absolute content-stretch flex flex-col items-start left-[100px] top-[320px]\" data-node-id=\"3:5556\" data-name=\"div.catalog-hero__container\">",
+      "<p className=\"[word-break:break-word] font-['HS_LunaObscura:Regular'] leading-[56px] not-italic relative shrink-0 text-[48px] text-white tracking-[2.88px] whitespace-nowrap\" data-node-id=\"3:5560\">",
+      "<p className=\"[word-break:break-word] font-['HS_LunaObscura:Regular'] leading-[52px] not-italic relative shrink-0 text-[32px] text-white tracking-[1.92px] whitespace-nowrap\" data-node-id=\"3:5561\">",
+      "<p className=\"[word-break:break-word] font-['Montserrat:Medium'] font-medium leading-[28px] relative shrink-0 text-[20px] text-[rgba(255,255,255,0.7)] w-[919px]\" data-node-id=\"3:5562\">",
+      "<div className=\"absolute content-stretch flex gap-[8px] items-center left-[100px] top-[224px]\" data-node-id=\"3:5564\" data-name=\"nav.breadcrumbs\">",
+      "<div className=\"content-stretch flex flex-[1_0_0] h-[48px] items-center justify-center min-w-px relative\" data-node-id=\"3:5576\" data-name=\"Input\">",
+      "<div className=\"bg-[#0b2d4e] content-stretch flex gap-[10px] items-center justify-center px-[16px] py-[14px] relative rounded-[4px] shrink-0\" data-node-id=\"3:5577\" data-name=\"Button Accent\">",
+      "<p className=\"[word-break:break-word] font-['Montserrat:Medium'] font-medium leading-[24px] relative shrink-0 text-[#0b2d4e] text-[16px] whitespace-nowrap\" data-node-id=\"3:5600\">",
+      "<div className=\"backdrop-blur-[70.765px] content-stretch flex gap-[4px] items-center justify-center py-[4px] relative rounded-[4px] shrink-0\" data-node-id=\"3:5601\" data-name=\"button.catalog-sort\">",
+      "<div className=\"[word-break:break-word] bg-[rgba(11,45,78,0.05)] content-stretch flex flex-col gap-[12px] h-[224px] items-center justify-center overflow-clip p-[20px] relative shrink-0 w-[209px]\" data-node-id=\"I3:7116;3:4485\" data-name=\"Date\">",
+      "<p className=\"font-['HS_LunaObscura:Regular'] leading-[36px] min-w-full not-italic relative shrink-0 text-[20px] text-[color:var(--color\\/brand\\/navy,#0b2d4e)] tracking-[1.2px] w-[min-content]\" data-node-id=\"I3:7116;3:4488\">",
+      "<div className=\"bg-[#0b2d4e] content-stretch flex gap-[10px] items-center justify-center px-[16px] py-[14px] relative rounded-[4px] shrink-0 w-[230px]\" data-node-id=\"I3:7116;3:4493\" data-name=\"Button Accent\">",
+      "<div className=\"bg-[rgba(11,45,78,0.05)] content-stretch flex flex-col items-start p-[16px] relative rounded-[4px] self-stretch shrink-0\" data-node-id=\"I3:7116;3:4494\">"
+    ],
+    "cardSamples": [
+      "3:4509",
+      "3:4536"
+    ],
+    "controls": [
+      "3:3438",
+      "3:3470",
+      "3:3559"
+    ],
+    "componentStates": [
+      {
+        "nodeId": "3:2282",
+        "fragment": "<div className={className || \"bg-[#00aeef] content-stretch cursor-pointer flex gap-[10px] items-center justify-center px-[16px] py-[14px] relative rounded-[4px] w-[209px]\"} data-node-id=\"3:2282\">"
+      },
+      {
+        "nodeId": "3:2286",
+        "fragment": "<div className={className || \"bg-[#234260] content-stretch flex gap-[10px] items-center justify-center px-[16px] py-[14px] relative rounded-[4px] w-[209px]\"} data-node-id=\"3:2286\">"
+      },
+      {
+        "nodeId": "3:3015",
+        "fragment": "<div className={className || \"bg-[#00aeef] border border-[rgba(255,255,255,0.2)] border-solid cursor-pointer overflow-clip relative rounded-[4px] size-[40px]\"} data-node-id=\"3:3015\">"
+      },
+      {
+        "nodeId": "3:3017",
+        "fragment": "<div className={className || \"bg-[#66cef5] border border-[rgba(255,255,255,0.2)] border-solid overflow-clip relative rounded-[4px] size-[40px]\"} data-node-id=\"3:3017\">"
+      },
+      {
+        "nodeId": "3:3022",
+        "fragment": "<div className={className || \"bg-[#00aeef] border border-[rgba(255,255,255,0.2)] border-solid cursor-pointer overflow-clip relative rounded-[4px] size-[40px]\"} data-node-id=\"3:3022\">"
+      },
+      {
+        "nodeId": "3:3024",
+        "fragment": "<div className={className || \"bg-[#66cef5] border border-[rgba(255,255,255,0.2)] border-solid overflow-clip relative rounded-[4px] size-[40px]\"} data-node-id=\"3:3024\">"
+      }
+    ]
+  },
+  "glyphMeasurements": {
+    "method": "Сравнение первого и последнего ряда глифов на PNG Figma и Chrome, масштаб 1:1, DPR 1",
+    "raw": [
+      {
+        "nodeId": "3:5560",
+        "figma": [
+          334,
+          370
+        ],
+        "browser": [
+          328,
+          364
+        ],
+        "offset": 6
+      },
+      {
+        "nodeId": "3:5561",
+        "figma": [
+          403,
+          433
+        ],
+        "browser": [
+          381,
+          412
+        ],
+        "layoutGap": 16,
+        "offset": 6
+      },
+      {
+        "nodeId": "I3:7116;3:4488",
+        "figma": [
+          872,
+          889
+        ],
+        "browser": [
+          869,
+          886
+        ],
+        "offset": 3
+      },
+      {
+        "nodeId": "3:4512",
+        "figma": [
+          54,
+          71
+        ],
+        "browser": [
+          49,
+          67
+        ],
+        "offset": 5
+      },
+      {
+        "nodeId": "3:4515",
+        "figma": [
+          130,
+          147
+        ],
+        "browser": [
+          127,
+          144
+        ],
+        "offset": 3
+      },
+      {
+        "nodeId": "I3:4538;104:4234",
+        "figma": [
+          88,
+          105
+        ],
+        "browser": [
+          83,
+          101
+        ],
+        "offset": 5
+      },
+      {
+        "nodeId": "3:4540",
+        "figma": [
+          275,
+          291
+        ],
+        "browser": [
+          271,
+          288
+        ],
+        "offset": 4
+      }
+    ],
+    "coordinates": "Y от верха страницы для 1920, Y от верха карточки для 704 и 358. Замер Chrome до поправок."
+  }
+}

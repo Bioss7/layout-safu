@@ -1,0 +1,87 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+  min-height: 418px;
+  padding: 28px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+}
+
+.service-card__body {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.service-card__tag {
+  padding: 6px 12px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.93);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.service-card__title {
+  @include display-type(24px, 36px);
+  overflow-wrap: anywhere;
+}
+
+.service-card__details {
+  display: grid;
+  gap: 12px;
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.service-card__provider {
+  font-weight: 600;
+}
+
+.service-card__description {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--main-blue-blue-90);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.service-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.service-card__price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.service-card__price-label {
+  color: var(--main-blue-blue-70);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+@include breakpoint($bp-1400) {
+  .service-card {
+    padding-inline: 24px;
+  }
+}

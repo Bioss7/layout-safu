@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+}
+
+.science-events-page {
+  // В общей оболочке эти имена доступны только внутри её компонентов.
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "HS_LunaObscura", sans-serif;
+  --main-accent-accent-100: #00aeef;
+  --main-accent-accent-60: #66cef5;
+  --main-blue-blue-100: #0b2d4e;
+  --main-blue-blue-90: #234260;
+  --main-blue-blue-80: #3c5771;
+  --main-blue-blue-70: #546c83;
+  --main-blue-blue-30: #b6c0ca;
+  --main-blue-blue-500-opacity: rgba(11, 45, 78, 0.5);
+  --main-blue-blue-100-opacity: rgba(11, 45, 78, 0.1);
+  --main-white-white-100: #ffffff;
+  --main-white-white-700-opacity: rgba(255, 255, 255, 0.7);
+  --main-white-white-200-opacity: rgba(255, 255, 255, 0.2);
+
+  // Привязки SAFU Content Builder и стили из instructions/science-events-figma-colors.json.
+  --color-brand-navy: var(--main-blue-blue-100);
+  --color-text-secondary: var(--main-blue-blue-80);
+  --color-text-muted: var(--main-blue-blue-70);
+  --spacing-0: 0px;
+  --spacing-24: 24px;
+  --science-events-blue-5: #edf4fa;
+  --science-events-blue-5-opacity: rgba(11, 45, 78, 0.05);
+  --science-events-blue-70-opacity: rgba(11, 45, 78, 0.7);
+  --science-events-accent-10-opacity: rgba(0, 174, 239, 0.1);
+  --science-events-accent-15-opacity: rgba(0, 174, 239, 0.15);
+  --science-events-accent-20-opacity: rgba(0, 174, 239, 0.2);
+  --science-events-linear-bord: linear-gradient(
+    90deg,
+    var(--main-white-white-200-opacity) 0%,
+    rgba(255, 255, 255, 0.8) 76%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+
+  color: var(--main-blue-blue-100);
+  background-color: #edf4fa;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.science-events-page,
+.science-events-page *,
+.science-events-page *::before,
+.science-events-page *::after {
+  box-sizing: border-box;
+}
+
+.science-events-page :where(h1, h2, h3, p, ul, dl, dd) {
+  margin: 0;
+}
+
+.science-events-page :where(ul) {
+  padding: 0;
+  list-style: none;
+}
+
+.science-events-page :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.science-events-page :where(button, input) {
+  font: inherit;
+  color: inherit;
+}
+
+.science-events-page button {
+  cursor: pointer;
+}
+
+.science-events-page img {
+  display: block;
+}
+
+.science-events-page [hidden] {
+  display: none;
+}
+
+.science-events-page :focus-visible {
+  outline: 2px solid var(--main-accent-accent-100);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .science-events-page :where(a, button, img) {
+    transition: none;
+  }
+}

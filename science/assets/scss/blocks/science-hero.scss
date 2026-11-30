@@ -1,0 +1,117 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.science-hero {
+  min-height: 634px;
+  background-color: #d9ecfa;
+  background-image: url("../../img/intro/hero-1920.webp");
+  background-position: center -168px;
+  background-size: max(100%, 1500px) auto;
+  background-repeat: no-repeat;
+}
+
+.science-hero__inner {
+  padding-top: 50px;
+}
+
+.science-hero__content {
+  max-width: 860px;
+  margin-top: 64px;
+}
+
+.science-hero__title {
+  @include display-type(56px, 68px);
+  transform: translateY(5px);
+}
+
+.science-hero__break {
+  display: none;
+}
+
+.science-hero__description {
+  margin-top: 28px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.science-hero__actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+@include breakpoint($bp-1200) {
+  .science-hero {
+    background-position: center top;
+  }
+
+  .science-hero__title {
+    @include display-type(48px, 56px);
+  }
+}
+
+@include breakpoint($bp-992) {
+  .science-hero {
+    min-height: 642px;
+    background-image: url("../../img/intro/hero-768.webp");
+    background-position: center -259px;
+    background-size: cover;
+  }
+
+  .science-hero__title {
+    @include display-type(40px, 48px);
+  }
+
+  .science-hero__inner {
+    padding-top: 32px;
+  }
+
+  .science-hero__content {
+    margin-top: 48px;
+  }
+
+  .science-hero__description {
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.06em;
+  }
+
+  .science-hero__actions {
+    gap: 12px;
+    margin-top: 24px;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .science-hero {
+    background-size: 100% auto;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .science-hero {
+    min-height: 720px;
+    background-image: url("../../img/intro/hero-390.webp");
+    background-position: center -112px;
+    background-size: auto 888px;
+  }
+
+  .science-hero__content {
+    margin-top: 32px;
+  }
+
+  .science-hero__title {
+    @include display-type(32px, 52px);
+    transform: translateY(3px);
+  }
+
+  .science-hero__break {
+    display: initial;
+  }
+
+  .science-hero__actions {
+    flex-direction: column;
+    margin-top: 24px;
+  }
+}

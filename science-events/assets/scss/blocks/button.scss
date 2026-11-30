@@ -1,0 +1,76 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.button {
+  @include display-type(14px, 20px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 4px;
+  text-align: center;
+  transition:
+    background-color 160ms,
+    color 160ms;
+}
+
+.button__text {
+  position: relative;
+  top: 2px;
+}
+
+.button__icon {
+  flex: 0 0 20px;
+  height: 20px;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.button__icon--arrow-right {
+  mask-image: url("../../img/icons/arrow-right.svg");
+}
+
+.button--primary {
+  color: var(--main-white-white-100);
+  background-color: var(--main-blue-blue-100);
+
+  &:hover {
+    background-color: var(--main-accent-accent-100);
+  }
+
+  &:active {
+    background-color: var(--main-blue-blue-90);
+  }
+}
+
+.button--reset {
+  min-width: 111px;
+  padding: 11px 14px;
+  background-color: transparent;
+  color: var(--main-blue-blue-500-opacity);
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 21px;
+  letter-spacing: normal;
+  text-transform: none;
+
+  &:hover {
+    color: var(--main-accent-accent-100);
+  }
+
+  &:active {
+    color: var(--main-blue-blue-90);
+  }
+}
+
+@include breakpoint($bp-768) {
+  .button--reset {
+    font-weight: 700;
+  }
+}

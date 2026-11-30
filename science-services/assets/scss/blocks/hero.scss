@@ -1,0 +1,101 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--main-white-white-100);
+  background-color: var(--main-blue-blue-100);
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-image: url("../../img/catalog/hero.png");
+    background-size: max(100%, 1600px) auto;
+    background-position: center -293px;
+    background-repeat: no-repeat;
+    opacity: 0.2;
+    content: "";
+  }
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 919px;
+}
+
+.hero__title {
+  @include display-type(48px, 56px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-wrap: anywhere;
+  position: relative;
+  top: 4px;
+}
+
+.hero__subtitle {
+  @include display-type(32px, 52px);
+}
+
+.hero__description {
+  color: var(--main-white-white-700-opacity);
+  font-size: 20px;
+  line-height: 28px;
+}
+
+@include breakpoint($bp-768) {
+  .hero::before {
+    background-size: max(157.02%, 1206px) auto;
+    background-position: 57.63% -148.39px;
+  }
+
+  .hero__inner {
+    gap: 48px;
+    padding-bottom: 24px;
+  }
+
+  .hero__title {
+    @include display-type(40px, 48px);
+  }
+
+  .hero__subtitle {
+    @include display-type(24px, 32px);
+  }
+}
+
+@include breakpoint($bp-576) {
+  .hero::before {
+    background-size: auto 100%;
+    background-position: 88% top;
+  }
+
+  .hero__inner {
+    gap: 24px;
+    padding-bottom: 0;
+  }
+
+  .hero__title {
+    @include display-type(32px, 52px);
+    gap: 8px;
+  }
+
+  .hero__subtitle {
+    @include display-type(20px, 36px);
+  }
+
+  .hero__description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
