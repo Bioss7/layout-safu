@@ -35,6 +35,13 @@ export default defineConfig({
         "ui-catalog": resolve("ui/index.html"),
         "ui-statistics": resolve("ui/statistics/index.html"),
         "programs-detail": resolve("programs/detail/index.html"),
+        "science-research-center": resolve("science/research-center/index.html"),
+        "science-research-center-without-stats": resolve(
+          "science/research-center/without-stats/index.html",
+        ),
+        "css-science-research-center": resolve(
+          "science/research-center/assets/scss/science-research-center.scss",
+        ),
         "css-common": resolve("assets/scss/common.scss"),
         ...Object.fromEntries(
           [

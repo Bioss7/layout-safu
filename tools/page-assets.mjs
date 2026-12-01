@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, relative, resolve } from "node:path";
+import { renderResearchCenterPreview } from "../science/research-center/render-preview.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const owners = [
@@ -19,6 +20,7 @@ const owners = [
   "template-main",
   "template-abiturient",
   "template-international",
+  "science/research-center",
 ];
 const posix = (path) => path.replaceAll("\\", "/");
 const local = (path) => posix(relative(root, path));
@@ -71,7 +73,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|template-main|template-abiturient|template-international|science\/research-center)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -99,6 +101,9 @@ export function pageAssets() {
           );
         const schoolchildren = /[\\/]schoolchildren[\\/]index\.html$/.test(context.filename);
         html = renderSharedHtml(html, overlay, schoolchildren);
+        html = html.replace(/<!-- safu:research-center(-without-stats)? -->/g, (_, withoutStats) =>
+          renderResearchCenterPreview(!withoutStats),
+        );
         // Относительные ссылки работают и в dev, и после размещения dist в подкаталоге.
         html = html
           .replace(

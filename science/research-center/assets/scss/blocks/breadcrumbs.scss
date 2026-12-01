@@ -1,0 +1,86 @@
+@use "../vars" as *;
+@use "../../../../../assets/scss/mixins" as *;
+
+.breadcrumbs {
+  max-width: 733px;
+  color: #0b2d4e;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.breadcrumbs__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: center;
+  gap: 0 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.breadcrumbs__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+
+  & + &::before {
+    content: "";
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    background: currentColor;
+    mask: url("../../../../../assets/img/header/header-chevron-right.svg") center / contain
+      no-repeat;
+  }
+}
+
+.breadcrumbs__link,
+.breadcrumbs__current {
+  display: block;
+  padding-block: 8px;
+  overflow-wrap: anywhere;
+}
+
+.breadcrumbs__link {
+  color: inherit;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: color 160ms;
+
+  &:active {
+    color: #0b2d4e;
+  }
+}
+
+.breadcrumbs__current {
+  font-weight: 600;
+}
+
+@media (hover: hover) {
+  .breadcrumbs__link:hover:not(:active) {
+    color: #00aeef;
+    text-decoration: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breadcrumbs__link {
+    transition: none;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .breadcrumbs {
+    max-width: 704px;
+    margin-inline: auto;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .breadcrumbs__list {
+    min-height: 120px;
+  }
+}

@@ -1,0 +1,110 @@
+@use "../vars" as *;
+@use "../../../../../assets/scss/mixins" as *;
+
+body {
+  margin: 0;
+}
+
+.research-center {
+  background: #eaf2f9;
+  color: #0b2d4e;
+  font-family: $font-family;
+}
+
+.research-center > .section {
+  padding-top: 120px;
+}
+
+.research-center > .section--center-intro {
+  padding-top: 42px;
+  padding-bottom: 23px;
+}
+
+.research-center > .section--center-stats {
+  margin-top: 120px;
+  padding-block: 100px;
+}
+
+.section--center-news {
+  padding-bottom: 120px;
+}
+
+.research-center > .section--center-contacts {
+  padding-block: 60px;
+}
+
+@include breakpoint($bp-768) {
+  .research-center > .section {
+    padding-top: 48px;
+  }
+
+  .research-center > .section--center-intro {
+    padding-top: 24px;
+    padding-bottom: 32px;
+  }
+
+  .research-center > .section--center-stats {
+    margin-top: 0;
+    padding-block: 48px;
+  }
+
+  .section--center-news {
+    padding-bottom: 48px;
+  }
+
+  .section--center-about,
+  .section--center-topics,
+  .section--center-team,
+  .section--center-labs,
+  .section--center-equipment,
+  .section--center-services,
+  .section--center-documents,
+  .section--center-projects,
+  .section--center-publications,
+  .section--center-gallery,
+  .section--center-partners {
+    padding-bottom: 48px;
+  }
+
+  .research-center > .section--center-contacts {
+    padding-block: 48px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .research-center > .section {
+    padding-top: 32px;
+  }
+
+  .research-center > .section--center-intro {
+    padding-top: 16px;
+    padding-bottom: 24px;
+  }
+
+  .research-center > .section--center-stats {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+
+  .section--center-about,
+  .section--center-team,
+  .section--center-labs,
+  .section--center-equipment,
+  .section--center-services,
+  .section--center-documents,
+  .section--center-projects,
+  .section--center-publications,
+  .section--center-gallery,
+  .section--center-partners,
+  .section--center-news {
+    padding-bottom: 32px;
+  }
+
+  .section--center-topics {
+    padding-bottom: 0;
+  }
+
+  .research-center > .section--center-contacts {
+    padding-block: 32px;
+  }
+}

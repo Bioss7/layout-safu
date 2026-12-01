@@ -1,0 +1,73 @@
+.button-accent {
+  --button-color: #0b2d4e;
+  --button-background: transparent;
+  --button-hover-color: #00aeef;
+  --button-hover-background: transparent;
+  --button-pressed-color: #234260;
+  --button-pressed-background: transparent;
+  --button-disabled-color: #b6c0ca;
+  --button-disabled-background: transparent;
+
+  border: 0;
+  border-radius: 4px;
+  background-color: var(--button-background);
+  color: var(--button-color);
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.button-accent--primary {
+  --button-color: #fff;
+  --button-background: #0b2d4e;
+  --button-hover-color: #fff;
+  --button-hover-background: #00aeef;
+  --button-pressed-color: #fff;
+  --button-pressed-background: #234260;
+  --button-disabled-color: #fff;
+  --button-disabled-background: #b6c0ca;
+}
+
+.button-accent--secondary {
+  --button-background: #fff;
+  --button-hover-color: #fff;
+  --button-hover-background: #00aeef;
+  --button-pressed-color: #fff;
+  --button-pressed-background: #b6c0ca;
+  --button-disabled-color: #fff;
+  --button-disabled-background: #ced5dc;
+}
+
+.button-accent__icon {
+  display: block;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  mask: url("../../img/labs/arrow.svg") center / contain no-repeat;
+}
+
+@media (hover: hover) {
+  .button-accent:hover {
+    background-color: var(--button-hover-background);
+    color: var(--button-hover-color);
+  }
+}
+
+.button-accent:active {
+  background-color: var(--button-pressed-background);
+  color: var(--button-pressed-color);
+}
+
+.button-accent:is(:disabled, [aria-disabled="true"]) {
+  background-color: var(--button-disabled-background);
+  color: var(--button-disabled-color);
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-accent {
+    transition: none;
+  }
+}

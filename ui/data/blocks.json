@@ -4,6 +4,264 @@
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
     {
+      "id": "pagination",
+      "name": "Пагинация каталогов центра",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Независимое переключение страниц каталогов",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/pagination.scss",
+        "science/research-center/assets/js/catalog-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "partner-logos",
+      "name": "Бегущая строка логотипов партнёров",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Два ряда логотипов партнёров с бесшовной прокруткой",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/partner-logos.scss",
+        "science/research-center/assets/js/partner-logos.js"
+      ],
+      "reuseSource": {
+        "page": "partners",
+        "id": "partner-logos",
+        "files": [
+          "partners/index.html",
+          "partners/assets/scss/blocks/partner-network.scss",
+          "partners/assets/js/logos.js"
+        ]
+      }
+    },
+    {
+      "id": "center-catalog-card",
+      "name": "Карточка услуги или проекта",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка услуги или проекта",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss"
+      ]
+    },
+    {
+      "id": "publication-card",
+      "name": "Карточка публикации",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка публикации",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss"
+      ]
+    },
+    {
+      "id": "center-gallery",
+      "name": "Фотогалерея центра",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Фотогалерея центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss",
+        "science/research-center/assets/scss/blocks/reviews-slider.scss",
+        "science/research-center/assets/js/center-gallery.js"
+      ],
+      "reuseSource": {
+        "page": "main",
+        "id": "reviews-slider",
+        "files": [
+          "index.html",
+          "main/assets/js/reviews-slider.js",
+          "main/assets/scss/blocks/review.scss",
+          "main/assets/scss/blocks/common.scss"
+        ]
+      }
+    },
+    {
+      "id": "life-card",
+      "name": "Карточка новости",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка новости",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-news.scss"
+      ],
+      "reuseSource": {
+        "page": "main",
+        "id": "life-card",
+        "files": ["index.html", "main/assets/scss/blocks/life.scss"]
+      }
+    },
+    {
+      "id": "center-contact",
+      "name": "Заявка и контакты",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Заявка и контакты",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss"
+      ]
+    },
+    {
+      "id": "researcher-card",
+      "name": "Карточка члена команды центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Имя, степень, специализация и ссылка на профиль",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-team.scss"
+      ]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки научного центра",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Навигационная цепочка страницы центра или лаборатории",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "breadcrumbs",
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "center-hero",
+      "name": "Первый экран научного центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Первый экран научного центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "stat-card",
+      "name": "Показатель центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Показатель центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "center-about",
+      "name": "Описание и компетенции центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Описание и компетенции центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "accordion",
+      "name": "Аккордеон направлений и задач",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Аккордеон направлений и задач",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss",
+        "science/research-center/assets/js/accordion.js"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "accordion",
+        "files": [
+          "abiturient/index.html",
+          "abiturient/assets/scss/blocks/accordion.scss",
+          "abiturient/assets/js/accordion.js"
+        ]
+      }
+    },
+    {
+      "id": "laboratory-card",
+      "name": "Карточка лаборатории",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка лаборатории",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "document-link",
+      "name": "Ссылка на документ",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Ссылка на документ",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
       "id": "applicant-hero",
       "name": "Hero абитуриента",
       "origin": "new",
@@ -1793,10 +2051,7 @@
       "reuseSource": {
         "page": "international",
         "id": "hero",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/hero.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/hero.scss"]
       }
     },
     {
@@ -1815,10 +2070,7 @@
       "reuseSource": {
         "page": "international",
         "id": "pagination",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/pagination.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/pagination.scss"]
       }
     },
     {
@@ -1830,17 +2082,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка преимуществ",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "feature-card",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/feature-card.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/feature-card.scss"]
       }
     },
     {
@@ -1852,17 +2098,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Статистика университета",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "international",
         "id": "statistics",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/statistics.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/statistics.scss"]
       }
     },
     {
@@ -1874,17 +2114,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка показателя",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "international",
         "id": "stat-card",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/statistics.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/statistics.scss"]
       }
     },
     {
@@ -1896,17 +2130,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка поступления",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "study-card",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/admission.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/admission.scss"]
       }
     },
     {
@@ -1918,17 +2146,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка студенческой жизни",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "students",
         "id": "student-life-card",
-        "files": [
-          "students/index.html",
-          "students/assets/scss/blocks/student-life.scss"
-        ]
+        "files": ["students/index.html", "students/assets/scss/blocks/student-life.scss"]
       }
     },
     {
@@ -1940,17 +2162,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка новости",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "international",
         "id": "life-card",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/life.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/life.scss"]
       }
     },
     {
@@ -1970,10 +2186,7 @@
       "reuseSource": {
         "page": "abiturient",
         "id": "reviews-slider",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/reviews.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/reviews.scss"]
       }
     },
     {
@@ -1985,17 +2198,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка отзыва",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "review-card",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/reviews.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/reviews.scss"]
       }
     },
     {
@@ -2015,10 +2222,7 @@
       "reuseSource": {
         "page": "abiturient",
         "id": "accordion",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/accordion.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/accordion.scss"]
       }
     },
     {
@@ -2030,17 +2234,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карта контактов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "contact-map",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/contacts.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/contacts.scss"]
       }
     },
     {
@@ -2052,17 +2250,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Строка контактов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "contact-item",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/contacts.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/contacts.scss"]
       }
     },
     {
@@ -2074,17 +2266,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Ссылка контактов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "contact-link",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/contacts.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/contacts.scss"]
       }
     },
     {
@@ -2096,10 +2282,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Преимущества",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "city-life",
@@ -2110,10 +2293,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Жизнь в Архангельске",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "city-card",
@@ -2124,10 +2304,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка о городе",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "admissions",
@@ -2138,10 +2315,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Поступление",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "program-cta",
@@ -2152,10 +2326,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Выбор программы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "university-video",
@@ -2166,10 +2337,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Видео об университете",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "testimonials",
@@ -2180,10 +2348,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Истории студентов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "faq",
@@ -2194,10 +2359,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Частые вопросы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "application",
@@ -2208,10 +2370,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Предварительная заявка",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "application-form",
@@ -2222,10 +2381,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Форма заявки",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "contacts",
@@ -2236,10 +2392,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Контакты",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "site-header",
@@ -2250,10 +2403,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Шапка страницы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "mobile-menu",
@@ -2264,10 +2414,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Мобильное меню",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "student-search",
@@ -2278,10 +2425,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Поиск страницы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "site-footer",
@@ -2292,10 +2436,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Подвал страницы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     }
   ],
   "reusableComponents": [
