@@ -1,0 +1,135 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.related-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-16);
+}
+.service-card {
+  display: flex;
+  flex: 0 1 calc((100% - 48px) / 4);
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--spacing-16);
+  min-height: 418px;
+  padding: 28px;
+  border-radius: var(--radius-4);
+  background-color: var(--main-white-white-50-opacity);
+}
+.service-card__body {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+.service-card__tag {
+  padding: 6px 12px;
+  border-radius: var(--radius-4);
+  color: var(--main-blue-blue-100);
+  background-color: var(--service-colors-tag);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.service-card__title {
+  @include display-type(24px, 32px);
+  overflow-wrap: anywhere;
+}
+.service-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: var(--main-text-body-l-18-regular-font-size);
+  line-height: var(--main-text-body-l-18-regular-line-height);
+}
+.service-card__provider {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+}
+.service-card__description {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--main-blue-blue-90);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+.service-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--spacing-8);
+}
+.service-card__price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: "Montserrat Price", var(--font-family);
+  font-size: var(--service-typography-montserrat-24-32-semibold-font-size);
+  font-weight: 600;
+  line-height: var(--service-typography-montserrat-24-32-semibold-line-height);
+}
+.service-card__price-label {
+  color: var(--main-blue-blue-70);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.service-card__title-text {
+  display: block;
+  position: relative;
+  top: 5px;
+}
+@include breakpoint($bp-1400) {
+  .service-card {
+    padding-inline: var(--spacing-24);
+  }
+}
+@include breakpoint($bp-1200) {
+  .service-card__details {
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+  }
+  .service-card__provider {
+    font-size: var(--main-text-body-m-16-medium-font-size);
+    line-height: var(--main-text-body-m-16-medium-line-height);
+    letter-spacing: 0.06em;
+  }
+  .service-card__description {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+  }
+  .service-card__title-text {
+    top: 4px;
+  }
+  .service-card {
+    flex-basis: calc((100% - 16px) / 2);
+    min-height: 394px;
+    padding: var(--spacing-16);
+  }
+  .service-card__title {
+    font-size: var(--main-text-body-xxl-20-medium-font-size);
+    line-height: var(--main-text-body-xxl-20-medium-line-height);
+  }
+  .service-card__price {
+    font-size: 20px;
+    line-height: 32px;
+  }
+}
+@include breakpoint($bp-576) {
+  .service-card__title-text {
+    top: 4px;
+  }
+  .related-services {
+    max-width: 344px;
+  }
+  .service-card {
+    flex-basis: 100%;
+  }
+}

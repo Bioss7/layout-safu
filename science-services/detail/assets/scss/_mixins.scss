@@ -1,0 +1,48 @@
+@use "./vars" as *;
+
+@mixin breakpoint($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin display-type($size, $line-height) {
+  font-family: var(--second-family);
+  $style: null;
+  @if $size == 48px and $line-height == 60px {
+    $style: "main-title-title-2";
+  }
+  @if $size == 40px and $line-height == 48px {
+    $style: "main-title-title-3";
+  }
+  @if $size == 32px and $line-height == 52px {
+    $style: "main-title-title-4";
+  }
+  @if $size == 28px and $line-height == 40px {
+    $style: "main-title-title-5";
+  }
+  @if $size == 24px and $line-height == 32px {
+    $style: "main-title-subtitle";
+  }
+  @if $size == 20px and $line-height == 28px {
+    $style: "main-title-subtitle-2";
+  }
+  @if $size == 12px and $line-height == 18px {
+    $style: "main-component-button-s";
+  }
+  @if $style {
+    font-size: var(--#{$style}-font-size);
+    line-height: var(--#{$style}-line-height);
+  } @else {
+    font-size: $size;
+    line-height: $line-height;
+  }
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@mixin accent-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--main-accent-accent-100) transparent;
+}

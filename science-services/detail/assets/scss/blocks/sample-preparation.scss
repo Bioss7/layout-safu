@@ -1,0 +1,31 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.sample-preparation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding: var(--spacing-24);
+  box-shadow: inset 2px 0 var(--main-accent-accent-100);
+  border-radius: var(--radius-4);
+  background-color: var(--main-white-white-70-opacity);
+}
+.sample-preparation__content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sample-preparation__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+@include breakpoint($bp-576) {
+  .sample-preparation {
+    padding: 20px;
+  }
+  .sample-preparation__title {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}

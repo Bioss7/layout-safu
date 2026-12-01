@@ -253,6 +253,26 @@
       "description": "В мобильном узле 20:2483 текущий пункт обозначает детальную услугу «Химический анализ проб воды». В каталоге текущим пунктом указано название каталога из кадров 8:928 и 18:1188.",
       "fallback": "«Научные услуги и исследования».",
       "file": "science-services/assets/scss/blocks/breadcrumbs.scss"
+    },
+    {
+      "id": "science-services-detail-shared-header",
+      "page": "science-services-detail",
+      "block": "Общая шапка",
+      "selector": ".header",
+      "states": [],
+      "fallback": "Общая шапка сохранена без изменений; начало содержимого страницы компенсировано локальным отступом",
+      "description": "На 1920 px высота общей шапки 168 px, в Figma 1:4685 — 178 px. Крошки и первый экран совпадают с источником после локальной компенсации 10 px. Геометрия и оформление самой общей шапки не изменены",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "science-services-detail-shared-footer",
+      "page": "science-services-detail",
+      "block": "Общий подвал и дополнительная панель",
+      "selector": ".footer",
+      "states": [],
+      "fallback": "Общий подвал и панель сохранены без изменений",
+      "description": "Начало нижней общей оболочки совпадает с Figma. Её суммарная высота в Chrome: 505 / 906 / 1250 px на ширинах 1920 / 768 / 390; в целевых кадрах: 416 / 776 / 1096.6328125 px. Отличается также распределение колонок и содержимое общей оболочки. Источники: 1:1293, 16:3056, 8:1137; сравнения screenshots/science-services-detail/comparison-*.png",
+      "file": "assets/scss/blocks/footer.scss"
     }
   ]
 }

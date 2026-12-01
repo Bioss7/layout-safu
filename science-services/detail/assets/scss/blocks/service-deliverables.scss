@@ -1,0 +1,25 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.service-deliverables {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.service-deliverables__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+@include breakpoint($bp-992) {
+  .service-deliverables__heading {
+    gap: 12px;
+  }
+}
+@include breakpoint($bp-576) {
+  .service-deliverables__heading {
+    gap: var(--spacing-16);
+  }
+  .service-deliverables {
+    gap: var(--spacing-24);
+  }
+}

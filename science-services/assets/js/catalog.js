@@ -21,7 +21,17 @@
 
   function createEntry(example, index) {
     const card = example.cloneNode(true);
-    const demo = index >= 12 ? demoServices[(index - 12) % demoServices.length] : null;
+    let demo = index >= 12 ? demoServices[(index - 12) % demoServices.length] : null;
+    if (index === 12) {
+      demo = [
+        "Химический анализ проб воды",
+        "analysis",
+        "environment",
+        "arctic",
+        "spectrometer",
+        4500,
+      ];
+    }
     const [title, category, direction, provider, equipment, amount] = demo ?? [
       "Анализ донных отложений",
       "analysis",
@@ -38,6 +48,9 @@
         "Демонстрационная запись для проверки каталога.";
       card.querySelector(".service-card__amount").textContent = `${numberFormat.format(amount)} ₽`;
     }
+    // Детальная готова только для этой услуги; остальные адреса остаются заглушками.
+    card.querySelector(".service-card__footer a").href =
+      title === "Химический анализ проб воды" ? "/science-services/detail/" : "#";
     return {
       card,
       title,

@@ -8,7 +8,8 @@
     "international",
     "science",
     "science-events",
-    "science-services"
+    "science-services",
+    "science-services-detail"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
@@ -2989,6 +2990,315 @@
           "science-events/assets/js/demo-menu.js"
         ]
       }
+    },
+    {
+      "id": "center-heading",
+      "name": "Заголовки секций",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Заголовки секций; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/section.scss"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "center-heading",
+        "files": [
+          "science/research-center/assets/scss/blocks/center.scss"
+        ]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Кнопки и ссылки; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "button",
+        "files": [
+          "science-services/assets/scss/blocks/button.scss"
+        ]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Хлебные крошки; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "breadcrumbs",
+        "files": [
+          "science-services/assets/scss/blocks/breadcrumbs.scss"
+        ]
+      }
+    },
+    {
+      "id": "person-card",
+      "name": "Контактное лицо",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Контактное лицо; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/person-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science",
+        "id": "person-card",
+        "files": [
+          "science/assets/scss/blocks/person-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "document-link",
+      "name": "Документы услуги",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Документы услуги; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/document-link.scss"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "document-link",
+        "files": [
+          "science/research-center/assets/scss/blocks/center.scss"
+        ]
+      }
+    },
+    {
+      "id": "service-document",
+      "name": "Ссылка на ГИС Наука",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Ссылка на ГИС Наука; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/document-link.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "service-document",
+        "files": [
+          "science-services/assets/scss/blocks/service-document.scss"
+        ]
+      }
+    },
+    {
+      "id": "laboratory-card",
+      "name": "Оборудование услуги",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Оборудование услуги; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/laboratory-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "laboratory-card",
+        "files": [
+          "science/research-center/render-preview.mjs"
+        ]
+      }
+    },
+    {
+      "id": "service-card",
+      "name": "Похожие услуги",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Похожие услуги; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "service-card",
+        "files": [
+          "science-services/assets/scss/blocks/service-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "service-request",
+      "name": "Блок заявки",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Блок заявки; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-request.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "service-request",
+        "files": [
+          "science-services/assets/scss/blocks/service-request.scss"
+        ]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Страницы оборудования",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Страницы оборудования; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/pagination.scss",
+        "science-services/detail/assets/js/catalog-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "pagination",
+        "files": [
+          "science/research-center/assets/js/catalog-pagination.js"
+        ]
+      }
+    },
+    {
+      "id": "service-hero",
+      "name": "Первый экран услуги",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Первый экран услуги по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-hero.scss"
+      ]
+    },
+    {
+      "id": "service-summary",
+      "name": "Условия услуги",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Условия услуги по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-hero.scss"
+      ]
+    },
+    {
+      "id": "service-description",
+      "name": "Описание и результаты",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Описание и результаты по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-description.scss"
+      ]
+    },
+    {
+      "id": "service-results",
+      "name": "Таблица протокола",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Таблица протокола по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-results.scss"
+      ]
+    },
+    {
+      "id": "sample-submission",
+      "name": "Передача проб",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Передача проб по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/sample-submission.scss"
+      ]
+    },
+    {
+      "id": "sample-preparation",
+      "name": "Подготовка к отбору проб",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Подготовка к отбору проб по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/sample-preparation.scss"
+      ]
+    },
+    {
+      "id": "service-deliverables",
+      "name": "Результат услуги",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Описание выдаваемого результата и таблица протокола по целевому макету",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-deliverables.scss"
+      ]
     }
   ],
   "reusableComponents": [

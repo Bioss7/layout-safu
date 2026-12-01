@@ -1,0 +1,68 @@
+{
+  "fileKey": "gGWAV38qPEesPVNs7IMr4e",
+  "date": "2026-12-01",
+  "frames": [
+    {
+      "nodeId": "1:1127",
+      "width": 1920,
+      "height": 5492,
+      "state": "default",
+      "purpose": "Детальная карточка научной услуги",
+      "status": "current",
+      "reference": "reference-1920.png",
+      "context": "context-1920.json",
+      "date": "2026-12-01"
+    },
+    {
+      "nodeId": "8:892",
+      "width": 768,
+      "height": 6766,
+      "state": "default",
+      "purpose": "Детальная карточка научной услуги",
+      "status": "current",
+      "reference": "reference-768.png",
+      "context": "context-768.json",
+      "date": "2026-12-01"
+    },
+    {
+      "nodeId": "8:1016",
+      "width": 390,
+      "height": 9836.6328125,
+      "state": "default",
+      "purpose": "Детальная карточка научной услуги",
+      "status": "current",
+      "reference": "reference-390.png",
+      "context": "context-390.json",
+      "date": "2026-12-01"
+    }
+  ],
+  "measurements": [
+    "desktop-0.json",
+    "desktop-55.json",
+    "desktop-110.json",
+    "desktop-165.json",
+    "desktop-220.json",
+    "desktop-275.json",
+    "tablet.json",
+    "mobile.json"
+  ],
+  "states": [
+    "states.json",
+    "hero-states.json"
+  ],
+  "colors": "../../../instructions/science-services-detail-figma-colors.json",
+  "stateReferences": [
+    {
+      "nodeId": "1:2919",
+      "file": "states-buttons.png"
+    },
+    {
+      "nodeId": "1:3699",
+      "file": "states-pagination.png"
+    },
+    {
+      "nodeId": "1:3750",
+      "file": "states-breadcrumbs.png"
+    }
+  ]
+}
