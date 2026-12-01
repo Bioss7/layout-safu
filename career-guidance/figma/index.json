@@ -1,0 +1,63 @@
+{
+  "fileKey": "echSZGexMfKXmMoXiqvgn3",
+  "sectionId": "100:1491",
+  "retrievedAt": "2026-12-01",
+  "frames": [
+    {
+      "width": 1920,
+      "nodeId": "100:1492",
+      "state": "default",
+      "purpose": "Действующий макет секции «Правки от 30.11.26»",
+      "reference": "reference-1920-full.png",
+      "nodes": "nodes-1920.json",
+      "context": "context-100-1492.json",
+      "codeRepresentation": "design-1920.txt",
+      "coordinateSystem": "absoluteBoundingBox в координатах страницы Figma; нормализация относительно frame.boundingBox",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "width": 768,
+      "nodeId": "100:1690",
+      "state": "default",
+      "purpose": "Действующий макет секции «Правки от 30.11.26»",
+      "reference": "reference-768-full.png",
+      "nodes": "nodes-768.json",
+      "context": "context-100-1690.json",
+      "codeRepresentation": "design-768.txt",
+      "coordinateSystem": "absoluteBoundingBox в координатах страницы Figma; нормализация относительно frame.boundingBox",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "width": 390,
+      "nodeId": "100:1908",
+      "state": "default",
+      "purpose": "Действующий макет секции «Правки от 30.11.26»",
+      "reference": "reference-390-full.png",
+      "nodes": "nodes-390.json",
+      "context": "context-100-1908.json",
+      "codeRepresentation": "design-390.txt",
+      "coordinateSystem": "absoluteBoundingBox в координатах страницы Figma; нормализация относительно frame.boundingBox",
+      "retrievedAt": "2026-12-01"
+    }
+  ],
+  "tokens": "../../instructions/career-guidance-figma-colors.json",
+  "bindings": "token-bindings.json",
+  "assets": "assets.json",
+  "buttonStates": "button-states.json",
+  "measurementSource": "Figma Plugin API; исходная точность сохранена. Сгенерированный MCP код — вспомогательное представление.",
+  "limitations": [
+    {
+      "nodes": [
+        "100:1625",
+        "100:1783",
+        "100:2010"
+      ],
+      "property": "GLASS",
+      "reason": "Figma GLASS/refraction не эквивалентен CSS blur. Экспорт одного декоративного узла не содержит backdrop; исходный растр, color-dodge свечения и navy40% сохранены."
+    },
+    {
+      "property": "letterSpacing RAW",
+      "reason": "Для тегов Plugin API возвращает unit RAW value0.5, MCP не выдаёт CSS tracking; единица не подтверждена. Сохраняется normal по MCP и точным ширинам text nodes, RAW не интерпретируется как PIXELS."
+    }
+  ]
+}
