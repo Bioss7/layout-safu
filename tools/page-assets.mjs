@@ -29,12 +29,14 @@ const stylesheetOwners = Object.fromEntries(
   owners.filter(Boolean).map((owner) => [owner.replaceAll("/", "-"), owner]),
 );
 
-export function renderSharedHtml(html, overlay = false, schoolchildren = false) {
+export function renderSharedHtml(html, overlay = false, schoolchildren = false, science = false) {
   const shared = html.replace(/<!-- safu:(header|footer) -->/g, (_, block) =>
-    readFileSync(resolve(root, "assets/html", `${block}.html`), "utf8").replaceAll(
-      "{{headerModifier}}",
-      `${overlay ? " header--overlay" : ""}${schoolchildren ? " header--schoolchildren" : ""}`,
-    ),
+    readFileSync(resolve(root, "assets/html", `${block}.html`), "utf8")
+      .replaceAll(
+        "{{headerModifier}}",
+        `${overlay ? " header--overlay" : ""}${schoolchildren ? " header--schoolchildren" : ""}${science ? " header--science" : ""}`,
+      )
+      .replaceAll("{{footerModifier}}", science ? " footer--science" : ""),
   );
   // Самостоятельная оболочка будущего отдельного шаблона Битрикс.
   return shared.replace(/<!-- foreign-students:(header|footer) -->/g, (_, block) =>
@@ -101,7 +103,8 @@ export function pageAssets() {
             context.filename,
           );
         const schoolchildren = /[\\/]schoolchildren[\\/]index\.html$/.test(context.filename);
-        html = renderSharedHtml(html, overlay, schoolchildren);
+        const science = posix(context.filename) === posix(resolve(root, "science/index.html"));
+        html = renderSharedHtml(html, overlay, schoolchildren, science);
         // Относительные ссылки работают и в dev, и после размещения dist в подкаталоге.
         html = html
           .replace(

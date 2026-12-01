@@ -206,6 +206,10 @@
   background-color: var(--science-services-accent-20-opacity);
 }
 @include breakpoint($bp-576) {
+  .topic-select--filter .topic-select__trigger {
+    gap: 7px;
+  }
+
   .topic-select--sort {
     min-width: 0;
   }

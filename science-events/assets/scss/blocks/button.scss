@@ -55,7 +55,7 @@
   color: var(--main-blue-blue-500-opacity);
   font-family: var(--font-family);
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 21px;
   letter-spacing: normal;
   text-transform: none;
@@ -66,11 +66,5 @@
 
   &:active {
     color: var(--main-blue-blue-90);
-  }
-}
-
-@include breakpoint($bp-768) {
-  .button--reset {
-    font-weight: 700;
   }
 }

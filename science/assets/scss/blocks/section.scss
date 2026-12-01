@@ -111,6 +111,10 @@
     }
   }
 
+  .section__title-phrase {
+    white-space: nowrap;
+  }
+
   .section--researchers .section__header,
   .section--science-news .section__header {
     flex-direction: row;
@@ -147,6 +151,12 @@
 
   .section__title {
     @include display-type(20px, 32px);
+  }
+
+  .section__title-phrase {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal;
   }
 
   .section--science-contacts .section__title {

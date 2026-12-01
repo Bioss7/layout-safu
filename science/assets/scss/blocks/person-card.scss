@@ -28,10 +28,10 @@
   gap: 16px;
   min-height: 186px;
   padding: 20px;
-  border: 1px solid #e7eaed;
+  border: 1px solid var(--main-blue-blue-10);
   border-radius: 4px;
-  color: $navy;
-  background-color: $white;
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-white-white-100);
   box-shadow: 0 4px 12px rgba(11, 45, 78, 0.03);
 }
 
@@ -66,7 +66,9 @@
 
 .person-card__role {
   margin-top: 4px;
-  color: rgba(11, 45, 78, 0.5);
+  // The desktop Figma text layer extends into the card's right padding.
+  margin-inline-end: -8px;
+  color: var(--main-blue-blue-500-opacity);
   font-size: 16px;
   line-height: 24px;
   font-weight: 500;
@@ -93,6 +95,10 @@ a.person-card__link {
     flex-basis: 76px;
     width: 76px;
     height: 76px;
+  }
+
+  .person-card__role {
+    margin-inline-end: 0;
   }
 }
 

@@ -2878,5 +2878,160 @@
       "name": "Line 86",
       "strokeStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23"
     }
-  ]
+  ],
+  "verifiedBindings": {
+    "retrievedAt": "2026-12-01",
+    "source": "Figma Plugin API and get_variable_defs",
+    "variableMappings": [
+      {
+        "id": "VariableID:1a1ec4487935b7b4464e13b94e1f4459bc94b609/8:32",
+        "name": "spacing/16",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 16,
+        "cssName": "--spacing-16",
+        "nodeProperties": {
+          "8:928": {
+            "8:5048": ["itemSpacing"],
+            "8:1051": ["itemSpacing"]
+          },
+          "18:1188": {
+            "20:2110": ["itemSpacing"],
+            "18:1271": ["itemSpacing"]
+          },
+          "18:1962": {
+            "20:2366": ["itemSpacing"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34",
+        "name": "spacing/24",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 24,
+        "cssName": "--spacing-24",
+        "nodeProperties": {
+          "8:928": {
+            "8:5048": ["paddingTop", "paddingBottom"],
+            "8:1049": ["itemSpacing"],
+            "8:1050": ["itemSpacing"]
+          },
+          "18:1188": {
+            "20:2110": ["paddingTop", "paddingBottom"],
+            "18:1269": ["itemSpacing"],
+            "18:1270": ["itemSpacing"]
+          },
+          "18:1962": {
+            "20:2366": ["paddingTop", "paddingBottom"],
+            "20:3172": ["itemSpacing"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:05012755e8a62bfa0a85e22591003da611e23767/6:45",
+        "name": "spacing/60",
+        "collectionId": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "modeId": "6:0",
+        "value": 60,
+        "cssName": "--spacing-60",
+        "nodeProperties": {
+          "8:928": {
+            "8:1049": ["paddingTop", "paddingBottom"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26",
+        "name": "spacing/4",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 4,
+        "cssName": "--spacing-4",
+        "nodeProperties": {
+          "8:928": {
+            "8:1049": ["topLeftRadius", "topRightRadius", "bottomLeftRadius", "bottomRightRadius"]
+          },
+          "18:1188": {
+            "18:1269": ["topLeftRadius", "topRightRadius", "bottomLeftRadius", "bottomRightRadius"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17",
+        "name": "color/surface/white",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "cssName": "--color-surface-white",
+        "nodeProperties": {
+          "8:928": {
+            "8:1052": ["fills"]
+          },
+          "18:1188": {
+            "18:1272": ["fills"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:a150c15d05e17934d0e0f88788ee64872846bdea/8:21",
+        "name": "color/surface/accent-tint",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.9019607901573181,
+          "g": 0.9686274528503418,
+          "b": 0.9921568632125854,
+          "a": 1
+        },
+        "cssName": "--color-surface-accent-tint",
+        "nodeProperties": {
+          "8:928": {
+            "8:1053": ["fills"]
+          },
+          "18:1188": {
+            "18:1273": ["fills"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37",
+        "name": "spacing/24",
+        "collectionId": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "modeId": "6:0",
+        "value": 24,
+        "cssName": "--spacing-24",
+        "nodeProperties": {
+          "18:1962": {
+            "20:3175": ["itemSpacing"]
+          }
+        }
+      }
+    ],
+    "styleMappings": [
+      {
+        "figmaName": "Main/Blue/Blue 100",
+        "cssName": "--main-blue-blue-100",
+        "value": "#0B2D4E",
+        "nodes": ["I18:2032;8:4705;1:3959"]
+      },
+      {
+        "figmaName": "Main/White/White 100",
+        "cssName": "--main-white-white-100",
+        "value": "#FFFFFF",
+        "nodes": ["18:2032", "20:3178"]
+      },
+      {
+        "figmaName": "Main/Accent/Accent 10",
+        "cssName": "--main-accent-accent-10",
+        "value": "#E6F7FD",
+        "nodes": ["20:3179"]
+      }
+    ]
+  }
 }

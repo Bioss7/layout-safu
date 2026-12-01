@@ -321,6 +321,8 @@
     const count = root.querySelector(".js-catalog-count");
     const countValue = count.querySelector(".js-catalog-count-value");
     const countUnitLabel = count.querySelector(".js-catalog-count-unit");
+    const defaultCountValue = countValue.textContent;
+    const defaultCountUnit = countUnitLabel.textContent;
     const empty = root.querySelector(".js-catalog-empty");
     const pagination = root.querySelector(".js-pagination");
     const pageList = root.querySelector(".js-page-list");
@@ -373,8 +375,10 @@
       cards.replaceChildren(...matched.slice(offset, offset + pageSize).map((entry) => entry.card));
       cards.hidden = matched.length === 0;
       empty.hidden = matched.length > 0;
-      countValue.textContent = matched.length;
-      countUnitLabel.textContent = ` ${countUnit(matched.length)}`;
+      // В демокаталоге показываем подпись из макета до применения поиска или фильтров.
+      const isFiltered = Boolean(query || selected.length);
+      countValue.textContent = isFiltered ? matched.length : defaultCountValue;
+      countUnitLabel.textContent = isFiltered ? ` ${countUnit(matched.length)}` : defaultCountUnit;
       renderPagination();
     }
 

@@ -40,6 +40,7 @@
 .service-card__description {
   display: -webkit-box;
   overflow: hidden;
+  color: var(--main-blue-blue-90);
   font-size: 18px;
   line-height: 26px;
   font-weight: 400;
@@ -101,10 +102,6 @@
 
   .service-card__provider {
     margin-top: 8px;
-  }
-
-  .service-card__description {
-    color: $blue-90;
   }
 
   .service-card__price-label {

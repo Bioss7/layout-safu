@@ -6,6 +6,7 @@
   flex: 0 1 597px;
   flex-direction: column;
   gap: 24px;
+  color: var(--Main-Blue-Blue-80);
   letter-spacing: 0.06em;
 }
 
@@ -15,7 +16,6 @@
   min-height: 526px;
   overflow: hidden;
   border-radius: 4px 4px 0 0;
-  background-color: $panel;
 }
 
 .infrastructure-card__image {
@@ -27,6 +27,7 @@
 
 .infrastructure-card__body {
   display: flex;
+  background-color: var(--main-white-white--500-opacity);
   flex: 1 1 auto;
   flex-direction: column;
   gap: 12px;

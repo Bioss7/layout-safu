@@ -66,16 +66,18 @@
 
   .service-request__copy {
     justify-content: space-between;
-    gap: 24px;
+    gap: var(--spacing-24);
     min-height: 152px;
   }
 
   .service-request__title {
     @include display-type(20px, 28px);
     top: 0;
+    color: var(--main-white-white-100);
   }
 
   .service-request__description {
+    color: var(--main-accent-accent-10);
     font-size: 16px;
     line-height: 24px;
   }

@@ -1,0 +1,130 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+$bp-1440: 1440px;
+
+@media (width > $bp-1200) {
+  .header--science:not(.header--open) {
+    background-color: var(--main-white-white-100);
+
+    .header__bottom {
+      min-height: 68px;
+      align-items: flex-end;
+    }
+
+    .header__logo {
+      align-items: flex-end;
+    }
+
+    .header__logo-text {
+      line-height: 20px;
+    }
+
+    .header__menu-btn {
+      height: 40px;
+    }
+
+    .header__control--branch {
+      width: 136px;
+    }
+
+    .header__control--lang {
+      width: 76px;
+    }
+
+    .header__nav-item {
+      padding: 8px 10px;
+    }
+
+    .header__nav-link {
+      display: block;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: normal;
+    }
+  }
+}
+
+.footer--science {
+  .footer__toggle {
+    border-bottom: 0;
+    box-shadow: inset 0 -1px var(--main-white-white-200-opacity);
+
+    &:not(:hover) {
+      background-color: var(--main-blue-blue-100);
+    }
+  }
+
+  .footer__title,
+  .footer__text {
+    margin-top: 0;
+  }
+
+  .footer__copyright {
+    margin-block: 0;
+  }
+}
+
+@media (width > $bp-1440) {
+  .footer--science {
+    .footer__cols {
+      gap: 40px;
+    }
+
+    .footer__col--info {
+      flex: 0 1 523px;
+    }
+
+    .footer__col--visitors {
+      flex: 0 1 347px;
+    }
+
+    .footer__col--help {
+      flex: 0 1 282px;
+    }
+  }
+}
+
+@include breakpoint($bp-768) {
+  .footer--science {
+    .footer__toggle-inner {
+      padding-block: 12px;
+    }
+
+    .footer__col--visitors {
+      flex-basis: 347px;
+    }
+  }
+}
+
+@media ($bp-576 < width <= $bp-768) {
+  .footer--science > .container,
+  .footer--science .footer__toggle-inner {
+    box-sizing: border-box;
+    padding-inline: 16px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .footer--science {
+    .footer__col--visitors {
+      flex-basis: auto;
+      max-width: 347px;
+    }
+
+    .footer__main {
+      padding-bottom: 0;
+    }
+
+    .footer__bottom {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .footer__copyright,
+    .footer__made-by {
+      flex: 0 1 auto;
+    }
+  }
+}

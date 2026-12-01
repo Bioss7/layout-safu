@@ -32,19 +32,22 @@ body {
   --science-services-accent-10-opacity: rgba(0, 174, 239, 0.1);
   --science-services-accent-15-opacity: rgba(0, 174, 239, 0.15);
   --science-services-accent-20-opacity: rgba(0, 174, 239, 0.2);
-  --science-services-linear-bord: linear-gradient(
-    90deg,
-    var(--main-white-white-200-opacity) 0%,
-    rgba(255, 255, 255, 0.8) 76%,
-    rgba(255, 255, 255, 0.1) 100%
-  );
-
   color: var(--main-blue-blue-100);
   background-color: #edf4fa;
   font-family: var(--font-family);
   font-size: 16px;
   font-weight: 500;
   line-height: 24px;
+}
+
+.science-services-page,
+.science-services-page + .footer {
+  --science-services-linear-bord: linear-gradient(
+    90deg,
+    var(--main-white-white-200-opacity) 0%,
+    rgba(255, 255, 255, 0.8) 76%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
 }
 
 .science-services-page,

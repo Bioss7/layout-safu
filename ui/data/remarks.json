@@ -195,34 +195,14 @@
       "file": "assets/scss/blocks/footer.scss"
     },
     {
-      "id": "science-shared-header",
-      "page": "science",
-      "block": "Общая шапка",
-      "selector": ".header {",
-      "states": [],
-      "fallback": "использована общая шапка сайта",
-      "description": "Положение и оформление общей шапки расходятся с экземплярами Figma. На 1920 px её высота 168 px вместо 178 px. На 768 и 390 px совпадает высота 112 px, отличается фон. Источники и сравнения: 1:1086, 24:1712, 24:1898, screenshots/science/<ширина>/intro-compare.png",
-      "file": "assets/scss/blocks/header.scss"
-    },
-    {
       "id": "science-shared-footer",
       "page": "science",
       "block": "Общий подвал",
-      "selector": ".footer {",
+      "selector": ".footer--science {",
       "states": [],
-      "fallback": "использован общий подвал сайта и его раскрывающийся блок",
-      "description": "Высота общей оболочки на 1920, 768 и 390 px составляет 505, 906 и 1250 px вместо 416, 776 и 1072 px. Отличаются внутренние отступы и переносы. Источники и сравнения: 1:1572, 36:4201, 36:4874, screenshots/science/<ширина>/footer-compare.png",
-      "file": "assets/scss/blocks/footer.scss"
-    },
-    {
-      "id": "science-news-tag-contrast",
-      "page": "science",
-      "block": "Новости науки",
-      "selector": ".life-card--innovation .life-card__tag",
-      "states": [],
-      "fallback": "на ярких градиентах использован тёмный цвет текста",
-      "description": "Для читаемости на трёх ярких градиентах цвет текста метки отличается от белого в Figma. Источники и сравнения: 1:1526, 24:1864, 24:2050, screenshots/science/<ширина>/science-news-compare.png",
-      "file": "science/assets/scss/blocks/life-card.scss"
+      "fallback": "использованы существующие логотип и подпись общего подвала",
+      "description": "На 390 px рисунок и ширина подписи «Сделано в Сибтехе» расходятся с мобильным вариантом Figma. Источник I36:4876;2039:3234, сравнение screenshots/science/audit/footer-fixed-390.png",
+      "file": "science/assets/scss/blocks/site-shell.scss"
     },
     {
       "id": "science-events-shared-header",

@@ -1,4 +1,24 @@
 {
+  "catalogReview": {
+    "retrievedAt": "2026-12-01",
+    "source": "Figma Plugin API; текстовые стили видимых узлов",
+    "reset": {
+      "frames": {
+        "1920": ["3:5583", "I3:5583;239:10198"],
+        "768": ["3:5674", "I3:5674;239:10198"],
+        "390": ["3:5819", "I3:5819;239:10198"]
+      },
+      "buttonSize": [111, 43],
+      "textStyle": "text/heading/h6",
+      "font": "Montserrat Bold",
+      "fontWeight": 700,
+      "paintStyle": "Blue 50% opacity",
+      "cssName": "--main-blue-blue-500-opacity"
+    },
+    "desktopFiltersTitle": { "node": "3:5582", "fontSize": 18, "lineHeight": 36, "letterSpacing": 0 },
+    "desktopSortLabel": { "node": "3:5603", "fontSize": 16, "lineHeight": 24, "letterSpacing": 0 },
+    "mobileCount": { "node": "3:5836", "text": "Найдено: 86 услуг", "width": 153 }
+  },
   "mobile390": {
     "glyphComparison": {
       "method": "Сравнение строк PNG при viewport 390 px и DPR 1 до поправки",

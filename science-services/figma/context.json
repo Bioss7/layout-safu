@@ -2,6 +2,47 @@
   "fileKey": "fbZVl2BggAGbsSfvlK4bUZ",
   "retrievedAt": "2026-11-30",
   "source": "Figma Plugin API, локальные координаты относительно родительского узла, без округления",
+  "catalogReview": {
+    "retrievedAt": "2026-12-01",
+    "source": "Figma Plugin API; текст, заливки, обводки и размеры узлов",
+    "reset": {
+      "frames": {
+        "1920": ["8:4437", "I8:4437;239:10198"],
+        "768": ["18:1230", "I18:1230;239:10198"],
+        "390": ["18:2004", "I18:2004;239:10198"]
+      },
+      "buttonSize": [111, 43],
+      "padding": [11, 14, 11, 14],
+      "textStyle": "text/heading/h6",
+      "font": "Montserrat Bold",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "lineHeightPercent": 129.99999523162842,
+      "textBox": [83, 21],
+      "paintStyle": "Blue 50% opacity",
+      "cssName": "--main-blue-blue-500-opacity"
+    },
+    "mobileFilterLabel": {
+      "button": "18:2008",
+      "label": "I18:2008;8:4468",
+      "icon": "I18:2008;8:4469",
+      "parentWidth": 310,
+      "labelBox": [17, 14, 253, 20],
+      "iconBox": [277, 16, 16, 16]
+    },
+    "importantLinks": {
+      "default": "8:2706",
+      "hover": "8:2709",
+      "open": "8:2712",
+      "header": { "node": "8:2713", "height": 48, "padding": [12, 100, 12, 100] },
+      "list": { "node": "8:2716", "height": 248, "paintStyle": "Main/Blue/Blue 90" },
+      "columns": { "node": "8:2717", "box": [100, 32, 878, 180], "gap": 40 },
+      "link": { "node": "8:2719", "height": 39, "textY": 7.5, "gap": 6 },
+      "linkHover": { "node": "8:2654", "textX": 36, "color": "#00AEEF" },
+      "divider": { "paintStyle": "Main/Linear/LinearBord", "cssName": "--science-services-linear-bord" },
+      "adaptiveDefault": { "768": "20:2263", "390": "22:3390" }
+    }
+  },
   "statePaints": [
     [
       "8:4470",

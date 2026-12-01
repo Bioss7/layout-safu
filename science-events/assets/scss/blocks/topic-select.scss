@@ -32,7 +32,7 @@
   &[aria-expanded="true"] {
     color: var(--main-accent-accent-100);
     border-color: var(--main-blue-blue-100-opacity);
-    background-color: var(--science-events-blue-5);
+    background-color: var(--science-events-blue-5-percent);
   }
   &[aria-expanded="true"] .topic-select__chevron {
     transform: rotate(180deg);
@@ -131,7 +131,7 @@
   border: 0;
   background-color: transparent;
   color: var(--main-blue-blue-100);
-  letter-spacing: 0.96px;
+  letter-spacing: normal;
   padding: 4px 0;
   line-height: 24px;
   min-height: 32px;
@@ -204,9 +204,4 @@
   justify-content: center;
   padding: 12px 14px;
   background-color: var(--science-events-accent-20-opacity);
-}
-@include breakpoint($bp-768) {
-  .topic-select--sort .topic-select__trigger {
-    letter-spacing: normal;
-  }
 }

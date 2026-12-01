@@ -4124,5 +4124,147 @@
         }
       ]
     }
-  ]
+  ],
+  "verifiedBindings": {
+    "retrievedAt": "2026-12-01",
+    "source": "Figma Plugin API and get_variable_defs",
+    "variableMappings": [
+      {
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34",
+        "name": "spacing/24",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 24,
+        "cssName": "--spacing-24",
+        "nodeProperties": {
+          "3:5541": {
+            "3:7116": ["paddingLeft", "paddingTop", "paddingRight", "paddingBottom"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23",
+        "name": "spacing/0",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 0,
+        "cssName": "--spacing-0",
+        "nodeProperties": {
+          "3:5541": {
+            "I3:7116;3:4485": [
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ]
+          },
+          "3:5631": {
+            "I3:7360;3:4511": [
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ]
+          },
+          "3:5777": {
+            "I3:7479;3:4538": [
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ]
+          }
+        }
+      },
+      {
+        "id": "VariableID:6891421940ae0b3c38d1bdf5f0812b0d0e0203cb/8:2",
+        "name": "color/brand/navy",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987,
+          "a": 1
+        },
+        "cssName": "--color-brand-navy",
+        "nodeProperties": {
+          "3:5541": {
+            "I3:7116;3:4485;104:4231": ["fills"],
+            "I3:7116;3:4488": ["fills"]
+          },
+          "3:5631": {
+            "I3:7360;3:4512": ["fills"],
+            "I3:7360;3:4515": ["fills"]
+          },
+          "3:5777": {
+            "I3:7479;3:4538;104:4234": ["fills"],
+            "I3:7479;3:4540": ["fills"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:3c4a585275076276fc3aff9afa7a4ebd053d30ad/8:14",
+        "name": "color/text/muted",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.3294117748737335,
+          "g": 0.42352941632270813,
+          "b": 0.5137255191802979,
+          "a": 1
+        },
+        "cssName": "--color-text-muted",
+        "nodeProperties": {
+          "3:5541": {
+            "I3:7116;3:4485;104:4232": ["fills"]
+          },
+          "3:5631": {
+            "I3:7360;3:4513": ["fills"]
+          },
+          "3:5777": {
+            "I3:7479;3:4538;104:4235": ["fills"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:8000fff6f5a5349a19583a72254a7d01a737747a/8:4",
+        "name": "color/text/secondary",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.23529411852359772,
+          "g": 0.34117648005485535,
+          "b": 0.4431372582912445,
+          "a": 1
+        },
+        "cssName": "--color-text-secondary",
+        "nodeProperties": {
+          "3:5541": {
+            "I3:7116;3:4490": ["fills"],
+            "I3:7116;3:4498": ["fills"]
+          },
+          "3:5631": {
+            "I3:7360;3:4517": ["fills"],
+            "I3:7360;3:4524": ["fills"]
+          },
+          "3:5777": {
+            "I3:7479;3:4542": ["fills"],
+            "I3:7479;3:4549": ["fills"]
+          }
+        }
+      }
+    ],
+    "styleMappings": [
+      {
+        "figmaName": "Blue 5%",
+        "cssName": "--science-events-blue-5-percent",
+        "value": "#EDF4FA",
+        "nodes": ["3:3451", "3:3460"]
+      }
+    ]
+  }
 }

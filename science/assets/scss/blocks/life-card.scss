@@ -56,7 +56,7 @@
   --tag-end: #9100d0;
   padding: 6px 12px;
   border-radius: 4px;
-  color: $white;
+  color: var(--main-white-white-100);
   background-image: linear-gradient(90deg, var(--tag-start), var(--tag-end));
   font-size: 12px;
   line-height: 16px;
@@ -66,19 +66,16 @@
 .life-card--innovation .life-card__tag {
   --tag-start: #03f0a0;
   --tag-end: #00cee6;
-  color: $navy;
 }
 
 .life-card--international .life-card__tag {
   --tag-start: #1c7ce9;
   --tag-end: #1ccae9;
-  color: $navy;
 }
 
 .life-card--education .life-card__tag {
   --tag-start: #ff8109;
   --tag-end: #ffc736;
-  color: $navy;
 }
 
 .life-card__title {
@@ -102,13 +99,19 @@
   color: $blue-80;
 }
 
+@include breakpoint($bp-768) {
+  .life-card__image {
+    height: 200px;
+  }
+
+  .life-card__date {
+    margin-top: 0;
+  }
+}
+
 @include breakpoint($bp-576) {
   .life-card {
     min-height: 384px;
-  }
-
-  .life-card__image {
-    height: 200px;
   }
 
   .life-card__content {

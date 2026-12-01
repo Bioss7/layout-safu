@@ -2,16 +2,16 @@
 @use "../mixins" as *;
 
 .science-hero {
-  min-height: 634px;
+  min-height: 624px;
   background-color: #d9ecfa;
   background-image: url("../../img/intro/hero-1920.webp");
-  background-position: center -168px;
+  background-position: center -178px;
   background-size: max(100%, 1500px) auto;
   background-repeat: no-repeat;
 }
 
 .science-hero__inner {
-  padding-top: 50px;
+  padding-top: 40px;
 }
 
 .science-hero__content {
@@ -42,7 +42,12 @@
 
 @include breakpoint($bp-1200) {
   .science-hero {
+    min-height: 634px;
     background-position: center top;
+  }
+
+  .science-hero__inner {
+    padding-top: 50px;
   }
 
   .science-hero__title {
