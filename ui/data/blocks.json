@@ -8,10 +8,96 @@
     "international",
     "science",
     "science-events",
-    "science-services"
+    "science-services",
+    "career-guidance",
+    "questions-and-answers"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
+    {
+      "id": "school-hero",
+      "name": "Первый экран профориентации",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Первый экран профориентации",
+      "files": [
+        "career-guidance/index.html",
+        "career-guidance/assets/scss/blocks/school-hero.scss"
+      ],
+      "reuseSource": {
+        "page": "schoolchildren",
+        "id": "school-hero",
+        "files": ["schoolchildren/index.html", "schoolchildren/assets/scss/blocks/school-hero.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "Карточка профориентационного мероприятия",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Карточка профориентационного мероприятия",
+      "files": ["career-guidance/index.html", "career-guidance/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "event-card",
+        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "step-card",
+      "name": "Шаг записи на мероприятие",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Шаг записи на мероприятие",
+      "files": ["career-guidance/index.html", "career-guidance/assets/scss/blocks/step-card.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "step-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
+      }
+    },
+    {
+      "id": "contact-card",
+      "name": "Контактная карточка",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Контактная карточка",
+      "files": [
+        "career-guidance/index.html",
+        "career-guidance/assets/scss/blocks/contact-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science",
+        "id": "contact-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/contact-card.scss"]
+      }
+    },
+    {
+      "id": "career-contacts",
+      "name": "Контактный блок профориентации",
+      "origin": "new",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Расположение контактных карточек и сведений профориентации",
+      "files": [
+        "career-guidance/index.html",
+        "career-guidance/assets/scss/blocks/career-contacts.scss"
+      ]
+    },
     {
       "id": "pagination",
       "name": "Пагинация каталогов центра",
@@ -2445,10 +2531,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Подвал страницы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "science-hero",
@@ -2987,6 +3070,132 @@
           "science-events/index.html",
           "science-events/assets/scss/blocks/demo-menu.scss",
           "science-events/assets/js/demo-menu.js"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Первый экран",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "hero",
+        "files": ["events/index.html", "events/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "faq",
+      "name": "Список и пустой результат",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Список и пустой результат",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/faq.scss"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "faq",
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/accordion.scss"]
+      }
+    },
+    {
+      "id": "faq-rubrics",
+      "name": "Рубрики и мобильный поиск",
+      "origin": "new",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Рубрики и мобильный поиск",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/faq-rubrics.scss",
+        "questions-and-answers/assets/js/faq-rubrics.js"
+      ]
+    },
+    {
+      "id": "filters",
+      "name": "Поиск и выбор сортировки",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Поиск и выбор сортировки",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/filters.scss",
+        "questions-and-answers/assets/js/catalog.js",
+        "questions-and-answers/assets/js/sort.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "filters",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/filters.scss",
+          "events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "accordion",
+      "name": "Вопрос и ответ",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Вопрос и ответ",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/accordion.scss",
+        "questions-and-answers/assets/js/accordion.js"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "accordion",
+        "files": [
+          "abiturient/index.html",
+          "abiturient/assets/scss/blocks/accordion.scss",
+          "abiturient/assets/js/accordion.js"
+        ]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация вопросов",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Пагинация вопросов",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/pagination.scss",
+        "questions-and-answers/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/pagination.scss",
+          "events/assets/js/catalog.js"
         ]
       }
     }

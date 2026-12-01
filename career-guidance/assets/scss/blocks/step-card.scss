@@ -1,0 +1,71 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+.career-steps__title {
+  width: 526px;
+  max-width: 100%;
+  white-space: nowrap;
+  @include text-style("hs-lunaobscura-title-3", display);
+  margin-bottom: 24px;
+}
+.career-steps__list {
+  display: flex;
+  gap: 24px;
+}
+.step-card--career {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: var(--main-white-white-100);
+  min-height: 220px;
+}
+.step-card__number {
+  @include text-style("hs-lunaobscura-title-4", display);
+  color: var(--main-accent-accent-100);
+  width: min(100%, 470px);
+}
+.step-card__title {
+  @include text-style("montserrat-xxl-20-semibold");
+  width: min(100%, 470px);
+}
+.step-card__text {
+  @include text-style("montserrat-m-16-regular");
+  width: min(100%, 470px);
+}
+
+@include breakpoint($bp-992) {
+  .career-steps__title {
+    width: 100%;
+    white-space: normal;
+    @include text-style("hs-lunaobscura-title-5", display);
+  }
+  .career-steps__list {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .step-card--career {
+    padding: 20px;
+    gap: 8px;
+    min-height: 0;
+  }
+  .step-card__title,
+  .step-card__text {
+    width: 100%;
+  }
+}
+@include breakpoint($bp-576) {
+  .career-steps__title {
+    @include text-style("hs-lunaobscura-subtitle-1", display);
+  }
+  .step-card--career {
+    padding: 16px;
+  }
+  .step-card__title {
+    @include text-style("montserrat-l-18-semibold");
+  }
+}

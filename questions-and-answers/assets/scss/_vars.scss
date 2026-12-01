@@ -1,0 +1,26 @@
+@forward "../../../assets/scss/vars";
+$bp-1400: 1400px;
+
+.questions-and-answers {
+  --faq-white: #ffffff;
+  --faq-blue: #0b2d4e;
+  --faq-blue-5: #f3f5f6;
+  --faq-blue-10: rgba(11, 45, 78, 0.1);
+  --faq-blue-30: #b6c0ca;
+  --faq-blue-90: #234260;
+  --faq-blue-60: #6d8195;
+  --faq-accent: #00aeef;
+  --faq-accent-60: #66cef5;
+  --faq-accent-20: #cceffc;
+  --faq-accent-20-opacity: rgba(0, 174, 239, 0.2);
+  --faq-accent-15-opacity: rgba(0, 174, 239, 0.15);
+  --faq-navigation: #f8f9fa;
+  --faq-divider: #ced5dc;
+  --faq-black: #000000;
+  --bmstu-brand-black: #1a1a19;
+  --bmstu-palette-gray-500: #484847;
+  --spacing-100: 100px;
+  --radius-12: 12px;
+  --faq-body-font: "Montserrat FAQ", sans-serif;
+  --faq-heading-font: "Unbounded", sans-serif;
+}

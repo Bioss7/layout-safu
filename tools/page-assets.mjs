@@ -13,6 +13,8 @@ const owners = [
   "partners",
   "stp",
   "schoolchildren",
+  "career-guidance",
+  "questions-and-answers",
   "science",
   "science-events",
   "science-services",
@@ -78,7 +80,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -101,10 +103,12 @@ export function pageAssets() {
         const pageDirectory = dirname(context.filename);
         const overlay =
           posix(context.filename) === posix(resolve(root, "index.html")) ||
-          /[\\/](?:abiturient|students|partners|stp|schoolchildren)[\\/]index\.html$/.test(
+          /[\\/](?:abiturient|students|partners|stp|schoolchildren|career-guidance)[\\/]index\.html$/.test(
             context.filename,
           );
-        const schoolchildren = /[\\/]schoolchildren[\\/]index\.html$/.test(context.filename);
+        const schoolchildren = /[\\/](?:schoolchildren|career-guidance)[\\/]index\.html$/.test(
+          context.filename,
+        );
         const science = posix(context.filename) === posix(resolve(root, "science/index.html"));
         html = renderSharedHtml(html, overlay, schoolchildren, science);
         html = html.replace(/<!-- safu:research-center(-without-stats)? -->/g, (_, withoutStats) =>

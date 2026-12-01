@@ -1,5 +1,13 @@
 [
   {
+    "id": "career-guidance",
+    "name": "Профориентация",
+    "url": "/career-guidance/",
+    "status": "Реализована и проверена на 29 ширинах; геометрия содержимого 1920/768/390, цвета, токены и состояния проверены. Ограничения Glass и общей оболочки — в замечаниях.",
+    "design": "https://www.figma.com/design/echSZGexMfKXmMoXiqvgn3/?node-id=100-1491",
+    "remarksReport": "career-guidance/STYLE-REMARKS.md"
+  },
+  {
     "id": "science-research-center",
     "name": "Шаблон страницы научного центра / лаборатории — со статистикой",
     "url": "/science/research-center/",
@@ -154,5 +162,13 @@
     "status": "Сверена с кадрами 1920, 768 и 390 px. Проверена на 27 ширинах. Локальная демовыдача.",
     "design": "https://www.figma.com/design/fbZVl2BggAGbsSfvlK4bUZ/?node-id=8-928",
     "remarksReport": "science-services/STYLE-REMARKS.md"
+  },
+  {
+    "id": "questions-and-answers",
+    "name": "Вопросы и ответы",
+    "url": "/questions-and-answers/",
+    "status": "Адаптивы 1920/768/390 визуально сверены; проверены 30 ширин и локальные состояния. 30 вопросов на трёх страницах (20 примеров), демонстрационные ответы и сортировка; общая оболочка — в замечаниях.",
+    "design": "https://www.figma.com/design/SFoIl0XWLUDNjejI4kX2BK/?node-id=3-2382",
+    "remarksReport": "questions-and-answers/STYLE-REMARKS.md"
   }
 ]

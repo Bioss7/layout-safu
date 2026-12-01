@@ -1,0 +1,24 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.section {
+  position: relative;
+}
+.section--hero {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+.section--faq {
+  padding-top: 20px;
+  padding-bottom: 80px;
+  background-color: var(--faq-white);
+}
+@include breakpoint($bp-992) {
+  .section--hero {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  .section--faq {
+    padding-top: 24px;
+    padding-bottom: 48px;
+  }
+}

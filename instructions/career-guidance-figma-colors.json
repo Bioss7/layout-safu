@@ -1,0 +1,1729 @@
+{
+  "fileKey": "echSZGexMfKXmMoXiqvgn3",
+  "retrievedAt": "2026-12-01",
+  "source": "Figma Plugin API: local inventory, specific paint style IDs, bound external variable IDs",
+  "scope": "Профориентация, секция 100:1491, кадры 100:1492 / 100:1690 / 100:1908",
+  "localColorVariableCount": 0,
+  "localVariableCount": 0,
+  "collections": [
+    {
+      "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+      "name": "САФУ / Foundations",
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": "6:0"
+        }
+      ],
+      "defaultModeId": "6:0"
+    },
+    {
+      "id": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "name": "SAFU Content Builder",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "8:0"
+        }
+      ],
+      "defaultModeId": "8:0"
+    },
+    {
+      "id": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+      "name": "Tokens",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "124:0"
+        }
+      ],
+      "defaultModeId": "124:0"
+    },
+    {
+      "id": "VariableCollectionId:6c31484a8557691ba98320c319df39370e425a71/1474:1",
+      "name": "COLOR",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "1474:0"
+        }
+      ],
+      "defaultModeId": "1474:0"
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:b8fedf44a77895213bfc96931e4d276f95d79993/6:7",
+      "name": "brand/navy",
+      "type": "COLOR",
+      "remote": true,
+      "codeSyntax": {},
+      "collectionId": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+      "valuesByMode": {
+        "6:0": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987,
+          "a": 1
+        }
+      },
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ],
+        "defaultModeId": "6:0"
+      },
+      "cssName": "--brand-navy",
+      "cssNameSource": "Проектное соответствие имени Figma; Web Code Syntax отсутствует.",
+      "sourceNodes": [
+        {
+          "frameId": "100:1492",
+          "nodeId": "I100:1521;130:19074;130:19068"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "I100:1521;130:19075;2011:1210"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "I100:1521;130:19076;130:19068"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "I100:1521;130:19077;2011:1210"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "I100:1521;130:19078;130:19068"
+        }
+      ]
+    },
+    {
+      "id": "VariableID:6891421940ae0b3c38d1bdf5f0812b0d0e0203cb/8:2",
+      "name": "color/brand/navy",
+      "type": "COLOR",
+      "remote": true,
+      "codeSyntax": {},
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987,
+          "a": 1
+        }
+      },
+      "collection": {
+        "id": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "name": "SAFU Content Builder",
+        "modes": [
+          {
+            "name": "Mode 1",
+            "modeId": "8:0"
+          }
+        ],
+        "defaultModeId": "8:0"
+      },
+      "cssName": "--color-brand-navy",
+      "cssNameSource": "Проектное соответствие имени Figma; Web Code Syntax отсутствует.",
+      "sourceNodes": [
+        {
+          "frameId": "100:1492",
+          "nodeId": "100:1545"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "100:2722"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "100:2747"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "100:2771"
+        },
+        {
+          "frameId": "100:1492",
+          "nodeId": "100:2629"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "I107:1257;107:1236"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "I107:1281;107:1236"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "I107:1309;107:1236"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "I107:1337;107:1236"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "107:1419"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:1782;107:1755"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:1807;107:1755"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:1836;107:1755"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:1865;107:1755"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:1896;107:1755"
+        }
+      ]
+    },
+    {
+      "id": "VariableID:ae26cd0a92e45a6cdb0fb1c99a1ff75d9574616f/1474:86",
+      "name": "White",
+      "type": "COLOR",
+      "remote": true,
+      "codeSyntax": {},
+      "collectionId": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+      "valuesByMode": {
+        "124:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55"
+        }
+      },
+      "collection": {
+        "id": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+        "name": "Tokens",
+        "modes": [
+          {
+            "name": "Mode 1",
+            "modeId": "124:0"
+          }
+        ],
+        "defaultModeId": "124:0"
+      },
+      "cssName": "--white",
+      "cssNameSource": "Проектное соответствие имени Figma; Web Code Syntax отсутствует.",
+      "sourceNodes": [
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1896"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1897"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1898"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1899"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1900"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1901"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1902"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1903"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1904"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1905"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1906"
+        },
+        {
+          "frameId": "100:1690",
+          "nodeId": "100:1907"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5363"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5364"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5365"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5366"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5367"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5368"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5369"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5370"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5371"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5372"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5373"
+        },
+        {
+          "frameId": "100:1908",
+          "nodeId": "I107:2125;4:5374"
+        }
+      ]
+    },
+    {
+      "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55",
+      "name": "White",
+      "type": "COLOR",
+      "remote": true,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "1474:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "collectionId": "VariableCollectionId:6c31484a8557691ba98320c319df39370e425a71/1474:1",
+      "collection": {
+        "id": "VariableCollectionId:6c31484a8557691ba98320c319df39370e425a71/1474:1",
+        "name": "COLOR",
+        "modes": [
+          {
+            "name": "Mode 1",
+            "modeId": "1474:0"
+          }
+        ],
+        "defaultModeId": "1474:0"
+      },
+      "cssName": "--white",
+      "cssNameSource": "Проектное соответствие имени Figma; Web Code Syntax отсутствует."
+    }
+  ],
+  "paintStyles": [
+    {
+      "id": "S:74801e8c04db6210eb392f1770e1e318c18fed27,",
+      "name": "Main/Accent/Accent 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "74801e8c04db6210eb392f1770e1e318c18fed27",
+      "cssName": "--main-accent-accent-100",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#00aeef"
+    },
+    {
+      "id": "S:5bcd6a30cce628c486b986ed4682745eccb81c2d,",
+      "name": "Main/Accent/Accent 90",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.10196078568696976,
+            "g": 0.7137255072593689,
+            "b": 0.9450980424880981
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "5bcd6a30cce628c486b986ed4682745eccb81c2d",
+      "cssName": "--main-accent-accent-90",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#1ab6f1"
+    },
+    {
+      "id": "S:d6c8d62cafe64544d0bbdc11b4a46a7ca4f51b46,",
+      "name": "Main/Accent/Accent 80",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.20000000298023224,
+            "g": 0.7450980544090271,
+            "b": 0.9490196108818054
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "d6c8d62cafe64544d0bbdc11b4a46a7ca4f51b46",
+      "cssName": "--main-accent-accent-80",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#33bef2"
+    },
+    {
+      "id": "S:0bc8424a30b2767bf0f9bee38229121494564bf3,",
+      "name": "Main/Accent/Accent 70",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3019607961177826,
+            "g": 0.7764706015586853,
+            "b": 0.95686274766922
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "0bc8424a30b2767bf0f9bee38229121494564bf3",
+      "cssName": "--main-accent-accent-70",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#4dc6f4"
+    },
+    {
+      "id": "S:4811468d74a52321823946645329648fa90a00d8,",
+      "name": "Main/Accent/Accent 60",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4000000059604645,
+            "g": 0.8078431487083435,
+            "b": 0.9607843160629272
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "4811468d74a52321823946645329648fa90a00d8",
+      "cssName": "--main-accent-accent-60",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#66cef5"
+    },
+    {
+      "id": "S:c4c81f29b851787819dfdedb70665c69915edef6,",
+      "name": "Main/Accent/Accent 50",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.501960813999176,
+            "g": 0.8392156958580017,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "c4c81f29b851787819dfdedb70665c69915edef6",
+      "cssName": "--main-accent-accent-50",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#80d6f7"
+    },
+    {
+      "id": "S:5d03bbc97282e8e9623fcf27315a58b222b48b0d,",
+      "name": "Main/Accent/Accent 40",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.6000000238418579,
+            "g": 0.8745098114013672,
+            "b": 0.9764705896377563
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "5d03bbc97282e8e9623fcf27315a58b222b48b0d",
+      "cssName": "--main-accent-accent-40",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#99dff9"
+    },
+    {
+      "id": "S:0506bad15846e36e6c70db664941c7ab682a2754,",
+      "name": "Main/Accent/Accent 30",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7019608020782471,
+            "g": 0.9058823585510254,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "0506bad15846e36e6c70db664941c7ab682a2754",
+      "cssName": "--main-accent-accent-30",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#b3e7fa"
+    },
+    {
+      "id": "S:f87fba188409af8113a5690e275420f8c45cc37a,",
+      "name": "Main/Accent/Accent 30% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.30000001192092896,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "f87fba188409af8113a5690e275420f8c45cc37a",
+      "cssName": "--main-accent-accent-30-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(0, 174, 239, 0.3)"
+    },
+    {
+      "id": "S:3daa7c977b1c845ec2f70c19a3b3762d6adbdd18,",
+      "name": "Main/Accent/Accent 20",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.800000011920929,
+            "g": 0.9372549057006836,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "3daa7c977b1c845ec2f70c19a3b3762d6adbdd18",
+      "cssName": "--main-accent-accent-20",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#cceffc"
+    },
+    {
+      "id": "S:d8e3cd805f64376089138947d7410ac07765ee70,",
+      "name": "Main/Accent/Accent 15% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.15000000596046448,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "d8e3cd805f64376089138947d7410ac07765ee70",
+      "cssName": "--main-accent-accent-15-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(0, 174, 239, 0.15)"
+    },
+    {
+      "id": "S:c4d8b2d6ec12be74c6cbc6118777776a73cd9df9,",
+      "name": "Main/Accent/Accent 10",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9019607901573181,
+            "g": 0.9686274528503418,
+            "b": 0.9921568632125854
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "c4d8b2d6ec12be74c6cbc6118777776a73cd9df9",
+      "cssName": "--main-accent-accent-10",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#e6f7fd"
+    },
+    {
+      "id": "S:8fa0e7b3b7d68d317c088aef66f12ca19fc88856,",
+      "name": "Main/Accent/Accent 5",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "8fa0e7b3b7d68d317c088aef66f12ca19fc88856",
+      "cssName": "--main-accent-accent-5",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#f2fbfe"
+    },
+    {
+      "id": "S:2a297d6033bafda5e8913944df239172a4e3c952,",
+      "name": "Main/Blue/Blue 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "2a297d6033bafda5e8913944df239172a4e3c952",
+      "cssName": "--main-blue-blue-100",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#0b2d4e"
+    },
+    {
+      "id": "S:5b061df1584d1724f8e3e3315dc066408343de0b,",
+      "name": "Main/Blue/Blue 90",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "5b061df1584d1724f8e3e3315dc066408343de0b",
+      "cssName": "--main-blue-blue-90",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#234260"
+    },
+    {
+      "id": "S:335e17c9e3e315c6d56ee97e146287380ab3cb95,",
+      "name": "Main/Blue/Blue 80",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "335e17c9e3e315c6d56ee97e146287380ab3cb95",
+      "cssName": "--main-blue-blue-80",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#3c5771"
+    },
+    {
+      "id": "S:393879ecec8cd489fd08a03ac43f00669515ea65,",
+      "name": "Main/Blue/Blue 70",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "393879ecec8cd489fd08a03ac43f00669515ea65",
+      "cssName": "--main-blue-blue-70",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#546c83"
+    },
+    {
+      "id": "S:41d9951f75149f7f11130df341e12cd874d0cbec,",
+      "name": "Main/Blue/Blue 60",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4274509847164154,
+            "g": 0.5058823823928833,
+            "b": 0.5843137502670288
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "41d9951f75149f7f11130df341e12cd874d0cbec",
+      "cssName": "--main-blue-blue-60",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#6d8195"
+    },
+    {
+      "id": "S:f68dac60d0fcdf406ae8dbab919e7d4e99a21a12,",
+      "name": "Main/Blue/Blue 50",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.5215686559677124,
+            "g": 0.5882353186607361,
+            "b": 0.6509804129600525
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "f68dac60d0fcdf406ae8dbab919e7d4e99a21a12",
+      "cssName": "--main-blue-blue-50",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#8596a6"
+    },
+    {
+      "id": "S:1090720853198ba6957fcae40ff526e30af8f0db,",
+      "name": "Main/Blue/Blue 50% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "1090720853198ba6957fcae40ff526e30af8f0db",
+      "cssName": "--main-blue-blue-50-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(11, 45, 78, 0.5)"
+    },
+    {
+      "id": "S:764c320fea58039e2990b48a4810e6fb235f992c,",
+      "name": "Main/Blue/Blue 40",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "764c320fea58039e2990b48a4810e6fb235f992c",
+      "cssName": "--main-blue-blue-40",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#c2d7e8"
+    },
+    {
+      "id": "S:9312d12727d491cbd37e954c4d7bc736ef761c41,",
+      "name": "Main/Blue/Blue 30",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7137255072593689,
+            "g": 0.7529411911964417,
+            "b": 0.7921568751335144
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "9312d12727d491cbd37e954c4d7bc736ef761c41",
+      "cssName": "--main-blue-blue-30",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#b6c0ca"
+    },
+    {
+      "id": "S:4ae4607b38d6cf87ee7958fc715460052cdb81c3,",
+      "name": "Main/Blue/Blue 20",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8078431487083435,
+            "g": 0.8352941274642944,
+            "b": 0.8627451062202454
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "4ae4607b38d6cf87ee7958fc715460052cdb81c3",
+      "cssName": "--main-blue-blue-20",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#ced5dc"
+    },
+    {
+      "id": "S:86d74fd6505e8ed2210fb533a94497d26661bc57,",
+      "name": "Main/Blue/Blue 20% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "86d74fd6505e8ed2210fb533a94497d26661bc57",
+      "cssName": "--main-blue-blue-20-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(11, 45, 78, 0.2)"
+    },
+    {
+      "id": "S:040732cc6e2524664b43d6626f633b06cc76d7fe,",
+      "name": "Main/Blue/Blue 10",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9058823585510254,
+            "g": 0.9176470637321472,
+            "b": 0.929411768913269
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "040732cc6e2524664b43d6626f633b06cc76d7fe",
+      "cssName": "--main-blue-blue-10",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#e7eaed"
+    },
+    {
+      "id": "S:3faae7c3ee2db793b15e669840d79913a4e17f73,",
+      "name": "Main/Blue/Blue 10% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "3faae7c3ee2db793b15e669840d79913a4e17f73",
+      "cssName": "--main-blue-blue-10-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(11, 45, 78, 0.1)"
+    },
+    {
+      "id": "S:02c954330a9fa4d5783a3f76e48848a1f0143938,",
+      "name": "Main/Blue/Blue 5% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "02c954330a9fa4d5783a3f76e48848a1f0143938",
+      "cssName": "--main-blue-blue-5-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(11, 45, 78, 0.05)"
+    },
+    {
+      "id": "S:3491dc4ea0ff72e6dea76336fa844a9aab86a42d,",
+      "name": "Main/Blue/Blue 5",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "3491dc4ea0ff72e6dea76336fa844a9aab86a42d",
+      "cssName": "--main-blue-blue-5",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#f3f5f6"
+    },
+    {
+      "id": "S:3e45a72cd36a77ebccb1c0b9bc0593f09103bbb0,",
+      "name": "Main/White/White 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "3e45a72cd36a77ebccb1c0b9bc0593f09103bbb0",
+      "cssName": "--main-white-white-100",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "#ffffff"
+    },
+    {
+      "id": "S:a37fd4f2729f40e71aaa374c063d18df04a9a199,",
+      "name": "Main/White/White 70% Opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "a37fd4f2729f40e71aaa374c063d18df04a9a199",
+      "cssName": "--main-white-white-70-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(255, 255, 255, 0.7)"
+    },
+    {
+      "id": "S:1e87e41c0591a19439935f5f78ece6ec6da83b11,",
+      "name": "Main/White/White  50% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "1e87e41c0591a19439935f5f78ece6ec6da83b11",
+      "cssName": "--main-white-white-50-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(255, 255, 255, 0.5)"
+    },
+    {
+      "id": "S:3259b6b7147f97362528a2f75cf13fd3620eccb8,",
+      "name": "Main/White/White 40% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "3259b6b7147f97362528a2f75cf13fd3620eccb8",
+      "cssName": "--main-white-white-40-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(255, 255, 255, 0.4)"
+    },
+    {
+      "id": "S:bca0be317c85a19e1013a90302b47a32dbcdce26,",
+      "name": "Main/White/White 20% Opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "bca0be317c85a19e1013a90302b47a32dbcdce26",
+      "cssName": "--main-white-white-20-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(255, 255, 255, 0.2)"
+    },
+    {
+      "id": "S:cce6d495b0c2f4c57e192d84ceb0aab40b963d8b,",
+      "name": "Main/White/White 5% Opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "cce6d495b0c2f4c57e192d84ceb0aab40b963d8b",
+      "cssName": "--main-white-white-5-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(255, 255, 255, 0.05)"
+    },
+    {
+      "id": "S:300bea2abbe56351a0349f12791a7ef2557b6b5e,",
+      "name": "Main/Linear/Linear Поступающим",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.1685003638267517,
+                "g": 0.4897441267967224,
+                "b": 0.6490384340286255,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.13725490868091583,
+                "g": 0.6117647290229797,
+                "b": 0.8470588326454163,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              0.8623676896095276,
+              0.17590585350990295,
+              -0.007402427028864622
+            ],
+            [
+              -0.7596119046211243,
+              0.8623676896095276,
+              0.3700515329837799
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "300bea2abbe56351a0349f12791a7ef2557b6b5e",
+      "cssName": "--main-linear-applicants",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:3cac93aed770e9a7438e7ab6fb6f54e90180a442,",
+      "name": "Main/Linear/Linear Партнеры",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.027829142287373543,
+                "g": 0.22339986264705658,
+                "b": 0.4134615361690521,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.03921568766236305,
+                "g": 0.3176470696926117,
+                "b": 0.5882353186607361,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              0.8623676896095276,
+              0.17590585350990295,
+              -0.007402427028864622
+            ],
+            [
+              -0.7596119046211243,
+              0.8623676896095276,
+              0.3700515329837799
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "3cac93aed770e9a7438e7ab6fb6f54e90180a442",
+      "cssName": "--main-linear-partners",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:540105207c97f6c19afe6602e92aa4aa38f66069,",
+      "name": "Main/Linear/Linear Студенты",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.32937315106391907,
+                "g": 0.6617931723594666,
+                "b": 0.7211538553237915,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.5411764979362488,
+                "g": 0.7333333492279053,
+                "b": 0.7803921699523926,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "540105207c97f6c19afe6602e92aa4aa38f66069",
+      "cssName": "--main-linear-students",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:ccab07ec796b2f9d29771de312ea4694295eed55,",
+      "name": "Main/Linear/Linear ин студентам",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.5064718723297119,
+                "g": 0.5170757174491882,
+                "b": 0.7980769276618958,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6235294342041016,
+                "g": 0.6235294342041016,
+                "b": 0.8196078538894653,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "ccab07ec796b2f9d29771de312ea4694295eed55",
+      "cssName": "--main-linear-international-students",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:407f61321442b4ebfbcdab64eb6ce5f22f62aef1,",
+      "name": "Main/Linear/Liner Button",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              1.1111111640930176,
+              0.1111111119389534,
+              -0.1111111119389534
+            ],
+            [
+              -0.5555555820465088,
+              0.4444444477558136,
+              0.5555555820465088
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "407f61321442b4ebfbcdab64eb6ce5f22f62aef1",
+      "cssName": "--main-linear-liner-button",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:543e76ea787d350f36181bbe7faa85e038044dd4,",
+      "name": "Main/Linear/LinearBord",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.20000000298023224
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.800000011920929
+              },
+              "position": 0.7599999904632568,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "543e76ea787d350f36181bbe7faa85e038044dd4",
+      "cssName": "--main-linear-linearbord",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:3ccd132876187cde5e4b7371bd8fc80fdd360ad9,",
+      "name": "Main/Linear/Linear доп сотр",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.27084875106811523,
+                "g": 0.4226793348789215,
+                "b": 0.6057692170143127,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.3764705955982208,
+                "g": 0.48627451062202454,
+                "b": 0.6313725709915161,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "remote": false,
+      "key": "3ccd132876187cde5e4b7371bd8fc80fdd360ad9",
+      "cssName": "--main-linear-staff",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax."
+    },
+    {
+      "id": "S:7b539364fbb56d1b4d5a82dab3ee8923b8cce608,",
+      "name": "Main/Blue/Blue 70% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "7b539364fbb56d1b4d5a82dab3ee8923b8cce608",
+      "cssName": "--main-blue-blue-70-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(11, 45, 78, 0.7)"
+    },
+    {
+      "id": "S:0c19001af7cf3052f4aa729c7c3bdefa8bdbb893,",
+      "name": "Main/Blue/Blue 40% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "0c19001af7cf3052f4aa729c7c3bdefa8bdbb893",
+      "cssName": "--main-blue-blue-40-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(11, 45, 78, 0.4)"
+    },
+    {
+      "id": "S:6f2ed42e290101caff8d4ee528197cb373d5144a,",
+      "name": "Main/Accent/Accent 40% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": false,
+      "key": "6f2ed42e290101caff8d4ee528197cb373d5144a",
+      "cssName": "--main-accent-accent-40-opacity",
+      "cssNameSource": "Проектное соответствие имени именованного стиля Figma; у paint style нет Web Code Syntax.",
+      "cssValue": "rgba(0, 174, 239, 0.4)"
+    },
+    {
+      "id": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "type": "PAINT",
+      "remote": true,
+      "key": "665034ced24f5ba34a469ff27d9841935f98beff",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "cssName": "--main-blue-blue-100",
+      "cssNameSource": "Подтверждённое соответствие одноимённому локальному стилю по имени и полному paint.",
+      "cssValue": "#0b2d4e"
+    },
+    {
+      "id": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+      "name": "Main/White/White 100",
+      "type": "PAINT",
+      "remote": true,
+      "key": "86b3b3807757ca00d74ae030818ee75f724fdf94",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "cssName": "--main-white-white-100",
+      "cssNameSource": "Подтверждённое соответствие одноимённому локальному стилю по имени и полному paint.",
+      "cssValue": "#ffffff"
+    },
+    {
+      "id": "S:33644811957eff07ec2a0e2fa113f3d4279c511f,4335:66",
+      "name": "Цвета Абитуриент/White",
+      "type": "PAINT",
+      "remote": true,
+      "key": "33644811957eff07ec2a0e2fa113f3d4279c511f",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "cssName": "--abiturient-white",
+      "cssNameSource": "Проектное соответствие внешнего стиля Цвета Абитуриент/White.",
+      "cssValue": "#ffffff"
+    },
+    {
+      "id": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+      "name": "Main/Accent/Accent 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": true,
+      "key": "1bd2c1148fb4733962e9a42a1a1a626142363954",
+      "cssName": "--main-accent-accent-100",
+      "cssNameSource": "Подтверждённое соответствие одноимённому локальному стилю по имени и полному paint.",
+      "cssValue": "#00aeef"
+    },
+    {
+      "id": "S:11d225620671a197da763af90dfbd08d9290084c,2084:3",
+      "name": "Main/Blue/Blue 90",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ],
+      "remote": true,
+      "key": "11d225620671a197da763af90dfbd08d9290084c",
+      "cssName": "--main-blue-blue-90",
+      "cssNameSource": "Подтверждённое соответствие одноимённому локальному стилю по имени и полному paint.",
+      "cssValue": "#234260"
+    }
+  ]
+}

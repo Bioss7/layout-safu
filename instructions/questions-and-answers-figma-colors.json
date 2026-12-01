@@ -1,0 +1,1187 @@
+{
+  "frames": [
+    {
+      "id": "3:2382",
+      "width": 1920,
+      "height": 2942,
+      "children": [
+        {
+          "id": "3:2383",
+          "name": "Шапка сайта",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 168,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.699999988079071,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "11:2730",
+          "name": "03 / Бакалавриат / Специалитет",
+          "x": 0,
+          "y": 168,
+          "w": 1920,
+          "h": 704,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "3885251b5bfa77b21b6040436025c8aa647adf26"
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.800000011920929,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  2.1406791037228035e-16,
+                  0.11415844410657883,
+                  0.4429207742214203
+                ],
+                [
+                  -0.699198842048645,
+                  3.4950941831541883e-17,
+                  1
+                ]
+              ],
+              "imageHash": "39ee9bb933dbbae6cbffbc1b46f808d6281e6668"
+            }
+          ],
+          "boundVariables": {
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:f1b93d5689f55e0ad1a50a1145f1e173f6ee3dec/6:49"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:f1b93d5689f55e0ad1a50a1145f1e173f6ee3dec/6:49"
+            }
+          }
+        },
+        {
+          "id": "3:2467",
+          "name": "Основной контент",
+          "x": 0,
+          "y": 872,
+          "w": 1920,
+          "h": 1654,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  -2.619747968497831e-15,
+                  -0.9979022741317749,
+                  0.9989511370658875
+                ],
+                [
+                  0.9922480583190918,
+                  -6.943948308322172e-17,
+                  0.004134367220103741
+                ]
+              ],
+              "imageHash": "39ee9bb933dbbae6cbffbc1b46f808d6281e6668"
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "3:2609",
+          "name": "Дополнительные сведения и важные ссылки",
+          "x": 0,
+          "y": 2526,
+          "w": 1920,
+          "h": 48,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "3:2613",
+          "name": "Подвал сайта",
+          "x": 0,
+          "y": 2574,
+          "w": 1920,
+          "h": 368,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "26:1070",
+      "width": 768,
+      "height": 3254.6328125,
+      "children": [
+        {
+          "id": "27:5705",
+          "name": "Header",
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 112,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "26:1072",
+          "name": "03 / Бакалавриат / Специалитет",
+          "x": 0,
+          "y": 112,
+          "w": 768,
+          "h": 658,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.39741846919059753,
+                  0,
+                  0.5466352701187134
+                ],
+                [
+                  0,
+                  1,
+                  -0.0003471602685749531
+                ]
+              ],
+              "imageHash": "3885251b5bfa77b21b6040436025c8aa647adf26"
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.800000011920929,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  2.1406791037228035e-16,
+                  0.11415844410657883,
+                  0.4429207742214203
+                ],
+                [
+                  -0.699198842048645,
+                  3.4950941831541883e-17,
+                  1
+                ]
+              ],
+              "imageHash": "39ee9bb933dbbae6cbffbc1b46f808d6281e6668"
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "26:1081",
+          "name": "Основной контент",
+          "x": 0,
+          "y": 770,
+          "w": 768,
+          "h": 1800,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  -2.619747968497831e-15,
+                  -0.9979022741317749,
+                  0.9989511370658875
+                ],
+                [
+                  0.9922480583190918,
+                  -6.943948308322172e-17,
+                  0.004134367220103741
+                ]
+              ],
+              "imageHash": "39ee9bb933dbbae6cbffbc1b46f808d6281e6668"
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "27:5947",
+          "name": "Bottom",
+          "x": 0,
+          "y": 2570,
+          "w": 768,
+          "h": 684.6327514648438,
+          "fills": [],
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "26:1132",
+      "width": 390,
+      "height": 4396.6328125,
+      "children": [
+        {
+          "id": "27:5704",
+          "name": "Header",
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 102,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "26:1134",
+          "name": "03 / Бакалавриат / Специалитет",
+          "x": 0,
+          "y": 102,
+          "w": 390,
+          "h": 938,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0.00023354269796982408
+                ],
+                [
+                  0,
+                  0.5343098044395447,
+                  -0.00018296221969649196
+                ]
+              ],
+              "imageHash": "4f637bb1861b47fbe2ce66c1e317469148a40675"
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "3885251b5bfa77b21b6040436025c8aa647adf26"
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.800000011920929,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  2.1406791037228035e-16,
+                  0.11415844410657883,
+                  0.4429207742214203
+                ],
+                [
+                  -0.699198842048645,
+                  3.4950941831541883e-17,
+                  1
+                ]
+              ],
+              "imageHash": "39ee9bb933dbbae6cbffbc1b46f808d6281e6668"
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "26:1143",
+          "name": "Основной контент",
+          "x": 0,
+          "y": 1040,
+          "w": 390,
+          "h": 2252,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  -2.619747968497831e-15,
+                  -0.9979022741317749,
+                  0.9989511370658875
+                ],
+                [
+                  0.9922480583190918,
+                  -6.943948308322172e-17,
+                  0.004134367220103741
+                ]
+              ],
+              "imageHash": "39ee9bb933dbbae6cbffbc1b46f808d6281e6668"
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "27:5273",
+          "name": "BottomBox",
+          "x": 0,
+          "y": 3292,
+          "w": 390,
+          "h": 1104.6328125,
+          "fills": [],
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "collections": [],
+  "variables": [
+    {
+      "id": "VariableID:f1b93d5689f55e0ad1a50a1145f1e173f6ee3dec/6:49",
+      "name": "spacing/100",
+      "resolvedType": "FLOAT",
+      "values": {
+        "6:0": 100
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VariableID:6f4999bc23ae036258c139198b8ded2f9bd7960c/6:31",
+      "name": "radius/12",
+      "resolvedType": "FLOAT",
+      "values": {
+        "6:0": 12
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VariableID:a16e442e908f1e021e317d75f4681eaae20f3997/2005:7",
+      "name": "Brand/Black",
+      "resolvedType": "COLOR",
+      "values": {
+        "2005:0": {
+          "r": 0.10196078568696976,
+          "g": 0.10196078568696976,
+          "b": 0.09803921729326248,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--bmstu-brand-black)"
+      },
+      "collection": {
+        "id": "VariableCollectionId:e8a46ffa83c7f13edd9bb628144524050c190815/2005:2",
+        "name": "МГТУ / Цвета",
+        "modes": [
+          {
+            "name": "Бренд",
+            "modeId": "2005:0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VariableID:030d24323094179e08435a25ad6ba3ab1d53966d/2005:906",
+      "name": "Palette/Gray/500",
+      "resolvedType": "COLOR",
+      "values": {
+        "2005:0": {
+          "r": 0.2823529541492462,
+          "g": 0.2823529541492462,
+          "b": 0.27843138575553894,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--bmstu-palette-gray-500)"
+      },
+      "collection": {
+        "id": "VariableCollectionId:e8a46ffa83c7f13edd9bb628144524050c190815/2005:2",
+        "name": "МГТУ / Цвета",
+        "modes": [
+          {
+            "name": "Бренд",
+            "modeId": "2005:0"
+          }
+        ]
+      }
+    }
+  ],
+  "paintStyles": [
+    {
+      "id": "S:96dec1966aa196d1f4d1b75062f47d0f8e87166a,",
+      "name": "Сolor Abit./White",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8a136530547c6754ba4e2297f934638301db6a44,",
+      "name": "Сolor Abit./White 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8963c4b0bad3fa45dcec3d4ca4fb7c60c85a8b1d,",
+      "name": "Сolor Abit./White 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:5a4925a37e7ebd7cf2fca5ea4d551168c855a9f4,",
+      "name": "Сolor Abit./Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2f7651735d037943d2182efb24e56d9fa2aca7f6,",
+      "name": "Сolor Abit./White 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6d3c78f62c3c876c451bc412d8d87be7f6955a38,",
+      "name": "Сolor Abit./Accent",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0fd9d5a7b2e0f96785e176297631264997400f1a,",
+      "name": "Сolor Abit./Accent 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.800000011920929,
+            "g": 0.9372549057006836,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:16cf0b4f21fdd0b0a283e54675541bddc8522176,",
+      "name": "Сolor Abit./Gradient",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              1.1111111640930176,
+              0.1111111119389534,
+              -0.1111111119389534
+            ],
+            [
+              -0.5555555820465088,
+              0.4444444477558136,
+              0.5555555820465088
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:7a6075056e1d43d41457b355c1586bd353b4f2c3,",
+      "name": "Сolor Abit./Blue",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:fef967bfb4677bd16da13a286e049e18cc28aa35,",
+      "name": "Сolor Abit./Blue 40%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e2bc437d250ffb8e082d32713afd1767d876cf03,",
+      "name": "Сolor Abit./Blue 60%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.6000000238418579,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:bf850ac734db79d73f6c8ac870a952af5ed6e811,",
+      "name": "Сolor Abit./Blue 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c82c1fbea4947dd9a5725587d59ca92863650239,",
+      "name": "Сolor Abit./White 80% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.800000011920929,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c051b379c2e6000d2d73308946ecc91be9bb6b20,",
+      "name": "Сolor Abit./Blue 30%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9098039269447327,
+            "g": 0.9333333373069763,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:a8ae5f6d8d5d127e8b0f4cdd467dae999c557949,",
+      "name": "Сolor Abit./Blue 40%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "fileKey": "SFoIl0XWLUDNjejI4kX2BK",
+  "retrievedAt": "2026-12-01",
+  "typography": [
+    {
+      "id": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+      "name": "Main/Text Body/M 16 Medium",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssPrefix": "--main-text-body-m-16-medium"
+    },
+    {
+      "id": "S:c48fc6dfa1f378ed4ed8c7e4b1e023bad3d8a4d2,",
+      "name": "Montserrat/XXL 20 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--montserrat-xxl-20-semibold"
+    },
+    {
+      "id": "S:8477f0940d89d59def2ff08b1b859eb2b124a668,4151:18",
+      "name": "Unbounded/L",
+      "fontName": {
+        "family": "Unbounded",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "cssPrefix": "--unbounded-l"
+    },
+    {
+      "id": "S:eeb9af7da31bdce6a2fd2ffbd7973d3a6beb8330,",
+      "name": "Unbounded/SubTitle 3",
+      "fontName": {
+        "family": "Unbounded",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "cssPrefix": "--unbounded-subtitle-3"
+    },
+    {
+      "id": "S:e2e24d0dd188fc353bb3eb708bc56fd6f64578f8,",
+      "name": "Montserrat/M 16 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--montserrat-m-16-semibold"
+    },
+    {
+      "id": "S:72c273faebf76a2b08fe2cf3277b0deeb5f50ffb,4151:19",
+      "name": "Unbounded/M",
+      "fontName": {
+        "family": "Unbounded",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "cssPrefix": "--unbounded-m"
+    },
+    {
+      "id": "S:8eaf75a5ba2ee92ae6bc3b9dcaed1669228b9b12,",
+      "name": "Montserrat/S 14 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--montserrat-s-14-semibold"
+    },
+    {
+      "id": "S:5a289ea027b7d38b84932fc34464d60358052074,4193:12",
+      "name": "Typography/Subtitle/Tablet",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--typography-subtitle-tablet"
+    },
+    {
+      "id": "S:314355e513f7e78c5b47da731606817e29156fac,2084:59",
+      "name": "Main/Text Body/M 16 Regular",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--main-text-body-m-16-regular"
+    }
+  ],
+  "additionalConfirmedPaints": [
+    {
+      "nodeId": "17:4303",
+      "purpose": "pagination number hover",
+      "value": "#00aeef",
+      "text": "#ffffff"
+    },
+    {
+      "nodeId": "1:2528",
+      "purpose": "pagination arrow hover",
+      "value": "#66cef5"
+    },
+    {
+      "nodeId": "1:2530",
+      "purpose": "pagination arrow pressed",
+      "value": "#00aeef"
+    },
+    {
+      "nodeId": "9:3111",
+      "purpose": "sort trigger hover",
+      "value": "#00aeef"
+    },
+    {
+      "nodeId": "9:3115",
+      "purpose": "sort trigger pressed",
+      "value": "#234260"
+    }
+  ]
+}

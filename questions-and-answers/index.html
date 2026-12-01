@@ -1,0 +1,1960 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Вопросы и ответы о поступлении в Северный (Арктический) федеральный университет."
+    />
+    <title>Вопросы и ответы — САФУ</title>
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/questions-and-answers/assets/scss/questions-and-answers.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <main class="questions-and-answers" id="main">
+      <section class="section section--hero hero" aria-labelledby="faq-title">
+        <div class="hero__tint" aria-hidden="true">
+          <img class="hero__gradient" src="/questions-and-answers/assets/img/gradient.png" alt="" />
+        </div>
+        <div class="container hero__inner">
+          <nav class="hero__breadcrumbs" aria-label="Хлебные крошки">
+            <a class="hero__crumb" href="/">Главная</a
+            ><img
+              src="/questions-and-answers/assets/img/chevron-white.svg"
+              width="24"
+              height="24"
+              alt=""
+              aria-hidden="true"
+            />
+            <a class="hero__crumb" href="/abiturient/">Абитуриенту</a
+            ><img
+              src="/questions-and-answers/assets/img/chevron-white.svg"
+              width="24"
+              height="24"
+              alt=""
+              aria-hidden="true"
+            />
+            <a class="hero__crumb" href="#">Прием</a
+            ><img
+              src="/questions-and-answers/assets/img/chevron-white.svg"
+              width="24"
+              height="24"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="hero__crumb hero__crumb--current" aria-current="page"
+              >Вопросы и ответы</span
+            >
+          </nav>
+          <div class="hero__intro">
+            <h1 class="hero__title" id="faq-title">ВОПРОСЫ И ОТВЕТЫ</h1>
+            <div class="hero__text">
+              <p class="hero__greeting">Уважаемые абитуриенты!</p>
+              <div class="hero__copy">
+                <p class="hero__paragraph">
+                  Убедительная просьба: прежде чем задать свой вопрос, ознакомьтесь с имеющимися
+                  ответами на ранее заданные вопросы.
+                </p>
+                <p class="hero__paragraph">
+                  Для вашего удобства все ответы разбиты на рубрики. Если вы не смогли найти ответ
+                  на интересующий вас вопрос, воспользуйтесь кнопкой «Задать свой вопрос».
+                </p>
+                <p class="hero__paragraph">
+                  Просим вас не дублировать вопросы. На подготовку ответа у приемной комиссии может
+                  уходить до трех дней.
+                </p>
+                <p class="hero__paragraph">
+                  Если ответ не был получен и проблема не разрешилась, продублируйте вопрос.
+                </p>
+                <p class="hero__paragraph">
+                  После того, как вы обнаружили себя в списках зачисленных, вы становитесь студентом
+                  университета. На любые возникающие вопросы вы можете получить ответы в
+                  <a class="hero__link" href="#">Учебном офисе</a> или в
+                  <a class="hero__link" href="/students/">Студенческом разделе</a>
+                </p>
+              </div>
+            </div>
+            <a class="hero__button" href="#">ЗАДАТЬ СВОЙ ВОПРОС</a>
+          </div>
+        </div>
+      </section>
+      <section class="section section--faq faq js-catalog" aria-label="Поиск вопросов и ответов">
+        <div class="faq__background" aria-hidden="true">
+          <img class="faq__gradient" src="/questions-and-answers/assets/img/gradient.png" alt="" />
+        </div>
+        <div class="container faq__layout">
+          <nav class="faq-rubrics js-faq-rubrics" aria-label="Рубрики вопросов">
+            <h2 class="faq-rubrics__title">РУБРИКИ</h2>
+            <button
+              class="faq-rubrics__toggle js-rubrics-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="rubrics-panel"
+            >
+              <span class="js-rubrics-label">Рубрики: все рубрики</span
+              ><img
+                class="faq-rubrics__chevron"
+                src="/questions-and-answers/assets/img/chevron-white.svg"
+                width="24"
+                height="24"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+            <div class="faq-rubrics__panel" id="rubrics-panel">
+              <div class="faq-rubrics__search">
+                <label class="faq-rubrics__field"
+                  ><img
+                    src="/questions-and-answers/assets/img/search.svg"
+                    width="24"
+                    height="24"
+                    alt=""
+                    aria-hidden="true" /><input
+                    class="faq-rubrics__input js-rubrics-search"
+                    type="search"
+                    placeholder="Название рубрики"
+                    aria-label="Найти рубрику"
+                /></label>
+              </div>
+              <ul class="faq-rubrics__list">
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="true"
+                    data-category=""
+                  >
+                    Все рубрики<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Возврат документов"
+                  >
+                    Возврат документов<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Вступительные экзамены"
+                  >
+                    Вступительные экзамены<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Индивидуальные достижения"
+                  >
+                    Индивидуальные достижения<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Льгота при поступлении"
+                  >
+                    Льгота при поступлении<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Льготы СВО"
+                  >
+                    Льготы СВО<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Направления"
+                  >
+                    Направления<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Нормативы по физподготовке"
+                  >
+                    Нормативы по физподготовке<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Перевод"
+                  >
+                    Перевод<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Подача документов"
+                  >
+                    Подача документов<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Подготовка к ЕГЭ"
+                  >
+                    Подготовка к ЕГЭ<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Поступление 2025"
+                  >
+                    Поступление 2025<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Прием 2025"
+                  >
+                    Прием 2025<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Проходные баллы 2025"
+                  >
+                    Проходные баллы 2025<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+                <li class="js-rubric-item">
+                  <button
+                    type="button"
+                    class="faq-rubrics__option js-rubric"
+                    aria-pressed="false"
+                    data-category="Учебный процесс"
+                  >
+                    Учебный процесс<img
+                      class="faq-rubrics__arrow"
+                      src="/questions-and-answers/assets/img/arrow-white.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /><img
+                      class="faq-rubrics__arrow faq-rubrics__arrow--white"
+                      src="/questions-and-answers/assets/img/arrow.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                </li>
+              </ul>
+              <p class="faq-rubrics__no-match js-rubrics-empty" hidden>Рубрика не найдена</p>
+            </div>
+          </nav>
+          <div class="faq__results">
+            <div class="filters">
+              <form class="filters__form js-filters" role="search">
+                <label class="filters__search"
+                  ><img
+                    src="/questions-and-answers/assets/img/search.svg"
+                    width="24"
+                    height="24"
+                    alt=""
+                    aria-hidden="true" /><input
+                    type="search"
+                    name="question"
+                    class="filters__input js-search"
+                    placeholder="Поиск вопроса"
+                    aria-label="Поиск вопроса" /><button
+                    class="filters__clear js-search-clear"
+                    type="button"
+                    aria-label="Очистить поиск"
+                    hidden
+                  >
+                    <img
+                      src="/questions-and-answers/assets/img/close.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                      aria-hidden="true"
+                    /></button
+                ></label>
+                <button class="filters__submit" type="submit">НАЙТИ</button>
+              </form>
+              <div class="filters__bottom">
+                <p class="filters__count js-count" role="status">Найдено: 30 вопросов</p>
+                <div class="filters__sort js-sort">
+                  <button
+                    class="filters__sort-trigger js-sort-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="sort-menu"
+                  >
+                    <span class="js-sort-label">Сортировка</span
+                    ><img
+                      class="filters__sort-icon"
+                      src="/questions-and-answers/assets/img/sort-chevron.svg"
+                      width="16"
+                      height="16"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </button>
+                  <div
+                    class="filters__sort-menu js-sort-menu"
+                    id="sort-menu"
+                    role="group"
+                    aria-label="Сортировка"
+                    hidden
+                  >
+                    <button
+                      class="filters__sort-option js-sort-option"
+                      type="button"
+                      role="radio"
+                      aria-checked="true"
+                      aria-label="Текст, вариант 1"
+                    >
+                      <img
+                        class="filters__sort-check"
+                        src="/questions-and-answers/assets/img/check.svg"
+                        width="16"
+                        height="16"
+                        alt=""
+                        aria-hidden="true"
+                      />Текст
+                    </button>
+                    <button
+                      class="filters__sort-option js-sort-option"
+                      type="button"
+                      role="radio"
+                      aria-checked="false"
+                      aria-label="Текст, вариант 2"
+                    >
+                      <img
+                        class="filters__sort-check"
+                        src="/questions-and-answers/assets/img/check.svg"
+                        width="16"
+                        height="16"
+                        alt=""
+                        aria-hidden="true"
+                      />Текст
+                    </button>
+                    <button
+                      class="filters__sort-option js-sort-option"
+                      type="button"
+                      role="radio"
+                      aria-checked="false"
+                      aria-label="Текст, вариант 3"
+                    >
+                      <img
+                        class="filters__sort-check"
+                        src="/questions-and-answers/assets/img/check.svg"
+                        width="16"
+                        height="16"
+                        alt=""
+                        aria-hidden="true"
+                      />Текст
+                    </button>
+                    <button class="filters__sort-reset js-sort-reset" type="button">
+                      Сбросить
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="faq__list js-question-list">
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-0"
+                    id="question-0"
+                  >
+                    <span class="accordion__text"
+                      >Сколько направлений можно выбрать при поступлении в магистратуру?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-0"
+                  role="region"
+                  aria-labelledby="question-0"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-1"
+                    id="question-1"
+                  >
+                    <span class="accordion__text"
+                      >Приём на платное обучение осуществляется на конкурсной основе?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-1"
+                  role="region"
+                  aria-labelledby="question-1"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-2"
+                    id="question-2"
+                  >
+                    <span class="accordion__text"
+                      >Можно ли поступить на направление 38.03.00 «Экономика и управление» после
+                      колледжа по специальности «Банковское дело»?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-2"
+                  role="region"
+                  aria-labelledby="question-2"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-3"
+                    id="question-3"
+                  >
+                    <span class="accordion__text"
+                      >Будет ли льгота при поступлении у ребёнка ветерана боевых действий,
+                      пенсионера МВД?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-3"
+                  role="region"
+                  aria-labelledby="question-3"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-4"
+                    id="question-4"
+                  >
+                    <span class="accordion__text"
+                      >Когда будут известны проходные баллы на специальность 08.03.01?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-4"
+                  role="region"
+                  aria-labelledby="question-4"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-5"
+                    id="question-5"
+                  >
+                    <span class="accordion__text"
+                      >Нужен ли отдельный комплект документов для каждого из четырёх
+                      направлений?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-5"
+                  role="region"
+                  aria-labelledby="question-5"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-6"
+                    id="question-6"
+                  >
+                    <span class="accordion__text"
+                      >Можно ли перевестись из Северодвинского филиала на заочную
+                      «Юриспруденцию»?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-6"
+                  role="region"
+                  aria-labelledby="question-6"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-7"
+                    id="question-7"
+                  >
+                    <span class="accordion__text"
+                      >Можно ли подать заявление на целевое обучение и на общий конкурс на одну
+                      специальность?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-7"
+                  role="region"
+                  aria-labelledby="question-7"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-8"
+                    id="question-8"
+                  >
+                    <span class="accordion__text"
+                      >Когда начинаются занятия на очно-заочной форме по направлениям «Экономика и
+                      управление»?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-8"
+                  role="region"
+                  aria-labelledby="question-8"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article class="accordion js-accordion js-question" data-category="Поступление 2025">
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Поступление 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-9"
+                    id="question-9"
+                  >
+                    <span class="accordion__text"
+                      >Нужно ли сдавать вступительные экзамены при поступлении на 42.03.01 по
+                      результатам ЕГЭ?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-9"
+                  role="region"
+                  aria-labelledby="question-9"
+                  hidden
+                >
+                  <p>
+                    Количество направлений подготовки при поступлении в магистратуру не ограничено.
+                    Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.Количество направлений подготовки при поступлении в магистратуру не
+                    ограничено.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Подача документов"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Подача документов</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-10"
+                    id="question-10"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как подготовить электронные копии документов?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-10"
+                  role="region"
+                  aria-labelledby="question-10"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Подача документов"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Подача документов</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-11"
+                    id="question-11"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где проверить статус поданного заявления?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-11"
+                  role="region"
+                  aria-labelledby="question-11"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Вступительные экзамены"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Вступительные экзамены</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-12"
+                    id="question-12"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как найти расписание вступительных испытаний?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-12"
+                  role="region"
+                  aria-labelledby="question-12"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Вступительные экзамены"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Вступительные экзамены</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-13"
+                    id="question-13"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где посмотреть программу подготовки к испытанию?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-13"
+                  role="region"
+                  aria-labelledby="question-13"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Индивидуальные достижения"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Индивидуальные достижения</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-14"
+                    id="question-14"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как указать индивидуальные достижения в заявлении?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-14"
+                  role="region"
+                  aria-labelledby="question-14"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Индивидуальные достижения"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Индивидуальные достижения</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-15"
+                    id="question-15"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Какие подтверждения достижений приложить?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-15"
+                  role="region"
+                  aria-labelledby="question-15"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Направления"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Направления</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-16"
+                    id="question-16"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как сравнить несколько образовательных программ?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-16"
+                  role="region"
+                  aria-labelledby="question-16"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Направления"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Направления</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-17"
+                    id="question-17"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где найти описание выбранного направления?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-17"
+                  role="region"
+                  aria-labelledby="question-17"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Перевод"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Перевод</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-18"
+                    id="question-18"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Куда обратиться с вопросом о переводе?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-18"
+                  role="region"
+                  aria-labelledby="question-18"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Перевод"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Перевод</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-19"
+                    id="question-19"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как уточнить наличие мест для перевода?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-19"
+                  role="region"
+                  aria-labelledby="question-19"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Подготовка к ЕГЭ"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Подготовка к ЕГЭ</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-20"
+                    id="question-20"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где посмотреть информацию о подготовительных курсах?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-20"
+                  role="region"
+                  aria-labelledby="question-20"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Подготовка к ЕГЭ"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Подготовка к ЕГЭ</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-21"
+                    id="question-21"
+                  >
+                    <span class="accordion__text">Пример: Как узнать расписание консультаций?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-21"
+                  role="region"
+                  aria-labelledby="question-21"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Проходные баллы 2025"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Проходные баллы 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-22"
+                    id="question-22"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где посмотреть результаты приёма за прошлый год?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-22"
+                  role="region"
+                  aria-labelledby="question-22"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Проходные баллы 2025"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Проходные баллы 2025</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-23"
+                    id="question-23"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как сравнить проходные баллы разных программ?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-23"
+                  role="region"
+                  aria-labelledby="question-23"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Нормативы по физподготовке"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Нормативы по физподготовке</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-24"
+                    id="question-24"
+                  >
+                    <span class="accordion__text">Пример: Где найти описание нормативов?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-24"
+                  role="region"
+                  aria-labelledby="question-24"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Нормативы по физподготовке"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Нормативы по физподготовке</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-25"
+                    id="question-25"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как уточнить место проведения испытания?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-25"
+                  role="region"
+                  aria-labelledby="question-25"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Возврат документов"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Возврат документов</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-26"
+                    id="question-26"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Как задать вопрос о возврате документов?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-26"
+                  role="region"
+                  aria-labelledby="question-26"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Возврат документов"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Возврат документов</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-27"
+                    id="question-27"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где уточнить порядок получения оригиналов?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-27"
+                  role="region"
+                  aria-labelledby="question-27"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Учебный процесс"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Учебный процесс</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-28"
+                    id="question-28"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Где посмотреть пример расписания занятий?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-28"
+                  role="region"
+                  aria-labelledby="question-28"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+              <article
+                data-demo="true"
+                hidden
+                class="accordion js-accordion js-question"
+                data-category="Учебный процесс"
+              >
+                <div class="accordion__meta">
+                  <time class="accordion__date" datetime="2025-06-20">20.06.2025</time
+                  ><span class="accordion__category">Учебный процесс</span>
+                </div>
+                <h3 class="accordion__heading">
+                  <button
+                    class="accordion__trigger js-accordion-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="answer-29"
+                    id="question-29"
+                  >
+                    <span class="accordion__text"
+                      >Пример: Куда обратиться по вопросам начала обучения?</span
+                    ><span class="accordion__icon"
+                      ><img
+                        class="accordion__chevron"
+                        src="/questions-and-answers/assets/img/chevron-down.svg"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true"
+                    /></span>
+                  </button>
+                </h3>
+                <div
+                  class="accordion__body js-accordion-body"
+                  id="answer-29"
+                  role="region"
+                  aria-labelledby="question-29"
+                  hidden
+                >
+                  <p>
+                    Демонстрационный ответ для проверки вёрстки, раскрытия карточек и поиска. Этот
+                    пример не содержит официальных правил приёма.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="faq__empty js-empty" hidden>
+              <h2 class="faq__empty-title">Вопрос не найден</h2>
+              <p class="faq__empty-text">Попробуйте изменить запрос поиска</p>
+            </div>
+            <nav
+              class="pagination js-pagination"
+              aria-label="Страницы вопросов"
+              data-page-size="10"
+            >
+              <button
+                type="button"
+                class="pagination__arrow pagination__arrow--previous js-page-previous"
+                aria-label="Предыдущая страница"
+                disabled
+              >
+                <img
+                  src="/questions-and-answers/assets/img/chevron-right.svg"
+                  width="24"
+                  height="24"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+              <span class="pagination__pages js-pages"
+                ><button class="pagination__button" type="button" aria-current="page">
+                  01
+                </button></span
+              >
+              <button
+                type="button"
+                class="pagination__arrow js-page-next"
+                aria-label="Следующая страница"
+                disabled
+              >
+                <img
+                  src="/questions-and-answers/assets/img/chevron-right.svg"
+                  width="24"
+                  height="24"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script src="/assets/js/header.js" defer></script>
+    <script src="/assets/js/footer.js" defer></script>
+    <script src="/questions-and-answers/assets/js/accordion.js" defer></script>
+    <script src="/questions-and-answers/assets/js/faq-rubrics.js" defer></script>
+    <script src="/questions-and-answers/assets/js/sort.js" defer></script>
+    <script src="/questions-and-answers/assets/js/catalog.js" defer></script>
+    <script src="/questions-and-answers/assets/js/pagination.js" defer></script>
+  </body>
+</html>
