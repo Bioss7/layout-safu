@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
-  "auditedPages": ["abiturient", "students", "partners", "stp", "international"],
+  "auditedPages": [
+    "abiturient",
+    "students",
+    "partners",
+    "stp",
+    "international",
+    "science",
+    "science-events",
+    "science-services"
+  ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
     {
@@ -2436,7 +2445,550 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Подвал страницы",
-      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
+      "files": [
+        "foreign-students/index.html",
+        "foreign-students/assets/scss/blocks/shell.scss"
+      ]
+    },
+    {
+      "id": "science-hero",
+      "name": "Первый экран",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Первый экран",
+      "files": ["science/index.html", "science/assets/scss/blocks/science-hero.scss"]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Хлебные крошки",
+      "files": ["science/index.html", "science/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "breadcrumbs",
+        "files": ["events/index.html", "events/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки с иконками",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Кнопки и ссылки с иконками",
+      "files": ["science/index.html", "science/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "button",
+        "files": ["events/index.html", "events/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "marquee",
+      "name": "Бегущая строка показателей",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Бегущая строка показателей",
+      "files": ["science/index.html", "science/assets/scss/blocks/marquee.scss"],
+      "reuseSource": {
+        "page": "main",
+        "id": "marquee",
+        "files": ["index.html", "main/assets/scss/blocks/marquee.scss"]
+      }
+    },
+    {
+      "id": "research-direction",
+      "name": "Карточка направления",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка направления",
+      "files": ["science/index.html", "science/assets/scss/blocks/research-direction.scss"]
+    },
+    {
+      "id": "infrastructure-card",
+      "name": "Карточка лаборатории",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка лаборатории",
+      "files": ["science/index.html", "science/assets/scss/blocks/infrastructure-card.scss"]
+    },
+    {
+      "id": "service-card",
+      "name": "Карточка услуги",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка услуги",
+      "files": ["science/index.html", "science/assets/scss/blocks/service-card.scss"]
+    },
+    {
+      "id": "person-card",
+      "name": "Карточка учёного",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка учёного",
+      "files": ["science/index.html", "science/assets/scss/blocks/person-card.scss"],
+      "reuseSource": {
+        "page": "international",
+        "id": "person-card",
+        "files": ["international/index.html", "international/assets/scss/blocks/people.scss"]
+      }
+    },
+    {
+      "id": "environment-card",
+      "name": "Карточка научной среды",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка научной среды",
+      "files": ["science/index.html", "science/assets/scss/blocks/environment-card.scss"]
+    },
+    {
+      "id": "life-card",
+      "name": "Карточка новости",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка новости",
+      "files": ["science/index.html", "science/assets/scss/blocks/life-card.scss"],
+      "reuseSource": {
+        "page": "international",
+        "id": "life-card",
+        "files": ["international/index.html", "international/assets/scss/blocks/life.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "Карточка мероприятия",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка мероприятия",
+      "files": ["science/index.html", "science/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "event-card",
+        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "contact-card",
+      "name": "Контактная карточка",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Контактная карточка",
+      "files": ["science/index.html", "science/assets/scss/blocks/contact-card.scss"],
+      "reuseSource": {
+        "page": "international",
+        "id": "contact-card",
+        "files": ["international/index.html", "international/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Каталог научных мероприятий: hero",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Первый экран с фоном из Figma",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "hero",
+        "files": ["events/index.html", "events/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Каталог научных мероприятий: breadcrumbs",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Навигация по разделу «Наука»",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "breadcrumbs",
+        "files": ["events/index.html", "events/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Каталог научных мероприятий: catalog",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Поиск, сортировка и локальная выдача",
+      "files": [
+        "science-events/index.html",
+        "science-events/assets/scss/blocks/catalog.scss",
+        "science-events/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "catalog",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/catalog.scss",
+          "events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Каталог научных мероприятий: filters",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Панель шести фильтров",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/filters.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "filters",
+        "files": ["events/index.html", "events/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Каталог научных мероприятий: topic-select",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Клавиатурный выбор фильтров и сортировки",
+      "files": [
+        "science-events/index.html",
+        "science-events/assets/scss/blocks/topic-select.scss",
+        "science-events/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "topic-select",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/topic-select.scss",
+          "events/assets/js/topic-select.js"
+        ]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "Каталог научных мероприятий: event-card",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Карточка научного мероприятия с датой и метаданными",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "science",
+        "id": "event-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Каталог научных мероприятий: button",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Поиск, сброс и ссылка карточки",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "science",
+        "id": "button",
+        "files": ["science/index.html", "science/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Каталог научных мероприятий: pagination",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Навигация по страницам выдачи",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/pagination.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Каталог научных мероприятий: demo-menu",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Меню демонстрационных состояний каталога",
+      "files": [
+        "science-events/index.html",
+        "science-events/assets/scss/blocks/demo-menu.scss",
+        "science-events/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/demo-menu.scss",
+          "events/assets/js/demo-menu.js"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Вводная секция каталога",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Вводная секция каталога",
+      "files": ["science-services/index.html", "science-services/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "hero",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Навигационная цепочка",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Навигационная цепочка",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "breadcrumbs",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Поиск и выдача услуг",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Поиск и выдача услуг",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/catalog.scss",
+        "science-services/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "catalog",
+        "files": [
+          "science-events/index.html",
+          "science-events/assets/scss/blocks/catalog.scss",
+          "science-events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Панель фильтров услуг",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Панель фильтров услуг",
+      "files": ["science-services/index.html", "science-services/assets/scss/blocks/filters.scss"],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "filters",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Мультивыбор фильтров и сортировка",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Мультивыбор фильтров и сортировка",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/topic-select.scss",
+        "science-services/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "topic-select",
+        "files": [
+          "science-events/index.html",
+          "science-events/assets/scss/blocks/topic-select.scss",
+          "science-events/assets/js/topic-select.js"
+        ]
+      }
+    },
+    {
+      "id": "service-card",
+      "name": "Карточка услуги и стоимость",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Карточка услуги и стоимость",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/service-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science",
+        "id": "service-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/service-card.scss"]
+      }
+    },
+    {
+      "id": "service-document",
+      "name": "Ссылка на ГИС Наука",
+      "origin": "new",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Ссылка на ГИС Наука",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/service-document.scss"
+      ]
+    },
+    {
+      "id": "service-request",
+      "name": "Блок подбора услуги",
+      "origin": "new",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Блок подбора услуги",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/service-request.scss"
+      ]
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки каталога",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Кнопки и ссылки каталога",
+      "files": ["science-services/index.html", "science-services/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "button",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Навигация по выдаче",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Навигация по выдаче",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/pagination.scss"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "pagination",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню демонстрационных состояний",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Меню демонстрационных состояний",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/demo-menu.scss",
+        "science-services/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "demo-menu",
+        "files": [
+          "science-events/index.html",
+          "science-events/assets/scss/blocks/demo-menu.scss",
+          "science-events/assets/js/demo-menu.js"
+        ]
+      }
     }
   ],
   "reusableComponents": [

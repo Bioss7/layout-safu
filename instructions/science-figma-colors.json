@@ -1,0 +1,805 @@
+{
+  "fileKey": "xScbVjjZ39uGuFno5NJhGo",
+  "retrievedAt": "2026-12-01",
+  "source": "Figma Plugin API (linked COLOR variables, aliases and local named SOLID paint styles)",
+  "scope": "Наука в САФУ",
+  "collections": [
+    {
+      "id": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "name": "SAFU Content Builder",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "8:0"
+        }
+      ],
+      "defaultModeId": "8:0"
+    },
+    {
+      "id": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+      "name": "Tokens",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "124:0"
+        }
+      ],
+      "defaultModeId": "124:0"
+    },
+    {
+      "id": "VariableCollectionId:6c31484a8557691ba98320c319df39370e425a71/1474:1",
+      "name": "COLOR",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "1474:0"
+        }
+      ],
+      "defaultModeId": "1474:0"
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:6891421940ae0b3c38d1bdf5f0812b0d0e0203cb/8:2",
+      "name": "color/brand/navy",
+      "remote": true,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "8:0": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987,
+          "a": 1
+        }
+      },
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:3c4a585275076276fc3aff9afa7a4ebd053d30ad/8:14",
+      "name": "color/text/muted",
+      "remote": true,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "8:0": {
+          "r": 0.3294117748737335,
+          "g": 0.42352941632270813,
+          "b": 0.5137255191802979,
+          "a": 1
+        }
+      },
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "type": "COLOR",
+      "cssName": "--color-text-muted",
+      "cssNameSource": "Имя переменной Figma приведено к CSS. Web Code Syntax отсутствует.",
+      "sourceNodes": [
+        "I104:4277;104:4241;104:4232",
+        "I124:3064;119:2713",
+        "I119:2868;119:2834;104:4229"
+      ]
+    },
+    {
+      "id": "VariableID:8000fff6f5a5349a19583a72254a7d01a737747a/8:4",
+      "name": "color/text/secondary",
+      "remote": true,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "8:0": {
+          "r": 0.23529411852359772,
+          "g": 0.34117648005485535,
+          "b": 0.4431372582912445,
+          "a": 1
+        }
+      },
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:ae26cd0a92e45a6cdb0fb1c99a1ff75d9574616f/1474:86",
+      "name": "White",
+      "remote": true,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "124:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55"
+        }
+      },
+      "collectionId": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55",
+      "name": "White",
+      "remote": true,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "1474:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "collectionId": "VariableCollectionId:6c31484a8557691ba98320c319df39370e425a71/1474:1",
+      "type": "COLOR"
+    }
+  ],
+  "paintStyles": [
+    {
+      "id": "S:18a5691d841c05b02ae64f2f8ed0e727978a9771,",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "rgb": [0, 174, 239],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:ff03dda0f873b66a89cec876bd918774658c877e,",
+      "name": "Main/Accent/Accent 90",
+      "paints": [
+        {
+          "rgb": [26, 182, 241],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:52e2eea3f395fc8262ceaa3a792232a94b03bca0,",
+      "name": "Main/Accent/Accent 80",
+      "paints": [
+        {
+          "rgb": [51, 190, 242],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:72bd1d1dae940a6c48a74870345ea17a17628f5a,",
+      "name": "Main/Accent/Accent 70",
+      "paints": [
+        {
+          "rgb": [77, 198, 244],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:c7be84636ab0a8c8620406d30316a68a6c0b1f8e,",
+      "name": "Main/Accent/Accent 60",
+      "paints": [
+        {
+          "rgb": [102, 206, 245],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:780ceb962cee537f9932890f5f1231781e83dc60,",
+      "name": "Main/Accent/Accent 50",
+      "paints": [
+        {
+          "rgb": [128, 214, 247],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:35e372d8ff7d5634ac04d104c9d39e0b7883fc27,",
+      "name": "Main/Accent/Accent 40",
+      "paints": [
+        {
+          "rgb": [153, 223, 249],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:a702215362cfa4593fad5ec2a91de806e165c50b,",
+      "name": "Main/Accent/Accent 30",
+      "paints": [
+        {
+          "rgb": [179, 231, 250],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:6240892e5c1df79c5a85a5ada351d97659e97241,",
+      "name": "Main/Accent/Accent 30% opacity",
+      "paints": [
+        {
+          "rgb": [0, 174, 239],
+          "opacity": 0.30000001192092896,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:731c31b02d47ba85f52f3dc02b5b8fb62ccf108b,",
+      "name": "Main/Accent/Accent 20",
+      "paints": [
+        {
+          "rgb": [204, 239, 252],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:21449c7785ad6716d07985f99e5c3bd573366bfa,",
+      "name": "Main/Accent/Accent 15% opacity",
+      "paints": [
+        {
+          "rgb": [0, 174, 239],
+          "opacity": 0.15000000596046448,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:b82668157d2423d45dba6b4642b3529bafa59eda,",
+      "name": "Main/Accent/Accent 10",
+      "paints": [
+        {
+          "rgb": [230, 247, 253],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:8ffc34da7c8780df633a1885dc4d5c95d266a413,",
+      "name": "Main/Accent/Accent 5",
+      "paints": [
+        {
+          "rgb": [242, 251, 254],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:7e508ca4470f23dfc88936a189bd49944d699ad8,",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "rgb": [11, 45, 78],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:819f307963f9769b75a542c94da611eda29018dd,",
+      "name": "Main/Blue/Blue 90",
+      "paints": [
+        {
+          "rgb": [35, 66, 96],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:876cd94941e386fee64d395a9f591a5406ff0e16,",
+      "name": "Main/Blue/Blue 80",
+      "paints": [
+        {
+          "rgb": [60, 87, 113],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:3011515257a0693c044ce60b670d0e54051831b8,",
+      "name": "Main/Blue/Blue 70",
+      "paints": [
+        {
+          "rgb": [84, 108, 131],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:54734096c1fddc38341ee20f8bec2b8957f23f68,",
+      "name": "Main/Blue/Blue 60",
+      "paints": [
+        {
+          "rgb": [109, 129, 149],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:c6df9a579dc61c07c5712103ad9cb0ca8627403e,",
+      "name": "Main/Blue/Blue 50",
+      "paints": [
+        {
+          "rgb": [133, 150, 166],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:4abc4b1cbe9c009433097c34ced221d1620a48e6,",
+      "name": "Main/Blue/Blue 50% opacity",
+      "paints": [
+        {
+          "rgb": [11, 45, 78],
+          "opacity": 0.5,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:b8f62ca3bed444735a64ab8840582d1ee7cd7838,",
+      "name": "Main/Blue/Blue 40",
+      "paints": [
+        {
+          "rgb": [194, 215, 232],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:9689bec6264b5744126ef61bf9a33bc4bbefc34d,",
+      "name": "Main/Blue/Blue 30",
+      "paints": [
+        {
+          "rgb": [182, 192, 202],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:5f20afcd9084b7123308b82d3840a3416887e955,",
+      "name": "Main/Blue/Blue 25",
+      "paints": [
+        {
+          "rgb": [237, 244, 250],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:3e1d2d2725660340304fd0de622c8b5b6f44af98,",
+      "name": "Main/Blue/Blue 20",
+      "paints": [
+        {
+          "rgb": [206, 213, 220],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:12388f2ea238601652772f0bd51660581470c8e6,",
+      "name": "Main/Blue/Blue 20% opacity",
+      "paints": [
+        {
+          "rgb": [11, 45, 78],
+          "opacity": 0.20000000298023224,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:40487984f4e14910a40d2303760da86fbcc66a3f,",
+      "name": "Main/Blue/Blue 10",
+      "paints": [
+        {
+          "rgb": [231, 234, 237],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:e781ea00e03c3e872f2c51879e831661e47777db,",
+      "name": "Main/Blue/Blue 10% opacity",
+      "paints": [
+        {
+          "rgb": [11, 45, 78],
+          "opacity": 0.10000000149011612,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:fc81c77166bc98e0bdde32e652c8d192d4668d07,",
+      "name": "Main/Blue/Blue 5% opacity",
+      "paints": [
+        {
+          "rgb": [11, 45, 78],
+          "opacity": 0.05000000074505806,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:cff594a78b6f4aebdf62fc554ac4e3dffa5f0984,",
+      "name": "Main/Blue/Blue 5",
+      "paints": [
+        {
+          "rgb": [243, 245, 246],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:d5cc9d692e21291b2e7dcebddd6e7f79222a6b14,",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "rgb": [255, 255, 255],
+          "opacity": 1,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:8ff6a2396cd327bf9266e9d66620b9cf480a9d34,",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "rgb": [255, 255, 255],
+          "opacity": 0.699999988079071,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:9f94f06c88982bb5fa2c8bf2368861fa874e1af1,",
+      "name": "Main/White/White  50% opacity",
+      "paints": [
+        {
+          "rgb": [255, 255, 255],
+          "opacity": 0.5,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:52d2c5a090b54ed0d0654babb6f3af9210023e49,",
+      "name": "Main/White/White 40% opacity",
+      "paints": [
+        {
+          "rgb": [255, 255, 255],
+          "opacity": 0.4000000059604645,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:a11fa761852f967abdccda5c38dd19424cfe4d78,",
+      "name": "Main/White/White 20% Opacity",
+      "paints": [
+        {
+          "rgb": [255, 255, 255],
+          "opacity": 0.20000000298023224,
+          "colorAlias": null
+        }
+      ]
+    },
+    {
+      "id": "S:6f9d751ced3af719b4bd26aa61f49ae40f4eb675,",
+      "name": "Main/White/White 5% Opacity",
+      "paints": [
+        {
+          "rgb": [255, 255, 255],
+          "opacity": 0.05000000074505806,
+          "colorAlias": null
+        }
+      ]
+    }
+  ],
+  "webStyleMappings": {
+    "Main/Accent/Accent 100": {
+      "property": "--Main-Accent-Accent-100",
+      "nameSource": "Figma Dev Mode CSS",
+      "value": "#00AEEF"
+    },
+    "Main/Blue/Blue 80": {
+      "property": "--Main-Blue-Blue-80",
+      "nameSource": "Project mapping of the Figma paint style name",
+      "value": "#3C5771"
+    },
+    "Main/Blue/Blue 25": {
+      "property": "--Main-Blue-Blue-25",
+      "nameSource": "Project mapping of the Figma paint style name",
+      "value": "#EDF4FA"
+    }
+  },
+  "verifiedBindings": {
+    "retrievedAt": "2026-12-01",
+    "source": "Figma Plugin API and get_variable_defs",
+    "variableMappings": [
+      {
+        "id": "VariableID:099088872fa55fdc8208fff040a707b896b29f5b/6:35",
+        "name": "spacing/20",
+        "collectionId": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "modeId": "6:0",
+        "value": 20,
+        "cssName": "--spacing-20",
+        "nodeProperties": {
+          "1:1085": {
+            "5:433": ["itemSpacing"]
+          },
+          "24:1711": {
+            "24:1788": ["itemSpacing"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36",
+        "name": "spacing/32",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 32,
+        "cssName": "--spacing-32",
+        "nodeProperties": {
+          "1:1085": {
+            "14:4020": ["itemSpacing"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34",
+        "name": "spacing/24",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 24,
+        "cssName": "--spacing-24",
+        "nodeProperties": {
+          "1:1085": {
+            "14:4020": ["paddingLeft", "paddingTop", "paddingRight", "paddingBottom"],
+            "104:4277": ["paddingLeft", "paddingTop", "paddingRight", "paddingBottom"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23",
+        "name": "spacing/0",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": 0,
+        "cssName": "--spacing-0",
+        "nodeProperties": {
+          "1:1085": {
+            "14:4020": ["topLeftRadius", "topRightRadius", "bottomLeftRadius", "bottomRightRadius"],
+            "I14:4020;13:4009": [
+              "paddingLeft",
+              "paddingTop",
+              "paddingRight",
+              "paddingBottom",
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ],
+            "I104:4277;104:4241": [
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ]
+          },
+          "24:1711": {
+            "I29:2793;29:2787": [
+              "paddingLeft",
+              "paddingTop",
+              "paddingRight",
+              "paddingBottom",
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ],
+            "I124:3064;119:2711": [
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ]
+          },
+          "24:1897": {
+            "I36:4319;36:4308": [
+              "paddingLeft",
+              "paddingTop",
+              "paddingRight",
+              "paddingBottom",
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ],
+            "I119:2868;119:2834": [
+              "topLeftRadius",
+              "topRightRadius",
+              "bottomLeftRadius",
+              "bottomRightRadius",
+              "counterAxisSpacing"
+            ]
+          }
+        }
+      },
+      {
+        "id": "VariableID:6891421940ae0b3c38d1bdf5f0812b0d0e0203cb/8:2",
+        "name": "color/brand/navy",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987,
+          "a": 1
+        },
+        "cssName": "--color-brand-navy",
+        "nodeProperties": {
+          "1:1085": {
+            "I104:4277;104:4241;104:4231": ["fills"],
+            "I104:4277;104:4121": ["fills"]
+          },
+          "24:1711": {
+            "90:2826": ["fills"],
+            "I124:3064;119:2712": ["fills"],
+            "I124:3064;119:2715": ["fills"]
+          },
+          "24:1897": {
+            "I85:5158;85:5117": ["fills"],
+            "I119:2868;119:2834;104:4228": ["fills"],
+            "I119:2868;119:2807": ["fills"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:3c4a585275076276fc3aff9afa7a4ebd053d30ad/8:14",
+        "name": "color/text/muted",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.3294117748737335,
+          "g": 0.42352941632270813,
+          "b": 0.5137255191802979,
+          "a": 1
+        },
+        "cssName": "--color-text-muted",
+        "nodeProperties": {
+          "1:1085": {
+            "I104:4277;104:4241;104:4232": ["fills"]
+          },
+          "24:1711": {
+            "I124:3064;119:2713": ["fills"]
+          },
+          "24:1897": {
+            "I119:2868;119:2834;104:4229": ["fills"]
+          }
+        }
+      },
+      {
+        "id": "VariableID:8000fff6f5a5349a19583a72254a7d01a737747a/8:4",
+        "name": "color/text/secondary",
+        "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+        "modeId": "8:0",
+        "value": {
+          "r": 0.23529411852359772,
+          "g": 0.34117648005485535,
+          "b": 0.4431372582912445,
+          "a": 1
+        },
+        "cssName": "--color-text-secondary",
+        "nodeProperties": {
+          "1:1085": {
+            "I104:4277;104:4123": ["fills"],
+            "I104:4277;104:4131": ["fills"]
+          },
+          "24:1711": {
+            "I124:3064;119:2717": ["fills"],
+            "I124:3064;119:2724": ["fills"]
+          },
+          "24:1897": {
+            "I85:5158;85:5121": ["fills"],
+            "I85:5158;85:5124": ["fills"],
+            "I85:5158;85:5127": ["fills"],
+            "I85:5158;85:5155": ["fills"],
+            "I119:2868;119:2809": ["fills"],
+            "I119:2868;119:2816": ["fills"]
+          }
+        }
+      }
+    ],
+    "styleMappings": [
+      {
+        "figmaName": "Main/Blue/Blue 100",
+        "cssName": "--main-blue-blue-100",
+        "value": "#0B2D4E",
+        "nodes": ["I14:4479;14:4463"]
+      },
+      {
+        "figmaName": "Main/Blue/Blue 70",
+        "cssName": "--main-blue-blue-70",
+        "value": "#546C83",
+        "nodes": ["I14:4020;13:4013", "I29:2793;29:2791", "I36:4319;36:4312"]
+      },
+      {
+        "figmaName": "Main/Blue/Blue 60",
+        "cssName": "--main-blue-blue-60",
+        "value": "#6D8195",
+        "nodes": ["I9:2345;9:2221", "69:3893", "69:4052"]
+      },
+      {
+        "figmaName": "Main/Blue/Blue 10",
+        "cssName": "--main-blue-blue-10",
+        "value": "#E7EAED",
+        "nodes": ["14:4479"]
+      },
+      {
+        "figmaName": "Main/Blue/Blue 50% opacity",
+        "cssName": "--main-blue-blue-500-opacity",
+        "value": "rgba(11, 45, 78, 0.5)",
+        "nodes": ["I14:4479;14:4464"]
+      },
+      {
+        "figmaName": "Main/Blue/Blue 10% opacity",
+        "cssName": "--main-blue-blue-100-opacity",
+        "value": "rgba(11, 45, 78, 0.1)",
+        "nodes": ["I9:2345;9:2218"]
+      },
+      {
+        "figmaName": "Main/Blue/Blue 5% opacity",
+        "cssName": "--science-blue-5-opacity",
+        "value": "rgba(11, 45, 78, 0.05)",
+        "nodes": [
+          "I104:4277;104:4241",
+          "I104:4277;104:4127",
+          "I124:3064;119:2711",
+          "I124:3064;119:2720",
+          "I119:2868;119:2834",
+          "I119:2868;119:2812"
+        ]
+      },
+      {
+        "figmaName": "Main/White/White 100",
+        "cssName": "--main-white-white-100",
+        "value": "#FFFFFF",
+        "nodes": ["14:4479"]
+      },
+      {
+        "figmaName": "Main/White/White 60% opacity",
+        "cssName": "--main-white-white-600-opacity",
+        "value": "rgba(255, 255, 255, 0.6)",
+        "nodes": ["9:2345"]
+      },
+      {
+        "figmaName": "Main/White/White  50% opacity",
+        "cssName": "--main-white-white--500-opacity",
+        "value": "rgba(255, 255, 255, 0.5)",
+        "nodes": ["14:4020"]
+      }
+    ]
+  }
+}

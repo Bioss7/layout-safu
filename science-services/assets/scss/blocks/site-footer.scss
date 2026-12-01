@@ -1,0 +1,93 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.science-services-page + .footer {
+  .footer__toggle {
+    position: relative;
+    border-bottom: 0;
+
+    &::after {
+      position: absolute;
+      inset: auto 0 0;
+      height: 1px;
+      background-image: var(--science-services-linear-bord);
+      content: "";
+    }
+
+    &:hover:not([aria-expanded="true"])::after {
+      visibility: hidden;
+    }
+
+    &[aria-expanded="true"] {
+      background-color: var(--main-blue-blue-100);
+    }
+  }
+
+  .footer__toggle-inner {
+    gap: 16px;
+    padding-block: 12px;
+  }
+
+  .footer__toggle:focus-visible {
+    outline: 2px solid var(--main-accent-accent-100);
+    outline-offset: -2px;
+  }
+
+  .footer__details--open {
+    max-height: none;
+  }
+
+  .footer__details-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .footer__details-list {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .footer__details-link {
+    min-height: 39px;
+    box-sizing: border-box;
+    padding-block: 7.5px;
+  }
+
+  .footer__details-link:hover .footer__details-text {
+    transform: translateX(6px);
+  }
+}
+
+@include breakpoint($bp-992) {
+  .science-services-page + .footer .footer__details-content {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .science-services-page + .footer {
+    .footer__toggle-inner,
+    .footer__details-content {
+      box-sizing: border-box;
+      padding-inline: 16px;
+    }
+  }
+}
+
+@include breakpoint($bp-576) {
+  .science-services-page + .footer {
+    .footer__toggle-inner,
+    .footer__details-content {
+      padding-inline: 0;
+    }
+
+    .footer__toggle-text {
+      letter-spacing: normal;
+    }
+
+    .footer__toggle-inner {
+      gap: 0;
+    }
+  }
+}

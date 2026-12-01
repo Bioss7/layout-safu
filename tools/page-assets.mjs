@@ -13,6 +13,9 @@ const owners = [
   "partners",
   "stp",
   "schoolchildren",
+  "science",
+  "science-events",
+  "science-services",
   "events",
   "international",
   "foreign-students",
@@ -28,12 +31,14 @@ const stylesheetOwners = Object.fromEntries(
   owners.filter(Boolean).map((owner) => [owner.replaceAll("/", "-"), owner]),
 );
 
-export function renderSharedHtml(html, overlay = false, schoolchildren = false) {
+export function renderSharedHtml(html, overlay = false, schoolchildren = false, science = false) {
   const shared = html.replace(/<!-- safu:(header|footer) -->/g, (_, block) =>
-    readFileSync(resolve(root, "assets/html", `${block}.html`), "utf8").replaceAll(
-      "{{headerModifier}}",
-      `${overlay ? " header--overlay" : ""}${schoolchildren ? " header--schoolchildren" : ""}`,
-    ),
+    readFileSync(resolve(root, "assets/html", `${block}.html`), "utf8")
+      .replaceAll(
+        "{{headerModifier}}",
+        `${overlay ? " header--overlay" : ""}${schoolchildren ? " header--schoolchildren" : ""}${science ? " header--science" : ""}`,
+      )
+      .replaceAll("{{footerModifier}}", science ? " footer--science" : ""),
   );
   // Самостоятельная оболочка будущего отдельного шаблона Битрикс.
   return shared.replace(/<!-- foreign-students:(header|footer) -->/g, (_, block) =>
@@ -73,7 +78,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|template-main|template-abiturient|template-international|science\/research-center)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -100,7 +105,8 @@ export function pageAssets() {
             context.filename,
           );
         const schoolchildren = /[\\/]schoolchildren[\\/]index\.html$/.test(context.filename);
-        html = renderSharedHtml(html, overlay, schoolchildren);
+        const science = posix(context.filename) === posix(resolve(root, "science/index.html"));
+        html = renderSharedHtml(html, overlay, schoolchildren, science);
         html = html.replace(/<!-- safu:research-center(-without-stats)? -->/g, (_, withoutStats) =>
           renderResearchCenterPreview(!withoutStats),
         );

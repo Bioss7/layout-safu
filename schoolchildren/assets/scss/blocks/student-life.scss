@@ -44,6 +44,9 @@
   object-fit: cover;
   opacity: 0.4;
 }
+.student-life-card__image--bright {
+  opacity: 1;
+}
 .student-life-card__arrow {
   position: absolute;
   z-index: 1;
@@ -82,9 +85,9 @@
   max-width: 337px;
   margin: 0;
   font-family: var(--font-family);
-  font-weight: 500;
+  font-weight: 400;
   font-size: 18px;
-  line-height: 26px;
+  line-height: 24px;
   letter-spacing: 0;
 }
 @include breakpoint($bp-1400) {

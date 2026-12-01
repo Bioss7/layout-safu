@@ -1,0 +1,152 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.researchers {
+  color: $white;
+  background-color: $navy;
+  background-image:
+    url("../../img/researchers/glow.svg"), url("../../img/researchers/glow.svg"),
+    linear-gradient(rgba(11, 45, 78, 0.8), rgba(11, 45, 78, 0.8)),
+    url("../../img/researchers/background.png");
+  background-size:
+    1362px 1362px,
+    1362px 1362px,
+    100% 100%,
+    127.99% 117.7%;
+  background-position:
+    left -617px top 10px,
+    left 1119px top -545px,
+    center,
+    left 97.21% top 0;
+  background-repeat: no-repeat;
+  background-blend-mode: color-dodge, color-dodge, normal, normal;
+}
+
+.person-card--researcher {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 186px;
+  padding: 20px;
+  border: 1px solid var(--main-blue-blue-10);
+  border-radius: 4px;
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-white-white-100);
+  box-shadow: 0 4px 12px rgba(11, 45, 78, 0.03);
+}
+
+.person-card__body {
+  display: flex;
+  gap: 20px;
+}
+
+.person-card__photo {
+  flex: 0 0 100px;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.person-card__content {
+  min-width: 0;
+}
+
+.person-card__degree {
+  margin-bottom: 4px;
+  color: var(--Main-Accent-Accent-100, $blue);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.person-card__name {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.person-card__role {
+  margin-top: 4px;
+  // The desktop Figma text layer extends into the card's right padding.
+  margin-inline-end: -8px;
+  color: var(--main-blue-blue-500-opacity);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+
+a.person-card__link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  color: var(--Main-Accent-Accent-100, $blue);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+@include breakpoint($bp-1400) {
+  .person-card__body {
+    gap: 12px;
+  }
+
+  .person-card__photo {
+    flex-basis: 76px;
+    width: 76px;
+    height: 76px;
+  }
+
+  .person-card__role {
+    margin-inline-end: 0;
+  }
+}
+
+@include breakpoint($bp-1200) {
+  .researchers__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@include breakpoint($bp-768) {
+  .researchers {
+    background-image:
+      linear-gradient(rgba(11, 45, 78, 0.8), rgba(11, 45, 78, 0.8)),
+      url("../../img/researchers/background.png");
+    background-size:
+      100% 100%,
+      127.99% 117.7%;
+    background-position:
+      center,
+      left 97.21% top 0;
+    background-blend-mode: normal;
+  }
+
+  .researchers__cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .person-card--researcher {
+    min-height: 184px;
+  }
+
+  .person-card:nth-child(n + 5) {
+    display: none;
+  }
+
+  .person-card__body {
+    gap: 20px;
+  }
+
+  .person-card__photo {
+    flex-basis: 100px;
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .person-card--researcher {
+    min-height: 210px;
+  }
+}

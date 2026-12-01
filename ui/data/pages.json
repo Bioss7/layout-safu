@@ -98,8 +98,8 @@
     "id": "schoolchildren",
     "name": "Школьникам",
     "url": "/schoolchildren/",
-    "status": "Реализована; блоки сверены с Figma на 1920 и 390; резиновые адаптивы; ссылки #; отдельное замечание по общему подвалу",
-    "design": "https://www.figma.com/design/hFl4eZcqsWHnHq4MlWye0W/?node-id=130-949"
+    "status": "Обновлена по Figma; на 390 px сверена геометрия, визуальная сверка ожидает снимка; ссылки #; отдельное замечание по общему подвалу",
+    "design": "https://www.figma.com/design/HyolvTQVzG2u7oYVLkwLT5/?node-id=14-4128"
   },
   {
     "id": "events",
@@ -130,5 +130,29 @@
     "url": "/foreign-students/",
     "status": "Вёрстка в работе; визуальная проверка не завершена",
     "design": "https://www.figma.com/design/KKia7FhppvUI2YqlyscnjX/?node-id=53-3748"
+  },
+  {
+    "id": "science",
+    "name": "Наука в САФУ",
+    "url": "/science/",
+    "status": "Сверена на 1920, 768 и 390 px. Проверены цвета, геометрия оболочки и интерактивные состояния. Оставшееся отличие подписи подвала зафиксировано.",
+    "design": "https://www.figma.com/design/xScbVjjZ39uGuFno5NJhGo/?node-id=1-1085",
+    "remarksReport": "science/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-events",
+    "name": "Каталог научных мероприятий",
+    "url": "/science-events/",
+    "status": "Реализована и сверена с полными кадрами 1920, 768 и 390 px. Проверена на 31 ширине. Локальная демовыдача.",
+    "design": "https://www.figma.com/design/i73r0wlRySf4S0LW5Qxceg/?node-id=3-5541",
+    "remarksReport": "science-events/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-services",
+    "name": "Каталог научных услуг и исследований",
+    "url": "/science-services/",
+    "status": "Сверена с кадрами 1920, 768 и 390 px. Проверена на 27 ширинах. Локальная демовыдача.",
+    "design": "https://www.figma.com/design/fbZVl2BggAGbsSfvlK4bUZ/?node-id=8-928",
+    "remarksReport": "science-services/STYLE-REMARKS.md"
   }
 ]

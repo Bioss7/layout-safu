@@ -1,0 +1,175 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.section {
+  padding-top: 120px;
+}
+
+.section--intro {
+  padding-top: 0;
+}
+
+.section--researchers {
+  // Зазор над полноширинным фоном секции.
+  margin-top: 120px;
+  padding-block: 120px;
+}
+
+.section--science-contacts {
+  padding-bottom: 120px;
+}
+
+.section__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.section__title {
+  @include display-type(40px, 48px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+
+  &::before {
+    flex: 0 0 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: currentColor;
+    content: "";
+  }
+}
+
+.section__title > span {
+  transform: translateY(4px);
+}
+
+.section__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@include breakpoint($bp-1400) {
+  .section__title {
+    @include display-type(36px, 44px);
+  }
+}
+
+@include breakpoint($bp-1200) {
+  .section__title {
+    @include display-type(32px, 40px);
+  }
+}
+
+@include breakpoint($bp-992) {
+  .section__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+// В узлах 24:1784, 24:1795 и соседних контентных секциях отступы по 32px.
+@include breakpoint($bp-768) {
+  .section {
+    padding-top: 70px;
+  }
+
+  .section--intro {
+    padding-top: 0;
+  }
+
+  .section--researchers {
+    margin-top: 70px;
+    padding-block: 32px;
+  }
+
+  .section--science-contacts {
+    padding-bottom: 70px;
+  }
+
+  .section__inner {
+    padding-inline: 16px;
+  }
+
+  .section__header {
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+
+  .section__title {
+    @include display-type(28px, 40px);
+    gap: 6px;
+
+    &::before {
+      flex-basis: 8px;
+      height: 8px;
+    }
+  }
+
+  .section__title-phrase {
+    white-space: nowrap;
+  }
+
+  .section--researchers .section__header,
+  .section--science-news .section__header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .section {
+    padding-top: 60px;
+  }
+
+  .section--intro {
+    padding-top: 0;
+  }
+
+  .section--researchers {
+    margin-top: 60px;
+    padding-block: 32px;
+  }
+
+  .section__inner {
+    padding-inline: 0;
+  }
+
+  .section--science-contacts {
+    padding-bottom: 60px;
+  }
+
+  .section__header {
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+
+  .section__title {
+    @include display-type(20px, 32px);
+  }
+
+  .section__title-phrase {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .section--science-contacts .section__title {
+    @include display-type(24px, 40px);
+  }
+
+  .section--researchers .section__header,
+  .section--science-news .section__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -21,9 +21,17 @@ const server = spawn(
   ],
   { windowsHide: true, stdio: "pipe" },
 );
-const report = { widths: [], geometry: {}, states: {}, errors: [], assetFailures: [] };
+const report = {
+  widths: [],
+  geometry: {},
+  geometryFailures: [],
+  footer: {},
+  states: {},
+  errors: [],
+  assetFailures: [],
+};
 const widths = [
-  360, 390, 460, 540, 575, 576, 577, 680, 767, 768, 769, 991, 992, 993, 1150, 1199, 1200, 1201,
+  320, 360, 390, 460, 540, 575, 576, 577, 680, 767, 768, 769, 991, 992, 993, 1150, 1199, 1200, 1201,
   1399, 1400, 1401, 1600, 1920, 2560,
 ];
 let browser;
@@ -81,12 +89,13 @@ try {
           const rect = element.getBoundingClientRect();
           return [rect.x, rect.y + scrollY, rect.width, rect.height];
         });
-      actual.forEach((value, index) =>
-        assert(
-          Math.abs(value - expected.rect[index]) <= source.tolerance,
-          `${width} ${expected.selector}[${index}]: ${value} vs Figma ${expected.rect[index]}`,
-        ),
-      );
+      actual.forEach((value, index) => {
+        if (Math.abs(value - expected.rect[index]) > source.tolerance) {
+          report.geometryFailures.push(
+            `${width} ${expected.selector}[${index}]: ${value} vs Figma ${expected.rect[index]}`,
+          );
+        }
+      });
       report.geometry[width].push({ ...expected, actual });
     }
     const mobile = width === 390;
@@ -101,6 +110,27 @@ try {
     await expect(page.locator(".student-life-card__title").first()).toHaveCSS("font-size", "20px");
     await expect(page.locator(".student-life-card__arrow").first()).toHaveCSS("width", "48px");
     await page.screenshot({ path: `${output}/${width}-loaded.png`, fullPage: true });
+    const footer = page.locator(".footer");
+    const footerToggle = footer.locator(".js-footer-toggle");
+    const footerDetails = footer.locator(".js-footer-details");
+    report.footer[width] = {
+      expected: source.footer[width].height,
+      actual: (await footer.boundingBox()).height,
+    };
+    await expect(footerDetails).toBeHidden();
+    await footerToggle.focus();
+    await page.keyboard.press("Enter");
+    await expect(footerToggle).toHaveAttribute("aria-expanded", "true");
+    await expect(footerDetails).toBeVisible();
+    await page.keyboard.press("Space");
+    await expect(footerToggle).toHaveAttribute("aria-expanded", "false");
+    await expect(footerDetails).toBeHidden();
+
+    for (const id of ["events", "dna"]) {
+      await page.locator(`.school-hero__actions a[href="#${id}"]`).click();
+      assert.equal(new URL(page.url()).hash, `#${id}`);
+      await expect(page.locator(`#${id}`)).toBeInViewport();
+    }
     const cases = [
       ["primary", ".school-hero__actions .button--primary", "rgb(0, 174, 239)", "rgb(35, 66, 96)"],
       [
@@ -127,17 +157,22 @@ try {
     const focused = page.locator(":focus");
     await expect(focused).toHaveCSS("outline-style", "solid");
     await expect(focused).toHaveCSS("outline-width", "3px");
-    await page.locator(".header__menu-btn").click();
+    const menuButton = page.locator(".header__menu-btn");
+    const menuPanel = page.locator("#header-menu");
+    await menuButton.click();
     await expect(page.locator(".header")).toHaveClass(/header--menu-open/);
-    await expect(page.locator(".header")).toHaveCSS("background-color", "rgb(255, 255, 255)");
+    await expect(menuButton).toHaveAttribute("aria-expanded", "true");
+    await expect(menuPanel).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(page.locator(".header")).not.toHaveClass(/header--open/);
-    await expect(page.locator(".header")).toHaveCSS("background-color", "rgba(255, 255, 255, 0.7)");
+    await expect(menuButton).toHaveAttribute("aria-expanded", "false");
+    await expect(menuPanel).toBeHidden();
   }
   assert.deepEqual(report.errors, []);
   assert.deepEqual(report.assetFailures, []);
+  assert.deepEqual(report.geometryFailures, []);
   console.log(
-    `Schoolchildren: ${widths.length} widths, Figma geometry, images, button states, focus and menu passed.`,
+    `Schoolchildren: ${widths.length} widths, Figma geometry, images, buttons, anchors, focus, menu and footer controls passed.`,
   );
 } finally {
   await writeFile(`${output}/check-report.json`, JSON.stringify(report, null, 2) + "\n");
