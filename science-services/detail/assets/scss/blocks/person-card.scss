@@ -1,0 +1,204 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.person-card--service {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-24);
+  padding: var(--spacing-40);
+  border-radius: var(--radius-4);
+  background-color: var(--main-white-white-50-opacity);
+}
+.person-card__body {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-24);
+}
+.person-card__portrait {
+  position: relative;
+  flex: 0 0 80px;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: var(--radius-4);
+}
+.person-card__photo {
+  position: absolute;
+  width: 226.11%;
+  max-width: none;
+  height: 168.83%;
+  left: -63.06%;
+  top: -9.46%;
+}
+.person-card__identity {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+  min-width: 0;
+}
+.person-card__ids {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-8);
+}
+.person-card__tag {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+  padding: 6px 12px;
+  border-radius: var(--radius-4);
+  background-color: var(--main-blue-blue-5-opacity);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.person-card__tag:hover {
+  color: var(--main-accent-accent-100);
+}
+.person-card__name {
+  @include display-type(24px, 32px);
+}
+.person-card__information {
+  display: flex;
+  gap: var(--spacing-40);
+}
+.person-card__department {
+  display: flex;
+  flex: 0 1 511px;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+.person-card__contacts {
+  display: flex;
+  flex: 0 1 442px;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+}
+.person-card__field--contact {
+  flex: 0 0 200px;
+}
+.person-card__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+  min-width: 0;
+}
+.person-card__label {
+  color: var(--main-blue-blue-70);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.person-card__value {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  overflow-wrap: anywhere;
+}
+.person-card__link:hover {
+  color: var(--main-accent-accent-100);
+}
+.person-card__contact {
+  width: 316px;
+}
+.person-card__profile {
+  padding-inline: 14px;
+}
+.person-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-16);
+}
+.person-card__name-text {
+  display: block;
+  position: relative;
+  top: 5px;
+}
+@include breakpoint($bp-992) {
+  .person-card__label {
+    color: var(--brand-navy);
+    opacity: 0.7;
+  }
+  .person-card__field--contact {
+    color: var(--brand-navy);
+  }
+  .person-card__name-text {
+    top: 5px;
+  }
+  .person-card--service {
+    padding: var(--spacing-24);
+  }
+  .person-card__information {
+    flex-direction: column;
+    gap: var(--spacing-24);
+  }
+  .person-card__department {
+    flex-basis: auto;
+  }
+  .person-card__contacts {
+    flex-basis: auto;
+    gap: 16px;
+  }
+  .person-card__body {
+    gap: var(--spacing-16);
+  }
+  .person-card__identity {
+    gap: 12px;
+  }
+  .person-card__department {
+    gap: 12px;
+  }
+  .person-card__field {
+    gap: 12px;
+  }
+  .person-card__field--contact {
+    gap: 4px;
+  }
+  .person-card__value {
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+    letter-spacing: 0.06em;
+  }
+  .person-card__field--contact {
+    flex-basis: calc((100% - 16px) / 2);
+  }
+}
+@include breakpoint($bp-576) {
+  .person-card__name {
+    color: var(--brand-navy);
+  }
+  .person-card__name-text {
+    top: 3px;
+  }
+  .person-card--service {
+    padding: 24px 20px;
+  }
+  .person-card__body {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .person-card__identity {
+    gap: 12px;
+  }
+  .person-card__name {
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+  }
+  .person-card__value {
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+    letter-spacing: 0.06em;
+  }
+  .person-card__contacts {
+    flex-direction: column;
+    gap: var(--spacing-16);
+  }
+  .person-card__field--contact {
+    flex-basis: auto;
+  }
+  .person-card__actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .person-card__profile {
+    align-self: stretch;
+  }
+}

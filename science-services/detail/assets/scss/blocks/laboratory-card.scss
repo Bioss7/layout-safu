@@ -1,0 +1,100 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.service-equipment__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-16);
+}
+.laboratory-card {
+  display: flex;
+  flex: 0 1 calc((100% - 48px) / 4);
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 530px;
+  border-radius: var(--radius-4);
+  background-color: var(--main-white-white-50-opacity);
+}
+.laboratory-card__image {
+  display: block;
+  width: 100%;
+  height: 234px;
+  object-fit: cover;
+}
+.laboratory-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-16);
+  min-height: 296px;
+  padding: var(--spacing-16);
+}
+.laboratory-card__body {
+  display: flex;
+  flex: 0 0 208px;
+  height: 208px;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-16);
+}
+.laboratory-card__title-label--narrow {
+  display: none;
+}
+.laboratory-card__tag {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: var(--radius-4);
+  color: var(--main-blue-blue-100);
+  background-color: var(--service-colors-tag);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.laboratory-card__title {
+  flex-shrink: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+.laboratory-card__description {
+  flex: 1;
+  min-height: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--main-blue-blue-90);
+  font-size: var(--main-text-body-m-16-regular-font-size);
+  line-height: var(--main-text-body-m-16-regular-line-height);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+}
+.laboratory-card__link {
+  margin-top: auto;
+}
+@include breakpoint($bp-1200) {
+  .laboratory-card {
+    flex-basis: calc((100% - 16px) / 2);
+  }
+}
+@include breakpoint($bp-992) {
+  .laboratory-card__title-label--wide {
+    display: none;
+  }
+  .laboratory-card__title-label--narrow {
+    display: inline;
+  }
+  .laboratory-card__description--long-title {
+    -webkit-line-clamp: 2;
+  }
+}
+@include breakpoint($bp-576) {
+  .laboratory-card {
+    flex-basis: 100%;
+  }
+}

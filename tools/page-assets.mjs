@@ -18,6 +18,7 @@ const owners = [
   "science",
   "science-events",
   "science-services",
+  "science-services/detail",
   "events",
   "international",
   "foreign-students",
@@ -80,7 +81,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -131,9 +132,14 @@ export function pageAssets() {
           });
         if (!building) return html;
         // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
-        if (/[\\/](?:science|science-events|science-services)[\\/]index\.html$/.test(context.filename)) {
-          html = html.replace(/<(?:img|source)\b[^>]*>/g, (tag) =>
-            `<!-- safu-built:${Buffer.from(tag).toString("base64")} -->`,
+        if (
+          /[\\/](?:science|science-events|science-services(?:[\\/]detail)?)[\\/]index\.html$/.test(
+            context.filename,
+          )
+        ) {
+          html = html.replace(
+            /<(?:img|source)\b[^>]*>/g,
+            (tag) => `<!-- safu-built:${Buffer.from(tag).toString("base64")} -->`,
           );
         }
         // CSS собирается отдельными входами, чтобы Vite не смешивал общий и страничный код.

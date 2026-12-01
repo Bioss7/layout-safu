@@ -16,10 +16,7 @@
       "page": "abiturient",
       "block": "Вопросы и ответы",
       "selector": ".accordion__trigger",
-      "states": [
-        ":active",
-        ":disabled"
-      ],
+      "states": [":active", ":disabled"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/accordion.scss"
     },
@@ -28,9 +25,7 @@
       "page": "abiturient",
       "block": "Всё для поступления",
       "selector": ".study-card",
-      "states": [
-        ":active"
-      ],
+      "states": [":active"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/admission.scss"
     },
@@ -39,9 +34,7 @@
       "page": "abiturient",
       "block": "Уровни образования",
       "selector": ".education-card",
-      "states": [
-        ":active"
-      ],
+      "states": [":active"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/education-card.scss"
     },
@@ -50,9 +43,7 @@
       "page": "abiturient",
       "block": "Больше возможностей",
       "selector": ".feature-card",
-      "states": [
-        ":active"
-      ],
+      "states": [":active"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/feature-card.scss"
     },
@@ -61,10 +52,7 @@
       "page": "abiturient",
       "block": "Задать вопрос",
       "selector": ".form-field__input",
-      "states": [
-        ":disabled",
-        ":read-only"
-      ],
+      "states": [":disabled", ":read-only"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/form-field.scss"
     },
@@ -73,10 +61,7 @@
       "page": "abiturient",
       "block": "Вкладки",
       "selector": ".tabs__tab",
-      "states": [
-        ":disabled",
-        ":active"
-      ],
+      "states": [":disabled", ":active"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/tabs.scss"
     },
@@ -85,10 +70,7 @@
       "page": "abiturient",
       "block": "Выбор темы",
       "selector": ".topic-select__trigger",
-      "states": [
-        ":disabled",
-        ":active"
-      ],
+      "states": [":disabled", ":active"],
       "fallback": "сохранено базовое оформление",
       "file": "abiturient/assets/scss/blocks/topic-select.scss"
     },
@@ -311,6 +293,26 @@
       "description": "При 390px штатная шапка выше Figma 26:1132 на 10px; общий подвал отличается высотой и компоновкой. Геометрия содержимого относительно начала hero соответствует исходным кадрам; общая оболочка вне разрешённой области изменений",
       "fallback": "сохранены штатные шапка и подвал без страничных переопределений",
       "file": "questions-and-answers/assets/scss/blocks/base.scss"
+    },
+    {
+      "id": "science-services-detail-shared-header",
+      "page": "science-services-detail",
+      "block": "Общая шапка",
+      "selector": ".header",
+      "states": [],
+      "fallback": "Общая шапка сохранена без изменений; начало содержимого страницы компенсировано локальным отступом",
+      "description": "На 1920 px высота общей шапки 168 px, в Figma 1:4685 — 178 px. Крошки и первый экран совпадают с источником после локальной компенсации 10 px. Геометрия и оформление самой общей шапки не изменены",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "science-services-detail-shared-footer",
+      "page": "science-services-detail",
+      "block": "Общий подвал и дополнительная панель",
+      "selector": ".footer",
+      "states": [],
+      "fallback": "Общий подвал и панель сохранены без изменений",
+      "description": "Начало нижней общей оболочки совпадает с Figma. Её суммарная высота в Chrome: 505 / 906 / 1250 px на ширинах 1920 / 768 / 390; в целевых кадрах: 416 / 776 / 1096.6328125 px. Отличается также распределение колонок и содержимое общей оболочки. Источники: 1:1293, 16:3056, 8:1137; сравнения screenshots/science-services-detail/comparison-*.png",
+      "file": "assets/scss/blocks/footer.scss"
     }
   ]
 }

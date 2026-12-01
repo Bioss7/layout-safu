@@ -29,6 +29,10 @@ export default defineConfig({
         science: resolve("science/index.html"),
         "science-events": resolve("science-events/index.html"),
         "science-services": resolve("science-services/index.html"),
+        "science-services-detail": resolve("science-services/detail/index.html"),
+        "css-science-services-detail": resolve(
+          "science-services/detail/assets/scss/science-services-detail.scss",
+        ),
         events: resolve("events/index.html"),
         international: resolve("international/index.html"),
         "foreign-students": resolve("foreign-students/index.html"),
