@@ -126,6 +126,12 @@ export function pageAssets() {
             return before + path + after;
           });
         if (!building) return html;
+        // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
+        if (/[\\/](?:science|science-events|science-services)[\\/]index\.html$/.test(context.filename)) {
+          html = html.replace(/<(?:img|source)\b[^>]*>/g, (tag) =>
+            `<!-- safu-built:${Buffer.from(tag).toString("base64")} -->`,
+          );
+        }
         // CSS собирается отдельными входами, чтобы Vite не смешивал общий и страничный код.
         return html.replace(
           /<link\b[^>]*href="[^"]*\/assets\/(?:scss\/[^"/]+\.scss|vendor\/[^"/]+\.css)"[^>]*>|<script\b[^>]*src="[^"]*\/assets\/(?:js|vendor)\/[^"?]+\.js"[^>]*><\/script>/g,
