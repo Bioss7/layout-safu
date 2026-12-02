@@ -1,0 +1,77 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.filters {
+  flex: 0 0 24.13%;
+  min-width: 0;
+  padding: 40px 24px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+}
+
+.filters__form,
+.filters__fields {
+  display: flex;
+  flex-direction: column;
+}
+
+.filters__form {
+  gap: 28px;
+}
+
+.filters__fields {
+  gap: 12px;
+}
+
+.filters__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.filters__title {
+  @include display-type(18px, 36px);
+  letter-spacing: normal;
+}
+
+@include breakpoint($bp-1200) {
+  .filters {
+    padding-inline: 16px;
+  }
+}
+
+@include breakpoint($bp-992) {
+  .filters {
+    flex-basis: auto;
+    padding: 24px;
+  }
+
+  .filters__fields {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .filters__fields > .topic-select {
+    flex: 1 1 27%;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .filters__fields {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+  }
+
+  .filters__fields > .topic-select {
+    flex: 0 0 auto;
+  }
+
+  .filters__title {
+    // Сдвиг видимых глифов без изменения 36px межстрочного блока.
+    position: relative;
+    top: 3px;
+  }
+}

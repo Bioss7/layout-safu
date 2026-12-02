@@ -1,0 +1,31 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.section--hero {
+  // Общая шапка на 10px ниже макета, отступ возвращает крошки на y=224px.
+  padding-block: 56px;
+}
+
+.section--catalog {
+  padding-block: 60px;
+}
+
+@include breakpoint($bp-992) {
+  .section--hero,
+  .section--catalog {
+    padding-block: 40px;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .section--hero,
+  .section--catalog {
+    padding-block: 32px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .section--hero {
+    padding-block: 24px;
+  }
+}

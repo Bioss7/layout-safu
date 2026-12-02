@@ -1,0 +1,47 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "retrievedAt": "2026-12-02",
+  "method": "Fresh direct Plugin API TEXT properties and getStyledTextSegments; cross-checked high-fidelity MCP list code",
+  "nodes": [
+    {
+      "id": "2086:2089",
+      "fontSize": 16,
+      "lineHeight": 24,
+      "textStyleId": "S:5b47d3a32f833578abf56378ad2c0ffcb3f45b82,",
+      "paragraphSpacing": 12,
+      "paragraphIndent": 0,
+      "listSpacing": 8,
+      "listOptions": "UNORDERED",
+      "width": 326,
+      "height": 600
+    },
+    {
+      "id": "2086:2092",
+      "fontSize": 16,
+      "lineHeight": 24,
+      "textStyleId": "S:5b47d3a32f833578abf56378ad2c0ffcb3f45b82,",
+      "paragraphSpacing": 12,
+      "paragraphIndent": 0,
+      "listSpacing": 8,
+      "listOptions": "UNORDERED",
+      "width": 326,
+      "height": 104
+    }
+  ],
+  "derivedHTMLIndent": {
+    "source": "MCP unordered-list li margin-inline-start24 at font16; corresponds to marker+text indent, not Text.paragraphIndent",
+    "cssPaddingLeft": 24
+  },
+  "mapping": {
+    "fontSize": "--events-small-size",
+    "lineHeight": "--events-small-line"
+  },
+  "beforeCSS": {
+    "fontSize": 18,
+    "lineHeight": 26,
+    "listItemGap": 12,
+    "paddingLeft": 30
+  },
+  "scope": "<=576px only; leave descriptions18/26 and desktop lists20/28, gap12, indent30 unchanged",
+  "resolvedTextStyleName": "Главная/Montserrat/M 16 Regular"
+}

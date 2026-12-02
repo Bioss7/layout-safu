@@ -1,0 +1,21 @@
+@use "./vars" as *;
+
+@mixin breakpoint($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin display-type($size, $line-height) {
+  font-family: var(--second-family);
+  font-size: $size;
+  line-height: $line-height;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@mixin accent-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--main-accent-accent-100) transparent;
+}

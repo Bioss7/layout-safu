@@ -1,0 +1,87 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.accordion {
+  background-color: var(--faq-white);
+}
+.accordion__meta {
+  @include text-style("montserrat-s-14-semibold");
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 16px 24px 0;
+}
+.accordion__date {
+  padding-block: 4px;
+}
+.accordion__category {
+  padding: 4px 9px;
+  border-radius: 57px;
+  background-color: var(--faq-accent-20);
+}
+.accordion__trigger {
+  @include text-style("typography-subtitle-tablet");
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 16px 24px;
+  border: 0;
+  background-color: transparent;
+  text-align: left;
+}
+.accordion__text {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.accordion__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--faq-blue-10);
+}
+.accordion__trigger[aria-expanded="true"] .accordion__chevron {
+  transform: rotate(180deg);
+}
+.accordion__trigger[aria-expanded="true"] .accordion__icon {
+  background-color: var(--faq-blue-5);
+}
+.accordion__body {
+  @include text-style("main-text-body-m-16-regular");
+  padding: 0 24px 16px;
+}
+.accordion:hover:not(.accordion--open) {
+  background-color: var(--faq-accent);
+  color: var(--faq-white);
+}
+.accordion:hover:not(.accordion--open) .accordion__category {
+  background-color: transparent;
+}
+.accordion:hover:not(.accordion--open) .accordion__icon {
+  background-color: var(--faq-white);
+}
+@include breakpoint($bp-992) {
+  .accordion__icon {
+    background-color: var(--faq-blue-5);
+  }
+  .accordion__meta {
+    padding-inline: 16px;
+  }
+  .accordion__trigger {
+    gap: 12px;
+    padding-inline: 16px;
+  }
+  .accordion__body {
+    padding-inline: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .accordion__trigger {
+    align-items: flex-start;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}

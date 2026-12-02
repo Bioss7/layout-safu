@@ -20,7 +20,7 @@ export async function collectRemarks() {
     const file = resolve(root, entry.file);
     if (
       !file.startsWith(root + sep) ||
-      !/^(?:(?:main|about|programs|abiturient|students|partners|stp|international|foreign-students|events\/detail|template-main|template-abiturient|template-international)\/)?assets\/scss\/.+\.scss$/.test(
+      !/^(?:(?:main|about|programs|abiturient|students|partners|stp|career-guidance|questions-and-answers|international|foreign-students|science|science-events|science-services|events\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?)|template-main|template-abiturient|template-international)\/)?assets\/scss\/.+\.scss$/.test(
         entry.file,
       )
     )
@@ -72,7 +72,7 @@ export function validateComponentMetadata(entry) {
       if (
         typeof file !== "string" ||
         file.includes("\\") ||
-        !/^(?:(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|template-main|template-abiturient|template-international)\/)?assets\/|[a-z0-9/-]*index\.html$)/.test(
+        !/^(?:(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/|[a-z0-9/-]*index\.html$|science\/research-center\/render-preview\.mjs$)/.test(
           file,
         ) ||
         file.split("/").includes("..") ||

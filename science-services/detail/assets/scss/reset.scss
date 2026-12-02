@@ -1,0 +1,209 @@
+@font-face {
+  font-family: "Montserrat Price";
+  src: url("../../../../assets/fonts/Montserrat-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+20BD;
+}
+body {
+  margin: 0;
+}
+.research-service-page {
+  --brand-navy: #0b2d4e;
+  --white: #ffffff;
+  --main-title-title-1-font-size: 56px;
+  --main-title-title-1-line-height: 68px;
+  --main-title-title-1-letter-spacing: 0.06em;
+  --main-title-title-2-font-size: 48px;
+  --main-title-title-2-line-height: 60px;
+  --main-title-title-2-letter-spacing: 0.06em;
+  --main-title-title-3-font-size: 40px;
+  --main-title-title-3-line-height: 48px;
+  --main-title-title-3-letter-spacing: 0.06em;
+  --main-title-title-4-font-size: 32px;
+  --main-title-title-4-line-height: 52px;
+  --main-title-title-4-letter-spacing: 0.06em;
+  --main-title-title-5-font-size: 28px;
+  --main-title-title-5-line-height: 40px;
+  --main-title-title-5-letter-spacing: 0.06em;
+  --main-title-subtitle-font-size: 24px;
+  --main-title-subtitle-line-height: 32px;
+  --main-title-subtitle-letter-spacing: 0.06em;
+  --main-title-subtitle-2-font-size: 20px;
+  --main-title-subtitle-2-line-height: 28px;
+  --main-title-subtitle-2-letter-spacing: 0.06em;
+  --main-component-button-l-font-size: 16px;
+  --main-component-button-l-line-height: 24px;
+  --main-component-button-l-letter-spacing: 0.06em;
+  --main-component-button-m-font-size: 14px;
+  --main-component-button-m-line-height: 20px;
+  --main-component-button-m-letter-spacing: 0.06em;
+  --main-component-button-s-font-size: 12px;
+  --main-component-button-s-line-height: 18px;
+  --main-component-button-s-letter-spacing: 0.06em;
+  --main-text-body-xxl-20-medium-font-size: 20px;
+  --main-text-body-xxl-20-medium-line-height: 28px;
+  --main-text-body-xxl-20-medium-letter-spacing: 0em;
+  --main-text-body-l-18-semibold-font-size: 18px;
+  --main-text-body-l-18-semibold-line-height: 26px;
+  --main-text-body-l-18-semibold-letter-spacing: 0em;
+  --main-text-body-l-18-regular-font-size: 18px;
+  --main-text-body-l-18-regular-line-height: 26px;
+  --main-text-body-l-18-regular-letter-spacing: 0em;
+  --main-text-body-m-16-semibold-font-size: 16px;
+  --main-text-body-m-16-semibold-line-height: 24px;
+  --main-text-body-m-16-semibold-letter-spacing: 0em;
+  --main-text-body-m-16-medium-font-size: 16px;
+  --main-text-body-m-16-medium-line-height: 24px;
+  --main-text-body-m-16-medium-letter-spacing: 0.06em;
+  --main-text-body-m-16-regular-font-size: 16px;
+  --main-text-body-m-16-regular-line-height: 24px;
+  --main-text-body-m-16-regular-letter-spacing: 0em;
+  --main-text-body-s-14-semibold-font-size: 14px;
+  --main-text-body-s-14-semibold-line-height: 20px;
+  --main-text-body-s-14-semibold-letter-spacing: 0em;
+  --main-text-body-s-14-medium-font-size: 14px;
+  --main-text-body-s-14-medium-line-height: 20px;
+  --main-text-body-s-14-medium-letter-spacing: 0em;
+  --main-text-body-s-14-regular-font-size: 14px;
+  --main-text-body-s-14-regular-line-height: 20px;
+  --main-text-body-s-14-regular-letter-spacing: 0em;
+  --main-text-body-xs-12-medium-font-size: 12px;
+  --main-text-body-xs-12-medium-line-height: 16px;
+  --main-text-body-xs-12-medium-letter-spacing: 0em;
+  --main-text-body-xs-12-semibold-font-size: 12px;
+  --main-text-body-xs-12-semibold-line-height: 16px;
+  --main-text-body-xs-12-semibold-letter-spacing: 0em;
+  --main-text-body-xs-12-regular-font-size: 12px;
+  --main-text-body-xs-12-regular-line-height: 16px;
+  --main-text-body-xs-12-regular-letter-spacing: 0em;
+  --service-card-body-font-size: 16px;
+  --service-card-body-line-height: 24px;
+  --service-card-body-letter-spacing: 0em;
+  --service-card-caption-font-size: 12px;
+  --service-card-caption-line-height: 20px;
+  --service-card-caption-letter-spacing: 0em;
+  --service-typography-montserrat-16-24-semibold-link-font-size: 16px;
+  --service-typography-montserrat-16-24-semibold-link-line-height: 24px;
+  --service-typography-montserrat-16-24-semibold-link-letter-spacing: 0em;
+  --service-typography-montserrat-24-32-semibold-font-size: 24px;
+  --service-typography-montserrat-24-32-semibold-line-height: 32px;
+  --service-typography-montserrat-24-32-semibold-letter-spacing: 0em;
+  --service-typography-cera-pro-12-auto-regular-font-size: 12px;
+  --service-typography-cera-pro-12-auto-regular-letter-spacing: 0em;
+  --service-typography-montserrat-20-32-semibold-font-size: 20px;
+  --service-typography-montserrat-20-32-semibold-line-height: 32px;
+  --service-typography-montserrat-20-32-semibold-letter-spacing: 0em;
+  --main-accent-accent-100: #00aeef;
+  --main-accent-accent-90: #1ab6f1;
+  --main-accent-accent-80: #33bef2;
+  --main-accent-accent-70: #4dc6f4;
+  --main-accent-accent-60: #66cef5;
+  --main-accent-accent-50: #80d6f7;
+  --main-accent-accent-40: #99dff9;
+  --main-accent-accent-30: #b3e7fa;
+  --main-accent-accent-30-opacity: rgba(0, 174, 239, 0.30000001192092896);
+  --main-accent-accent-20: #cceffc;
+  --main-accent-accent-15-opacity: rgba(0, 174, 239, 0.15000000596046448);
+  --main-accent-accent-10: #e6f7fd;
+  --main-accent-accent-5: #f2fbfe;
+  --main-blue-blue-100: #0b2d4e;
+  --main-blue-blue-90: #234260;
+  --main-blue-blue-80: #3c5771;
+  --main-blue-blue-70: #546c83;
+  --main-blue-blue-60: #6d8195;
+  --main-blue-blue-50: #8596a6;
+  --main-blue-blue-50-opacity: rgba(11, 45, 78, 0.5);
+  --main-blue-blue-40: #c2d7e8;
+  --main-blue-blue-30: #b6c0ca;
+  --main-blue-blue-25: #edf4fa;
+  --main-blue-blue-20: #ced5dc;
+  --main-blue-blue-20-opacity: rgba(11, 45, 78, 0.20000000298023224);
+  --main-blue-blue-10: #e7eaed;
+  --main-blue-blue-10-opacity: rgba(11, 45, 78, 0.10000000149011612);
+  --main-blue-blue-5-opacity: rgba(11, 45, 78, 0.05000000074505806);
+  --main-blue-blue-5: #f3f5f6;
+  --main-white-white-100: #ffffff;
+  --main-white-white-70-opacity: rgba(255, 255, 255, 0.699999988079071);
+  --main-white-white-50-opacity: rgba(255, 255, 255, 0.5);
+  --main-white-white-40-opacity: rgba(255, 255, 255, 0.4000000059604645);
+  --main-white-white-20-opacity: rgba(255, 255, 255, 0.20000000298023224);
+  --main-white-white-5-opacity: rgba(255, 255, 255, 0.05000000074505806);
+  --service-colors-tag: rgba(255, 255, 255, 0.9333333373069763);
+  --spacing-24: 24px;
+  --radius-4: 4px;
+  --spacing-16: 16px;
+  --spacing-4: 4px;
+  --spacing-0: 0px;
+  --spacing-8: 8px;
+  --spacing-40: 40px;
+  --spacing-100: 100px;
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "HS_LunaObscura", sans-serif;
+  --main-white-white-200-opacity: var(--main-white-white-20-opacity);
+  --main-white-white-700-opacity: var(--main-white-white-70-opacity);
+  --main-blue-blue-500-opacity: var(--main-blue-blue-50-opacity);
+  --main-blue-blue-100-opacity: var(--main-blue-blue-10-opacity);
+  --science-services-blue-5-opacity: var(--main-blue-blue-5-opacity);
+  --science-services-accent-15-opacity: var(--main-accent-accent-15-opacity);
+  --science-services-linear-bord: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.2) 0%,
+    rgba(255, 255, 255, 0.8) 76%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  --color-surface-white: var(--main-white-white-100);
+  --color-surface-accent-tint: var(--main-accent-accent-10);
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-blue-blue-25);
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 26px;
+}
+.research-service-page,
+.research-service-page *,
+.research-service-page *::before,
+.research-service-page *::after {
+  box-sizing: border-box;
+}
+.research-service-page :where(h1, h2, h3, h4, p, ul, ol, dl, dd) {
+  margin: 0;
+}
+.research-service-page :where(ul, ol) {
+  padding: 0;
+  list-style: none;
+}
+.research-service-page :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+.research-service-page :where(button) {
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.research-service-page :focus-visible {
+  outline: 2px solid var(--main-accent-accent-100);
+  outline-offset: 3px;
+}
+.research-service-page [hidden] {
+  display: none;
+}
+.research-service-page img {
+  display: block;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .research-service-page :where(a, button, img) {
+    transition: none;
+  }
+}

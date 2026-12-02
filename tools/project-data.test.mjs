@@ -98,3 +98,25 @@ test("метаданные переиспользования сохраняют
   );
   assert.throws(() => validateComponentMetadata({ files: ["international/../../secret.json"] }));
 });
+
+test("исходники детальной научной услуги разрешены только внутри страницы", () => {
+  const file = "science-services/detail/assets/scss/blocks/service-hero.scss";
+  assert.deepEqual(validateComponentMetadata({ files: [file] }).files, [file]);
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["science-services/detail/../../secret.json"] }),
+  );
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["science-services/private/secret.json"] }),
+  );
+});
+
+test("исходники детальной ПроСАФУ разрешены только внутри страницы", () => {
+  const file = "events/pro-safu/detail/assets/scss/blocks/hero.scss";
+  assert.deepEqual(validateComponentMetadata({ files: [file] }).files, [file]);
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["events/pro-safu/detail/../../secret.json"] }),
+  );
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["events/pro-safu/private/assets/secret.json"] }),
+  );
+});

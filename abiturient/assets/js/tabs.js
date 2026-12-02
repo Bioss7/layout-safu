@@ -54,15 +54,6 @@
 
       const active = tabs.find((tab) => tab.getAttribute("aria-selected") === "true") || tabs[0];
       activate(active, false, false);
-      // В кадре FAQ 390 лента начинается с выбранной категории «Бюджет».
-      if (root.classList.contains("faq") && window.matchMedia("(max-width: 390px)").matches) {
-        // Загруженный шрифт меняет ширины: позицию вычисляем после его загрузки.
-        document.fonts.ready.then(() => {
-          if (active.getAttribute("aria-selected") === "true") {
-            list.scrollLeft = active.offsetLeft - list.offsetLeft;
-          }
-        });
-      }
     });
   }
 

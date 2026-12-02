@@ -1,0 +1,175 @@
+@use "../vars" as *;
+@use "../../../../../assets/scss/mixins" as *;
+
+.section--center-news .center-section-heading {
+  align-items: center;
+}
+
+.section--center-news .center-text-link {
+  max-width: 100%;
+  width: min(100%, 216px);
+  padding-inline: 16px;
+  gap: 10px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.section--center-news .button-accent__icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.life-card:is(:hover, :focus-visible, :active) {
+  text-decoration: none;
+}
+
+.life-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 390px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #ffffff80;
+  color: #0b2d4e;
+  text-decoration: none;
+  transition: background-color 180ms ease;
+}
+
+.life-card__media {
+  height: 234px;
+  flex: none;
+  overflow: hidden;
+}
+
+.life-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: 55% 45%;
+  transition: transform 240ms ease;
+}
+
+.life-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+}
+
+.life-card__tag {
+  color: #fff;
+}
+
+.life-card__tag--university {
+  background: linear-gradient(90deg, #4c0083, #9100d0);
+}
+
+.life-card__tag--innovation {
+  background: linear-gradient(90deg, #03f0a0, #00cee6);
+}
+
+.life-card__tag--international {
+  background: linear-gradient(90deg, #1c7ce9, #1ccae9);
+}
+
+.life-card__tag--education {
+  background: linear-gradient(90deg, #ff8109, #ffc736);
+}
+
+.life-card__title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.life-card__date {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #3c5771;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.life-card__date img {
+  width: 16px;
+  height: 16px;
+}
+
+.life-card:focus-visible {
+  background-color: #ffffffb3;
+}
+
+.life-card:active {
+  background: #e3eff8;
+}
+
+@media (hover: hover) {
+  .life-card:hover:not(:active) {
+    background-color: #ffffffb3;
+  }
+
+  .life-card:hover .life-card__image {
+    transform: scale(1.32);
+  }
+}
+
+@include breakpoint($bp-768) {
+  .section--center-news .center-section-heading,
+  .section--center-news .center-catalog-grid {
+    max-width: 704px;
+    margin-inline: auto;
+  }
+
+  .section--center-news .center-heading {
+    font-size: 28px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .section--center-news .center-section-heading {
+    align-items: flex-start;
+  }
+
+  .section--center-news .center-heading {
+    min-height: 32px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .life-card {
+    min-height: 384px;
+  }
+
+  .life-card__media {
+    height: 200px;
+  }
+
+  .life-card__content {
+    gap: 16px;
+  }
+
+  .life-card__title {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .life-card,
+  .life-card__image {
+    transition: none;
+  }
+
+  .life-card:hover .life-card__image {
+    transform: none;
+  }
+}

@@ -1,0 +1,319 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+.career-events__title {
+  @include text-style("hs-lunaobscura-title-3", display);
+  margin-bottom: 40px;
+}
+.career-events__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.event-card--career {
+  display: flex;
+  flex: 0 0 calc((100% - 20px) / 2);
+  gap: 32px;
+  min-width: 0;
+  min-height: 450px;
+  padding: var(--spacing-24);
+  background-color: var(--main-white-white-100);
+  border-radius: var(--spacing-0);
+}
+.event-card__image {
+  flex: 0 0 calc(50% - 1px);
+  max-width: 400px;
+  aspect-ratio: 1;
+  align-self: flex-start;
+  padding: var(--spacing-0);
+  display: flex;
+  gap: var(--spacing-4);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.event-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.event-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 24px;
+}
+.event-card__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.event-card__title {
+  overflow-wrap: anywhere;
+  @include text-style("hs-lunaobscura-subtitle-2", display);
+  color: var(--color-brand-navy);
+}
+.event-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-content: flex-start;
+}
+.event-card__tag {
+  padding: 6px 12px;
+  border-radius: 4px;
+  background-color: var(--main-blue-blue-5);
+  color: var(--main-blue-blue-100);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.062745101749897);
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+}
+.event-card__tag--teachers {
+  min-width: 85px;
+}
+.event-card__tag--parents {
+  min-width: 87px;
+}
+.event-card__tag--junior-grades {
+  min-width: 96px;
+}
+.event-card__tag--grades {
+  min-width: 103px;
+}
+.event-card__tag--upper-grades {
+  min-width: 104px;
+}
+.event-card__tag--free-entry {
+  min-width: 132px;
+}
+.event-card__tag--group {
+  min-width: 138px;
+}
+.event-card__tag--individual {
+  min-width: 181px;
+}
+.event-card__tag--group-visit {
+  min-width: 192px;
+}
+.event-card__tag > span {
+  display: block;
+}
+.event-card__metadata {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.event-card__description {
+  color: var(--main-blue-blue-90);
+}
+.event-card__details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  @include text-style("montserrat-m-16-semibold");
+}
+.event-card__details-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+}
+.event-card--career:nth-child(4) .event-card__value {
+  width: 100%;
+}
+.event-card__label {
+  color: var(--main-blue-blue-70);
+}
+.event-card__value {
+  color: var(--main-blue-blue-100);
+}
+.event-card__button {
+  width: 209px;
+  transition: background-color 300ms ease-in-out;
+  @include text-style("main-component-button-m", display);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 16px;
+  align-self: flex-start;
+  margin-top: auto;
+  background-color: var(--main-blue-blue-100);
+  color: var(--main-white-white-100);
+  border-radius: 4px;
+}
+.event-card__button:hover {
+  background-color: var(--main-accent-accent-100);
+}
+.event-card__button:active {
+  background-color: var(--main-blue-blue-90);
+}
+@media (prefers-reduced-motion: reduce) {
+  .event-card__button {
+    transition: none;
+  }
+}
+.event-card--featured .event-card__button {
+  width: 467px;
+  max-width: 100%;
+}
+.event-card__button-label {
+  display: block;
+  white-space: nowrap;
+}
+.event-card__button-icon {
+  flex-shrink: 0;
+}
+.event-card--featured {
+  align-items: flex-start;
+  flex-basis: 100%;
+}
+.event-card--featured .event-card__image {
+  flex-basis: 400px;
+}
+.event-card--featured .event-card__copy {
+  gap: 24px;
+  min-height: 328px;
+}
+.event-card--featured .event-card__title {
+  width: min(100%, 749px);
+  white-space: nowrap;
+}
+.event-card__featured-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.event-card--featured .event-card__metadata {
+  gap: 24px;
+  max-width: 1018px;
+}
+.event-card--featured .event-card__description p + p {
+  margin-top: 12px;
+}
+.event-card--featured .event-card__body {
+  min-height: 400px;
+}
+
+@include breakpoint($bp-1400) {
+  .event-card--featured .event-card__title {
+    white-space: normal;
+  }
+  .event-card--career {
+    flex-basis: 100%;
+  }
+  .event-card__image {
+    flex-basis: 35%;
+  }
+}
+@include breakpoint($bp-992) {
+  .career-events__title {
+    @include text-style("hs-lunaobscura-title-5", display);
+    margin-bottom: 24px;
+  }
+  .career-events__grid {
+    gap: 16px;
+  }
+  .event-card--career {
+    padding: 16px;
+    gap: 16px;
+    min-height: 376px;
+  }
+  .event-card__image {
+    flex-basis: 250px;
+    width: 250px;
+  }
+  .event-card--featured .event-card__title {
+    width: 100%;
+    white-space: normal;
+  }
+  .event-card__title {
+    @include text-style("hs-lunaobscura-subtitle-1", display);
+  }
+  .event-card__details-row {
+    flex-direction: column;
+  }
+  .event-card__details {
+    flex-direction: column;
+  }
+  .event-card--featured {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .event-card--featured .event-card__image {
+    flex-basis: auto;
+  }
+  .event-card--featured .event-card__body {
+    min-height: 0;
+  }
+  .event-card--featured .event-card__copy,
+  .event-card__featured-layout {
+    gap: 16px;
+    min-height: 0;
+  }
+  .event-card--featured .event-card__metadata {
+    gap: 12px;
+    max-width: none;
+  }
+  .event-card--featured .event-card__button {
+    align-self: stretch;
+    width: 100%;
+  }
+  .event-card__tag--group-visit {
+    min-width: 195px;
+  }
+  .event-card__tag--junior-grades {
+    min-width: 104px;
+  }
+  .event-card__tag--desktop-only {
+    display: none;
+  }
+  .event-card--featured .event-card__description p + p {
+    margin-top: 12px;
+  }
+  .event-card--featured .event-card__description p:nth-child(2) {
+    margin-top: 12px;
+  }
+}
+@include breakpoint($bp-576) {
+  .event-card__tag--junior-grades {
+    min-width: 96px;
+  }
+  .career-events__title {
+    @include text-style("hs-lunaobscura-subtitle-1", display);
+  }
+  .event-card--career {
+    flex-direction: column;
+    min-height: 0;
+  }
+  .event-card__image {
+    flex-basis: auto;
+    width: 100%;
+    max-width: none;
+  }
+  .event-card__title {
+    @include text-style("hs-lunaobscura-subtitle3", display);
+  }
+  .event-card__button {
+    align-self: stretch;
+    width: 100%;
+  }
+  .event-card--featured .event-card__image {
+    width: 100%;
+  }
+  .event-card--featured .event-card__button {
+    gap: 10px;
+  }
+  .event-card--featured .event-card__button-label {
+    flex: 1;
+    min-width: 0;
+    white-space: normal;
+  }
+  .event-card--featured .event-card__description p:empty {
+    min-height: 24px;
+  }
+  .event-card--featured .event-card__description p:nth-child(2) {
+    margin-top: 12px;
+  }
+}

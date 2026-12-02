@@ -1,0 +1,113 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.pagination--catalog {
+  margin-top: 40px;
+}
+
+.pagination__pages {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pagination__button,
+.pagination__arrow {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #0b2d4e;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.pagination__button,
+.pagination__arrow {
+  width: 40px;
+  height: 40px;
+}
+
+.pagination__button {
+  min-width: 0;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0.06em;
+
+  &[aria-current="page"] {
+    background-color: #00aeef26;
+    color: #00aeef;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+}
+
+.pagination__arrow {
+  flex: none;
+  border: 1px solid #ffffff33;
+  background-color: #0b2d4e0d;
+
+  &::before {
+    width: 24px;
+    height: 24px;
+    background-color: currentColor;
+    mask-image: url("../../../../../assets/img/header/header-chevron-right.svg");
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    content: "";
+  }
+
+  &:disabled {
+    color: #0b2d4e66;
+    cursor: default;
+  }
+}
+
+.pagination__arrow--prev::before {
+  transform: rotate(180deg);
+}
+
+.pagination__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .pagination__button:hover:not([aria-current]),
+  .pagination__arrow:hover:not(:disabled) {
+    background-color: #00aeef;
+    color: #fff;
+  }
+}
+
+.pagination__button:active:not([aria-current]),
+.pagination__arrow:active:not(:disabled) {
+  background-color: #66cef5;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pagination__button,
+  .pagination__arrow {
+    transition: none;
+  }
+}

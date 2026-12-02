@@ -51,30 +51,9 @@
 }
 
 .tabs__tab--contacts {
-  padding: 12px 20px;
-}
-
-.tabs--line {
-  gap: 0;
-  padding: 0;
-}
-
-.tabs__tab--faq {
-  padding: 12px 16px 16px;
-  border: 0;
-  border-bottom: 2px solid var(--main-panel);
-  background-color: transparent;
-  box-shadow: none;
-  color: var(--main-blue-blue-100);
-  &:hover {
-    color: var(--main-accent-accent-100);
-    border-color: var(--main-accent-accent-100);
-  }
-
-  &[aria-selected="true"] {
-    border-color: var(--main-accent-accent-100);
-    color: var(--main-accent-accent-100);
-  }
+  padding: 10px 18px;
+  font-size: 18px;
+  font-weight: 700;
 }
 
 .tabs--dragging,
@@ -96,40 +75,6 @@
 }
 
 @include breakpoint($bp-1440) {
-  .tabs__tab--faq {
-    &:nth-child(1) {
-      width: 354px;
-    }
-
-    &:nth-child(2) {
-      width: 352px;
-    }
-
-    &:nth-child(3) {
-      width: 466px;
-    }
-
-    &:nth-child(4) {
-      width: 252px;
-    }
-
-    &:nth-child(5) {
-      width: 222px;
-    }
-
-    &:nth-child(6) {
-      width: 149px;
-    }
-
-    &:nth-child(7) {
-      width: 181px;
-    }
-
-    &:nth-child(8) {
-      width: 242px;
-    }
-  }
-
   .tabs--contacts {
     gap: 16px;
   }
@@ -148,26 +93,11 @@
     gap: 16px;
   }
 
-  .tabs--line {
-    gap: 0;
-  }
-
   .tabs__tab {
     font-weight: 700;
     font-size: 18px;
     letter-spacing: 1px;
     text-shadow: none;
-  }
-
-  .tabs__tab--faq {
-    font-size: 16px;
-    line-height: 24px;
-    font-weight: 800;
-    letter-spacing: 0.04em;
-
-    &:nth-child(n) {
-      width: auto;
-    }
   }
 
   .tabs--contacts {
@@ -214,12 +144,6 @@
 }
 
 @include breakpoint($bp-390) {
-  .tabs__tab--faq {
-    &:nth-child(-n + 2) {
-      width: 320px;
-    }
-  }
-
   .tabs--contacts {
     order: 1;
     flex-direction: column;
@@ -239,5 +163,66 @@
     font-weight: 800;
     letter-spacing: 0.04em;
     white-space: normal;
+  }
+}
+
+.tabs--faq {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 20px;
+  padding: 0;
+}
+.tabs__tab--faq {
+  width: auto;
+  min-height: 48px;
+  padding: 10px 18px;
+  font-size: var(--abit-title-4-mobile-size);
+  font-weight: var(--abit-title-4-mobile-weight);
+  line-height: var(--abit-title-4-mobile-line);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+@include breakpoint($bp-576) {
+  .tabs--faq {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .tabs__tab--faq {
+    max-width: 100%;
+    padding: 10px 18px;
+    font-size: 16px;
+    font-weight: 800;
+    white-space: normal;
+    text-align: left;
+    letter-spacing: 0.04em;
+  }
+  .tabs--contacts {
+    flex-direction: row;
+    gap: 20px;
+    padding: 0 4px 4px 0;
+    overflow-x: auto;
+  }
+  .tabs__tab--contacts {
+    flex: 0 0 auto;
+    width: auto;
+    min-height: 48px;
+    padding: 10px 18px;
+    font-size: var(--abit-title-4-mobile-size);
+    font-weight: var(--abit-title-4-mobile-weight);
+    line-height: var(--abit-title-4-mobile-line);
+    letter-spacing: 0.04em;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .tabs--contacts {
+    margin-bottom: -4px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .tabs--contacts {
+    padding-bottom: 0;
+    margin-bottom: 0;
   }
 }

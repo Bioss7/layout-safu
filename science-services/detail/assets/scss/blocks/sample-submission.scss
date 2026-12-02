@@ -1,0 +1,52 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.sample-submission {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.sample-submission__instructions {
+  display: flex;
+  max-width: 919px;
+  flex-direction: column;
+  gap: 20px;
+}
+.sample-submission__title {
+  white-space: nowrap;
+}
+.sample-submission__steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+  list-style: none;
+}
+.sample-submission__step {
+  display: flex;
+  gap: var(--spacing-8);
+  color: var(--main-blue-blue-90);
+}
+.sample-submission__number {
+  flex-shrink: 0;
+  color: var(--main-accent-accent-100);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+}
+@include breakpoint($bp-992) {
+  .sample-submission__title {
+    white-space: normal;
+  }
+}
+@include breakpoint($bp-576) {
+  .sample-submission__steps {
+    gap: 12px;
+  }
+  .sample-submission__step,
+  .sample-submission__number {
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+  }
+  .sample-submission__instructions {
+    gap: var(--spacing-16);
+  }
+}

@@ -1,52 +1,35 @@
 @use "../_vars" as *;
 @use "../_mixins" as *;
-
 .breadcrumbs {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  font-size: 16px;
-  line-height: 24px;
+  gap: 0 8px;
+  font-size: var(--events-small-size);
+  line-height: var(--events-small-line);
+  font-weight: var(--events-medium);
+  letter-spacing: 0.06em;
 }
-
 .breadcrumbs__link {
-  flex-shrink: 0;
   padding-block: 8px;
-  transition: color 160ms;
-  &:hover {
-    color: #00aeef;
-  }
-}
-
-.breadcrumbs__current {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 600;
+  transition: color 300ms;
 }
-.breadcrumbs__link--catalog {
-  font-weight: 500;
-  letter-spacing: 0.96px;
+.breadcrumbs__link:hover {
+  color: var(--main-accent-accent-100);
 }
-
+.breadcrumbs__chevron {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+.breadcrumbs__current {
+  padding-block: 8px;
+  font-weight: var(--events-semibold);
+  letter-spacing: 0;
+}
 @include breakpoint($bp-576) {
   .breadcrumbs {
-    gap: 8px;
-    font-size: 16px;
-  }
-  .breadcrumbs img {
-    flex-shrink: 0;
-  }
-  .breadcrumbs__link,
-  .breadcrumbs__current {
-    flex: 1;
-    min-width: 0;
-    padding-block: 8px;
-  }
-  .breadcrumbs__link {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    letter-spacing: 0;
   }
 }

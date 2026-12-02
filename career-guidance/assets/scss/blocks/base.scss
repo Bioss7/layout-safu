@@ -1,0 +1,73 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+
+.career-guidance {
+  @include text-style("montserrat-m-16-medium");
+  color: var(--main-blue-blue-100);
+  background-color: var(--career-page-background);
+  font-synthesis: none;
+}
+.career-guidance :where(h1, h2, h3, p, ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.career-guidance :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+.career-guidance :where(a, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.career-guidance :where(img) {
+  display: block;
+}
+.career-desktop-copy {
+  display: block;
+}
+.career-tablet-copy,
+.career-mobile-copy,
+.career-compact-copy {
+  display: none;
+}
+
+@include breakpoint($bp-992) {
+  .career-desktop-copy {
+    display: none;
+  }
+  .career-tablet-copy,
+  .career-compact-copy {
+    display: block;
+  }
+}
+@include breakpoint($bp-768) {
+  // Figma: поля событий, шагов и контактов 32px при 768; hero сохраняет 16px.
+  .container--career-events,
+  .container--career-steps,
+  .container--career-contacts {
+    width: calc(100% - 64px);
+  }
+}
+@include breakpoint($bp-576) {
+  .career-tablet-copy {
+    display: none;
+  }
+  .career-mobile-copy {
+    display: block;
+  }
+  .container--career-events,
+  .container--career-steps,
+  .container--career-contacts {
+    width: calc(100% - 32px);
+  }
+}

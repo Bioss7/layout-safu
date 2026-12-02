@@ -1,0 +1,31 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.step-card {
+  position: relative;
+  display: block;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  padding: 20px 20px 20px 44px;
+  border-radius: 4px;
+  background-color: var(--events-blue-5-opacity);
+  font-size: var(--events-small-size);
+  line-height: var(--events-small-line);
+  font-weight: var(--events-medium);
+  counter-increment: outcomes;
+}
+.step-card::before {
+  content: counter(outcomes) ".";
+  position: absolute;
+  left: 24px;
+}
+@include breakpoint($bp-576) {
+  .step-card {
+    color: var(--main-blue-blue-70);
+    padding: 16px 16px 16px 40px;
+  }
+  .step-card::before {
+    left: 20px;
+  }
+}

@@ -1,0 +1,97 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  padding-block: 20px;
+  background-color: $white;
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 48s linear infinite;
+}
+
+.marquee__group,
+.marquee__item {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.marquee__text {
+  @include display-type(24px, 58px);
+  transform: translateY(3px);
+  white-space: nowrap;
+}
+
+.marquee__dot {
+  flex: 0 0 14px;
+  height: 14px;
+  margin-right: 68px;
+  border-radius: 50%;
+  background-color: $navy;
+}
+
+.marquee__item {
+  padding-right: 68px;
+}
+
+.marquee--compact {
+  display: none;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@include breakpoint($bp-768) {
+  .marquee {
+    padding-block: 16px;
+  }
+
+  .marquee--desktop {
+    display: none;
+  }
+
+  .marquee--compact {
+    display: block;
+  }
+
+  .marquee__text {
+    @include display-type(16px, 24px);
+  }
+
+  .marquee__dot {
+    flex-basis: 8px;
+    height: 8px;
+    margin-right: 20px;
+  }
+
+  .marquee__item {
+    padding-right: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .marquee__track {
+    animation: none;
+  }
+
+  .marquee__group[aria-hidden] {
+    display: none;
+  }
+}

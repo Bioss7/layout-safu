@@ -32,7 +32,7 @@ body.no-scroll {
 }
 main {
   position: relative;
-  background-image: url("../../img/page/page-bg-grid.svg");
+  background-image: none;
   background-position: -40px 0;
   background-size: 400px 400px;
   background-repeat: repeat;
@@ -126,7 +126,7 @@ img {
     --applicant-header-height: 102px;
   }
   main {
-    background-image: url("../../img/page/page-bg-grid.svg");
+    background-image: none;
     background-position: center top;
   }
 }
@@ -139,4 +139,147 @@ img {
   main {
     background-position: center top;
   }
+}
+
+:root {
+  --abit-heading-size: 52px;
+  --abit-heading-line: 90px;
+  --abit-heading-tracking: 0;
+  --abit-reviews-title-line: 48px;
+  --abit-reviews-title-tracking: 0.04em;
+  --abit-blue-60-opacity: rgba(11, 45, 78, 0.6);
+  --abit-white-80-opacity: rgba(255, 255, 255, 0.8);
+}
+@include breakpoint($bp-1440) {
+  :root {
+    --abit-heading-size: 40px;
+    --abit-heading-line: 48px;
+    --abit-heading-tracking: 0.04em;
+  }
+}
+@include breakpoint($bp-992) {
+  :root {
+    --abit-heading-size: 32px;
+    --abit-heading-line: 40px;
+    --abit-reviews-title-line: 40px;
+  }
+}
+@include breakpoint($bp-576) {
+  :root {
+    --abit-heading-size: 28px;
+    --abit-heading-line: 40px;
+    --abit-heading-tracking: -0.04em;
+    --abit-reviews-title-tracking: -0.04em;
+  }
+}
+
+:root {
+  --abit-body-small-medium-size: 14px;
+  --abit-body-small-medium-weight: 500;
+  --abit-body-small-medium-line: 22px;
+  --abit-body-small-medium-tracking: 0em;
+  --abit-display-desktop-size: 104px;
+  --abit-display-desktop-weight: 900;
+  --abit-display-desktop-line: 90px;
+  --abit-display-desktop-tracking: 0em;
+  --abit-body-regular-size: 16px;
+  --abit-body-regular-weight: 400;
+  --abit-body-regular-line: 24px;
+  --abit-body-regular-tracking: 0em;
+  --abit-title-4-mobile-size: 18px;
+  --abit-title-4-mobile-weight: 700;
+  --abit-title-4-mobile-line: 24px;
+  --abit-title-4-mobile-tracking: 0.04em;
+  --abit-button-default-size: 16px;
+  --abit-button-default-weight: 700;
+  --abit-button-default-line: 24px;
+  --abit-button-default-tracking: 0.04em;
+  --abit-display-mobile-size: 32px;
+  --abit-display-mobile-weight: 900;
+  --abit-display-mobile-line: 48px;
+  --abit-display-mobile-tracking: 0em;
+  --abit-body-semibold-size: 16px;
+  --abit-body-semibold-weight: 600;
+  --abit-body-semibold-line: 24px;
+  --abit-body-semibold-tracking: 0em;
+  --abit-title-1-desktop-size: 52px;
+  --abit-title-1-desktop-weight: 800;
+  --abit-title-1-desktop-line: 90px;
+  --abit-title-1-desktop-tracking: 0em;
+  --abit-caption-semibold-size: 12px;
+  --abit-caption-semibold-weight: 600;
+  --abit-caption-semibold-line: 16px;
+  --abit-caption-semibold-tracking: 0em;
+  --abit-title-2-tablet-size: 36px;
+  --abit-title-2-tablet-weight: 800;
+  --abit-title-2-tablet-line: 48px;
+  --abit-title-2-tablet-tracking: 0em;
+  --abit-body-medium-size: 16px;
+  --abit-body-medium-weight: 500;
+  --abit-body-medium-line: 24px;
+  --abit-body-medium-tracking: 0em;
+  --abit-title-3-mobile-size: 18px;
+  --abit-title-3-mobile-weight: 800;
+  --abit-title-3-mobile-line: 100px;
+  --abit-title-3-mobile-tracking: 0em;
+  --abit-title-3-tablet-size: 20px;
+  --abit-title-3-tablet-weight: 800;
+  --abit-title-3-tablet-line: 32px;
+  --abit-title-3-tablet-tracking: 0em;
+  --abit-body-large-medium-size: 18px;
+  --abit-body-large-medium-weight: 500;
+  --abit-body-large-medium-line: 28px;
+  --abit-body-large-medium-tracking: 0em;
+  --abit-title-2-mobile-size: 24px;
+  --abit-title-2-mobile-weight: 800;
+  --abit-title-2-mobile-line: 32px;
+  --abit-title-2-mobile-tracking: 0em;
+  --abit-subtitle-desktop-size: 20px;
+  --abit-subtitle-desktop-weight: 600;
+  --abit-subtitle-desktop-line: 28px;
+  --abit-subtitle-desktop-tracking: 0em;
+  --abit-title-4-desktop-size: 24px;
+  --abit-title-4-desktop-weight: 700;
+  --abit-title-4-desktop-line: 100px;
+  --abit-title-4-desktop-tracking: 0em;
+  --abit-body-small-regular-size: 14px;
+  --abit-body-small-regular-weight: 400;
+  --abit-body-small-regular-line: 22px;
+  --abit-body-small-regular-tracking: 0em;
+  --abit-caption-regular-size: 12px;
+  --abit-caption-regular-weight: 400;
+  --abit-caption-regular-line: 16px;
+  --abit-caption-regular-tracking: 0em;
+  --abit-subtitle-mobile-size: 16px;
+  --abit-subtitle-mobile-weight: 600;
+  --abit-subtitle-mobile-line: 22px;
+  --abit-subtitle-mobile-tracking: 0em;
+  --abit-subtitle-tablet-size: 18px;
+  --abit-subtitle-tablet-weight: 600;
+  --abit-subtitle-tablet-line: 26px;
+  --abit-subtitle-tablet-tracking: 0em;
+  --abit-body-small-semibold-size: 14px;
+  --abit-body-small-semibold-weight: 600;
+  --abit-body-small-semibold-line: 22px;
+  --abit-body-small-semibold-tracking: 0em;
+  --abit-body-large-regular-size: 18px;
+  --abit-body-large-regular-weight: 400;
+  --abit-body-large-regular-line: 28px;
+  --abit-body-large-regular-tracking: 0em;
+  --abit-button-large-size: 20px;
+  --abit-button-large-weight: 700;
+  --abit-button-large-line: 28px;
+  --abit-button-large-tracking: 0.04em;
+  --abit-title-1-tablet-size: 40px;
+  --abit-title-1-tablet-weight: 800;
+  --abit-title-1-tablet-line: 48px;
+  --abit-title-1-tablet-tracking: -0.04em;
+  --abit-title-1-mobile-size: 28px;
+  --abit-title-1-mobile-weight: 800;
+  --abit-title-1-mobile-line: 40px;
+  --abit-title-1-mobile-tracking: -0.04em;
+  --abit-caption-small-size: 12px;
+  --abit-caption-small-weight: 600;
+  --abit-caption-small-line: 16px;
+  --abit-caption-small-tracking: 0.08em;
 }

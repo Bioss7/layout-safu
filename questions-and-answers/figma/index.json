@@ -1,0 +1,102 @@
+{
+  "fileKey": "SFoIl0XWLUDNjejI4kX2BK",
+  "retrievedAt": "2026-12-01",
+  "coordinateSystem": "Node xy values are relative to immediate parent; full frame children relative to frame.",
+  "frames": [
+    {
+      "nodeId": "3:2382",
+      "width": 1920,
+      "state": "default",
+      "context": "3-2382-context.txt",
+      "screenshot": "3-2382.png",
+      "measurements": "11-2730-properties.json",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "26:1070",
+      "width": 768,
+      "state": "default",
+      "context": "26-1070-context.txt",
+      "screenshot": "26-1070.png",
+      "measurements": "26-1072-properties.json",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "26:1132",
+      "width": 390,
+      "state": "default",
+      "context": "26-1132-context.txt",
+      "screenshot": "26-1132.png",
+      "measurements": "26-1134-properties.json",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "27:6208",
+      "width": 768,
+      "state": "open-rubrics-and-answer",
+      "context": "27-6208-context.txt",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "27:6331",
+      "width": 390,
+      "state": "open-rubrics-and-answer",
+      "context": "27-6331-context.txt",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "27:7662",
+      "width": 768,
+      "state": "empty",
+      "context": "27-7662-context.txt",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "27:7785",
+      "width": 390,
+      "state": "empty",
+      "context": "27-7785-context.txt",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "27:7600",
+      "width": 1920,
+      "state": "empty",
+      "context": "27-7600-context.txt",
+      "screenshot": "27-7600.png",
+      "measurements": "empty-and-open-properties.json",
+      "retrievedAt": "2026-12-01"
+    },
+    {
+      "nodeId": "27:6838",
+      "width": 1920,
+      "state": "open-answer-and-sort",
+      "context": "27-6838-context.txt",
+      "retrievedAt": "2026-12-01"
+    }
+  ],
+  "states": [
+    {
+      "nodeId": "17:4587",
+      "screenshot": "17-4587.png",
+      "properties": "states.json"
+    },
+    {
+      "nodeId": "27:6207",
+      "screenshot": "27-6207.png"
+    },
+    {
+      "nodeId": "23:4715",
+      "screenshot": "23-4715.png",
+      "context": "sort-context.txt"
+    },
+    {
+      "nodeId": "27:5479",
+      "context": "input-context.txt"
+    }
+  ],
+  "tokens": "token-bindings.json",
+  "sourceStyles": "style-definitions.json",
+  "interactionProperties": "interaction-properties.json",
+  "emptyProperties": "empty-and-open-properties.json"
+}

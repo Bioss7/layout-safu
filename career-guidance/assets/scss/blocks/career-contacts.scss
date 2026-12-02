@@ -1,0 +1,175 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+.career-contacts {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--main-blue-blue-100);
+  color: var(--main-white-white-100);
+}
+.career-contacts > .container {
+  position: relative;
+  z-index: 1;
+}
+.career-contacts__texture {
+  position: absolute;
+  inset: 0;
+  opacity: 0.6000000238418579;
+  filter: blur(25px);
+  transform: scaleX(-1);
+  background-image: url("../../img/contacts/background.png");
+  background-size: 126.93% 127.92%;
+  background-position: 54.32% 62.57%;
+}
+.career-contacts__background {
+  position: absolute;
+  inset: -57px -6px;
+  background-color: var(--main-blue-blue-40-opacity);
+}
+.career-contacts__glow-left,
+.career-contacts__glow-right {
+  position: absolute;
+  width: 662px;
+  height: 662px;
+  pointer-events: none;
+  mix-blend-mode: color-dodge;
+}
+.career-contacts__glow-left {
+  top: -195px;
+  right: -267px;
+}
+.career-contacts__glow-right {
+  top: 360px;
+  left: -211px;
+}
+.career-contacts__glow-left::before,
+.career-contacts__glow-right::before {
+  content: "";
+  position: absolute;
+  inset: -350px;
+  background-repeat: no-repeat;
+}
+.career-contacts__glow-left::before {
+  background-image: url("../../img/contacts/glow-left.svg");
+}
+.career-contacts__glow-right::before {
+  background-image: url("../../img/contacts/glow-right.svg");
+}
+.career-contacts__heading {
+  width: 700px;
+  max-width: 100%;
+  margin-bottom: 40px;
+}
+.career-contacts__title {
+  width: 339px;
+  max-width: 100%;
+  white-space: nowrap;
+  @include text-style("hs-lunaobscura-title-3", display);
+}
+.career-contacts__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.career-contacts__general-info {
+  display: flex;
+  gap: 24px;
+}
+.career-contacts__address,
+.career-contacts__email {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 16px;
+  padding: 12px;
+  padding-left: 14px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-5-opacity);
+  box-shadow: inset 2px 0 var(--main-white-white-40-opacity);
+}
+.career-contacts__label,
+.career-contacts__note {
+  color: var(--main-white-white-70-opacity);
+}
+.career-contacts__address > .career-contacts__label {
+  width: 53px;
+}
+.career-contacts__email > .career-contacts__label {
+  width: 110px;
+}
+.career-contacts__details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.career-contacts__value {
+  @include text-style("montserrat-l-18-semibold");
+}
+.career-contacts__note {
+  @include text-style("montserrat-s-14-medium");
+}
+.career-contacts__experts {
+  display: flex;
+  gap: 20px;
+}
+
+@include breakpoint($bp-992) {
+  .career-contacts__heading,
+  .career-contacts__title,
+  .career-contacts__address > .career-contacts__label,
+  .career-contacts__email > .career-contacts__label {
+    width: 100%;
+    white-space: normal;
+  }
+  .career-contacts__background {
+    inset: 0;
+  }
+  .career-contacts__glow-right {
+    left: -1363px;
+  }
+  .career-contacts__heading {
+    margin-bottom: 24px;
+  }
+  .career-contacts__title {
+    @include text-style("hs-lunaobscura-title-5", display);
+  }
+  .career-contacts__layout {
+    gap: 24px;
+  }
+  .career-contacts__general-info {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .career-contacts__experts {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .career-contacts__texture {
+    background-size: cover;
+    background-position: center;
+  }
+  .career-contacts__glow-left {
+    width: 558px;
+    height: 558px;
+    top: -134px;
+    right: -204px;
+  }
+  .career-contacts__glow-left::before {
+    background-image: url("../../img/contacts/glow-left-390.svg");
+  }
+  .career-contacts__glow-right {
+    left: -1741px;
+  }
+  .career-contacts__title {
+    @include text-style("hs-lunaobscura-subtitle-1", display);
+  }
+  .career-contacts__value {
+    @include text-style("montserrat-m-16-semibold");
+  }
+  .career-contacts__experts {
+    flex-direction: column;
+  }
+}

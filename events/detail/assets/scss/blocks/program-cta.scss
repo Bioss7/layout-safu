@@ -1,0 +1,91 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.program-cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: var(--spacing-4);
+  color: var(--color-surface-white);
+}
+.program-cta--event {
+  padding: var(--spacing-40);
+  background-image: url("../../img/cta/background.png");
+  background-position: center bottom;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.program-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--events-blue-70-opacity);
+  pointer-events: none;
+}
+.program-cta__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-0);
+  width: 100%;
+  padding: var(--spacing-0);
+}
+.program-cta__copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--spacing-16);
+  min-width: 0;
+  padding: var(--spacing-0);
+}
+.program-cta__title {
+  position: relative;
+  top: 6px;
+  font-family: var(--events-display);
+  font-weight: var(--events-regular);
+  font-size: var(--events-heading-size);
+  line-height: var(--events-heading-line);
+  letter-spacing: var(--events-heading-tracking);
+}
+.program-cta__description {
+  color: var(--color-surface-accent-tint);
+  font-weight: var(--events-semibold);
+  font-size: var(--events-subheading-size);
+  line-height: var(--events-subheading-line);
+}
+.program-cta__action {
+  flex-shrink: 0;
+}
+
+@include breakpoint($bp-992) {
+  .program-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-24);
+  }
+}
+@include breakpoint($bp-576) {
+  .program-cta--event {
+    background-size: cover;
+    padding: 16px;
+    background-position: center;
+  }
+  .program-cta__inner {
+    gap: var(--spacing-24);
+  }
+  .program-cta__copy {
+    gap: var(--spacing-24);
+    width: 100%;
+  }
+  .program-cta__title {
+    top: 5px;
+    font-size: var(--events-mobile-heading-size);
+    line-height: var(--events-mobile-heading-line);
+  }
+  .program-cta__description {
+    font-size: var(--events-small-size);
+    line-height: var(--events-small-line);
+  }
+}

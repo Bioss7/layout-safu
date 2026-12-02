@@ -1,0 +1,38 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.06em;
+}
+
+.breadcrumbs__link {
+  flex-shrink: 0;
+  padding-block: 8px;
+  transition: color 160ms;
+
+  &:hover {
+    color: var(--Main-Accent-Accent-100, $blue);
+  }
+
+  &:active {
+    color: #234260;
+  }
+}
+
+.breadcrumbs__icon {
+  flex-shrink: 0;
+}
+
+.breadcrumbs__current {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: normal;
+}

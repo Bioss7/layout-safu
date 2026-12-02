@@ -1,0 +1,104 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.event-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: var(--events-montserrat-14);
+  line-height: var(--events-montserrat-14-line);
+}
+.event-info__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-block: 4px;
+}
+.event-info__row--hero {
+  gap: 16px;
+  padding-block: 8px;
+}
+.event-info__label {
+  color: var(--events-label);
+  font-weight: 500;
+}
+.event-info__value {
+  font-weight: 600;
+  min-width: 0;
+}
+.event-info__label--hero {
+  color: var(--events-white-70);
+}
+.event-info--conditions {
+  font-size: var(--events-montserrat-16);
+  line-height: var(--events-montserrat-16-line);
+}
+.event-info__row--condition {
+  gap: 4px;
+  padding-block: 0;
+}
+.event-info__row--profile {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.event-info__label--profile {
+  padding-block: 8px;
+}
+.event-info__profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.event-info__badge {
+  padding: 8px 12px;
+}
+.event-info__badge--profile {
+  border-radius: 4px;
+  background-color: var(--events-surface);
+}
+@include breakpoint($bp-1200) {
+  .event-info__row--condition {
+    flex-wrap: wrap;
+  }
+}
+@include breakpoint($bp-992) {
+  .event-info__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .event-info__row--hero {
+    padding-block: 8px;
+  }
+}
+@include breakpoint($bp-576) {
+  .event-info--conditions {
+    gap: 12px;
+    font-size: var(--events-montserrat-14);
+    line-height: var(--events-montserrat-14-line);
+  }
+  .event-info__row--condition {
+    padding-block: 4px;
+  }
+  .event-info__badge {
+    padding: 0;
+  }
+  .event-info__row--profile {
+    gap: 12px;
+  }
+  .event-info__row--profile-open {
+    gap: 8px;
+  }
+  .event-info__label--profile {
+    padding: 0;
+  }
+  .event-info__profiles {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .event-info__badge--profile {
+    padding: 8px 12px;
+  }
+}

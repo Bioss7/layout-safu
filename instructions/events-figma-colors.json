@@ -1,0 +1,1038 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "retrievedAt": "2026-12-02",
+  "source": "Figma Plugin API; all local paint styles, local COLOR variables and variables referenced by section 2023:3444",
+  "scope": "Four event detail pages; desktop content authoritative",
+  "variables": [
+    {
+      "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34",
+      "name": "spacing/24",
+      "type": "FLOAT",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": 24
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38",
+      "name": "spacing/40",
+      "type": "FLOAT",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": 40
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26",
+      "name": "spacing/4",
+      "type": "FLOAT",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": 4
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23",
+      "name": "spacing/0",
+      "type": "FLOAT",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": 0
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:1a1ec4487935b7b4464e13b94e1f4459bc94b609/8:32",
+      "name": "spacing/16",
+      "type": "FLOAT",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": 16
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17",
+      "name": "color/surface/white",
+      "type": "COLOR",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:a150c15d05e17934d0e0f88788ee64872846bdea/8:21",
+      "name": "color/surface/accent-tint",
+      "type": "COLOR",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": {
+          "r": 0.9019607901573181,
+          "g": 0.9686274528503418,
+          "b": 0.9921568632125854,
+          "a": 1
+        }
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:e5d26932d6a5f71c034cb235e84d37107702275b/8:6",
+      "name": "color/brand/accent",
+      "type": "COLOR",
+      "remote": true,
+      "collectionId": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "valuesByMode": {
+        "8:0": {
+          "r": 0,
+          "g": 0.6823529601097107,
+          "b": 0.9372549057006836,
+          "a": 1
+        }
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:96:1960",
+      "name": "Theme/1000",
+      "type": "COLOR",
+      "remote": false,
+      "collectionId": "VariableCollectionId:96:1959",
+      "valuesByMode": {
+        "110:0": {
+          "r": 0.1411764770746231,
+          "g": 0.16470588743686676,
+          "b": 0.20000000298023224,
+          "a": 1
+        },
+        "110:2": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:96:1961",
+      "name": "Theme/100",
+      "type": "COLOR",
+      "remote": false,
+      "collectionId": "VariableCollectionId:96:1959",
+      "valuesByMode": {
+        "110:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "110:2": {
+          "r": 0.1411764770746231,
+          "g": 0.16470588743686676,
+          "b": 0.20000000298023224,
+          "a": 1
+        }
+      },
+      "codeSyntax": {}
+    }
+  ],
+  "collections": [
+    {
+      "id": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0",
+      "name": "SAFU Content Builder",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "8:0"
+        }
+      ],
+      "defaultModeId": "8:0"
+    },
+    {
+      "id": "VariableCollectionId:96:1959",
+      "name": "Colors",
+      "modes": [
+        {
+          "name": "Day",
+          "modeId": "110:0"
+        },
+        {
+          "name": "Night",
+          "modeId": "110:2"
+        }
+      ],
+      "defaultModeId": "110:0"
+    }
+  ],
+  "paintStyles": [
+    {
+      "id": "S:7aff98c8371e773f1772131b599f7b052db15b81,",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:41a014fc8591ec51acd7d0590675f2f6e81614ca,",
+      "name": "Main/Accent/Accent 90",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.10196078568696976,
+            "g": 0.7137255072593689,
+            "b": 0.9450980424880981
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:ccff87d22ea7e1f558f9f7575983669c57893e71,",
+      "name": "Main/Accent/Accent 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.20000000298023224,
+            "g": 0.7450980544090271,
+            "b": 0.9490196108818054
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0181febebceefc7aa80dd18acbdee2f956ac3b46,",
+      "name": "Main/Accent/Accent 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3019607961177826,
+            "g": 0.7764706015586853,
+            "b": 0.95686274766922
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c0be67342b63dbaa82cc852213f104a1f7bdd542,",
+      "name": "Main/Accent/Accent 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4000000059604645,
+            "g": 0.8078431487083435,
+            "b": 0.9607843160629272
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:4a5b802f12a6461be3fca34cf1edf567ab01b18e,",
+      "name": "Main/Accent/Accent 50",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.501960813999176,
+            "g": 0.8392156958580017,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:4037759c2ec93f885728fd4d8cf502582c55ec09,",
+      "name": "Main/Accent/Accent 40",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.6000000238418579,
+            "g": 0.8745098114013672,
+            "b": 0.9764705896377563
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:49fcb797a4b4d4704b7a1efd248c5651e8bc0da0,",
+      "name": "Main/Accent/Accent 30",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7019608020782471,
+            "g": 0.9058823585510254,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:734d18a1bd512cd953a50f6a712a1b556bfdddd4,",
+      "name": "Main/Accent/Accent 30% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.30000001192092896,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:91cf163e42611c61028da4d0eb141207a64a64ac,",
+      "name": "Main/Accent/Accent 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.800000011920929,
+            "g": 0.9372549057006836,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:81d744a6dc52f0b0c78cf663debffcfda3aecabf,",
+      "name": "Main/Accent/Accent 10",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9019607901573181,
+            "g": 0.9686274528503418,
+            "b": 0.9921568632125854
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1e56065c7dd588887da4a397c123d5237cf59a52,",
+      "name": "Main/Accent/Accent 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:4c6dc3ba3e7d0e22c5d258d842b9b04dd0002ea6,",
+      "name": "Main/Blue/Blue 90",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:45a3a321ff26b1029888507db71aecd6acd5fad4,",
+      "name": "Main/Blue/Blue 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:50a4f06b0afa901716722f26e32ba7381a3a0446,",
+      "name": "Main/Blue/Blue 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:7e0c22b832a78017948a166ad2f4b9b12263726d,",
+      "name": "Main/Blue/Blue 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4274509847164154,
+            "g": 0.5058823823928833,
+            "b": 0.5843137502670288
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:7372462b906b8dae342a2aa282b4acf04dd4c8a1,",
+      "name": "Main/Blue/Blue 50",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.5215686559677124,
+            "g": 0.5882353186607361,
+            "b": 0.6509804129600525
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e4a41e5f1fbcbe08380875ea88310ecc943068ce,",
+      "name": "Main/Blue/Blue 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:3080bd14bea94278eaf2a7c67b4d154aa6b3b83c,",
+      "name": "Main/Blue/Blue 40",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:5ddef302685375fd9034b91323a0d7347f1db71f,",
+      "name": "Main/Blue/Blue 30",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7137255072593689,
+            "g": 0.7529411911964417,
+            "b": 0.7921568751335144
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b81c4a77389392a7a9af52c4bbd94498a6cb95d7,",
+      "name": "Main/Blue/Blue 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8078431487083435,
+            "g": 0.8352941274642944,
+            "b": 0.8627451062202454
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:a603780e52e6b1e9d73edd1b536a719b333322fd,",
+      "name": "Main/Blue/Blue 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:48e17cfc213c3b0a7604d464c7d294556a1424ee,",
+      "name": "Main/Blue/Blue 10",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9058823585510254,
+            "g": 0.9176470637321472,
+            "b": 0.929411768913269
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:26142ebc75b237bb36ba015d7ed4bdfaa42c39b3,",
+      "name": "Main/Blue/Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "name": "Main/Blue/Blue 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0c0fcd0ded7f00d9928eba4c1e0dab4d6628c81c,",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:163aee7b63c8e4d7c904b95f432078857d8648e7,",
+      "name": "Main/White/White  50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:d3433d9c0d141878efb0c8e06205500a4af1cc3f,",
+      "name": "Main/White/White 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:5e148466c39b724bfe9aeadd2313d7e50a5e0744,",
+      "name": "Main/White/White 20% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0eeb52dc7a24ea25d0225bdfb58e80a2bb3055e3,",
+      "name": "Main/White/White 5% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8a5567373dd2133b2ab639e2778eb7210148ad93,",
+      "name": "Main/Linear/Linear Поступающим",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.1685003638267517,
+                "g": 0.4897441267967224,
+                "b": 0.6490384340286255,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.13725490868091583,
+                "g": 0.6117647290229797,
+                "b": 0.8470588326454163,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.8623676896095276, 0.17590585350990295, -0.007402427028864622],
+            [-0.7596119046211243, 0.8623676896095276, 0.3700515329837799]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:2b002fbe35194a578dfcf21db6e7b6539d3a66ee,",
+      "name": "Main/Linear/Linear Партнеры",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.027829142287373543,
+                "g": 0.22339986264705658,
+                "b": 0.4134615361690521,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.03921568766236305,
+                "g": 0.3176470696926117,
+                "b": 0.5882353186607361,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.8623676896095276, 0.17590585350990295, -0.007402427028864622],
+            [-0.7596119046211243, 0.8623676896095276, 0.3700515329837799]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:851e748ca97b2331ab9ebddb1ef342cea4cdc429,",
+      "name": "Main/Linear/Linear Студенты",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.32937315106391907,
+                "g": 0.6617931723594666,
+                "b": 0.7211538553237915,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.5411764979362488,
+                "g": 0.7333333492279053,
+                "b": 0.7803921699523926,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:772a5061010367ed01757f546290fae723ac8a11,",
+      "name": "Main/Linear/Linear ин студентам",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.5064718723297119,
+                "g": 0.5170757174491882,
+                "b": 0.7980769276618958,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6235294342041016,
+                "g": 0.6235294342041016,
+                "b": 0.8196078538894653,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:db539c3e5b0095a76aa22a2bce37fd5147898c19,",
+      "name": "Main/Linear/Liner Button",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1.1111111640930176, 0.1111111119389534, -0.1111111119389534],
+            [-0.5555555820465088, 0.4444444477558136, 0.5555555820465088]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:fcabd2623c00d918e7a04bcb3eb9caf1c134200e,",
+      "name": "Main/Linear/LinearBord",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.20000000298023224
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.800000011920929
+              },
+              "position": 0.7599999904632568,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:16b215d4c6c6569d0d17f7e014e1d0e9b40ca7f1,",
+      "name": "Main/Linear/Linear доп сотр",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.27084875106811523,
+                "g": 0.4226793348789215,
+                "b": 0.6057692170143127,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.3764705955982208,
+                "g": 0.48627451062202454,
+                "b": 0.6313725709915161,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    }
+  ],
+  "cssMappingPolicy": "Use existing project mappings when exact values match. Empty codeSyntax means Figma defines no Web CSS name; page cache must record its explicit project token mapping."
+}

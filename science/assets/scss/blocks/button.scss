@@ -1,0 +1,138 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.button {
+  @include display-type(14px, 20px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  gap: 10px;
+  max-width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 4px;
+  text-align: center;
+  transition:
+    background-color 160ms,
+    color 160ms;
+
+  &:disabled {
+    color: $white;
+    background-color: #b6c0ca;
+  }
+}
+
+.button__text {
+  position: relative;
+  top: 2px;
+}
+
+.button__icon {
+  flex: 0 0 20px;
+  height: 20px;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.button__icon--right {
+  mask-image: url("../../img/icons/arrow-right.svg");
+}
+
+.button__icon--up-right {
+  mask-image: url("../../img/icons/arrow-up-right.svg");
+}
+
+.button--primary,
+.button--max,
+.button--inverse {
+  color: $white;
+}
+
+.button--primary {
+  background-color: $navy;
+
+  &:hover {
+    background-color: var(--Main-Accent-Accent-100, $blue);
+  }
+
+  &:active {
+    background-color: #234260;
+  }
+}
+
+.button--text {
+  &:hover {
+    color: var(--Main-Accent-Accent-100, $blue);
+  }
+
+  &:active {
+    color: #234260;
+  }
+}
+
+.button--inverse {
+  &:active {
+    color: #b3e7fa;
+  }
+
+  &:focus-visible {
+    outline-color: $white;
+  }
+}
+
+.button--hero {
+  @include display-type(16px, 24px);
+  width: min(278px, 50%);
+  padding: 18px 24px;
+  white-space: nowrap;
+}
+
+.button--details {
+  width: 230px;
+}
+
+.button--card {
+  padding: 10px 0;
+}
+
+.button--max {
+  justify-content: flex-start;
+  width: 100%;
+  background-image: url("../../img/infrastructure/max-background.webp");
+  background-position: right center;
+  background-size: 120.32% 120.32%;
+
+  .button__icon {
+    margin-left: auto;
+  }
+}
+
+.button__max-icon {
+  display: grid;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  justify-items: center;
+}
+
+@include breakpoint($bp-768) {
+  .button--details {
+    width: 180px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .button--hero {
+    @include display-type(14px, 20px);
+    width: 100%;
+    padding: 14px 16px;
+  }
+
+  .section--research-services .section__header .button {
+    width: 100%;
+  }
+}

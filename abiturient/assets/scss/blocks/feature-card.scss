@@ -14,6 +14,8 @@
 
 .feature-card {
   --feature-shade: 0.1;
+  --feature-bottom-start: 50%;
+  --feature-bottom-end: 99.755%;
   position: relative;
   display: flex;
   align-items: flex-end;
@@ -39,7 +41,11 @@
         rgba(0, 0, 0, var(--feature-shade))
       ),
       linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 32.82%),
-      linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.7) 99.75%);
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) var(--feature-bottom-start),
+        rgba(0, 0, 0, 0.7) var(--feature-bottom-end)
+      );
   }
 }
 
@@ -470,13 +476,6 @@
     margin-bottom: 40px;
   }
 
-  .title-2--opportunities {
-    font-size: 28px;
-    line-height: 36px;
-    letter-spacing: 0.04em;
-    text-shadow: none;
-  }
-
   .opportunities-list {
     gap: 16px;
   }
@@ -519,5 +518,56 @@
 
   .feature-card__description .br-1200-above-768 {
     display: none;
+  }
+}
+
+@media (min-width: 1441px) {
+  .feature-card__title {
+    font-size: 32px;
+    line-height: 48px;
+    letter-spacing: 0;
+  }
+  .feature-card__description {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+@include breakpoint($bp-576) {
+  .feature-card__title {
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0;
+  }
+  .feature-card__description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .feature-card {
+    padding: 24px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .feature-card--4 {
+    --feature-bottom-start: 65.335%;
+    --feature-bottom-end: 99.646%;
+  }
+  .feature-card__title {
+    font-weight: var(--abit-display-mobile-weight);
+  }
+}
+@include breakpoint($bp-576) {
+  .feature-card {
+    --feature-shade: 0.5;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .feature-card__arrow {
+    top: 24px;
+    right: 24px;
   }
 }

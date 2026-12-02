@@ -1,0 +1,91 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.service-documents {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+.document-link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-16);
+  min-height: 98px;
+  padding: var(--spacing-24);
+  border-radius: var(--radius-4);
+  background-color: var(--main-white-white-50-opacity);
+  transition: background-color 160ms;
+}
+
+.document-link__body {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+.document-link__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+.document-link__format {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: var(--main-blue-blue-70);
+}
+.document-link__download {
+  flex: 0 0 24px;
+  height: 24px;
+  background-color: currentColor;
+  mask-image: url("../../img/download.svg");
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+}
+.service-document {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-16);
+  min-height: 98px;
+  padding: var(--spacing-24);
+  border-radius: 0 0 var(--radius-4) var(--radius-4);
+  background-color: var(--main-white-white-100);
+}
+.service-document__label {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: var(--spacing-16);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+.service-document__label img,
+.document-link img {
+  flex: 0 0 24px;
+}
+.service-document:hover .button--link {
+  color: var(--main-accent-accent-100);
+}
+@include breakpoint($bp-576) {
+  .document-link {
+    padding: var(--spacing-16);
+    min-height: 82px;
+  }
+  .document-link__title {
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+  }
+  .service-document {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--spacing-16);
+  }
+  .service-document__label {
+    gap: var(--spacing-8);
+    font-size: var(--main-text-body-m-16-regular-font-size);
+    line-height: var(--main-text-body-m-16-regular-line-height);
+  }
+}

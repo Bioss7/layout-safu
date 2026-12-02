@@ -1,0 +1,16 @@
+@use "./vars" as *;
+
+@mixin breakpoint($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin display-type($size, $line-height) {
+  font-family: $display;
+  font-size: $size;
+  line-height: $line-height;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}

@@ -27,7 +27,7 @@ $bp-1200: 1200px;
 $bp-1440: 1440px;
 
 // CSS Custom Properties
-:is(.header, .header-panels, .footer) {
+:is(.header, .header-panels, .footer, .cookie-banner) {
   // fonts
   --font-family: #{$font-family};
   --second-family: #{$second-family};

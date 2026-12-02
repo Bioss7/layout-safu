@@ -1,0 +1,340 @@
+{
+  "fileKey": "gGWAV38qPEesPVNs7IMr4e",
+  "date": "2026-12-01",
+  "coordinateSystem": "Absolute canvas positions minus root-frame position; page coordinates including shared header.",
+  "frames": [
+    {
+      "nodeId": "1:1127",
+      "width": 1920,
+      "height": 5492,
+      "hero": {
+        "nodeId": "1:1159",
+        "x": 100,
+        "y": 320,
+        "width": 1720,
+        "height": 436
+      },
+      "headings": [
+        974,
+        2304,
+        2908,
+        3348,
+        4186
+      ],
+      "request": {
+        "y": 4832,
+        "height": 244
+      },
+      "cardWidths": {
+        "equipment": 418,
+        "services": 418
+      }
+    },
+    {
+      "nodeId": "8:892",
+      "width": 768,
+      "height": 6766,
+      "hero": {
+        "nodeId": "8:894",
+        "x": 32,
+        "y": 216,
+        "width": 704,
+        "height": 620
+      },
+      "headings": [
+        1004,
+        2472,
+        3090,
+        3444,
+        4766
+      ],
+      "request": {
+        "y": 5712,
+        "height": 278
+      },
+      "cardWidths": {
+        "equipment": 344,
+        "services": 344
+      }
+    },
+    {
+      "nodeId": "8:1016",
+      "width": 390,
+      "height": 9836.6328125,
+      "hero": {
+        "nodeId": "8:1018",
+        "x": 16,
+        "y": 260,
+        "width": 358,
+        "height": 880
+      },
+      "headings": [
+        1338,
+        3132,
+        4056,
+        4348,
+        6656
+      ],
+      "request": {
+        "y": 8392,
+        "height": 348
+      },
+      "cardWidths": {
+        "equipment": 358,
+        "services": 344
+      }
+    }
+  ],
+  "states": {
+    "smallPrimary": {
+      "source": "1:3032 → ON_HOVER 1:3036 → ON_PRESS 1:3040",
+      "default": "#0B2D4E",
+      "hover": "#00AEEF",
+      "active": "#234260"
+    },
+    "smallSecondary": {
+      "source": "1:365 → ON_HOVER 1:369 → ON_PRESS 1:373",
+      "default": "#FFFFFF",
+      "hover": "#234260",
+      "active": "#B6C0CA"
+    },
+    "heroApply": {
+      "source": "1:1172 fill override; mainComponent 1:349",
+      "default": "#00AEEF",
+      "hover": "#00AEEF",
+      "active": "#234260"
+    },
+    "largeSecondary": {
+      "source": "1:253 → ON_HOVER 1:257 → ON_PRESS 1:261",
+      "default": "#FFFFFF",
+      "hover": "#00AEEF",
+      "active": "#B6C0CA"
+    },
+    "pagination": {
+      "source": "1:3710 / 1:3717 / 1:3743",
+      "hover": "#00AEEF",
+      "active": "#66CEF5",
+      "selected": "rgba(0,174,239,0.15)"
+    }
+  },
+  "paragraphs": {
+    "source": "8:1055",
+    "mobileParagraphSpacing": 12,
+    "desktopTabletParagraphSpacing": 0
+  },
+  "calculations": [
+    {
+      "selector": ".section--service-intro",
+      "viewport": 1920,
+      "source": "1:4685 header 178; 4:1857 breadcrumbs y224",
+      "actualSharedHeaderHeight": 168,
+      "cssPaddingTop": 56,
+      "formula": "224 - 168 = 56; shared header left unchanged"
+    },
+    {
+      "selector": ".container--service-*",
+      "viewport": 768,
+      "source": "8:894 and section children x32,width704",
+      "sharedContainer": {
+        "x": 16,
+        "width": 736
+      },
+      "cssPaddingInline": 16
+    },
+    {
+      "selector": ".sample-submission__title",
+      "viewport": 1920,
+      "source": "1:1217 single-line layer 919×32",
+      "adjustment": "Preserve single-line layout with white-space:nowrap; restore wrapping at 992px."
+    },
+    {
+      "selector": ".sample-preparation",
+      "source": "1:1228, 8:962, 8:1086; inside accent stroke and padding 24 / 20",
+      "css": "inset 2px shadow instead of layout border",
+      "reason": "Preserve content origin and width: stroke does not consume the Figma padding."
+    }
+  ],
+  "glyphAdjustments": {
+    "method": "Compare dark/white glyph pixel bounds inside equal-coordinate Figma and Chrome crops; layout line boxes unchanged.",
+    "evidence": [
+      "screenshots/science-services-detail/glyph-before.json",
+      "screenshots/science-services-detail/glyph-extra.json"
+    ],
+    "offsets": {
+      "hero": {
+        "390": 5,
+        "768": 6,
+        "1920": 6
+      },
+      "sectionHeading": {
+        "390": 4,
+        "768": 5,
+        "1920": 6
+      },
+      "subtitle": {
+        "390": 3,
+        "768": 4,
+        "1920": 5
+      },
+      "cardTitle": {
+        "390": 4,
+        "768": 4,
+        "1920": 5
+      },
+      "contactName": {
+        "390": 3,
+        "768": 5,
+        "1920": 5
+      }
+    }
+  },
+  "media": [
+    {
+      "file": "assets/img/hero.png",
+      "nodeId": "1:1159",
+      "use": [
+        "Первый экран",
+        "Блок заявки"
+      ],
+      "source": "get_design_context image fill"
+    },
+    {
+      "file": "assets/img/hero-glow.svg",
+      "nodeId": "1:1160",
+      "use": [
+        "Два свечения первого экрана"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/contact.png",
+      "nodeId": "I1:1828;1:1785",
+      "use": [
+        "Контактное лицо"
+      ],
+      "source": "get_design_context image fill; crop preserved from responsive frames"
+    },
+    {
+      "file": "assets/img/equipment-01.png",
+      "nodeId": "I4:1878;1:3925",
+      "use": [
+        "Оборудование"
+      ],
+      "source": "get_design_context image fill"
+    },
+    {
+      "file": "assets/img/equipment-02.png",
+      "nodeId": "I4:1895;1:3925",
+      "use": [
+        "Оборудование"
+      ],
+      "source": "get_design_context image fill"
+    },
+    {
+      "file": "assets/img/equipment-03.png",
+      "nodeId": "I4:1912;1:3925",
+      "use": [
+        "Оборудование"
+      ],
+      "source": "get_design_context image fill"
+    },
+    {
+      "file": "assets/img/document.svg",
+      "nodeId": "I1:6708;1:6700",
+      "use": [
+        "Документы"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/download.svg",
+      "nodeId": "I1:6708;1:6705",
+      "use": [
+        "Скачивание документа"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/globe.svg",
+      "nodeId": "72:1606",
+      "use": [
+        "ГИС Наука"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/arrow-right.svg",
+      "nodeId": "1:3799",
+      "use": [
+        "ГИС Наука",
+        "Похожие услуги"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/arrow-up-right.svg",
+      "nodeId": "1:3801",
+      "use": [
+        "Подготовка проб",
+        "Оборудование"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/breadcrumb-chevron.svg",
+      "nodeId": "4:1857",
+      "use": [
+        "Хлебные крошки"
+      ],
+      "source": "get_design_context"
+    },
+    {
+      "file": "assets/img/pagination-chevron.svg",
+      "nodeId": "4:1836",
+      "use": [
+        "Пагинация оборудования"
+      ],
+      "source": "get_design_context"
+    }
+  ],
+  "responsiveCards": {
+    "source": "I13:2889;1:3929 / I19:3175;1:3929 / I8:998;1:6735 / I8:998;1:6736",
+    "provider": {
+      "fontSize": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0.06
+    },
+    "description": {
+      "fontSize": 16,
+      "lineHeight": 24,
+      "truncation": "disabled"
+    },
+    "equipmentBody": {
+      "height": 208,
+      "titleMaxLines": 3,
+      "descriptionAvailableHeight": {
+        "default": 122,
+        "longTitle": 70
+      }
+    },
+    "firstEquipmentTitle": "Атомно-абсорбционный спектрометр Атомно-абсорбционный"
+  },
+  "glows": {
+    "source": "1:1160,1:1161,8:895,8:896,8:1019,8:1020",
+    "note": "Keep original left coordinates on all viewports; right glow remains outside narrow frames.",
+    "svgSize": [
+      1016,
+      1016
+    ],
+    "svgPositions": [
+      [
+        -406,
+        -167
+      ],
+      [
+        1148,
+        -430
+      ]
+    ]
+  }
+}

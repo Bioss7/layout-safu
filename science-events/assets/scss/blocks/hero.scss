@@ -1,0 +1,127 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  background-color: #0b2d4e;
+  color: var(--main-white-white-100);
+
+  &::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: url("../../img/hero/catalog.png");
+    background-position: center -112px;
+    background-repeat: no-repeat;
+    background-size: max(100%, 1920px) auto;
+    opacity: 0.2;
+    content: "";
+  }
+}
+
+.hero__inner,
+.hero__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero__inner {
+  gap: 56px;
+}
+
+.hero__text {
+  gap: 16px;
+}
+
+.hero__title {
+  @include display-type(48px, 56px);
+  // Верх глифов HS Luna в Chrome на 6px выше Figma при том же line-box.
+  position: relative;
+  top: 6px;
+}
+
+.hero__subtitle {
+  @include display-type(32px, 52px);
+  display: block;
+  margin-top: 16px;
+}
+
+.hero__description {
+  max-width: 919px;
+  color: var(--main-white-white-700-opacity);
+  font-size: 20px;
+  line-height: 28px;
+}
+
+@include breakpoint($bp-992) {
+  .hero::before {
+    background-position: 63% center;
+    background-size: cover;
+  }
+
+  .hero__inner {
+    gap: 32px;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .hero::before {
+    background-position: right center;
+  }
+
+  .hero__inner > .breadcrumbs,
+  .hero__text {
+    margin-inline: 16px;
+  }
+
+  .hero__text {
+    padding-block: 16px 24px;
+  }
+
+  .hero__title {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .hero__subtitle {
+    position: relative;
+    top: -1px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .hero::before {
+    background-position: 97.8% center;
+  }
+
+  .hero__inner {
+    gap: 24px;
+  }
+
+  .hero__inner > .breadcrumbs,
+  .hero__text {
+    margin-inline: 0;
+  }
+
+  .hero__text {
+    padding-block: 0 24px;
+  }
+
+  .hero__title {
+    @include display-type(32px, 52px);
+  }
+
+  .hero__subtitle {
+    @include display-type(20px, 36px);
+    top: -2px;
+    margin-top: 8px;
+  }
+
+  .hero__description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}

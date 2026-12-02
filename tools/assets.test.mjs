@@ -18,6 +18,19 @@ const pages = [
   "template-abiturient",
   "template-international",
 ];
+
+test("Научные каталоги сохраняют собственные пути одинаковых стрелок", async () => {
+  for (const page of ["science-events", "science-services"]) {
+    const html = await readFile(resolve(dist, page, "index.html"), "utf8");
+    const arrows = [...html.matchAll(/<img\b[^>]*src="([^"]*page-chevron\.svg)"[^>]*>/g)];
+    assert.equal(arrows.length, 2, page);
+    for (const [, path] of arrows) {
+      assert.equal(path, "./assets/img/icons/page-chevron.svg");
+      await access(resolve(dist, page, path));
+    }
+    assert.ok(!html.includes("foreign-students/assets/img/hero/chevron-right.svg"));
+  }
+});
 async function files(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
   return (
@@ -37,7 +50,12 @@ test("Ресурсы страниц и общая оболочка собира�
     outputs.every(
       (name) =>
         !/^assets\/(?:css|js)\//.test(name) ||
-        ["assets/css/common.css", "assets/js/header.js", "assets/js/footer.js"].includes(name),
+        [
+          "assets/css/common.css",
+          "assets/js/header.js",
+          "assets/js/footer.js",
+          "assets/js/cookie-banner.js",
+        ].includes(name),
     ),
   );
   await access(resolve(dist, "assets/css/common.css"));

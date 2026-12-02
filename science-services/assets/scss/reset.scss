@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+}
+
+.science-services-page {
+  // В common.scss семантические имена объявлены в области общей оболочки.
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "HS_LunaObscura", sans-serif;
+  --main-accent-accent-100: #00aeef;
+  --main-accent-accent-60: #66cef5;
+  --main-accent-accent-10: #e6f7fd;
+  --main-blue-blue-100: #0b2d4e;
+  --main-blue-blue-90: #234260;
+  --main-blue-blue-70: #546c83;
+  --main-blue-blue-60: #6d8195;
+  --main-blue-blue-30: #b6c0ca;
+  --main-blue-blue-500-opacity: rgba(11, 45, 78, 0.5);
+  --main-blue-blue-100-opacity: rgba(11, 45, 78, 0.1);
+  --main-white-white-100: #ffffff;
+  --main-white-white-700-opacity: rgba(255, 255, 255, 0.7);
+  --main-white-white-200-opacity: rgba(255, 255, 255, 0.2);
+
+  // Имена Figma и соответствия общим стилям сохранены в instructions/science-services-figma-colors.json.
+  --color-surface-white: var(--main-white-white-100);
+  --color-surface-accent-tint: var(--main-accent-accent-10);
+  --spacing-4: 4px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-60: 60px;
+  --science-services-blue-5-opacity: rgba(11, 45, 78, 0.05);
+  --science-services-blue-70-opacity: rgba(11, 45, 78, 0.7);
+  --science-services-accent-10-opacity: rgba(0, 174, 239, 0.1);
+  --science-services-accent-15-opacity: rgba(0, 174, 239, 0.15);
+  --science-services-accent-20-opacity: rgba(0, 174, 239, 0.2);
+  color: var(--main-blue-blue-100);
+  background-color: #edf4fa;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.science-services-page,
+.science-services-page + .footer {
+  --science-services-linear-bord: linear-gradient(
+    90deg,
+    var(--main-white-white-200-opacity) 0%,
+    rgba(255, 255, 255, 0.8) 76%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+}
+
+.science-services-page,
+.science-services-page *,
+.science-services-page *::before,
+.science-services-page *::after {
+  box-sizing: border-box;
+}
+
+.science-services-page :where(h1, h2, h3, p, ul) {
+  margin: 0;
+}
+
+.science-services-page :where(ul) {
+  padding: 0;
+  list-style: none;
+}
+
+.science-services-page :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.science-services-page :where(button, input) {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.science-services-page button {
+  cursor: pointer;
+}
+
+.science-services-page img {
+  display: block;
+}
+
+.science-services-page [hidden] {
+  display: none;
+}
+
+.science-services-page :focus-visible {
+  outline: 2px solid var(--main-accent-accent-100);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .science-services-page :where(a, button, img) {
+    transition: none;
+  }
+}

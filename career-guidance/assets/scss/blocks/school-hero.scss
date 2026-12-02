@@ -1,0 +1,144 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+.school-hero__breadcrumbs {
+  width: 408px;
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand-navy);
+  min-height: 40px;
+  margin-bottom: 56px;
+}
+.school-hero__breadcrumbs > a,
+.school-hero__breadcrumbs > span {
+  display: block;
+  padding-block: 8px;
+}
+.school-hero__breadcrumbs span {
+  display: block;
+}
+.school-hero__breadcrumbs > a:first-child {
+  width: 67px;
+}
+.school-hero__breadcrumbs > a:nth-of-type(2) {
+  width: 111px;
+}
+.school-hero__breadcrumbs > span {
+  width: 150px;
+}
+.school-hero__chevron {
+  flex-shrink: 0;
+}
+.school-hero__content {
+  padding: 40px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+}
+.school-hero__layout {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.school-hero__copy {
+  flex: 1;
+  min-width: 0;
+}
+.school-hero__heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.school-hero__title {
+  overflow-wrap: anywhere;
+  @include text-style("hs-lunaobscura-title-1", display);
+}
+.school-hero__introduction {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 737px;
+}
+.school-hero__lead {
+  @include text-style("montserrat-xxl-20-semibold");
+  max-width: 711px;
+}
+.school-hero__text {
+  @include text-style("montserrat-l-18-medium");
+  color: var(--main-blue-blue-70-opacity);
+}
+.school-hero__logo {
+  background-color: var(--main-blue-blue-5-opacity);
+  flex: 0 0 280px;
+  width: 280px;
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.school-hero__logo img {
+  position: absolute;
+  width: 100%;
+  max-width: none;
+  height: 125%;
+  left: -0.09%;
+  top: -21.28%;
+}
+
+@include breakpoint($bp-992) {
+  .school-hero__breadcrumbs {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+  .school-hero__content {
+    padding: 24px;
+  }
+  .school-hero__layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+  .school-hero__heading-group {
+    gap: 16px;
+  }
+  .school-hero__title {
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: 0.06em;
+  }
+  .school-hero__introduction {
+    gap: 16px;
+    max-width: none;
+  }
+  .school-hero__lead {
+    max-width: none;
+  }
+  .school-hero__logo {
+    flex-basis: auto;
+    align-self: center;
+  }
+}
+@include breakpoint($bp-576) {
+  .school-hero__breadcrumbs {
+    row-gap: 0;
+  }
+  .school-hero__content {
+    padding: 16px;
+  }
+  .school-hero__title {
+    @include text-style("hs-lunaobscura-title-4", display);
+  }
+  .school-hero__lead {
+    @include text-style("montserrat-l-18-semibold");
+  }
+  .school-hero__text {
+    @include text-style("montserrat-m-16-regular");
+  }
+  .school-hero__logo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+}

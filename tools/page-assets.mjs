@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, relative, resolve } from "node:path";
+import { renderResearchCenterPreview } from "../science/research-center/render-preview.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const owners = [
@@ -12,13 +13,25 @@ const owners = [
   "partners",
   "stp",
   "schoolchildren",
+  "career-guidance",
+  "questions-and-answers",
+  "science",
+  "science-events",
+  "science-services",
+  "science-services/detail",
   "events",
   "international",
   "foreign-students",
   "events/detail",
+  "events/overview-tour",
+  "events/university-day",
+  "events/open-day",
+  "events/pro-safu",
+  "events/pro-safu/detail",
   "template-main",
   "template-abiturient",
   "template-international",
+  "science/research-center",
 ];
 const posix = (path) => path.replaceAll("\\", "/");
 const local = (path) => posix(relative(root, path));
@@ -26,12 +39,14 @@ const stylesheetOwners = Object.fromEntries(
   owners.filter(Boolean).map((owner) => [owner.replaceAll("/", "-"), owner]),
 );
 
-export function renderSharedHtml(html, overlay = false, schoolchildren = false) {
+export function renderSharedHtml(html, overlay = false, schoolchildren = false, science = false) {
   const shared = html.replace(/<!-- safu:(header|footer) -->/g, (_, block) =>
-    readFileSync(resolve(root, "assets/html", `${block}.html`), "utf8").replaceAll(
-      "{{headerModifier}}",
-      `${overlay ? " header--overlay" : ""}${schoolchildren ? " header--schoolchildren" : ""}`,
-    ),
+    readFileSync(resolve(root, "assets/html", `${block}.html`), "utf8")
+      .replaceAll(
+        "{{headerModifier}}",
+        `${overlay ? " header--overlay" : ""}${schoolchildren ? " header--schoolchildren" : ""}${science ? " header--science" : ""}`,
+      )
+      .replaceAll("{{footerModifier}}", science ? " footer--science" : ""),
   );
   // Самостоятельная оболочка будущего отдельного шаблона Битрикс.
   return shared.replace(/<!-- foreign-students:(header|footer) -->/g, (_, block) =>
@@ -71,7 +86,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -94,11 +109,24 @@ export function pageAssets() {
         const pageDirectory = dirname(context.filename);
         const overlay =
           posix(context.filename) === posix(resolve(root, "index.html")) ||
-          /[\\/](?:abiturient|students|partners|stp|schoolchildren)[\\/]index\.html$/.test(
+          /[\\/](?:abiturient|students|partners|stp|schoolchildren|career-guidance)[\\/]index\.html$/.test(
             context.filename,
           );
-        const schoolchildren = /[\\/]schoolchildren[\\/]index\.html$/.test(context.filename);
-        html = renderSharedHtml(html, overlay, schoolchildren);
+        const schoolchildren = /[\\/](?:schoolchildren|career-guidance)[\\/]index\.html$/.test(
+          context.filename,
+        );
+        const science = posix(context.filename) === posix(resolve(root, "science/index.html"));
+        html = renderSharedHtml(html, overlay, schoolchildren, science);
+        if (
+          !local(context.filename).startsWith("ui/") &&
+          !html.includes('class="cookie-banner js-cookie-banner"')
+        ) {
+          const banner = readFileSync(resolve(root, "assets/html/cookie-banner.html"), "utf8");
+          html = html.replace(/<\/body>/i, `${banner}\n</body>`);
+        }
+        html = html.replace(/<!-- safu:research-center(-without-stats)? -->/g, (_, withoutStats) =>
+          renderResearchCenterPreview(!withoutStats),
+        );
         // Относительные ссылки работают и в dev, и после размещения dist в подкаталоге.
         html = html
           .replace(
@@ -115,6 +143,17 @@ export function pageAssets() {
             return before + path + after;
           });
         if (!building) return html;
+        // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
+        if (
+          /[\\/](?:science|science-events|science-services(?:[\\/]detail)?)[\\/]index\.html$/.test(
+            context.filename,
+          )
+        ) {
+          html = html.replace(
+            /<(?:img|source)\b[^>]*>/g,
+            (tag) => `<!-- safu-built:${Buffer.from(tag).toString("base64")} -->`,
+          );
+        }
         // CSS собирается отдельными входами, чтобы Vite не смешивал общий и страничный код.
         return html.replace(
           /<link\b[^>]*href="[^"]*\/assets\/(?:scss\/[^"/]+\.scss|vendor\/[^"/]+\.css)"[^>]*>|<script\b[^>]*src="[^"]*\/assets\/(?:js|vendor)\/[^"?]+\.js"[^>]*><\/script>/g,
@@ -129,7 +168,11 @@ export function pageAssets() {
       server.watcher.add(resolve(root, "assets/html"));
       server.watcher.add(resolve(root, "foreign-students/assets/html"));
       server.watcher.on("change", (file) => {
-        if (local(file).startsWith("assets/html/") || local(file).startsWith("foreign-students/assets/html/")) server.ws.send({ type: "full-reload" });
+        if (
+          local(file).startsWith("assets/html/") ||
+          local(file).startsWith("foreign-students/assets/html/")
+        )
+          server.ws.send({ type: "full-reload" });
       });
     },
     generateBundle: {

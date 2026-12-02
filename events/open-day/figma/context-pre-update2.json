@@ -1,0 +1,4047 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "date": "2026-12-02",
+  "method": "Figma Plugin API direct node properties",
+  "contentPolicy": "1920 is the content and section source on all widths; mobile supplies styling only, by explicit user decision",
+  "frames": [
+    {
+      "width": 1920,
+      "nodes": [
+        {
+          "id": "2069:6046",
+          "name": "1920",
+          "type": "FRAME",
+          "parentId": "2023:3444",
+          "x": 7684,
+          "y": 179,
+          "width": 1920,
+          "height": 2930,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9529411792755127,
+                "g": 0.9607843160629272,
+                "b": 0.9647058844566345
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 80,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6047",
+          "name": "Hero",
+          "type": "FRAME",
+          "parentId": "2069:6046",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 798,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "COLOR_DODGE",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.8563758730888367,
+                  0,
+                  0.11042849719524384
+                ],
+                [
+                  0,
+                  1.2981020212173462,
+                  -0.07132146507501602
+                ]
+              ],
+              "imageHash": "2ba5cbd1bb598af1bd71230ae9e8d1d3d2a9d27e"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": "mixed",
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6050",
+          "name": "MainCard",
+          "type": "FRAME",
+          "parentId": "2069:6047",
+          "x": 100,
+          "y": 320,
+          "width": 1720,
+          "height": 478,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.7878656983375549,
+                  0,
+                  0.11529248207807541
+                ],
+                [
+                  0,
+                  0.5748578310012817,
+                  0.13654984533786774
+                ]
+              ],
+              "imageHash": "672edf79edb5996af12a866340b60aa8b156e596"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6052",
+          "name": "IMG",
+          "type": "FRAME",
+          "parentId": "2069:6050",
+          "x": 1121,
+          "y": -1,
+          "width": 599,
+          "height": 479,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.699999988079071,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "450055c5143996b6010519db8a3818f159e48519"
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.666748046875,
+                  0,
+                  0.1666259765625
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "b132077caf1c072fd8e4a6edc527474dd297b019"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6055",
+          "name": "TextContent",
+          "type": "FRAME",
+          "parentId": "2069:6050",
+          "x": 60,
+          "y": 48,
+          "width": 1014,
+          "height": 382,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6057",
+          "name": "Tags",
+          "type": "FRAME",
+          "parentId": "2069:6056",
+          "x": 0,
+          "y": 0,
+          "width": 282,
+          "height": 32,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6069",
+          "name": "Title",
+          "type": "TEXT",
+          "parentId": "2069:6056",
+          "x": 0,
+          "y": 48,
+          "width": 759,
+          "height": 112,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 40,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 56
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:2b3e068eef2b0a1ccdabc9d351bd2d52eaa4cf6e,",
+          "characters": "День открытых дверей САФУ",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6070",
+          "name": "Text",
+          "type": "TEXT",
+          "parentId": "2069:6056",
+          "x": 0,
+          "y": 176,
+          "width": 1014,
+          "height": 48,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:e7133f087b7dab8606e95b416488ff0b5f031d82,",
+          "characters": "Дни открытых дверей – это возможность увидеть университет изнутри, познакомиться с направлениями подготовки, посетить аудитории и лаборатории и задать вопросы о поступлении специалистам приемной комиссии\r",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6072",
+          "name": "dl.event-hero__metadata",
+          "type": "FRAME",
+          "parentId": "2069:6071",
+          "x": 0,
+          "y": 0,
+          "width": 459,
+          "height": 60,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2086:2219",
+          "name": "Frame 3",
+          "type": "FRAME",
+          "parentId": "2069:6071",
+          "x": 0,
+          "y": 84,
+          "width": 715,
+          "height": 50,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2086:2220",
+          "name": "Button",
+          "type": "INSTANCE",
+          "parentId": "2086:2219",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 50,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2086:2221",
+          "name": "dt.event-detail__label",
+          "type": "TEXT",
+          "parentId": "2086:2229",
+          "x": 0,
+          "y": 0,
+          "width": 124,
+          "height": 20,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1.4153004884719849,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:ac2eb610e45ae64215e83a7483681bebc35e7eec,",
+          "characters": "Вход свободный",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2086:2227",
+          "name": "dt.event-detail__label",
+          "type": "TEXT",
+          "parentId": "2086:2229",
+          "x": 0,
+          "y": 24,
+          "width": 341,
+          "height": 16,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1.4153004884719849,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 12,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:aa200d0649d1592b482de31718e270aca3f46a83,",
+          "characters": "Регистрация для организованных групп от 5 человек",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6082",
+          "name": "section.event-about",
+          "type": "FRAME",
+          "parentId": "2069:6081",
+          "x": 0,
+          "y": 0,
+          "width": 850.5,
+          "height": 480,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 28,
+          "paddingRight": 28,
+          "paddingBottom": 28,
+          "paddingLeft": 28,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6084",
+          "name": "h2.event-about__title",
+          "type": "TEXT",
+          "parentId": "2069:6083",
+          "x": 0,
+          "y": 0,
+          "width": 428,
+          "height": 52,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+          "characters": "О мероприятии",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6085",
+          "name": "p.event-about__description",
+          "type": "TEXT",
+          "parentId": "2069:6082",
+          "x": 28,
+          "y": 100,
+          "width": 750,
+          "height": 352,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "fontSize": 20,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 28
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:d3b861dd18223c5b5a8201886da705666bcf2b36,",
+          "characters": "Во время мероприятия будет возможность ознакомиться с правилами приема в университет в текущем году. Старшеклассники, их родители и педагоги получат информацию о существующих направлениях подготовки (специальностях) высших школ, институтов и колледжей САФУ.\nВ рамках Дня открытых дверей можно будет посетить интерактивные площадки высших школ, институтов и колледжей, динамичные локации студенческих объединений, задать вопросы об обучении и студенческой жизни, получить актуальные ответы от руководителей структурных подразделений, преподавателей и современных студентов, по предварительной записи посетить экскурсии в лабораториях и корпусах САФУ.",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6086",
+          "name": "section.event-conditions",
+          "type": "FRAME",
+          "parentId": "2069:6081",
+          "x": 869.5,
+          "y": 0,
+          "width": 850.5,
+          "height": 476,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 28,
+          "paddingRight": 28,
+          "paddingBottom": 28,
+          "paddingLeft": 28,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6088",
+          "name": "h2.event-conditions__title",
+          "type": "TEXT",
+          "parentId": "2069:6087",
+          "x": 0,
+          "y": 0,
+          "width": 493,
+          "height": 52,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+          "characters": "условия участия",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6089",
+          "name": "dl.event-conditions__list",
+          "type": "FRAME",
+          "parentId": "2069:6086",
+          "x": 28,
+          "y": 100,
+          "width": 794.5,
+          "height": 220,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6090",
+          "name": "div.event-detail--period",
+          "type": "FRAME",
+          "parentId": "2069:6089",
+          "x": 0,
+          "y": 0,
+          "width": 542,
+          "height": 40,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [
+            {
+              "type": "BACKGROUND_BLUR",
+              "visible": true,
+              "radius": 141.53004455566406,
+              "boundVariables": {},
+              "blurType": "NORMAL"
+            },
+            {
+              "type": "INNER_SHADOW",
+              "visible": false,
+              "radius": 0,
+              "boundVariables": {},
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "offset": {
+                "x": 0,
+                "y": -5.6612019538879395
+              },
+              "spread": 0,
+              "blendMode": "NORMAL"
+            }
+          ],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6094",
+          "name": "dd.event-detail__value",
+          "type": "TEXT",
+          "parentId": "2069:6093",
+          "x": 12,
+          "y": 8,
+          "width": 339,
+          "height": 24,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 600,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+          "characters": "В период осенних и весенних каникул\r",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6099",
+          "name": "dd.event-detail__value",
+          "type": "TEXT",
+          "parentId": "2069:6098",
+          "x": 12,
+          "y": 8,
+          "width": 58,
+          "height": 24,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 600,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+          "characters": "1-2 дня",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2093:1461",
+          "name": "div.event-detail--profile",
+          "type": "FRAME",
+          "parentId": "2069:6089",
+          "x": 0,
+          "y": 88,
+          "width": 794.5,
+          "height": 132,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [
+            {
+              "type": "BACKGROUND_BLUR",
+              "visible": true,
+              "radius": 141.53004455566406,
+              "boundVariables": {},
+              "blurType": "NORMAL"
+            },
+            {
+              "type": "INNER_SHADOW",
+              "visible": false,
+              "radius": 0,
+              "boundVariables": {},
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "offset": {
+                "x": 0,
+                "y": -5.6612019538879395
+              },
+              "spread": 0,
+              "blendMode": "NORMAL"
+            }
+          ],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2093:1463",
+          "name": "Frame 1",
+          "type": "FRAME",
+          "parentId": "2093:1461",
+          "x": 0,
+          "y": 44,
+          "width": 794.5,
+          "height": 88,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2093:1464",
+          "name": "div.event-detail__value-container",
+          "type": "FRAME",
+          "parentId": "2093:1463",
+          "x": 0,
+          "y": 0,
+          "width": 151,
+          "height": 40,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9529411792755127,
+                "g": 0.9607843160629272,
+                "b": 0.9647058844566345
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6124",
+          "name": "section.event-outcomes",
+          "type": "FRAME",
+          "parentId": "2069:6123",
+          "x": 100,
+          "y": 0,
+          "width": 1720,
+          "height": 452,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 40,
+          "paddingTop": 28,
+          "paddingRight": 28,
+          "paddingBottom": 28,
+          "paddingLeft": 28,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6126",
+          "name": "h2.event-outcomes__title",
+          "type": "TEXT",
+          "parentId": "2069:6125",
+          "x": 0,
+          "y": 0,
+          "width": 366,
+          "height": 52,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+          "characters": "В результате",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6127",
+          "name": "Frame 2",
+          "type": "FRAME",
+          "parentId": "2069:6124",
+          "x": 28,
+          "y": 120,
+          "width": 1664,
+          "height": 304,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6129",
+          "name": "li.event-outcome--student-life",
+          "type": "FRAME",
+          "parentId": "2069:6128",
+          "x": 0,
+          "y": 0,
+          "width": 1664,
+          "height": 64,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.05000000074505806,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:4134570ae1dc5276f0a799f4f091027b64235a8e,2706:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "paddingLeft": 20,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6131",
+          "name": "p.event-outcome__description",
+          "type": "TEXT",
+          "parentId": "2069:6130",
+          "x": 0,
+          "y": 0,
+          "width": 1624,
+          "height": 24,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+          "characters": "Узнаете об образовательных возможностях САФУ и инфраструктуре университета: лабораториях, научных центрах, социальных объектах и кампусе «Арктическая звезда».",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6667",
+          "name": "KIT::Marketing/CTA::Type=Light, Theme=Light, State=Default, Viewport=1280",
+          "type": "FRAME",
+          "parentId": "2069:6645",
+          "x": 100,
+          "y": 0,
+          "width": 1720,
+          "height": 174,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": -0.3700000047683716,
+                "contrast": 1,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1.000012993812561,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0.5732393860816956,
+                  0.21338029205799103
+                ]
+              ],
+              "imageHash": "1d270b0d585c533e1c3af7fee84ec7102791bdd9"
+            },
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.699999988079071,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          },
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 24,
+          "paddingTop": 40,
+          "paddingRight": 40,
+          "paddingBottom": 40,
+          "paddingLeft": 40,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6670",
+          "name": "Title",
+          "type": "TEXT",
+          "parentId": "2069:6669",
+          "x": 0,
+          "y": 0,
+          "width": 1381,
+          "height": 52,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17"
+                }
+              }
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17"
+              }
+            ]
+          },
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+          "characters": "подать заявку на участие",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6671",
+          "name": "Description",
+          "type": "TEXT",
+          "parentId": "2069:6669",
+          "x": 0,
+          "y": 68,
+          "width": 974,
+          "height": 26,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 18,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:7e67fb36d2631438e8a1ebf127a4fb8af70fe16e,",
+          "characters": "Организованным группам от пяти человек нужно заранее заполнить отдельную форму регистрации.",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6673",
+          "name": "CTA",
+          "type": "INSTANCE",
+          "parentId": "2069:6672",
+          "x": 0,
+          "y": 0,
+          "width": 259,
+          "height": 60,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:e5d26932d6a5f71c034cb235e84d37107702275b/8:6"
+                }
+              }
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e5d26932d6a5f71c034cb235e84d37107702275b/8:6"
+              }
+            ]
+          },
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 18,
+          "paddingRight": 24,
+          "paddingBottom": 18,
+          "paddingLeft": 24,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6146",
+          "name": "section.event-contacts",
+          "type": "FRAME",
+          "parentId": "2069:6145",
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 290,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.6000000238418579,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.7878656983375549,
+                  0,
+                  0.11529248207807541
+                ],
+                [
+                  0,
+                  0.7817105054855347,
+                  0.13654984533786774
+                ]
+              ],
+              "imageHash": "672edf79edb5996af12a866340b60aa8b156e596"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 40,
+          "paddingRight": 100,
+          "paddingBottom": 40,
+          "paddingLeft": 100,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6149",
+          "name": "div.event-contacts__container",
+          "type": "FRAME",
+          "parentId": "2069:6146",
+          "x": 1820,
+          "y": 40,
+          "width": 1720,
+          "height": 210,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 40,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6151",
+          "name": "h2.event-contacts__title",
+          "type": "TEXT",
+          "parentId": "2069:6150",
+          "x": 0,
+          "y": 0,
+          "width": 271,
+          "height": 52,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 52
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+          "characters": "Контакты",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6153",
+          "name": "div.event-contacts__phone",
+          "type": "FRAME",
+          "parentId": "2069:6152",
+          "x": 0,
+          "y": 0,
+          "width": 557.3333129882812,
+          "height": 118,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.05000000074505806,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:a7d2060b391f0cc6f90ecfa0f67178c938a34c07,2084:31",
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokeStyleId": "S:517f803912fa288bcc2b5ef5b36532e1f69970d9,2084:30",
+          "strokeWeight": "mixed",
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 12,
+          "paddingRight": 12,
+          "paddingBottom": 12,
+          "paddingLeft": 12,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6156",
+          "name": "a.event-contacts__phone-link",
+          "type": "TEXT",
+          "parentId": "2069:6155",
+          "x": 0,
+          "y": 0,
+          "width": 531.3333129882812,
+          "height": 26,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "fontSize": 18,
+          "fontWeight": 600,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:b7f6d8b65bd491d3aa31e3c7e2ca1b0040b2e0d8,2:22",
+          "characters": "8 (8182) 21-61-31",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6157",
+          "name": "p.event-contacts__phone-note",
+          "type": "TEXT",
+          "parentId": "2069:6155",
+          "x": 0,
+          "y": 34,
+          "width": 531.3333129882812,
+          "height": 20,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.699999988079071,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:70ed6029d42f7cb495a73fc52f2c9b76d19b8e3a,2:29",
+          "characters": "доб. 1210 — приёмная комиссия Архангельска",
+          "layoutAlign": "STRETCH"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "nodes": [
+        {
+          "id": "2069:6170",
+          "name": "390",
+          "type": "FRAME",
+          "parentId": "2023:3444",
+          "x": 9641,
+          "y": 179,
+          "width": 390,
+          "height": 5468.6328125,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9529411792755127,
+                "g": 0.9607843160629272,
+                "b": 0.9647058844566345
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 70,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6171",
+          "name": "Hero",
+          "type": "FRAME",
+          "parentId": "2069:6170",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 1271,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 32,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6174",
+          "name": "MainCard",
+          "type": "FRAME",
+          "parentId": "2069:6171",
+          "x": 16,
+          "y": 296,
+          "width": 358,
+          "height": 975,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.12383335828781128,
+                  0,
+                  0.43808332085609436
+                ],
+                [
+                  0,
+                  0.8897764086723328,
+                  0
+                ]
+              ],
+              "imageHash": "672edf79edb5996af12a866340b60aa8b156e596"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6177",
+          "name": "TextContent",
+          "type": "FRAME",
+          "parentId": "2069:6174",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 736,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 40,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6178",
+          "name": "Tags",
+          "type": "FRAME",
+          "parentId": "2069:6177",
+          "x": 16,
+          "y": 16,
+          "width": 326,
+          "height": 32,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6190",
+          "name": "Text",
+          "type": "FRAME",
+          "parentId": "2069:6177",
+          "x": 16,
+          "y": 64,
+          "width": 326,
+          "height": 248,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6191",
+          "name": "Title",
+          "type": "TEXT",
+          "parentId": "2069:6190",
+          "x": 0,
+          "y": 0,
+          "width": 326,
+          "height": 64,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:b138becd9fd2c1a1e2dc4b5a2b9ac26bdd7589bf,",
+          "characters": "День открытых дверей САФУ",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6192",
+          "name": "Text",
+          "type": "TEXT",
+          "parentId": "2069:6190",
+          "x": 0,
+          "y": 80,
+          "width": 326,
+          "height": 168,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:e7133f087b7dab8606e95b416488ff0b5f031d82,",
+          "characters": "Дни открытых дверей – это возможность увидеть университет изнутри, познакомиться с направлениями подготовки, посетить аудитории и лаборатории и задать вопросы о поступлении специалистам приемной комиссии\r",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6193",
+          "name": "InfoButton",
+          "type": "FRAME",
+          "parentId": "2069:6177",
+          "x": 16,
+          "y": 328,
+          "width": 326,
+          "height": 226,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6195",
+          "name": "Infotag",
+          "type": "FRAME",
+          "parentId": "2069:6194",
+          "x": 0,
+          "y": 0,
+          "width": 326,
+          "height": 84,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [
+            {
+              "type": "BACKGROUND_BLUR",
+              "visible": true,
+              "radius": 141.53004455566406,
+              "boundVariables": {},
+              "blurType": "NORMAL"
+            },
+            {
+              "type": "INNER_SHADOW",
+              "visible": false,
+              "radius": 0,
+              "boundVariables": {},
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "offset": {
+                "x": 0,
+                "y": -5.6612019538879395
+              },
+              "spread": 0,
+              "blendMode": "NORMAL"
+            }
+          ],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 0,
+          "paddingBottom": 8,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2086:2230",
+          "name": "Frame 4",
+          "type": "FRAME",
+          "parentId": "2069:6177",
+          "x": 16,
+          "y": 570,
+          "width": 326,
+          "height": 126,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2086:2231",
+          "name": "Button",
+          "type": "INSTANCE",
+          "parentId": "2086:2230",
+          "x": 0,
+          "y": 0,
+          "width": 326,
+          "height": 50,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2086:2232",
+          "name": "dt.event-detail__label",
+          "type": "TEXT",
+          "parentId": "2086:2230",
+          "x": 63.5,
+          "y": 58,
+          "width": 199,
+          "height": 20,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1.4153004884719849,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+          "characters": "Вход свободный",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2086:2237",
+          "name": "dt.event-detail__label",
+          "type": "TEXT",
+          "parentId": "2086:2230",
+          "x": 19,
+          "y": 86,
+          "width": 288,
+          "height": 40,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1.4153004884719849,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+          "characters": "Регистрация для организованных групп от 5 человек",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6205",
+          "name": "IMG",
+          "type": "FRAME",
+          "parentId": "2069:6174",
+          "x": 0,
+          "y": 736,
+          "width": 358,
+          "height": 239,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.699999988079071,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "450055c5143996b6010519db8a3818f159e48519"
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.666748046875,
+                  0,
+                  0.1666259765625
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "b132077caf1c072fd8e4a6edc527474dd297b019"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6207",
+          "name": "section.event-about",
+          "type": "FRAME",
+          "parentId": "2069:6206",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 760,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6209",
+          "name": "h2.event-about__title",
+          "type": "TEXT",
+          "parentId": "2069:6208",
+          "x": 0,
+          "y": 0,
+          "width": 321,
+          "height": 32,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e83bac135135809190e4d47a1e01c200d327654b,2:5",
+          "characters": "О мероприятии",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6210",
+          "name": "p.event-about__description",
+          "type": "TEXT",
+          "parentId": "2069:6207",
+          "x": 16,
+          "y": 68,
+          "width": 326,
+          "height": 676,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "fontSize": 18,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:5cb9d7065622379e74c52d060953d5d2ce48bef8,2:24",
+          "characters": "Во время мероприятия будет возможность ознакомиться с правилами приема в университет в текущем году. Старшеклассники, их родители и педагоги получат информацию о существующих направлениях подготовки (специальностях) высших школ, институтов и колледжей САФУ. \nВ рамках Дня открытых дверей можно будет посетить интерактивные площадки высших школ, институтов и колледжей, динамичные локации студенческих объединений, задать вопросы об обучении и студенческой жизни, получить актуальные ответы от руководителей структурных подразделений, преподавателей и современных студентов, по предварительной записи посетить экскурсии в лабораториях и корпусах САФУ.",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6211",
+          "name": "section.event-conditions",
+          "type": "FRAME",
+          "parentId": "2069:6206",
+          "x": 0,
+          "y": 779,
+          "width": 358,
+          "height": 484,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6212",
+          "name": "h2.event-conditions__title",
+          "type": "TEXT",
+          "parentId": "2069:6211",
+          "x": 16,
+          "y": 16,
+          "width": 326,
+          "height": 64,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e83bac135135809190e4d47a1e01c200d327654b,2:5",
+          "characters": "условия участия",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6213",
+          "name": "dl.event-conditions__list",
+          "type": "FRAME",
+          "parentId": "2069:6211",
+          "x": 16,
+          "y": 100,
+          "width": 326,
+          "height": 368,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6214",
+          "name": "div.event-detail--period",
+          "type": "FRAME",
+          "parentId": "2069:6213",
+          "x": 0,
+          "y": 0,
+          "width": 326,
+          "height": 56,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [
+            {
+              "type": "BACKGROUND_BLUR",
+              "visible": true,
+              "radius": 141.53004455566406,
+              "boundVariables": {},
+              "blurType": "NORMAL"
+            },
+            {
+              "type": "INNER_SHADOW",
+              "visible": false,
+              "radius": 0,
+              "boundVariables": {},
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "offset": {
+                "x": 0,
+                "y": -5.6612019538879395
+              },
+              "spread": 0,
+              "blendMode": "NORMAL"
+            }
+          ],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 4,
+          "paddingRight": 0,
+          "paddingBottom": 4,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6215",
+          "name": "dt.event-detail__label",
+          "type": "TEXT",
+          "parentId": "2069:6214",
+          "x": 0,
+          "y": 4,
+          "width": 153,
+          "height": 20,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.23529411852359772,
+                "g": 0.34117648005485535,
+                "b": 0.4431372582912445
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1.4153004884719849,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+          "characters": "Период проведения",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6216",
+          "name": "dd.event-detail__value",
+          "type": "TEXT",
+          "parentId": "2069:6214",
+          "x": 0,
+          "y": 32,
+          "width": 326,
+          "height": 20,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "fontSize": 14,
+          "fontWeight": 600,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+          "characters": "В период осенних и весенних каникул\r",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6222",
+          "name": "Frame 1",
+          "type": "FRAME",
+          "parentId": "2069:6220",
+          "x": 0,
+          "y": 32,
+          "width": 326,
+          "height": 196,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6223",
+          "name": "div.event-detail__value-container",
+          "type": "FRAME",
+          "parentId": "2069:6222",
+          "x": 0,
+          "y": 0,
+          "width": 135,
+          "height": 36,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9529411792755127,
+                "g": 0.9607843160629272,
+                "b": 0.9647058844566345
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6250",
+          "name": "section.event-outcomes",
+          "type": "FRAME",
+          "parentId": "2069:6170",
+          "x": 16,
+          "y": 2674,
+          "width": 358,
+          "height": 752,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6251",
+          "name": "h2.event-outcomes__title",
+          "type": "TEXT",
+          "parentId": "2069:6250",
+          "x": 16,
+          "y": 16,
+          "width": 274,
+          "height": 32,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e83bac135135809190e4d47a1e01c200d327654b,2:5",
+          "characters": "В результате",
+          "layoutAlign": "INHERIT"
+        },
+        {
+          "id": "2069:6253",
+          "name": "li.event-outcome--student-life",
+          "type": "FRAME",
+          "parentId": "2069:6252",
+          "x": 0,
+          "y": 0,
+          "width": 326,
+          "height": 176,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.05000000074505806,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:4134570ae1dc5276f0a799f4f091027b64235a8e,2706:1",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 20,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6255",
+          "name": "p.event-outcome__description",
+          "type": "TEXT",
+          "parentId": "2069:6254",
+          "x": 0,
+          "y": 0,
+          "width": 294,
+          "height": 144,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3294117748737335,
+                "g": 0.42352941632270813,
+                "b": 0.5137255191802979
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:cf4642ad54eaa3362bc3c6374cdbb4d987da9207,2084:5",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 500,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+          "characters": "Подробнее познакомитесь с направлениями подготовки и специальностями, чтобы осознанно выбрать будущую профессиональную деятельность.",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6681",
+          "name": "KIT::Marketing/CTA::Type=Light, Theme=Light, State=Default, Viewport=1280",
+          "type": "FRAME",
+          "parentId": "2069:6680",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 266,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": -0.3700000047683716,
+                "contrast": 1,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1.000012993812561,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0.5732393860816956,
+                  0.21338029205799103
+                ]
+              ],
+              "imageHash": "1d270b0d585c533e1c3af7fee84ec7102791bdd9"
+            },
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.699999988079071,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {
+            "itemSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          },
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 24,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "layoutAlign": "INHERIT",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6692",
+          "name": "h2.event-outcomes__title",
+          "type": "TEXT",
+          "parentId": "2069:6681",
+          "x": 16,
+          "y": 16,
+          "width": 326,
+          "height": 64,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e83bac135135809190e4d47a1e01c200d327654b,2:5",
+          "characters": "подать заявку на участие",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6682",
+          "name": "Content",
+          "type": "FRAME",
+          "parentId": "2069:6681",
+          "x": 16,
+          "y": 104,
+          "width": 326,
+          "height": 146,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {
+            "paddingLeft": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingTop": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingRight": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "paddingBottom": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "topRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomLeftRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "bottomRightRadius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            },
+            "counterAxisSpacing": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+            }
+          },
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6685",
+          "name": "Description",
+          "type": "TEXT",
+          "parentId": "2069:6683",
+          "x": 0,
+          "y": 0,
+          "width": 326,
+          "height": 72,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9019607901573181,
+                "g": 0.9686274528503418,
+                "b": 0.9921568632125854
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:a150c15d05e17934d0e0f88788ee64872846bdea/8:21"
+                }
+              }
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:a150c15d05e17934d0e0f88788ee64872846bdea/8:21"
+              }
+            ]
+          },
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "fontSize": 16,
+          "fontWeight": 600,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:82b1fecfa62c4f4f60f23a96672ee459b356bcc2,",
+          "characters": "Организованным группам от пяти человек нужно заранее заполнить отдельную форму регистрации.",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6694",
+          "name": "Button",
+          "type": "INSTANCE",
+          "parentId": "2069:6682",
+          "x": 0,
+          "y": 96,
+          "width": 326,
+          "height": 50,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:7aff98c8371e773f1772131b599f7b052db15b81,",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER"
+        },
+        {
+          "id": "2069:6268",
+          "name": "section.event-contacts",
+          "type": "FRAME",
+          "parentId": "2069:6267",
+          "x": 390,
+          "y": 0,
+          "width": 390,
+          "height": 540,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            },
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 0.6000000238418579,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.7878656983375549,
+                  0,
+                  0.11529248207807541
+                ],
+                [
+                  0,
+                  0.7817105054855347,
+                  0.13654984533786774
+                ]
+              ],
+              "imageHash": "672edf79edb5996af12a866340b60aa8b156e596"
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 20,
+          "paddingRight": 16,
+          "paddingBottom": 20,
+          "paddingLeft": 16,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6271",
+          "name": "div.event-contacts__container",
+          "type": "FRAME",
+          "parentId": "2069:6268",
+          "x": 374,
+          "y": 20,
+          "width": 358,
+          "height": 500,
+          "fills": [],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 0,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6272",
+          "name": "h2.event-contacts__title",
+          "type": "TEXT",
+          "parentId": "2069:6271",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 32,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "fontWeight": 400,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:e83bac135135809190e4d47a1e01c200d327654b,2:5",
+          "characters": "Контакты",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "2069:6274",
+          "name": "div.event-contacts__phone",
+          "type": "FRAME",
+          "parentId": "2069:6273",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 138,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.05000000074505806,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:a7d2060b391f0cc6f90ecfa0f67178c938a34c07,2084:31",
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.20000000298023224,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokeStyleId": "S:517f803912fa288bcc2b5ef5b36532e1f69970d9,2084:30",
+          "strokeWeight": "mixed",
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "cornerRadius": 4,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 12,
+          "paddingRight": 12,
+          "paddingBottom": 12,
+          "paddingLeft": 12,
+          "layoutAlign": "STRETCH",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN"
+        },
+        {
+          "id": "2069:6277",
+          "name": "a.event-contacts__phone-link",
+          "type": "TEXT",
+          "parentId": "2069:6276",
+          "x": 0,
+          "y": 0,
+          "width": 332,
+          "height": 26,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "strokeWeight": 1,
+          "effects": [],
+          "effectStyleId": "",
+          "opacity": 1,
+          "boundVariables": {},
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "fontSize": 18,
+          "fontWeight": 600,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:b7f6d8b65bd491d3aa31e3c7e2ca1b0040b2e0d8,2:22",
+          "characters": "+7 (8182) 21-61-00",
+          "layoutAlign": "STRETCH"
+        }
+      ]
+    }
+  ],
+  "reaudit": {
+    "date": "2026-12-02",
+    "report": "../../../screenshots/event-reaudit/open-day/review.json",
+    "source": "Fresh Plugin API and audit1920/390 screenshots",
+    "correctedFindings": [
+      {
+        "id": "desktop-hero-glow-order",
+        "sourceNodes": [
+          "2069:6052",
+          "2069:6053",
+          "2069:6054",
+          "2069:6055"
+        ],
+        "selector": ".hero__glow / .hero__picture / .hero__content"
+      },
+      {
+        "id": "mobile-breadcrumb-tracking",
+        "sourceNodes": [
+          "I2101:2375;130:19074;130:19068"
+        ],
+        "selector": ".breadcrumbs__link",
+        "expected": {
+          "mobilePx": 0,
+          "desktopPx": 0.96
+        }
+      },
+      {
+        "id": "contacts-glow-backdrop",
+        "sourceNodes": [
+          "2069:6148",
+          "2069:6167"
+        ],
+        "selector": ".contacts__decoration / .contacts__glow"
+      },
+      {
+        "id": "mobile-paragraph-gap",
+        "sourceNodes": [
+          "2069:6210"
+        ],
+        "selector": ".event-panel--about .event-panel__description + .event-panel__description",
+        "expected": {
+          "mobileGap": 26,
+          "mobileBodyHeight": 676,
+          "mobilePanelHeight": 760,
+          "desktopGap": 16
+        },
+        "calculation": "mobile flex gap20 + second paragraph margin6 =26; source U+2028 plus newline creates one blank line at26px. Desktop paragraphSpacing16 preserved."
+      },
+      {
+        "id": "mobile-profile-gap",
+        "sourceNodes": [
+          "2069:6220"
+        ],
+        "selector": ".event-info__row--profile-open",
+        "expected": 8
+      }
+    ],
+    "sourceChangedSinceInitialCache": false,
+    "textCorrespondence": "../../../screenshots/event-reaudit/text-correspondence-b.json",
+    "textRows": 94,
+    "textStyleMismatches": 0,
+    "textCoverage": "All main text roles on1920/390: breadcrumbs, hero, panel, conditions, outcomes, CTA, contacts; common shell excluded. Source text styling retained with desktop content by role.",
+    "finalDistVerified": true,
+    "runtimeEvidence": "../../../screenshots/event-reaudit/open-day/after-geometry.json"
+  }
+}

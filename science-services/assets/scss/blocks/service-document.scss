@@ -1,0 +1,44 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.service-document {
+  background-color: var(--main-white-white-100);
+}
+
+.service-document__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 50px;
+  gap: var(--spacing-16);
+
+  &:hover .button--link {
+    color: var(--main-accent-accent-100);
+  }
+}
+
+.service-document__label {
+  display: flex;
+  gap: var(--spacing-16);
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+
+  &::before {
+    flex: 0 0 24px;
+    height: 24px;
+    background-color: currentColor;
+    mask-image: url("../../img/icons/globe.svg");
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    content: "";
+  }
+}
+
+@include breakpoint($bp-576) {
+  .service-document__link {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

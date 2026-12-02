@@ -1,0 +1,65 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+.breadcrumbs img {
+  flex-shrink: 0;
+}
+
+.breadcrumbs__link {
+  flex-shrink: 0;
+  padding-block: 8px;
+  transition: color 160ms;
+  &:hover {
+    color: var(--main-accent-accent-100);
+  }
+}
+
+.breadcrumbs__current {
+  min-width: 0;
+  padding-block: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+.breadcrumbs__link--compact,
+.breadcrumbs img.breadcrumbs__compact-chevron {
+  display: none;
+}
+
+@include breakpoint($bp-576) {
+  .breadcrumbs {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+
+  .breadcrumbs__link--compact,
+  .breadcrumbs img.breadcrumbs__compact-chevron {
+    display: block;
+  }
+
+  .breadcrumbs__current {
+    overflow: visible;
+    white-space: normal;
+  }
+}
+
+.breadcrumbs {
+  margin-bottom: 56px;
+}
+@include breakpoint($bp-992) {
+  .breadcrumbs {
+    margin-bottom: 32px;
+  }
+}

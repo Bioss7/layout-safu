@@ -1,8 +1,368 @@
 {
   "schemaVersion": 1,
-  "auditedPages": ["abiturient", "students", "partners", "stp", "international"],
+  "auditedPages": [
+    "abiturient",
+    "students",
+    "partners",
+    "stp",
+    "international",
+    "science",
+    "science-events",
+    "science-services",
+    "career-guidance",
+    "questions-and-answers",
+    "science-services-detail",
+    "events-detail",
+    "events-overview-tour",
+    "events-university-day",
+    "events-open-day",
+    "events-pro-safu",
+    "events-pro-safu-detail"
+  ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
+    {
+      "id": "school-hero",
+      "name": "Первый экран профориентации",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Первый экран профориентации",
+      "files": [
+        "career-guidance/index.html",
+        "career-guidance/assets/scss/blocks/school-hero.scss"
+      ],
+      "reuseSource": {
+        "page": "schoolchildren",
+        "id": "school-hero",
+        "files": ["schoolchildren/index.html", "schoolchildren/assets/scss/blocks/school-hero.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "Карточка профориентационного мероприятия",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Карточка профориентационного мероприятия",
+      "files": ["career-guidance/index.html", "career-guidance/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "event-card",
+        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "step-card",
+      "name": "Шаг записи на мероприятие",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Шаг записи на мероприятие",
+      "files": ["career-guidance/index.html", "career-guidance/assets/scss/blocks/step-card.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "step-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
+      }
+    },
+    {
+      "id": "contact-card",
+      "name": "Контактная карточка",
+      "origin": "existing",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Контактная карточка",
+      "files": [
+        "career-guidance/index.html",
+        "career-guidance/assets/scss/blocks/contact-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science",
+        "id": "contact-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/contact-card.scss"]
+      }
+    },
+    {
+      "id": "career-contacts",
+      "name": "Контактный блок профориентации",
+      "origin": "new",
+      "page": "career-guidance",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "career-guidance-figma-100-1491",
+      "purpose": "Расположение контактных карточек и сведений профориентации",
+      "files": [
+        "career-guidance/index.html",
+        "career-guidance/assets/scss/blocks/career-contacts.scss"
+      ]
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация каталогов центра",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Независимое переключение страниц каталогов",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/pagination.scss",
+        "science/research-center/assets/js/catalog-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "partner-logos",
+      "name": "Бегущая строка логотипов партнёров",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Два ряда логотипов партнёров с бесшовной прокруткой",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/partner-logos.scss",
+        "science/research-center/assets/js/partner-logos.js"
+      ],
+      "reuseSource": {
+        "page": "partners",
+        "id": "partner-logos",
+        "files": [
+          "partners/index.html",
+          "partners/assets/scss/blocks/partner-network.scss",
+          "partners/assets/js/logos.js"
+        ]
+      }
+    },
+    {
+      "id": "center-catalog-card",
+      "name": "Карточка услуги или проекта",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка услуги или проекта",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss"
+      ]
+    },
+    {
+      "id": "publication-card",
+      "name": "Карточка публикации",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка публикации",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss"
+      ]
+    },
+    {
+      "id": "center-gallery",
+      "name": "Фотогалерея центра",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Фотогалерея центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss",
+        "science/research-center/assets/scss/blocks/reviews-slider.scss",
+        "science/research-center/assets/js/center-gallery.js"
+      ],
+      "reuseSource": {
+        "page": "main",
+        "id": "reviews-slider",
+        "files": [
+          "index.html",
+          "main/assets/js/reviews-slider.js",
+          "main/assets/scss/blocks/review.scss",
+          "main/assets/scss/blocks/common.scss"
+        ]
+      }
+    },
+    {
+      "id": "life-card",
+      "name": "Карточка новости",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка новости",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-news.scss"
+      ],
+      "reuseSource": {
+        "page": "main",
+        "id": "life-card",
+        "files": ["index.html", "main/assets/scss/blocks/life.scss"]
+      }
+    },
+    {
+      "id": "center-contact",
+      "name": "Заявка и контакты",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Заявка и контакты",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-sections.scss"
+      ]
+    },
+    {
+      "id": "researcher-card",
+      "name": "Карточка члена команды центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Имя, степень, специализация и ссылка на профиль",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center-team.scss"
+      ]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки научного центра",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Навигационная цепочка страницы центра или лаборатории",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "breadcrumbs",
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "center-hero",
+      "name": "Первый экран научного центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Первый экран научного центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "stat-card",
+      "name": "Показатель центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Показатель центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "center-about",
+      "name": "Описание и компетенции центра",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Описание и компетенции центра",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "accordion",
+      "name": "Аккордеон направлений и задач",
+      "origin": "existing",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Аккордеон направлений и задач",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss",
+        "science/research-center/assets/js/accordion.js"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "accordion",
+        "files": [
+          "abiturient/index.html",
+          "abiturient/assets/scss/blocks/accordion.scss",
+          "abiturient/assets/js/accordion.js"
+        ]
+      }
+    },
+    {
+      "id": "laboratory-card",
+      "name": "Карточка лаборатории",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Карточка лаборатории",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
+    {
+      "id": "document-link",
+      "name": "Ссылка на документ",
+      "origin": "new",
+      "page": "science-research-center",
+      "addedAt": "2026-11-27",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Ссылка на документ",
+      "files": [
+        "science/research-center/render-preview.mjs",
+        "science/research-center/assets/scss/blocks/center.scss"
+      ]
+    },
     {
       "id": "applicant-hero",
       "name": "Hero абитуриента",
@@ -367,7 +727,7 @@
       "addedAt": null,
       "phase": null,
       "taskId": null,
-      "purpose": "Слайдер отзывов",
+      "purpose": "Четыре уникальные истории с адаптивной навигацией",
       "files": [
         "abiturient/index.html",
         "abiturient/assets/scss/blocks/reviews.scss",
@@ -387,7 +747,7 @@
       "addedAt": null,
       "phase": null,
       "taskId": null,
-      "purpose": "Карточка отзыва",
+      "purpose": "Карточка истории выпускника: фото, сведения и текст",
       "files": [
         "abiturient/index.html",
         "abiturient/assets/scss/blocks/reviews.scss",
@@ -1281,13 +1641,13 @@
     },
     {
       "id": "hero",
-      "name": "Первый экран",
+      "name": "Первый экран мероприятия",
       "origin": "existing",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Первый экран",
+      "purpose": "Первый экран мероприятия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"],
       "reuseSource": {
         "page": "events",
@@ -1313,13 +1673,13 @@
     },
     {
       "id": "button",
-      "name": "Кнопки",
+      "name": "Кнопки и ссылки CTA",
       "origin": "existing",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Кнопки",
+      "purpose": "Кнопки и ссылки CTA",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"],
       "reuseSource": {
         "page": "events",
@@ -1328,30 +1688,14 @@
       }
     },
     {
-      "id": "event-card",
-      "name": "Карточка мероприятия",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Карточка мероприятия",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-card.scss"],
-      "reuseSource": {
-        "page": "events",
-        "id": "event-card",
-        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
-      }
-    },
-    {
       "id": "contacts",
-      "name": "Контакты",
+      "name": "Контакты мероприятия",
       "origin": "existing",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Контакты",
+      "purpose": "Контакты мероприятия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"],
       "reuseSource": {
         "page": "events",
@@ -1360,134 +1704,37 @@
       }
     },
     {
-      "id": "contact-form",
-      "name": "Форма регистрации",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Форма регистрации",
-      "files": [
-        "events/detail/index.html",
-        "events/detail/assets/scss/blocks/contact-form.scss",
-        "events/detail/assets/js/registration-form.js"
-      ],
-      "reuseSource": {
-        "page": "events",
-        "id": "contact-form",
-        "files": [
-          "events/index.html",
-          "events/assets/scss/blocks/contact-form.scss",
-          "events/assets/js/question-form.js"
-        ]
-      }
-    },
-    {
-      "id": "form-field",
-      "name": "Поле формы",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Поле формы",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/form-field.scss"],
-      "reuseSource": {
-        "page": "events",
-        "id": "form-field",
-        "files": ["events/index.html", "events/assets/scss/blocks/form-field.scss"]
-      }
-    },
-    {
-      "id": "demo-menu",
-      "name": "Меню проверки состояний",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Меню проверки состояний",
-      "files": [
-        "events/detail/index.html",
-        "events/detail/assets/scss/blocks/demo-menu.scss",
-        "events/detail/assets/js/demo-menu.js"
-      ],
-      "reuseSource": {
-        "page": "events",
-        "id": "demo-menu",
-        "files": [
-          "events/index.html",
-          "events/assets/scss/blocks/demo-menu.scss",
-          "events/assets/js/demo-menu.js"
-        ]
-      }
-    },
-    {
       "id": "event-info",
-      "name": "Сведения о мероприятии",
+      "name": "Условия участия",
       "origin": "new",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Сведения о мероприятии",
+      "purpose": "Условия участия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
     },
     {
       "id": "event-panel",
-      "name": "Содержательные панели детальной",
+      "name": "Содержательные панели мероприятия",
       "origin": "new",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Содержательные панели детальной",
+      "purpose": "Содержательные панели мероприятия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
     },
     {
-      "id": "feature-card",
-      "name": "Текстовый пункт программы встречи",
-      "origin": "new",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Текстовый пункт программы встречи",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/feature-card.scss"]
-    },
-    {
       "id": "step-card",
-      "name": "Шаг подачи заявки",
+      "name": "Результат участия",
       "origin": "new",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Шаг подачи заявки",
+      "purpose": "Результат участия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
-    },
-    {
-      "id": "event-location",
-      "name": "Адрес и статическая карта",
-      "origin": "new",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Адрес и статическая карта",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-location.scss"]
-    },
-    {
-      "id": "related-events",
-      "name": "Похожие мероприятия",
-      "origin": "new",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Похожие мероприятия",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/related-events.scss"]
     },
     {
       "id": "hero",
@@ -1793,10 +2040,7 @@
       "reuseSource": {
         "page": "international",
         "id": "hero",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/hero.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/hero.scss"]
       }
     },
     {
@@ -1815,10 +2059,7 @@
       "reuseSource": {
         "page": "international",
         "id": "pagination",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/pagination.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/pagination.scss"]
       }
     },
     {
@@ -1830,17 +2071,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка преимуществ",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "feature-card",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/feature-card.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/feature-card.scss"]
       }
     },
     {
@@ -1852,17 +2087,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Статистика университета",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "international",
         "id": "statistics",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/statistics.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/statistics.scss"]
       }
     },
     {
@@ -1874,17 +2103,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка показателя",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "international",
         "id": "stat-card",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/statistics.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/statistics.scss"]
       }
     },
     {
@@ -1896,17 +2119,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка поступления",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "study-card",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/admission.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/admission.scss"]
       }
     },
     {
@@ -1918,17 +2135,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка студенческой жизни",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "students",
         "id": "student-life-card",
-        "files": [
-          "students/index.html",
-          "students/assets/scss/blocks/student-life.scss"
-        ]
+        "files": ["students/index.html", "students/assets/scss/blocks/student-life.scss"]
       }
     },
     {
@@ -1940,17 +2151,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка новости",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"],
       "reuseSource": {
         "page": "international",
         "id": "life-card",
-        "files": [
-          "international/index.html",
-          "international/assets/scss/blocks/life.scss"
-        ]
+        "files": ["international/index.html", "international/assets/scss/blocks/life.scss"]
       }
     },
     {
@@ -1970,10 +2175,7 @@
       "reuseSource": {
         "page": "abiturient",
         "id": "reviews-slider",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/reviews.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/reviews.scss"]
       }
     },
     {
@@ -1985,17 +2187,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка отзыва",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "review-card",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/reviews.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/reviews.scss"]
       }
     },
     {
@@ -2015,10 +2211,7 @@
       "reuseSource": {
         "page": "abiturient",
         "id": "accordion",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/accordion.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/accordion.scss"]
       }
     },
     {
@@ -2030,17 +2223,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карта контактов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "contact-map",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/contacts.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/contacts.scss"]
       }
     },
     {
@@ -2052,17 +2239,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Строка контактов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "contact-item",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/contacts.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/contacts.scss"]
       }
     },
     {
@@ -2074,17 +2255,11 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Ссылка контактов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ],
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"],
       "reuseSource": {
         "page": "abiturient",
         "id": "contact-link",
-        "files": [
-          "abiturient/index.html",
-          "abiturient/assets/scss/blocks/contacts.scss"
-        ]
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/contacts.scss"]
       }
     },
     {
@@ -2096,10 +2271,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Преимущества",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "city-life",
@@ -2110,10 +2282,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Жизнь в Архангельске",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "city-card",
@@ -2124,10 +2293,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Карточка о городе",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "admissions",
@@ -2138,10 +2304,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Поступление",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "program-cta",
@@ -2152,10 +2315,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Выбор программы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "university-video",
@@ -2166,10 +2326,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Видео об университете",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/content.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
     },
     {
       "id": "testimonials",
@@ -2180,10 +2337,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Истории студентов",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "faq",
@@ -2194,10 +2348,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Частые вопросы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "application",
@@ -2208,10 +2359,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Предварительная заявка",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "application-form",
@@ -2222,10 +2370,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Форма заявки",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "contacts",
@@ -2236,10 +2381,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Контакты",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/lower.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/lower.scss"]
     },
     {
       "id": "site-header",
@@ -2250,10 +2392,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Шапка страницы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "mobile-menu",
@@ -2264,10 +2403,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Мобильное меню",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "student-search",
@@ -2278,10 +2414,7 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Поиск страницы",
-      "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
-      ]
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
     },
     {
       "id": "site-footer",
@@ -2292,10 +2425,1937 @@
       "phase": "implementation",
       "taskId": "foreign-students",
       "purpose": "Подвал страницы",
+      "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/shell.scss"]
+    },
+    {
+      "id": "science-hero",
+      "name": "Первый экран",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Первый экран",
+      "files": ["science/index.html", "science/assets/scss/blocks/science-hero.scss"]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Хлебные крошки",
+      "files": ["science/index.html", "science/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "breadcrumbs",
+        "files": ["events/index.html", "events/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки с иконками",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Кнопки и ссылки с иконками",
+      "files": ["science/index.html", "science/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "button",
+        "files": ["events/index.html", "events/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "marquee",
+      "name": "Бегущая строка показателей",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Бегущая строка показателей",
+      "files": ["science/index.html", "science/assets/scss/blocks/marquee.scss"],
+      "reuseSource": {
+        "page": "main",
+        "id": "marquee",
+        "files": ["index.html", "main/assets/scss/blocks/marquee.scss"]
+      }
+    },
+    {
+      "id": "research-direction",
+      "name": "Карточка направления",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка направления",
+      "files": ["science/index.html", "science/assets/scss/blocks/research-direction.scss"]
+    },
+    {
+      "id": "infrastructure-card",
+      "name": "Карточка лаборатории",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка лаборатории",
+      "files": ["science/index.html", "science/assets/scss/blocks/infrastructure-card.scss"]
+    },
+    {
+      "id": "service-card",
+      "name": "Карточка услуги",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка услуги",
+      "files": ["science/index.html", "science/assets/scss/blocks/service-card.scss"]
+    },
+    {
+      "id": "person-card",
+      "name": "Карточка учёного",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка учёного",
+      "files": ["science/index.html", "science/assets/scss/blocks/person-card.scss"],
+      "reuseSource": {
+        "page": "international",
+        "id": "person-card",
+        "files": ["international/index.html", "international/assets/scss/blocks/people.scss"]
+      }
+    },
+    {
+      "id": "environment-card",
+      "name": "Карточка научной среды",
+      "origin": "new",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка научной среды",
+      "files": ["science/index.html", "science/assets/scss/blocks/environment-card.scss"]
+    },
+    {
+      "id": "life-card",
+      "name": "Карточка новости",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка новости",
+      "files": ["science/index.html", "science/assets/scss/blocks/life-card.scss"],
+      "reuseSource": {
+        "page": "international",
+        "id": "life-card",
+        "files": ["international/index.html", "international/assets/scss/blocks/life.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "Карточка мероприятия",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Карточка мероприятия",
+      "files": ["science/index.html", "science/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "event-card",
+        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "contact-card",
+      "name": "Контактная карточка",
+      "origin": "existing",
+      "page": "science",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-1920-768-390",
+      "purpose": "Контактная карточка",
+      "files": ["science/index.html", "science/assets/scss/blocks/contact-card.scss"],
+      "reuseSource": {
+        "page": "international",
+        "id": "contact-card",
+        "files": ["international/index.html", "international/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Каталог научных мероприятий: hero",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Первый экран с фоном из Figma",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "hero",
+        "files": ["events/index.html", "events/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Каталог научных мероприятий: breadcrumbs",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Навигация по разделу «Наука»",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "breadcrumbs",
+        "files": ["events/index.html", "events/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Каталог научных мероприятий: catalog",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Поиск, сортировка и локальная выдача",
       "files": [
-        "foreign-students/index.html",
-        "foreign-students/assets/scss/blocks/shell.scss"
+        "science-events/index.html",
+        "science-events/assets/scss/blocks/catalog.scss",
+        "science-events/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "catalog",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/catalog.scss",
+          "events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Каталог научных мероприятий: filters",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Панель шести фильтров",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/filters.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "filters",
+        "files": ["events/index.html", "events/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Каталог научных мероприятий: topic-select",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Клавиатурный выбор фильтров и сортировки",
+      "files": [
+        "science-events/index.html",
+        "science-events/assets/scss/blocks/topic-select.scss",
+        "science-events/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "topic-select",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/topic-select.scss",
+          "events/assets/js/topic-select.js"
+        ]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "Каталог научных мероприятий: event-card",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Карточка научного мероприятия с датой и метаданными",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "science",
+        "id": "event-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Каталог научных мероприятий: button",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Поиск, сброс и ссылка карточки",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "science",
+        "id": "button",
+        "files": ["science/index.html", "science/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Каталог научных мероприятий: pagination",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Навигация по страницам выдачи",
+      "files": ["science-events/index.html", "science-events/assets/scss/blocks/pagination.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Каталог научных мероприятий: demo-menu",
+      "origin": "existing",
+      "page": "science-events",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-events-figma-3-5541",
+      "purpose": "Меню демонстрационных состояний каталога",
+      "files": [
+        "science-events/index.html",
+        "science-events/assets/scss/blocks/demo-menu.scss",
+        "science-events/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/demo-menu.scss",
+          "events/assets/js/demo-menu.js"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Вводная секция каталога",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Вводная секция каталога",
+      "files": ["science-services/index.html", "science-services/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "hero",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Навигационная цепочка",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Навигационная цепочка",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "breadcrumbs",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Поиск и выдача услуг",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Поиск и выдача услуг",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/catalog.scss",
+        "science-services/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "catalog",
+        "files": [
+          "science-events/index.html",
+          "science-events/assets/scss/blocks/catalog.scss",
+          "science-events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Панель фильтров услуг",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Панель фильтров услуг",
+      "files": ["science-services/index.html", "science-services/assets/scss/blocks/filters.scss"],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "filters",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Мультивыбор фильтров и сортировка",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Мультивыбор фильтров и сортировка",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/topic-select.scss",
+        "science-services/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "topic-select",
+        "files": [
+          "science-events/index.html",
+          "science-events/assets/scss/blocks/topic-select.scss",
+          "science-events/assets/js/topic-select.js"
+        ]
+      }
+    },
+    {
+      "id": "service-card",
+      "name": "Карточка услуги и стоимость",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Карточка услуги и стоимость",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/service-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science",
+        "id": "service-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/service-card.scss"]
+      }
+    },
+    {
+      "id": "service-document",
+      "name": "Ссылка на ГИС Наука",
+      "origin": "new",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Ссылка на ГИС Наука",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/service-document.scss"
       ]
+    },
+    {
+      "id": "service-request",
+      "name": "Блок подбора услуги",
+      "origin": "new",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Блок подбора услуги",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/service-request.scss"
+      ]
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки каталога",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Кнопки и ссылки каталога",
+      "files": ["science-services/index.html", "science-services/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "button",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Навигация по выдаче",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Навигация по выдаче",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/pagination.scss"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "pagination",
+        "files": ["science-events/index.html", "science-events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню демонстрационных состояний",
+      "origin": "existing",
+      "page": "science-services",
+      "addedAt": "2026-11-30",
+      "phase": "implementation",
+      "taskId": "science-services-figma-8-928",
+      "purpose": "Меню демонстрационных состояний",
+      "files": [
+        "science-services/index.html",
+        "science-services/assets/scss/blocks/demo-menu.scss",
+        "science-services/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "science-events",
+        "id": "demo-menu",
+        "files": [
+          "science-events/index.html",
+          "science-events/assets/scss/blocks/demo-menu.scss",
+          "science-events/assets/js/demo-menu.js"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Первый экран",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "hero",
+        "files": ["events/index.html", "events/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "faq",
+      "name": "Список и пустой результат",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Список и пустой результат",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/faq.scss"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "faq",
+        "files": ["abiturient/index.html", "abiturient/assets/scss/blocks/accordion.scss"]
+      }
+    },
+    {
+      "id": "faq-rubrics",
+      "name": "Рубрики и мобильный поиск",
+      "origin": "new",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Рубрики и мобильный поиск",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/faq-rubrics.scss",
+        "questions-and-answers/assets/js/faq-rubrics.js"
+      ]
+    },
+    {
+      "id": "filters",
+      "name": "Поиск и выбор сортировки",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Поиск и выбор сортировки",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/filters.scss",
+        "questions-and-answers/assets/js/catalog.js",
+        "questions-and-answers/assets/js/sort.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "filters",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/filters.scss",
+          "events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "accordion",
+      "name": "Вопрос и ответ",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Вопрос и ответ",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/accordion.scss",
+        "questions-and-answers/assets/js/accordion.js"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "accordion",
+        "files": [
+          "abiturient/index.html",
+          "abiturient/assets/scss/blocks/accordion.scss",
+          "abiturient/assets/js/accordion.js"
+        ]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация вопросов",
+      "origin": "existing",
+      "page": "questions-and-answers",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": "faq-figma-3-2382",
+      "purpose": "Пагинация вопросов",
+      "files": [
+        "questions-and-answers/index.html",
+        "questions-and-answers/assets/scss/blocks/pagination.scss",
+        "questions-and-answers/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/pagination.scss",
+          "events/assets/js/catalog.js"
+        ]
+      }
+    },
+    {
+      "id": "center-heading",
+      "name": "Заголовки секций",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Заголовки секций; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/section.scss"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "center-heading",
+        "files": ["science/research-center/assets/scss/blocks/center.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Кнопки и ссылки; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "button",
+        "files": ["science-services/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Хлебные крошки; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "breadcrumbs",
+        "files": ["science-services/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "person-card",
+      "name": "Контактное лицо",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Контактное лицо; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/person-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science",
+        "id": "person-card",
+        "files": ["science/assets/scss/blocks/person-card.scss"]
+      }
+    },
+    {
+      "id": "document-link",
+      "name": "Документы услуги",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Документы услуги; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/document-link.scss"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "document-link",
+        "files": ["science/research-center/assets/scss/blocks/center.scss"]
+      }
+    },
+    {
+      "id": "service-document",
+      "name": "Ссылка на ГИС Наука",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Ссылка на ГИС Наука; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/document-link.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "service-document",
+        "files": ["science-services/assets/scss/blocks/service-document.scss"]
+      }
+    },
+    {
+      "id": "laboratory-card",
+      "name": "Оборудование услуги",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Оборудование услуги; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/laboratory-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "laboratory-card",
+        "files": ["science/research-center/render-preview.mjs"]
+      }
+    },
+    {
+      "id": "service-card",
+      "name": "Похожие услуги",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Похожие услуги; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "service-card",
+        "files": ["science-services/assets/scss/blocks/service-card.scss"]
+      }
+    },
+    {
+      "id": "service-request",
+      "name": "Блок заявки",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Блок заявки; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-request.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "service-request",
+        "files": ["science-services/assets/scss/blocks/service-request.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Страницы оборудования",
+      "page": "science-services-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Страницы оборудования; адаптация под три кадра детальной научной услуги",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/pagination.scss",
+        "science-services/detail/assets/js/catalog-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "pagination",
+        "files": ["science/research-center/assets/js/catalog-pagination.js"]
+      }
+    },
+    {
+      "id": "service-hero",
+      "name": "Первый экран услуги",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Первый экран услуги по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-hero.scss"
+      ]
+    },
+    {
+      "id": "service-summary",
+      "name": "Условия услуги",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Условия услуги по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-hero.scss"
+      ]
+    },
+    {
+      "id": "service-description",
+      "name": "Описание и результаты",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Описание и результаты по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-description.scss"
+      ]
+    },
+    {
+      "id": "service-results",
+      "name": "Таблица протокола",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Таблица протокола по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-results.scss"
+      ]
+    },
+    {
+      "id": "sample-submission",
+      "name": "Передача проб",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Передача проб по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/sample-submission.scss"
+      ]
+    },
+    {
+      "id": "sample-preparation",
+      "name": "Подготовка к отбору проб",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Подготовка к отбору проб по целевым кадрам Figma; подходящего полного аналога нет",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/sample-preparation.scss"
+      ]
+    },
+    {
+      "id": "service-deliverables",
+      "name": "Результат услуги",
+      "page": "science-services-detail",
+      "origin": "new",
+      "addedAt": "2026-12-01",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Описание выдаваемого результата и таблица протокола по целевому макету",
+      "files": [
+        "science-services/detail/index.html",
+        "science-services/detail/assets/scss/blocks/service-deliverables.scss"
+      ]
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/program-cta.scss"],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Первый экран мероприятия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Условия участия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/event-info.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "step-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Результат участия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/step-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "step-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Контакты мероприятия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/contacts.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Первый экран мероприятия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Условия участия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/event-info.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "feature-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Результат участия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/feature-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "feature-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/feature-card.scss"]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Контакты мероприятия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/contacts.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Первый экран мероприятия",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Условия участия",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/event-info.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "feature-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Результат участия",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/feature-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "feature-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/feature-card.scss"]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Контакты мероприятия",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/contacts.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "ПроСАФУ: hero",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация hero по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "ПроСАФУ: breadcrumbs",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация breadcrumbs по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "ПроСАФУ: event-info",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация event-info по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/event-info.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "ПроСАФУ: event-panel",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация event-panel по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "step-card",
+      "name": "ПроСАФУ: step-card",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация step-card по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/step-card.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "step-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "ПроСАФУ: button",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация button по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "ПроСАФУ: contacts",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация contacts по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/contacts.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "ПроСАФУ: filters",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация filters по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/filters.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "filters",
+        "files": ["events/index.html", "events/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "ПроСАФУ: topic-select",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация topic-select по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/topic-select.scss",
+        "events/pro-safu/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "topic-select",
+        "files": ["events/index.html", "events/assets/scss/blocks/topic-select.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "ПроСАФУ: catalog",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация catalog по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/catalog.scss",
+        "events/pro-safu/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "catalog",
+        "files": ["events/index.html", "events/assets/scss/blocks/catalog.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "ПроСАФУ: event-card",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация event-card по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "event-card",
+        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "ПроСАФУ: pagination",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация pagination по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/pagination.scss",
+        "events/pro-safu/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "ПроСАФУ: demo-menu",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация demo-menu по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/demo-menu.scss",
+        "events/pro-safu/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": ["events/index.html", "events/assets/scss/blocks/demo-menu.scss"]
+      }
+    },
+    {
+      "id": "admission-step",
+      "name": "Шаг подачи групповой заявки",
+      "origin": "new",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Четыре шага с декоративными цифрами из Figma",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/admission-step.scss"
+      ]
+    },
+    {
+      "id": "cookie-banner",
+      "name": "Уведомление об использовании cookie",
+      "origin": "new",
+      "page": "main",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "cookie-figma-2641-16396",
+      "purpose": "Общий фиксированный баннер публичных страниц с сохранением выбора cookie",
+      "files": [
+        "assets/html/cookie-banner.html",
+        "assets/scss/blocks/cookie-banner.scss",
+        "assets/js/cookie-banner.js"
+      ],
+      "reuseSource": null
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки формы вопроса",
+      "origin": "existing",
+      "page": "abiturient",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "abiturient-figma-4398-6440",
+      "purpose": "Состояния формы вопроса в режиме ?demo=form без отправки и сохранения данных",
+      "files": [
+        "abiturient/index.html",
+        "abiturient/assets/scss/blocks/demo-menu.scss",
+        "abiturient/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/demo-menu.scss",
+          "events/assets/js/demo-menu.js"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Первый экран мероприятия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "hero",
+        "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "breadcrumbs",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/breadcrumbs.scss"
+        ]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "button",
+        "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Условия участия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/event-info.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "event-info",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/event-info.scss"
+        ]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "event-panel",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/event-panel.scss"
+        ]
+      }
+    },
+    {
+      "id": "feature-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Результат участия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/feature-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "feature-card",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/feature-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "program-cta",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/program-cta.scss"
+        ]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Контакты мероприятия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/contacts.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "contacts",
+        "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "ПроСАФУ: event-card",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Адаптация event-card по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/event-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-pro-safu",
+        "id": "event-card",
+        "files": [
+          "events/pro-safu/index.html",
+          "events/pro-safu/assets/scss/blocks/event-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "ПроСАФУ: pagination",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Адаптация pagination по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/pagination.scss",
+        "events/pro-safu/detail/assets/js/related-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events-pro-safu",
+        "id": "pagination",
+        "files": [
+          "events/pro-safu/index.html",
+          "events/pro-safu/assets/scss/blocks/pagination.scss"
+        ]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "ПроСАФУ: catalog",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Адаптация catalog по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/catalog.scss"
+      ],
+      "reuseSource": {
+        "page": "events-pro-safu",
+        "id": "catalog",
+        "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/catalog.scss"]
+      }
     }
   ],
   "reusableComponents": [
@@ -2376,6 +4436,16 @@
         "abiturient/assets/scss/blocks/education-card.scss",
         "abiturient/assets/scss/blocks/feature-card.scss",
         "abiturient/assets/scss/blocks/typography.scss"
+      ]
+    },
+    {
+      "page": "main",
+      "id": "cookie-banner",
+      "purpose": "Общий cookie-баннер; автоматически подключается обработчиком публичных страниц",
+      "files": [
+        "assets/html/cookie-banner.html",
+        "assets/scss/blocks/cookie-banner.scss",
+        "assets/js/cookie-banner.js"
       ]
     }
   ]

@@ -1,0 +1,81 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+.contact-card--career {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 16px;
+  padding: var(--spacing-24);
+  border-radius: var(--radius-4);
+  background-color: var(--main-white-white-5-opacity);
+  min-height: 252px;
+  box-shadow: inset 2px 0 var(--main-white-white-40-opacity);
+}
+.contact-card__role {
+  width: 132px;
+}
+.contact-card--career:nth-child(4) .contact-card__role {
+  width: 73px;
+}
+.contact-card__phone > .contact-card__label {
+  width: 64px;
+}
+.contact-card__email > .contact-card__label {
+  width: 68px;
+}
+.contact-card__person {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.contact-card__role,
+.contact-card__label {
+  @include text-style("montserrat-s-14-medium");
+}
+.contact-card__role,
+.contact-card__label {
+  opacity: 0.699999988079071;
+}
+.contact-card__title {
+  @include text-style("montserrat-l-18-semibold");
+}
+.contact-card__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: auto;
+}
+.contact-card__phone,
+.contact-card__email {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.contact-card__value {
+  @include text-style("montserrat-l-18-semibold");
+  overflow-wrap: anywhere;
+}
+
+@include breakpoint($bp-992) {
+  .contact-card__role,
+  .contact-card--career:nth-child(4) .contact-card__role,
+  .contact-card__phone > .contact-card__label,
+  .contact-card__email > .contact-card__label {
+    width: 100%;
+  }
+  .contact-card--career {
+    flex: 0 0 calc((100% - 16px) / 2);
+    padding: 20px;
+    min-height: 272px;
+  }
+}
+@include breakpoint($bp-576) {
+  .contact-card__value {
+    @include text-style("montserrat-m-16-semibold");
+  }
+  .contact-card--career {
+    flex-basis: auto;
+  }
+}

@@ -1,0 +1,47 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.06em;
+}
+
+.breadcrumbs img {
+  flex-shrink: 0;
+}
+
+.breadcrumbs__link {
+  flex-shrink: 0;
+  padding-block: 8px;
+  transition: color 160ms;
+  &:hover {
+    color: var(--main-accent-accent-100);
+  }
+}
+
+.breadcrumbs__current {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+@include breakpoint($bp-576) {
+  .breadcrumbs {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+
+  .breadcrumbs__current {
+    flex-basis: 100%;
+    padding-block: 8px;
+    overflow: visible;
+    white-space: normal;
+  }
+}

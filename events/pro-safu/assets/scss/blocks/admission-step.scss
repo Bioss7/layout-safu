@@ -1,0 +1,97 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.admission-step__heading {
+  position: relative;
+  top: 6px;
+  font-family: var(--events-display);
+  font-size: var(--events-heading-size);
+  line-height: var(--events-heading-line);
+  font-weight: var(--events-regular);
+  letter-spacing: 0.06em;
+}
+.admission-step__list {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+.admission-step {
+  --step-number-width: 139.94287109375px;
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  min-width: 0;
+  padding: 20px;
+  border-radius: 4px;
+  background-color: var(--bmstu-brand-white);
+}
+.admission-step--two {
+  --step-number-width: 141.71429443359375px;
+}
+.admission-step--three {
+  --step-number-width: 142px;
+}
+.admission-step--four {
+  --step-number-width: 155.8857421875px;
+}
+.admission-step__number {
+  position: absolute;
+  z-index: -1;
+  right: 22px;
+  top: 18px;
+}
+.admission-step__title {
+  position: relative;
+  top: 3px;
+  margin-bottom: 16px;
+  color: var(--bmstu-palette-blue-700);
+  font-family: var(--events-display);
+  font-size: var(--events-subheading-size);
+  line-height: var(--events-subheading-line);
+  font-weight: var(--events-regular);
+  letter-spacing: 0.06em;
+}
+.admission-step__description {
+  color: var(--bmstu-palette-gray-500);
+  font-size: var(--events-subheading-size);
+  line-height: var(--events-subheading-line);
+  font-weight: var(--events-medium);
+}
+@include breakpoint($bp-1400) {
+  .admission-step__list {
+    flex-wrap: wrap;
+  }
+  .admission-step {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+@include breakpoint($bp-992) {
+  .admission-step__description {
+    max-width: calc(100% - var(--step-number-width) - 8px);
+  }
+  .admission-step__heading {
+    font-size: var(--events-tablet-heading-size);
+    line-height: var(--events-tablet-heading-line);
+  }
+  .admission-step__list {
+    flex-direction: column;
+    margin-top: 20px;
+  }
+  .admission-step {
+    flex-basis: auto;
+    min-height: 160px;
+  }
+}
+@include breakpoint($bp-576) {
+  .admission-step__description {
+    max-width: none;
+  }
+  .admission-step__heading {
+    top: 5px;
+    font-size: var(--events-mobile-heading-size);
+    line-height: var(--events-mobile-heading-line);
+  }
+  .admission-step__description {
+    font-size: var(--events-small-size);
+    line-height: var(--events-small-line);
+  }
+}

@@ -12,7 +12,7 @@
 .section--admission {
   position: relative;
   padding-top: 120px;
-  padding-bottom: 152px;
+  padding-bottom: 120px;
   isolation: isolate;
 
   &::before,
@@ -700,12 +700,6 @@
     font-size: 14px;
     line-height: 20px;
   }
-  .title-2--admission {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-    text-shadow: 3px 4px var(--main-black);
-  }
 
   .section--admission {
     padding-top: 88px;
@@ -828,5 +822,129 @@
   .study-card:is(.study-card--target, .study-card--paid, .study-card--results) .card-arrow {
     width: 40px;
     height: 40px;
+  }
+}
+
+@include breakpoint($bp-390) {
+  .study-card__first-line {
+    white-space: normal;
+  }
+}
+
+@media (min-width: 1441px) {
+  .study-card__title {
+    line-height: 32px;
+    letter-spacing: 0;
+  }
+  .study-card__description {
+    line-height: 28px;
+  }
+  .admission-note h3 {
+    letter-spacing: 0;
+  }
+}
+@include breakpoint($bp-576) {
+  .study-card__title {
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0;
+    margin-bottom: 16px;
+  }
+  .study-card--lists .study-card__title,
+  .study-card--rules .study-card__title {
+    font-size: 18px;
+    line-height: 22px;
+    margin-bottom: 16px;
+  }
+  .study-card--paid .study-card__title,
+  .study-card--results .study-card__title {
+    margin-bottom: 16px;
+  }
+  .study-card__description {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .study-card__icon img {
+    max-width: none;
+    max-height: none;
+    flex-shrink: 0;
+    transform: none;
+  }
+  .admission-note {
+    gap: 12.65px;
+  }
+  .admission-note h3 {
+    letter-spacing: 0;
+  }
+  .admission-note p {
+    line-height: 28px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .study-card {
+    background-image: url("../../img/admission/card-bg-desktop.svg");
+  }
+}
+@include breakpoint($bp-576) {
+  .study-card {
+    background-image: url("../../img/admission/card-bg-mobile.svg");
+  }
+}
+
+@include breakpoint($bp-576) {
+  .admission-list {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .admission-list > * {
+    flex: 0 1 auto;
+    width: 100%;
+    min-height: 358px;
+  }
+  .study-card {
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 24px;
+  }
+  .study-card__arrow {
+    top: 24px;
+    right: 24px;
+  }
+  .study-card__arrow .card-arrow {
+    width: 40px;
+    height: 40px;
+  }
+  .study-card__icon {
+    width: 120px;
+    height: 120px;
+  }
+  .study-card__icon img {
+    max-width: 100%;
+    max-height: 100%;
+    flex-shrink: 1;
+    transform: none;
+  }
+  .study-card__first-line {
+    white-space: normal;
+  }
+  .study-card--lists .study-card__joined-text {
+    display: block;
+  }
+  .admission-note {
+    aspect-ratio: 1;
+    min-height: 358px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .admission-note p {
+    font-weight: var(--abit-body-semibold-weight);
+  }
+}
+@include breakpoint($bp-576) {
+  .study-card--lists .study-card__description,
+  .study-card--rules .study-card__description {
+    line-height: var(--abit-body-small-medium-line);
   }
 }

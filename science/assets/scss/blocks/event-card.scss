@@ -1,0 +1,227 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.science-events__list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.event-card {
+  display: grid;
+  grid-template:
+    "schedule summary meta" 1fr
+    "schedule action meta" auto / minmax(140px, 210px) minmax(0, 1fr) minmax(260px, 28%);
+  gap: 16px 24px;
+  min-height: 272px;
+  padding: var(--spacing-24);
+  border-radius: 4px;
+  background-color: var(--main-white-white-700-opacity);
+}
+
+.event-card__schedule {
+  grid-area: schedule;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.event-card__schedule,
+.event-card__meta {
+  background-color: var(--science-blue-5-opacity);
+}
+
+.event-card__schedule {
+  border-radius: var(--spacing-0);
+}
+
+.event-card__summary {
+  grid-area: summary;
+}
+
+.event-card__action {
+  grid-area: action;
+}
+
+.event-card__title,
+.event-card__date {
+  @include display-type(24px, 40px);
+  color: var(--color-brand-navy);
+  overflow-wrap: anywhere;
+}
+
+.event-card__time,
+.event-card__location,
+.event-card__label {
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.06em;
+}
+
+.event-card__time {
+  color: var(--color-text-muted);
+}
+
+.event-card__location {
+  margin-top: 10px;
+}
+
+.event-card__meta {
+  grid-area: meta;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.event-card__value {
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.event-card__variant--tablet,
+.event-card__variant--mobile,
+.event-card--mobile-sample {
+  display: none;
+}
+
+@include breakpoint($bp-992) {
+  .event-card {
+    grid-template:
+      "schedule"
+      "summary"
+      "meta"
+      "action" / minmax(0, 1fr);
+    gap: 20px;
+    min-height: 588px;
+    padding: 20px;
+  }
+
+  .event-card__title {
+    @include display-type(20px, 32px);
+  }
+
+  .event-card__schedule {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    text-align: left;
+  }
+
+  .event-card__action {
+    width: 100%;
+  }
+
+  .event-card__meta {
+    min-height: 224px;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .science-events__list {
+    gap: 24px;
+  }
+
+  .event-card__variant--desktop {
+    display: none;
+  }
+
+  .event-card__variant--tablet {
+    display: inline;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .event-card {
+    min-height: 860px;
+  }
+
+  .event-card__variant--tablet {
+    display: none;
+  }
+
+  .event-card__variant--mobile {
+    display: inline;
+  }
+
+  .event-card__title .event-card__variant--mobile {
+    // В браузере шаг 1,1px сохраняет семь строк узла I119:2868;119:2807.
+    letter-spacing: 1.1px;
+  }
+
+  .event-card__schedule {
+    flex-direction: column;
+    justify-content: center;
+    min-height: 224px;
+    text-align: center;
+  }
+
+  .event-card__date {
+    max-width: 180px;
+  }
+
+  .event-card__location {
+    margin-top: 16px;
+  }
+
+  .event-card__meta {
+    padding-bottom: 4px;
+  }
+
+  .event-card--mobile-sample {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 636px;
+    padding: 16px;
+    background-color: var(--main-white-white--500-opacity);
+  }
+
+  .event-card--mobile-sample .event-card__title {
+    @include display-type(16px, 28px);
+  }
+
+  .event-card--mobile-sample .event-card__meta {
+    padding: 0;
+    background-color: transparent;
+  }
+
+  .event-card--mobile-sample .event-card__action {
+    width: 230px;
+    margin-top: 8px;
+    padding: 11px 14px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .event-card--mobile-sample .button__icon {
+    flex-basis: 16px;
+    height: 16px;
+  }
+
+  .event-card__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .event-card__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: var(--color-text-secondary);
+    background-color: var(--main-white-white-100);
+    font-size: 14px;
+  }
+}

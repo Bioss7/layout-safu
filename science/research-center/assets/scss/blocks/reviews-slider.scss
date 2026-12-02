@@ -1,0 +1,92 @@
+@use "../vars" as *;
+@use "../../../../../assets/scss/mixins" as *;
+
+.reviews-slider--gallery {
+  width: 100%;
+  overflow: hidden;
+}
+
+.reviews-slider__viewport {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reviews-slider--gallery.swiper-initialized .reviews-slider__viewport {
+  gap: 0;
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+.reviews-slider--gallery.swiper-initialized .reviews-slider__slide {
+  flex-basis: auto;
+  height: auto;
+}
+
+.reviews-slider__controls {
+  margin-top: 24px;
+}
+
+.slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.slider-dots__dot {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+
+  &::before {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #b6c0ca;
+    transition: background-color 160ms ease;
+    content: "";
+  }
+
+  &:active::before,
+  &--active::before {
+    background-color: #0b2d4e;
+  }
+}
+
+@media (hover: hover) {
+  .slider-dots__dot:hover:not([aria-current])::before {
+    background-color: #00aeef;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider-dots__dot::before {
+    transition: none;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .reviews-slider--gallery {
+    max-width: 704px;
+  }
+
+  .reviews-slider__controls {
+    margin-top: 32px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .reviews-slider__controls {
+    gap: 8px;
+    margin-top: 24px;
+  }
+}

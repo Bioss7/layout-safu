@@ -1,0 +1,206 @@
+[
+  {
+    "id": "2086:2103",
+    "name": "Button",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0,
+          "g": 0.6823529601097107,
+          "b": 0.9372549057006836
+        },
+        "boundVariables": {}
+      }
+    ],
+    "reactions": [
+      {
+        "action": {
+          "type": "NODE",
+          "destinationId": "1:89",
+          "navigation": "CHANGE_TO",
+          "transition": {
+            "type": "SMART_ANIMATE",
+            "easing": {
+              "type": "EASE_IN_AND_OUT"
+            },
+            "duration": 0.30000001192092896
+          },
+          "resetVideoPosition": false
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "1:89",
+            "navigation": "CHANGE_TO",
+            "transition": {
+              "type": "SMART_ANIMATE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.30000001192092896
+            },
+            "resetVideoPosition": false
+          }
+        ],
+        "trigger": {
+          "type": "ON_HOVER"
+        }
+      }
+    ],
+    "main": {
+      "id": "1:85",
+      "name": "Size=M, State=Default, Type=Secondary",
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "1:89",
+            "navigation": "CHANGE_TO",
+            "transition": {
+              "type": "SMART_ANIMATE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.30000001192092896
+            },
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:89",
+              "navigation": "CHANGE_TO",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "EASE_IN_AND_OUT"
+                },
+                "duration": 0.30000001192092896
+              },
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ]
+    },
+    "text": [
+      {
+        "id": "I2086:2103;262:201",
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        }
+      }
+    ]
+  },
+  {
+    "id": "2086:2152",
+    "name": "Button",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0,
+          "g": 0.6823529601097107,
+          "b": 0.9372549057006836
+        },
+        "boundVariables": {}
+      }
+    ],
+    "reactions": [
+      {
+        "action": {
+          "type": "NODE",
+          "destinationId": "1:89",
+          "navigation": "CHANGE_TO",
+          "transition": {
+            "type": "SMART_ANIMATE",
+            "easing": {
+              "type": "EASE_IN_AND_OUT"
+            },
+            "duration": 0.30000001192092896
+          },
+          "resetVideoPosition": false
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "1:89",
+            "navigation": "CHANGE_TO",
+            "transition": {
+              "type": "SMART_ANIMATE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.30000001192092896
+            },
+            "resetVideoPosition": false
+          }
+        ],
+        "trigger": {
+          "type": "ON_HOVER"
+        }
+      }
+    ],
+    "main": {
+      "id": "1:85",
+      "name": "Size=M, State=Default, Type=Secondary",
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "1:89",
+            "navigation": "CHANGE_TO",
+            "transition": {
+              "type": "SMART_ANIMATE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.30000001192092896
+            },
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:89",
+              "navigation": "CHANGE_TO",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "EASE_IN_AND_OUT"
+                },
+                "duration": 0.30000001192092896
+              },
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ]
+    },
+    "text": [
+      {
+        "id": "I2086:2152;262:201",
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        }
+      }
+    ]
+  }
+]

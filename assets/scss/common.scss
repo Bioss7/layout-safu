@@ -6,6 +6,7 @@
 @use "./blocks/footer";
 @use "./blocks/site-frame";
 @use "./blocks/container";
+@use "./blocks/cookie-banner";
 
 :is(.header, .header-panels, .footer) {
   font-family: var(--font-family);

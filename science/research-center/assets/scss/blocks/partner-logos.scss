@@ -1,0 +1,138 @@
+@use "../vars" as *;
+@use "../../../../../assets/scss/mixins" as *;
+
+.partner-logos {
+  --logo-card-width: max(220px, min(418px, calc((100vw - 120px) / 4)));
+  --logo-card-gap: 16px;
+  --logo-leading: 100px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.partner-logos__row {
+  min-width: 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.partner-logos__row:focus-visible {
+  outline: 2px solid #0064a3;
+  outline-offset: -3px;
+}
+
+.partner-logos__offset {
+  position: relative;
+  width: max-content;
+}
+
+.partner-logos__track,
+.partner-logos__group {
+  display: flex;
+  width: max-content;
+}
+
+.partner-logos__group {
+  flex: none;
+  gap: var(--logo-card-gap);
+  margin: 0;
+  padding: 0 var(--logo-card-gap) 0 0;
+  list-style: none;
+}
+
+.partner-logos__card {
+  box-sizing: border-box;
+  display: grid;
+  flex: 0 0 var(--logo-card-width);
+  place-items: center;
+  width: var(--logo-card-width);
+  padding-inline: min(24px, calc(var(--logo-card-width) * 0.06));
+  aspect-ratio: 418 / 334;
+  border-radius: 4px;
+  background: #ffffff80;
+  scroll-snap-align: start;
+}
+
+.partner-logos__image {
+  display: block;
+  width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.partner-logos--animated .partner-logos__row {
+  overflow: clip;
+  scroll-snap-type: none;
+}
+
+.partner-logos--animated .partner-logos__offset {
+  left: var(--logo-offset);
+}
+
+.partner-logos--animated .partner-logos__track {
+  animation: partner-logos-scroll var(--logo-duration) linear infinite;
+}
+
+.partner-logos--animated .partner-logos__track--reverse {
+  animation-direction: reverse;
+}
+
+.partner-logos:focus-within .partner-logos__track {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  .partner-logos:hover .partner-logos__track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes partner-logos-scroll {
+  to {
+    transform: translateX(calc(-1 * var(--logo-distance)));
+  }
+}
+
+@include breakpoint($bp-768) {
+  .partner-logos {
+    --logo-card-width: 220px;
+    --logo-leading: 0px;
+
+    width: calc(100% - 32px);
+    max-width: 704px;
+    gap: 16px;
+    margin-inline: auto;
+  }
+
+  .partner-logos__card {
+    padding-inline: 16px;
+    aspect-ratio: 5 / 4;
+  }
+
+  .section--center-partners .center-heading {
+    max-width: 704px;
+    margin-inline: auto;
+    margin-bottom: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-logos--animated .partner-logos__row {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .partner-logos--animated .partner-logos__offset {
+    left: 0;
+  }
+
+  .partner-logos--animated .partner-logos__track {
+    animation: none;
+  }
+
+  .partner-logos__group[aria-hidden="true"] {
+    display: none;
+  }
+}

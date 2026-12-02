@@ -1,5 +1,27 @@
 [
   {
+    "id": "career-guidance",
+    "name": "Профориентация",
+    "url": "/career-guidance/",
+    "status": "Реализована и проверена на 29 ширинах; геометрия содержимого 1920/768/390, цвета, токены и состояния проверены. Ограничения Glass и общей оболочки — в замечаниях.",
+    "design": "https://www.figma.com/design/echSZGexMfKXmMoXiqvgn3/?node-id=100-1491",
+    "remarksReport": "career-guidance/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-research-center",
+    "name": "Шаблон страницы научного центра / лаборатории — со статистикой",
+    "url": "/science/research-center/",
+    "status": "Адаптив 1920, 768 и 390 px. Аккордеон и страницы 02–06 используют демонстрационные данные",
+    "design": "https://www.figma.com/design/JKCOUuecttmoS3nKRM5aQm/?node-id=1-1235"
+  },
+  {
+    "id": "science-research-center-without-stats",
+    "name": "Шаблон страницы научного центра / лаборатории — без статистики",
+    "url": "/science/research-center/without-stats/",
+    "status": "Адаптив 1920, 768 и 390 px. Аккордеон и страницы 02–06 используют демонстрационные данные",
+    "design": "https://www.figma.com/design/JKCOUuecttmoS3nKRM5aQm/?node-id=62-4017"
+  },
+  {
     "id": "students",
     "name": "Студентам",
     "url": "/students/",
@@ -40,8 +62,8 @@
     "id": "abiturient",
     "name": "Абитуриент",
     "url": "/abiturient/",
-    "status": "Реализована; есть замечания к отсутствующим состояниям",
-    "design": "https://www.figma.com/design/aVwbPxZ5FUxYkvTcvME566/?node-id=4147-4873",
+    "status": "Обновлена по «Правкам 021226»: визуальная сверка desktop/390, 42 ширины, четыре истории, FAQ и согласие формы; ограничения — в замечаниях",
+    "design": "https://www.figma.com/design/aVwbPxZ5FUxYkvTcvME566/?node-id=4398-6440",
     "remarksReport": "abiturient/STYLE-REMARKS.md"
   },
   {
@@ -96,10 +118,10 @@
   },
   {
     "id": "events-detail",
-    "name": "Детальная страница мероприятия",
+    "name": "Студент на один день",
     "url": "/events/detail/",
-    "status": "Реализована; сверены 1920/390 и новые состояния формы; проверены 25 ширин; демоотправка; ограничения Glass и общего подвала",
-    "design": "https://www.figma.com/design/r5VxFY5XneRjDWvVD1P8kZ/?node-id=27-1920",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=27-1920",
     "remarksReport": "events/detail/STYLE-REMARKS.md"
   },
   {
@@ -116,5 +138,85 @@
     "url": "/foreign-students/",
     "status": "Вёрстка в работе; визуальная проверка не завершена",
     "design": "https://www.figma.com/design/KKia7FhppvUI2YqlyscnjX/?node-id=53-3748"
+  },
+  {
+    "id": "science",
+    "name": "Наука в САФУ",
+    "url": "/science/",
+    "status": "Сверена на 1920, 768 и 390 px. Проверены цвета, геометрия оболочки и интерактивные состояния. Оставшееся отличие подписи подвала зафиксировано.",
+    "design": "https://www.figma.com/design/xScbVjjZ39uGuFno5NJhGo/?node-id=1-1085",
+    "remarksReport": "science/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-events",
+    "name": "Каталог научных мероприятий",
+    "url": "/science-events/",
+    "status": "Реализована и сверена с полными кадрами 1920, 768 и 390 px. Проверена на 31 ширине. Локальная демовыдача.",
+    "design": "https://www.figma.com/design/i73r0wlRySf4S0LW5Qxceg/?node-id=3-5541",
+    "remarksReport": "science-events/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-services",
+    "name": "Каталог научных услуг и исследований",
+    "url": "/science-services/",
+    "status": "Сверена с кадрами 1920, 768 и 390 px. Проверена на 27 ширинах. Локальная демовыдача.",
+    "design": "https://www.figma.com/design/fbZVl2BggAGbsSfvlK4bUZ/?node-id=8-928",
+    "remarksReport": "science-services/STYLE-REMARKS.md"
+  },
+  {
+    "id": "questions-and-answers",
+    "name": "Вопросы и ответы",
+    "url": "/questions-and-answers/",
+    "status": "Адаптивы 1920/768/390 визуально сверены; проверены 30 ширин и локальные состояния. 30 вопросов на трёх страницах (20 примеров), демонстрационные ответы и сортировка; общая оболочка — в замечаниях.",
+    "design": "https://www.figma.com/design/SFoIl0XWLUDNjejI4kX2BK/?node-id=3-2382",
+    "remarksReport": "questions-and-answers/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-services-detail",
+    "name": "Карточка научной услуги",
+    "url": "/science-services/detail/",
+    "status": "Реализована и визуально сверена на 1920, 768 и 390 px. Проверена на 27 ширинах; CTA — ссылки #; пагинация — локальная демонстрация. Отличия общей оболочки зафиксированы.",
+    "design": "https://www.figma.com/design/gGWAV38qPEesPVNs7IMr4e/?node-id=1-1127",
+    "remarksReport": "science-services/detail/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-overview-tour",
+    "name": "Обзорная экскурсия",
+    "url": "/events/overview-tour/",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-3988",
+    "remarksReport": "events/overview-tour/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-university-day",
+    "name": "Экскурсия «Университетский день»",
+    "url": "/events/university-day/",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-4930",
+    "remarksReport": "events/university-day/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-open-day",
+    "name": "День открытых дверей САФУ",
+    "url": "/events/open-day/",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-6046",
+    "remarksReport": "events/open-day/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-pro-safu",
+    "name": "ПроСАФУ — каталог мероприятий",
+    "url": "/events/pro-safu/",
+    "status": "Реализована; сверены 1920/768/390 с допуском геометрии 1px; проверены 26 ширин и состояния каталога. 15 локальных демозаписей; карта исключена; общая оболочка сохранена.",
+    "design": "https://www.figma.com/design/7tWlGFLHGXy5wFFbQIyTMQ/?node-id=154-4304",
+    "remarksReport": "events/pro-safu/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-pro-safu-detail",
+    "name": "ПроСАФУ — Нервная проводимость и зрительные вызванные потенциалы",
+    "url": "/events/pro-safu/detail/",
+    "status": "Реализована; сверены 1920/390, геометрия секций с допуском 1px; проверены 28 ширин, пагинация и переходы каталога. Единый desktop-контент; CTA — ссылки #; ограничения GLASS и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-6700",
+    "remarksReport": "events/pro-safu/detail/STYLE-REMARKS.md"
   }
 ]

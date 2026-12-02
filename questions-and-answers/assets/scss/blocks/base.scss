@@ -1,0 +1,42 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.questions-and-answers {
+  font-family: var(--faq-body-font);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--faq-blue);
+  font-synthesis: none;
+}
+.questions-and-answers :where(h1, h2, h3, p, ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.questions-and-answers :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+.questions-and-answers :where(button, input) {
+  font-family: inherit;
+  color: inherit;
+}
+.questions-and-answers :where(button) {
+  cursor: pointer;
+}
+.questions-and-answers :where(a, button, input):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.questions-and-answers :where(img) {
+  display: block;
+}
+.questions-and-answers [hidden] {
+  display: none !important;
+}

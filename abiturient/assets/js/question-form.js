@@ -5,6 +5,22 @@
     const fields = [...form.querySelectorAll(".js-field-input")];
     const topicTrigger = form.querySelector(".js-topic-trigger");
     const status = form.querySelector(".js-form-status");
+    const consent = form.querySelector(".js-consent");
+    const consentError = form.querySelector("#error-consent");
+
+    function validateConsent() {
+      const valid = consent.checked;
+      consent.setAttribute("aria-invalid", String(!valid));
+      consentError.textContent = valid
+        ? ""
+        : "Подтвердите согласие на обработку персональных данных.";
+      return valid;
+    }
+
+    consent.addEventListener("change", () => {
+      validateConsent();
+      status.hidden = true;
+    });
 
     function validate(field) {
       if (field.disabled || field.readOnly) return true;
@@ -41,9 +57,15 @@
     form.addEventListener("submit", (event) => {
       event.preventDefault();
       const invalid = fields.filter((field) => !validate(field));
+      const consentValid = validateConsent();
       if (invalid.length) {
         const first = invalid[0];
         (first.name === "topic" ? topicTrigger : first).focus();
+        status.hidden = true;
+        return;
+      }
+      if (!consentValid) {
+        consent.focus();
         status.hidden = true;
         return;
       }

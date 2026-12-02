@@ -1,0 +1,1507 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ПроСАФУ: условия участия и запись на мероприятие САФУ" />
+    <title>САФУ — ПроСАФУ</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/img/header/header-mark-mobile.svg" />
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/events/pro-safu/assets/scss/events-pro-safu.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <div class="demo-menu-anchor">
+      <details class="demo-menu js-demo-menu">
+        <summary class="demo-menu__toggle">Тест состояний</summary>
+        <div class="demo-menu__body">
+          <p class="demo-menu__label">Локальная демонстрация каталога</p>
+          <button class="demo-menu__button js-demo-state" type="button" data-state="default">
+            Начальное состояние</button
+          ><button class="demo-menu__button js-demo-state" type="button" data-state="hover">
+            Наведение поиска</button
+          ><button class="demo-menu__button js-demo-state" type="button" data-state="focus">
+            Фокус поиска</button
+          ><button class="demo-menu__button js-demo-state" type="button" data-state="filled">
+            Результаты поиска</button
+          ><button class="demo-menu__button js-demo-state" type="button" data-state="empty">
+            Пустая выдача</button
+          ><button class="demo-menu__button js-demo-state" type="button" data-state="invalid">
+            Ошибка поиска</button
+          ><button class="demo-menu__button js-demo-state" type="button" data-state="select">
+            Открытый фильтр
+          </button>
+        </div>
+      </details>
+    </div>
+    <main class="event-page">
+      <section class="section section--hero hero" aria-labelledby="event-title">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="/">Главная</a>
+            <img
+              class="breadcrumbs__chevron"
+              src="/events/pro-safu/assets/img/breadcrumbs/chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+            <a class="breadcrumbs__link" href="/schoolchildren/">Школьникам</a>
+            <img
+              class="breadcrumbs__chevron"
+              src="/events/pro-safu/assets/img/breadcrumbs/chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+            <a class="breadcrumbs__link" href="/career-guidance/">Профориентация</a>
+            <img
+              class="breadcrumbs__chevron"
+              src="/events/pro-safu/assets/img/breadcrumbs/chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+            <span class="breadcrumbs__current" aria-current="page">ПроСАФУ</span>
+          </nav>
+          <div class="hero__card">
+            <div class="hero__content">
+              <div class="hero__copy">
+                <ul class="hero__tags">
+                  <li class="hero__tag">
+                    <span class="hero__icon hero__icon--sparkles" aria-hidden="true"></span
+                    >Профориентация
+                  </li>
+                  <li class="hero__tag">
+                    <span class="hero__icon hero__icon--graduation" aria-hidden="true"></span>5–11
+                    классы
+                  </li>
+                  <li class="hero__tag">
+                    <span class="hero__icon hero__icon--user" aria-hidden="true"></span>Групповая
+                    заявка
+                  </li>
+                </ul>
+                <div class="hero__text">
+                  <h1 class="hero__title" id="event-title">ПроСАФУ</h1>
+                  <p class="hero__intro">
+                    Проект «ПрофСАФУ» - это&nbsp;уникальная возможность попробовать себя
+                    в&nbsp;профессии и&nbsp;определиться с&nbsp;направлением обучения в&nbsp;САФУ!
+                  </p>
+                </div>
+              </div>
+              <div class="hero__actions">
+                <dl class="event-info event-info--hero">
+                  <div class="event-info__row event-info__row--hero">
+                    <dt class="event-info__label event-info__label--hero">Подразделение</dt>
+                    <dd class="event-info__value event-info__value--hero">
+                      Центр профориентационной деятельности
+                    </dd>
+                  </div>
+                  <div class="event-info__row event-info__row--hero">
+                    <dt class="event-info__label event-info__label--hero">Дата проведения</dt>
+                    <dd class="event-info__value event-info__value--hero">
+                      По запросу (согласованию)
+                    </dd>
+                  </div>
+                </dl>
+                <div class="hero__apply">
+                  <a class="button button--white" href="#catalog"
+                    ><span class="button__text button__text--desktop">Каталог мероприятий</span
+                    ><span class="button__text button__text--compact">Выбрать мероприятие</span></a
+                  >
+                  <p class="hero__note">
+                    <img
+                      class="hero__note-icon"
+                      src="/events/pro-safu/assets/img/hero/alert.svg"
+                      alt=""
+                      width="12"
+                      height="12"
+                    /><span>Выберите мероприятие в каталоге ниже и подайте заявку от группы</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <picture class="hero__picture"
+              ><source
+                media="(max-width: 576px)"
+                srcset="/events/pro-safu/assets/img/hero/photo-390.png" />
+              <source
+                media="(max-width: 992px)"
+                srcset="/events/pro-safu/assets/img/hero/photo-768.png" />
+              <img
+                class="hero__image"
+                src="/events/pro-safu/assets/img/hero/photo.png"
+                alt=""
+                width="599"
+                height="469"
+                fetchpriority="high"
+            /></picture>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section section--overview event-about"
+        aria-label="О мероприятии и условия участия"
+      >
+        <div class="container">
+          <div class="section__inner event-about__inner">
+            <div class="event-panel event-panel--about">
+              <h2 class="event-panel__title">О мероприятии</h2>
+              <div class="event-panel__description">
+                <p class="event-panel__paragraph">
+                  Профориентационные мероприятия в рамках проекта «ПрофСАФУ» проводятся в формате
+                  мастер-классов, профессиональных проб, посещения лабораторий и познавательных
+                  лекций преподавателей и научных сотрудников для организованных групп обучающихся
+                  5–11 классов.
+                </p>
+              </div>
+              <p class="event-panel__notice event-panel__notice--mobile">
+                <img
+                  class="event-panel__alert"
+                  src="/events/pro-safu/assets/img/event-panel/alert.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                /><span
+                  ><span class="event-panel__notice-emphasis">Обратите внимание:</span> количество
+                  обучающихся указано в карточке описания мероприятия</span
+                >
+              </p>
+            </div>
+            <div class="event-panel event-panel--conditions">
+              <h2 class="event-panel__title">Условия участия</h2>
+
+              <div class="event-panel__details">
+                <dl class="event-info event-info--conditions">
+                  <div class="event-info__row event-info__row--condition">
+                    <dt class="event-info__label">Период проведения</dt>
+                    <dd class="event-info__value">
+                      <span class="event-info__desktop">Сентябрь - Май</span
+                      ><span class="event-info__compact">сентябрь – май</span>
+                    </dd>
+                  </div>
+                  <div class="event-info__row event-info__row--condition">
+                    <dt class="event-info__label">Продолжительность</dt>
+                    <dd class="event-info__value">до 90 минут</dd>
+                  </div>
+                  <div class="event-info__row event-info__row--condition event-info__row--profile">
+                    <dt class="event-info__label event-info__label--profile">
+                      Профиль / направление
+                    </dt>
+                    <dd class="event-info__profiles">
+                      <span class="event-info__profile">Гуманитарный</span>
+                      <span class="event-info__profile">Естественно-научный</span>
+                      <span class="event-info__profile">Инженерный</span>
+                      <span class="event-info__profile">Информационный</span>
+                      <span class="event-info__profile">Психолого / педагогический</span>
+                    </dd>
+                  </div>
+                </dl>
+                <p class="event-panel__notice">
+                  <img
+                    class="event-panel__alert"
+                    src="/events/pro-safu/assets/img/event-panel/alert.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <span
+                    ><span class="event-panel__notice-label">Обратите внимание:</span
+                    ><span class="event-panel__notice-initial">&nbsp;</span><br /><span
+                      class="event-panel__notice-initial"
+                      >К</span
+                    >оличество обучающихся указано в карточке описания мероприятия</span
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--outcomes" aria-labelledby="outcomes-title">
+        <div class="container">
+          <div class="section__inner">
+            <div class="event-panel event-panel--outcomes">
+              <h2 class="event-panel__title" id="outcomes-title">В результате</h2>
+              <ol class="event-panel__steps">
+                <li class="step-card">
+                  <p class="step-card__description">
+                    Cможете почувствовать на практике себя юристом, экономистом, учителем,
+                    архитектором, инженером, историком, геологом, судоводителем, IT-специалистом или
+                    исследователем Арктики;
+                  </p>
+                </li>
+                <li class="step-card">
+                  <p class="step-card__description">
+                    Узнаете о возможностях современных образовательных лабораторий, научных центров,
+                    кафедр САФУ;
+                  </p>
+                </li>
+                <li class="step-card">
+                  <p class="step-card__description">
+                    Сможете принять участие в интерактивных мероприятиях преподавателей и научных
+                    сотрудников университета
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section section--steps" aria-labelledby="steps-title">
+        <div class="container">
+          <div class="section__inner">
+            <h2 class="admission-step__heading" id="steps-title">Как подать заявку</h2>
+            <ol class="admission-step__list">
+              <li class="admission-step admission-step--one">
+                <img
+                  class="admission-step__number"
+                  src="/events/pro-safu/assets/img/steps/01.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+                <h3 class="admission-step__title">1 шаг</h3>
+                <p class="admission-step__description">
+                  Укажите профиль, возраст, форму проведения или подразделение университета
+                </p>
+              </li>
+              <li class="admission-step admission-step--two">
+                <img
+                  class="admission-step__number"
+                  src="/events/pro-safu/assets/img/steps/02.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+                <h3 class="admission-step__title">2 шаг</h3>
+                <p class="admission-step__description">
+                  Выберите в&nbsp;каталоге мероприятие в&nbsp;соответствии с&nbsp;предпочтениями
+                  обучающихся
+                </p>
+              </li>
+              <li class="admission-step admission-step--three">
+                <img
+                  class="admission-step__number"
+                  src="/events/pro-safu/assets/img/steps/03.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+                <h3 class="admission-step__title">3 шаг</h3>
+                <p class="admission-step__description">
+                  Заполните групповую заявку на&nbsp;участие
+                </p>
+              </li>
+              <li class="admission-step admission-step--four">
+                <img
+                  class="admission-step__number"
+                  src="/events/pro-safu/assets/img/steps/04.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+                <h3 class="admission-step__title">4 шаг</h3>
+                <p class="admission-step__description">
+                  С&nbsp;вами свяжется специалист САФУ, чтобы&nbsp;согласовать время
+                  и&nbsp;подробности визита
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section class="section section--catalog" id="catalog" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="section__inner">
+            <h2 class="catalog__title" id="catalog-title">Каталог мероприятий ПроСАФУ</h2>
+            <div class="catalog js-catalog">
+              <form class="filters js-filters" aria-label="Фильтры мероприятий">
+                <div class="filters__search">
+                  <span class="js-search-icon"
+                    ><img
+                      src="/events/pro-safu/assets/img/filters/search.svg"
+                      alt=""
+                      width="16"
+                      height="16" /></span
+                  ><span class="js-search-alert" hidden=""
+                    ><img
+                      src="/events/pro-safu/assets/img/event-panel/alert.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                  /></span>
+                  <div class="filters__search-text">
+                    <label
+                      class="filters__error js-search-error"
+                      id="pro-safu-search-error"
+                      for="pro-safu-search"
+                      hidden=""
+                      >Не используйте символы &lt; &gt; *</label
+                    ><input
+                      id="pro-safu-search"
+                      class="filters__input js-search"
+                      name="search"
+                      type="search"
+                      aria-label="Поиск мероприятия"
+                      aria-describedby="pro-safu-search-error"
+                      placeholder="Поиск мероприятия"
+                    />
+                  </div>
+                  <button
+                    class="filters__clear js-search-clear"
+                    type="button"
+                    aria-label="Очистить поиск"
+                    hidden=""
+                  >
+                    <img
+                      src="/events/pro-safu/assets/img/filters/clear.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </button>
+                </div>
+                <button
+                  class="filters__heading js-filter-toggle"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="pro-safu-filter-fields"
+                >
+                  Фильтры<img
+                    src="/events/pro-safu/assets/img/filters/chevron.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                </button>
+                <div class="filters__fields" id="pro-safu-filter-fields">
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input type="hidden" class="js-field-input" name="profile" value="" /><button
+                      type="button"
+                      class="topic-select__trigger js-topic-trigger"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="pro-safu-profile"
+                    >
+                      <span class="topic-select__value js-topic-value">Профиль / направления</span
+                      ><img
+                        src="/events/pro-safu/assets/img/filters/chevron.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                      />
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="pro-safu-profile"
+                      role="listbox"
+                      aria-label="Профиль / направления"
+                      aria-multiselectable="true"
+                      hidden=""
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-profile-0"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Информационный"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Информационный</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-profile-1"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Гуманитарный"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Гуманитарный</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-profile-2"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Естественно-научный"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Естественно-научный</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-profile-3"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Инженерный"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Инженерный</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-profile-4"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Психолого / педагогический"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Психолого / педагогический</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input type="hidden" class="js-field-input" name="department" value="" /><button
+                      type="button"
+                      class="topic-select__trigger js-topic-trigger"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="pro-safu-department"
+                    >
+                      <span class="topic-select__value js-topic-value">Подразделение</span
+                      ><img
+                        src="/events/pro-safu/assets/img/filters/chevron.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                      />
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="pro-safu-department"
+                      role="listbox"
+                      aria-label="Подразделение"
+                      aria-multiselectable="true"
+                      hidden=""
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-department-0"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text"
+                          >Высшая школа социально-гуманитарных наук и международной
+                          коммуникации</span
+                        >
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-department-1"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Высшая инженерная школа"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Высшая инженерная школа</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-department-2"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Высшая школа естественных наук и технологий"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text"
+                          >Высшая школа естественных наук и технологий</span
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input type="hidden" class="js-field-input" name="format" value="" /><button
+                      type="button"
+                      class="topic-select__trigger js-topic-trigger"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="pro-safu-format"
+                    >
+                      <span class="topic-select__value js-topic-value">Формат проведения</span
+                      ><img
+                        src="/events/pro-safu/assets/img/filters/chevron.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                      />
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="pro-safu-format"
+                      role="listbox"
+                      aria-label="Формат проведения"
+                      aria-multiselectable="true"
+                      hidden=""
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-format-0"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Интерактивная лекция"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Интерактивная лекция</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-format-1"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Мастер-класс"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Мастер-класс</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-format-2"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Профессиональная проба"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Профессиональная проба</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-format-3"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Квест"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Квест</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input type="hidden" class="js-field-input" name="audience" value="" /><button
+                      type="button"
+                      class="topic-select__trigger js-topic-trigger"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="pro-safu-audience"
+                    >
+                      <span class="topic-select__value js-topic-value">Категория участников</span
+                      ><img
+                        src="/events/pro-safu/assets/img/filters/chevron.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                      />
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="pro-safu-audience"
+                      role="listbox"
+                      aria-label="Категория участников"
+                      aria-multiselectable="true"
+                      hidden=""
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-audience-0"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Студенты колледжа / техникума"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text"
+                          >Студенты колледжа / техникума</span
+                        >
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="pro-safu-audience-1"
+                        role="option"
+                        aria-selected="false"
+                        tabindex="-1"
+                        data-value="Обучающиеся 5–11 классов"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Обучающиеся 5–11 классов</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <button type="reset" class="button button--reset">
+                  <span class="button__text">Сбросить</span>
+                </button>
+              </form>
+              <div class="catalog__results">
+                <div class="catalog__toolbar">
+                  <p class="catalog__count js-results-count" role="status" aria-live="polite">
+                    Найдено: 15 мероприятий
+                  </p>
+                  <form class="catalog__sort js-sort" aria-label="Сортировка мероприятий">
+                    <div class="topic-select topic-select--sort js-topic">
+                      <input type="hidden" class="js-field-input" name="sort" value="" /><button
+                        type="button"
+                        class="topic-select__trigger js-topic-trigger"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="pro-safu-sort"
+                      >
+                        <span class="topic-select__value js-topic-value">Сортировка</span
+                        ><img
+                          src="/events/pro-safu/assets/img/filters/chevron.svg"
+                          alt=""
+                          width="16"
+                          height="16"
+                        />
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="pro-safu-sort"
+                        role="listbox"
+                        aria-label="Сортировка"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="pro-safu-sort-0"
+                          role="option"
+                          aria-selected="false"
+                          tabindex="-1"
+                          data-value="По умолчанию"
+                        >
+                          <span class="topic-select__option-text">По умолчанию</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="pro-safu-sort-1"
+                          role="option"
+                          aria-selected="false"
+                          tabindex="-1"
+                          data-value="По названию"
+                        >
+                          <span class="topic-select__option-text">По названию</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="pro-safu-sort-2"
+                          role="option"
+                          aria-selected="false"
+                          tabindex="-1"
+                          data-value="Сначала новые"
+                        >
+                          <span class="topic-select__option-text">Сначала новые</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </form>
+                </div>
+                <div class="catalog__cards">
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="1"
+                    data-profile="Естественно-научный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Квест"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Квест</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">
+                        Нервная проводимость и зрительные вызванные потенциалы
+                      </h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Естественно-научный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">5-11 классы</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 12 человек</span
+                        ><a class="event-card__more" href="/events/pro-safu/detail/"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="2"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="3"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="4"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="5"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="6"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="7"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="8"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="9"
+                    data-profile="Информационный"
+                    data-department="Высшая школа социально-гуманитарных наук и международной коммуникации"
+                    data-format="Интерактивная лекция"
+                    data-audience="Студенты колледжа / техникума"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Интерактивная лекция</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Информационный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа социально-гуманитарных наук и международной коммуникации
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Студенты колледжа / техникума</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="10"
+                    data-profile="Гуманитарный"
+                    data-department="Высшая инженерная школа"
+                    data-format="Мастер-класс"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Мастер-класс</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Гуманитарный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">Высшая инженерная школа</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Обучающиеся 5–11 классов</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="11"
+                    data-profile="Естественно-научный"
+                    data-department="Высшая школа естественных наук и технологий"
+                    data-format="Профессиональная проба"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Профессиональная проба</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Естественно-научный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Обучающиеся 5–11 классов</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="12"
+                    data-profile="Инженерный"
+                    data-department="Высшая инженерная школа"
+                    data-format="Мастер-класс"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Мастер-класс</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Инженерный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">Высшая инженерная школа</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Обучающиеся 5–11 классов</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="13"
+                    data-profile="Психолого / педагогический"
+                    data-department="Высшая школа естественных наук и технологий"
+                    data-format="Профессиональная проба"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Профессиональная проба</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Психолого / педагогический</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Обучающиеся 5–11 классов</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="14"
+                    data-profile="Гуманитарный"
+                    data-department="Высшая инженерная школа"
+                    data-format="Мастер-класс"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Мастер-класс</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Гуманитарный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">Высшая инженерная школа</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Обучающиеся 5–11 классов</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                  <article
+                    class="event-card js-event-card"
+                    data-record-id="15"
+                    data-profile="Естественно-научный"
+                    data-department="Высшая школа естественных наук и технологий"
+                    data-format="Профессиональная проба"
+                    data-audience="Обучающиеся 5–11 классов"
+                  >
+                    <div class="event-card__image">
+                      <img
+                        src="/events/pro-safu/assets/img/event-card/01.png"
+                        alt=""
+                        width="415"
+                        height="234"
+                        loading="lazy"
+                      /><span class="event-card__tag">Профессиональная проба</span>
+                    </div>
+                    <div class="event-card__body">
+                      <h3 class="event-card__title">IT-технологии и искусственный интеллект</h3>
+                      <dl class="event-card__meta">
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Профиль</dt>
+                          <dd class="event-card__value">Естественно-научный</dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Подразделение</dt>
+                          <dd class="event-card__value">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="event-card__row">
+                          <dt class="event-card__label">Категория участников</dt>
+                          <dd class="event-card__value">Обучающиеся 5–11 классов</dd>
+                        </div>
+                      </dl>
+                      <div class="event-card__footer">
+                        <span>#до 20 человек</span
+                        ><a class="event-card__more" href="#"
+                          ><span>Подробнее</span
+                          ><img
+                            src="/events/pro-safu/assets/img/event-card/chevron.svg"
+                            alt=""
+                            width="18"
+                            height="18"
+                        /></a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <p class="catalog__empty js-empty" role="status" hidden="">
+                  Мероприятия не найдены. Измените запрос или сбросьте фильтры.
+                </p>
+                <nav class="pagination js-pagination" aria-label="Страницы каталога">
+                  <button
+                    class="pagination__arrow pagination__arrow--prev js-page-prev"
+                    type="button"
+                    aria-label="Предыдущая страница"
+                  >
+                    <img
+                      src="/events/pro-safu/assets/img/pagination/chevron.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
+                  </button>
+                  <div class="pagination__pages js-pages"></div>
+                  <button
+                    class="pagination__arrow js-page-next"
+                    type="button"
+                    aria-label="Следующая страница"
+                  >
+                    <img
+                      src="/events/pro-safu/assets/img/pagination/chevron.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
+                  </button>
+                </nav>
+                <p class="catalog__status js-catalog-status" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section section--contacts contacts" aria-labelledby="contacts-title">
+        <div class="contacts__background" aria-hidden="true"></div>
+        <div class="container contacts__inner">
+          <h2 class="contacts__title" id="contacts-title">Контакты</h2>
+          <div class="contacts__list">
+            <div class="contacts__card">
+              <h3 class="contacts__label">Телефон</h3>
+              <div class="contacts__details">
+                <a class="contacts__value contacts__link" href="tel:+78182216131"
+                  >+7 (8182) 21-61-31</a
+                >
+                <p class="contacts__note">доб. 1210 — приёмная комиссия Архангельска</p>
+              </div>
+            </div>
+            <div class="contacts__card">
+              <h3 class="contacts__label">Телефон</h3>
+              <div class="contacts__details">
+                <a class="contacts__value contacts__link" href="tel:+78182412886"
+                  >+7 (8182) 41-28-86</a
+                >
+                <p class="contacts__note">доб. 1210 — приёмная комиссия Архангельска</p>
+              </div>
+            </div>
+            <div class="contacts__card">
+              <h3 class="contacts__label">Место проведения</h3>
+              <div class="contacts__details">
+                <p class="contacts__value">По согласованию</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script defer="" src="/events/pro-safu/assets/js/topic-select.js"></script>
+    <script defer="" src="/events/pro-safu/assets/js/catalog.js"></script>
+    <script defer="" src="/events/pro-safu/assets/js/pagination.js"></script>
+    <script defer="" src="/events/pro-safu/assets/js/demo-menu.js"></script>
+  </body>
+</html>

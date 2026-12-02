@@ -1,0 +1,250 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.event-card {
+  // Grid удерживает кнопку внизу средней колонки, сохраняя порядок чтения.
+  display: grid;
+  grid-template:
+    "schedule summary meta" 1fr
+    "schedule action meta" auto / minmax(132px, 209px) minmax(0, 1fr) minmax(230px, 30.45%);
+  gap: 16px 24px;
+  min-height: 272px;
+  padding: var(--spacing-24);
+  border-radius: 4px;
+  background-color: var(--main-white-white-700-opacity);
+}
+
+.event-card__schedule {
+  grid-area: schedule;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+.event-card__schedule,
+.event-card__meta {
+  background-color: var(--science-events-blue-5-opacity);
+}
+
+.event-card__schedule {
+  border-radius: var(--spacing-0);
+}
+
+.event-card__date {
+  @include display-type(24px, 40px);
+  position: relative;
+  top: 5px;
+  color: var(--color-brand-navy);
+  overflow-wrap: anywhere;
+}
+
+.event-card__date--cross-month {
+  align-self: stretch;
+  text-align: left;
+}
+
+.event-card__date-end {
+  display: block;
+}
+
+.event-card__summary {
+  grid-area: summary;
+  min-width: 0;
+}
+
+.event-card__title {
+  @include display-type(20px, 36px);
+  position: relative;
+  top: 3px;
+  color: var(--color-brand-navy);
+  overflow-wrap: anywhere;
+}
+
+.event-card__title-full {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.event-card__time,
+.event-card__location,
+.event-card__label {
+  color: var(--color-text-secondary);
+  letter-spacing: 0.06em;
+}
+
+.event-card__time {
+  color: var(--color-text-muted);
+}
+
+.event-card__location {
+  margin-top: 16px;
+  overflow-wrap: anywhere;
+}
+
+.event-card__meta {
+  grid-area: meta;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.event-card__value {
+  margin-top: 4px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.event-card__action {
+  grid-area: action;
+  width: 230px;
+}
+
+@include breakpoint($bp-1400) {
+  .event-card {
+    grid-template-columns: minmax(132px, 17%) minmax(0, 1fr) minmax(205px, 30.45%);
+    gap: 16px;
+  }
+}
+
+@include breakpoint($bp-1200) {
+  .event-card {
+    padding: 16px;
+    grid-template-columns: minmax(108px, 17%) minmax(0, 1fr) minmax(160px, 30.45%);
+  }
+
+  .event-card__schedule {
+    padding-inline: 8px;
+  }
+
+  .event-card__date {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .event-card__title {
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  .event-card__time,
+  .event-card__location,
+  .event-card__meta {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+@include breakpoint($bp-992) {
+  .event-card {
+    grid-template:
+      "schedule"
+      "summary"
+      "meta"
+      "action" / minmax(0, 1fr);
+    gap: 20px;
+    align-content: start;
+    min-height: 588px;
+    padding: 20px;
+  }
+
+  .event-card__title {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  .event-card__title-full {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+
+  .event-card__title-excerpt {
+    display: none;
+  }
+
+  .event-card__date {
+    font-size: 24px;
+    line-height: 40px;
+  }
+
+  .event-card__date-end {
+    display: inline;
+
+    &::before {
+      content: " ";
+    }
+  }
+
+  .event-card__date--cross-month {
+    align-self: auto;
+  }
+
+  .event-card__time,
+  .event-card__location,
+  .event-card__meta {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .event-card__schedule {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    text-align: left;
+  }
+
+  .event-card__action {
+    width: 100%;
+  }
+
+  .event-card__meta {
+    min-height: 224px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .event-card {
+    min-height: 860px;
+  }
+
+  .event-card__schedule {
+    flex-direction: column;
+    justify-content: center;
+    min-height: 224px;
+    text-align: center;
+  }
+
+  .event-card__date-end {
+    display: block;
+
+    &::before {
+      content: none;
+    }
+  }
+
+  .event-card__title {
+    top: 4px;
+    letter-spacing: 0.055em;
+  }
+
+  .event-card__date--cross-month {
+    text-align: center;
+  }
+
+  .event-card__meta {
+    padding-bottom: 4px;
+  }
+}

@@ -1,20 +1,6 @@
 @use "../_mixins" as *;
 @use "../_vars" as *;
 
-.title-2 {
-  margin: 0;
-  font-variant: normal;
-  font-stretch: normal;
-  text-transform: uppercase;
-  font-family: var(--main-font-display);
-  font-style: normal;
-  font-weight: 800;
-  font-size: 52px;
-  line-height: 58px;
-  letter-spacing: 0.04em;
-  color: var(--main-blue-blue-100);
-}
-
 .title-2--white {
   color: var(--main-white-white-100);
   text-shadow: 3px 4px var(--main-black);
@@ -52,35 +38,6 @@
 .br-above-992 {
   display: inline;
 }
-.title-2--faq {
-  font-family: var(--main-font-display);
-  font-style: normal;
-  font-weight: 800;
-  font-size: 52px;
-  line-height: 68px;
-  letter-spacing: 0em;
-  color: var(--main-blue-blue-100);
-}
-
-.title-2--contacts {
-  font-family: var(--main-font-display);
-  font-style: normal;
-  font-weight: 800;
-  font-size: 52px;
-  line-height: 58px;
-  letter-spacing: 0.04em;
-  color: var(--main-blue-blue-100);
-}
-
-.title-2--reviews {
-  font-family: var(--main-font-display);
-  font-style: normal;
-  font-weight: 800;
-  font-size: 52px;
-  line-height: 58px;
-  letter-spacing: 0.04em;
-  color: var(--main-blue-blue-100);
-}
 
 .br-992-above-768 {
   display: none;
@@ -91,50 +48,12 @@
 }
 
 @include breakpoint($bp-1440) {
-  .title-2 {
-    font-size: 40px;
-    line-height: 48px;
-  }
-
   .br-above-1440 {
     display: none;
-  }
-
-  .title-2--faq {
-    font-size: 40px;
-    line-height: 48px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--contacts {
-    font-size: 40px;
-    line-height: 48px;
-  }
-
-  .title-2--reviews {
-    font-size: 40px;
-    line-height: 48px;
   }
 }
 
 @include breakpoint($bp-1200) {
-  .title-2 {
-    font-size: 40px;
-    line-height: 48px;
-  }
-
-  .title-2--faq {
-    font-size: 40px;
-    line-height: 48px;
-  }
-
-  .title-2--contacts {
-    font-size: 40px;
-    max-width: 907px;
-    line-height: 48px;
-    letter-spacing: 0.04em;
-  }
-
   .br-1200-above-768 {
     display: inline;
   }
@@ -144,29 +63,6 @@
   .br-above-992 {
     display: none;
   }
-  .title-2 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--faq {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--contacts {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--reviews {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
 
   .br-992-above-768 {
     display: inline;
@@ -174,35 +70,6 @@
 }
 
 @include breakpoint($bp-768) {
-  .title-2 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-    text-shadow: none;
-  }
-
-  .title-2--faq {
-    text-shadow: none;
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--contacts {
-    max-width: none;
-    text-shadow: none;
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--reviews {
-    text-shadow: none;
-    font-size: 40px;
-    line-height: 48px;
-    letter-spacing: 0.04em;
-  }
-
   .br-768 {
     display: inline;
   }
@@ -215,30 +82,6 @@
 }
 
 @include breakpoint($bp-576) {
-  .title-2 {
-    font-size: 28px;
-    line-height: 36px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--faq {
-    font-size: 28px;
-    line-height: 36px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--contacts {
-    font-size: 28px;
-    line-height: 36px;
-    letter-spacing: 0.04em;
-  }
-
-  .title-2--reviews {
-    font-size: 28px;
-    line-height: 36px;
-    letter-spacing: 0.04em;
-  }
-
   .br-576 {
     display: inline;
   }
@@ -249,23 +92,27 @@
     display: inline;
   }
 
-  .title-2 {
-    letter-spacing: -1px;
-  }
-
-  .title-2--faq {
-    letter-spacing: -1px;
-  }
-
-  .title-2--contacts {
-    letter-spacing: -1px;
-  }
-
-  .title-2--reviews {
-    letter-spacing: -1px;
-  }
-
   .br-576 {
     display: none;
   }
+}
+
+.title-2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  margin: 0;
+  font-family: var(--main-font-display);
+  font-weight: 800;
+  font-size: var(--abit-heading-size);
+  line-height: var(--abit-heading-line);
+  letter-spacing: var(--abit-heading-tracking);
+  text-transform: uppercase;
+  color: var(--main-blue-blue-100);
+}
+.title-2--white {
+  color: var(--main-white-white-100);
+}
+.title-2--reviews {
+  line-height: var(--abit-reviews-title-line);
+  letter-spacing: var(--abit-reviews-title-tracking);
 }

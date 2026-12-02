@@ -1,0 +1,107 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.section {
+  padding-top: 120px;
+  padding-bottom: 0;
+}
+.section--service-intro {
+  padding-top: 56px;
+}
+.section--related-services {
+  padding-bottom: 120px;
+}
+.section--service-request {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.center-heading {
+  @include display-type(40px, 48px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 60px;
+}
+.center-heading::before {
+  flex: 0 0 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: currentColor;
+  content: "";
+}
+.center-heading__text {
+  display: block;
+  position: relative;
+  top: 6px;
+}
+@include breakpoint($bp-992) {
+  .center-heading__text {
+    top: 5px;
+  }
+  .section {
+    padding-top: 70px;
+  }
+  .section--service-intro {
+    padding-top: 32px;
+  }
+  .section--related-services {
+    padding-bottom: 70px;
+  }
+  .section--service-request {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  .center-heading {
+    font-size: var(--main-title-title-5-font-size);
+    line-height: var(--main-title-title-5-line-height);
+    gap: 6px;
+    margin-bottom: 32px;
+  }
+  .center-heading::before {
+    flex-basis: 8px;
+    height: 8px;
+  }
+}
+@include breakpoint($bp-768) {
+  .container--service-intro,
+  .container--service-description,
+  .container--service-contact,
+  .container--service-documents,
+  .container--service-equipment,
+  .container--related-services,
+  .container--service-request {
+    padding-inline: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .center-heading__text {
+    top: 4px;
+  }
+  .section {
+    padding-top: 60px;
+  }
+  .section--service-intro {
+    padding-top: 32px;
+  }
+  .section--service-request {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  .section--related-services {
+    padding-bottom: 60px;
+  }
+  .center-heading {
+    font-size: var(--main-text-body-xxl-20-medium-font-size);
+    line-height: var(--main-text-body-xxl-20-medium-line-height);
+    margin-bottom: 24px;
+  }
+
+  .container--service-intro,
+  .container--service-description,
+  .container--service-contact,
+  .container--service-documents,
+  .container--service-equipment,
+  .container--related-services,
+  .container--service-request {
+    padding-inline: 0;
+  }
+}
