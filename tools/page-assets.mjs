@@ -27,6 +27,7 @@ const owners = [
   "events/university-day",
   "events/open-day",
   "events/pro-safu",
+  "events/pro-safu/detail",
   "template-main",
   "template-abiturient",
   "template-international",
@@ -85,7 +86,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu))?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );

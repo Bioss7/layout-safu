@@ -1,0 +1,234 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: var(--events-surface);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  left: -12.89%;
+  top: -124.1898px;
+  width: 116.77%;
+  height: 614.7792px;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("../../img/hero/background.png");
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  mix-blend-mode: color-dodge;
+  opacity: 0.2;
+}
+.hero__card {
+  position: relative;
+  display: flex;
+  margin-top: 56px;
+  border-radius: 4px;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: var(--events-navy);
+  color: var(--events-white);
+}
+.hero__card::before {
+  content: "";
+  position: absolute;
+  left: 116.89184781836057%;
+  top: -54.950485493118165%;
+  width: 65.80167521273404%;
+  height: 309.3846067646324%;
+  z-index: -2;
+  background-image: url("../../img/hero/texture.png");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: rotate(90deg);
+  transform-origin: 0 0;
+}
+.hero__card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--events-black-20);
+  backdrop-filter: blur(25px);
+  pointer-events: none;
+}
+.hero__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  min-width: 0;
+  flex: 1;
+  padding: 86px 60px;
+}
+
+.hero__tags,
+.hero__tag {
+  display: flex;
+  align-items: center;
+}
+.hero__tags {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero__tag {
+  flex-shrink: 0;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background-color: var(--events-white-20);
+  font-size: var(--events-montserrat-12);
+  line-height: var(--events-montserrat-12-line);
+  font-weight: 600;
+}
+.hero__tag img {
+  flex-shrink: 0;
+}
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.hero__title {
+  position: relative;
+  top: 6px;
+  font-family: var(--events-display);
+  font-size: var(--events-title-3-size);
+  line-height: var(--events-title-3-line);
+  letter-spacing: var(--events-display-tracking);
+  font-weight: 400;
+  max-width: 985px;
+  overflow-wrap: anywhere;
+}
+
+.hero__intro {
+  font-size: var(--events-montserrat-16);
+  line-height: var(--events-montserrat-16-line);
+  font-weight: 500;
+}
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.hero__apply-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+}
+.hero__apply-note {
+  font-size: var(--events-montserrat-14);
+  line-height: var(--events-montserrat-14-line);
+  font-weight: 500;
+}
+
+.hero__picture {
+  position: relative;
+  z-index: 0;
+  display: block;
+  flex: 0 0 34.8256%;
+  min-width: 0;
+}
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@include breakpoint($bp-1400) {
+  .hero__content {
+    padding: 40px 32px;
+  }
+  .hero__title {
+    top: 6px;
+    font-size: 32px;
+    line-height: 44px;
+  }
+  .hero__apply-row {
+    flex-wrap: wrap;
+  }
+}
+@include breakpoint($bp-1200) {
+  .hero__content {
+    padding: 32px;
+  }
+  .hero__picture {
+    flex-basis: 32%;
+  }
+}
+@include breakpoint($bp-992) {
+  .hero__card {
+    margin-top: 32px;
+  }
+  .hero__content {
+    padding: 32px 24px;
+  }
+  .hero__title {
+    font-size: 28px;
+    line-height: 40px;
+  }
+}
+@include breakpoint($bp-768) {
+  .hero__card {
+    flex-direction: column;
+  }
+  .hero__picture {
+    flex: none;
+    width: 100%;
+    aspect-ratio: 358 / 388;
+  }
+}
+@include breakpoint($bp-576) {
+  .hero::before {
+    display: none;
+  }
+  .hero__card::before {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(180deg);
+    transform-origin: center;
+    background-image: url("../../img/hero/texture-390.png");
+    background-size: cover;
+    background-position: center top;
+  }
+
+  .hero__content {
+    gap: 16px;
+    padding: 16px 16px 40px;
+  }
+  .hero__title {
+    top: 5px;
+    font-size: var(--events-subtitle-size);
+    line-height: var(--events-subtitle-line);
+  }
+  .hero__intro {
+    font-size: var(--events-montserrat-16);
+    line-height: var(--events-montserrat-16-line);
+  }
+  .hero__actions {
+    align-items: stretch;
+  }
+  .hero__apply-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .hero__apply-note {
+    align-self: center;
+    max-width: 199px;
+    text-align: center;
+  }
+
+  .hero__image {
+    height: 100%;
+  }
+}

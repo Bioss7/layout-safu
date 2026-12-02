@@ -16,7 +16,8 @@
     "events-overview-tour",
     "events-university-day",
     "events-open-day",
-    "events-pro-safu"
+    "events-pro-safu",
+    "events-pro-safu-detail"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
@@ -4123,6 +4124,237 @@
           "events/assets/scss/blocks/demo-menu.scss",
           "events/assets/js/demo-menu.js"
         ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Первый экран мероприятия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "hero",
+        "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "breadcrumbs",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/breadcrumbs.scss"
+        ]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "button",
+        "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Условия участия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/event-info.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "event-info",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/event-info.scss"
+        ]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "event-panel",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/event-panel.scss"
+        ]
+      }
+    },
+    {
+      "id": "feature-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Результат участия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/feature-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "feature-card",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/feature-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "program-cta",
+        "files": [
+          "events/open-day/index.html",
+          "events/open-day/assets/scss/blocks/program-cta.scss"
+        ]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Контакты мероприятия",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/contacts.scss"
+      ],
+      "reuseSource": {
+        "page": "events-open-day",
+        "id": "contacts",
+        "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "ПроСАФУ: event-card",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Адаптация event-card по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/event-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-pro-safu",
+        "id": "event-card",
+        "files": [
+          "events/pro-safu/index.html",
+          "events/pro-safu/assets/scss/blocks/event-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "ПроСАФУ: pagination",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Адаптация pagination по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/pagination.scss",
+        "events/pro-safu/detail/assets/js/related-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events-pro-safu",
+        "id": "pagination",
+        "files": [
+          "events/pro-safu/index.html",
+          "events/pro-safu/assets/scss/blocks/pagination.scss"
+        ]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "ПроСАФУ: catalog",
+      "origin": "existing",
+      "page": "events-pro-safu-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-detail-2069-6700",
+      "purpose": "Адаптация catalog по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/detail/index.html",
+        "events/pro-safu/detail/assets/scss/blocks/catalog.scss"
+      ],
+      "reuseSource": {
+        "page": "events-pro-safu",
+        "id": "catalog",
+        "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/catalog.scss"]
       }
     }
   ],

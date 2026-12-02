@@ -403,6 +403,16 @@
       "description": "Эффект Figma Glass не имеет полного CSS-эквивалента",
       "fallback": "применены исходная заливка и backdrop-filter blur(25px)",
       "file": "events/pro-safu/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "pro-safu-detail-glass",
+      "page": "events-pro-safu-detail",
+      "block": "Первый экран",
+      "selector": ".hero__card::after",
+      "states": [],
+      "fallback": "исходный фон и заливка rgba(0,0,0,.2), backdrop-filter blur25px",
+      "description": "Узлы 2069:6704 и 2069:6869 используют эффект Figma GLASS. Его преломление не имеет полного CSS-эквивалента; геометрия, цвета и исходный фон перенесены.",
+      "file": "events/pro-safu/detail/assets/scss/blocks/hero.scss"
     }
   ]
 }

@@ -88,7 +88,11 @@
         root.querySelector(".filters__search").classList.remove("filters__search--demo-hover");
         resetPage();
       });
-      form.addEventListener("change", resetPage);
+      form.addEventListener("change", (event) => {
+        // Поиск уже обновлён на input. Повторный render при blur перемещает
+        // карточку между pointerdown и click и поглощает переход по ссылке.
+        if (event.target !== search) resetPage();
+      });
       sort.addEventListener("change", resetPage);
       form.addEventListener("reset", () => {
         root.querySelector(".filters__search").classList.remove("filters__search--demo-hover");

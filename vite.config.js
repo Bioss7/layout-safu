@@ -37,6 +37,10 @@ export default defineConfig({
         international: resolve("international/index.html"),
         "foreign-students": resolve("foreign-students/index.html"),
         "events-detail": resolve("events/detail/index.html"),
+        "events-pro-safu-detail": resolve("events/pro-safu/detail/index.html"),
+        "css-events-pro-safu-detail": resolve(
+          "events/pro-safu/detail/assets/scss/events-pro-safu-detail.scss",
+        ),
         "css-events-detail": resolve("events/detail/assets/scss/events-detail.scss"),
         ...Object.fromEntries(
           ["overview-tour", "university-day", "open-day", "pro-safu"].flatMap((page) => [

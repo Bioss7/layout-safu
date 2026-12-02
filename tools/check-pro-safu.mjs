@@ -70,7 +70,8 @@ try {
   await page.getByRole("button", { name: "Следующая страница", exact: true }).click();
   assert.equal((await ids())[0], "7");
   await page.setViewportSize({ width: 1920, height: 1080 });
-  assert.equal(await cards.count(), 9);
+  // Первая запись теперь описывает нейрофизиологический мастер-класс.
+  assert.equal(await cards.count(), 8);
   assert.equal(await page.locator(".js-search").inputValue(), "интеллект");
   assert.equal(await page.locator('[name="profile"]').inputValue(), "Информационный");
   await page.getByRole("button", { name: "Сбросить", exact: true }).click();
@@ -206,27 +207,28 @@ try {
     assert.deepEqual(result.images, [], `Изображения ${width}`);
     assert.equal(await cards.count(), width <= 576 ? 2 : width <= 992 ? 4 : 9);
     // Прямые размеры и координаты трёх кадров, без накопления округлённых высот.
+    // Название новой первой карточки добавляет одну строку (28px) к каталогу.
     const expected = {
       1920: {
         ".hero__card": [100, 314, 1720, 468],
         ".event-about__inner": [100, 862, 1720, 416],
         ".event-panel--outcomes": [100, 1358, 1720, 400],
-        ".catalog": [100, 2274, 1720, 2002],
-        ".contacts": [0, 4356, 1920, 290],
+        ".catalog": [100, 2274, 1720, 2030],
+        ".contacts": [0, 4384, 1920, 290],
       },
       768: {
         ".hero__card": [16, 200, 736, 902],
         ".event-about__inner": [32, 1162, 704, 814],
         ".event-panel--outcomes": [32, 2036, 704, 404],
-        ".catalog": [32, 3424, 704, 1694],
-        ".contacts": [0, 5178, 768, 494],
+        ".catalog": [32, 3424, 704, 1722],
+        ".contacts": [0, 5206, 768, 494],
       },
       390: {
         ".hero__card": [16, 240, 358, 793],
         ".event-about__inner": [16, 1093, 358, 1087],
         ".event-panel--outcomes": [16, 2240, 358, 604],
-        ".catalog": [16, 3868, 358, 1712],
-        ".contacts": [0, 5640, 390, 534],
+        ".catalog": [16, 3868, 358, 1740],
+        ".contacts": [0, 5668, 390, 534],
       },
     }[width];
     if (expected)
