@@ -1,0 +1,1005 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "retrievedAt": "2026-12-02",
+  "page": "Студент на один день",
+  "policy": {
+    "content": "Desktop text and section composition is authoritative on all widths; mobile frames supply responsive appearance.",
+    "sourceKind": "Exact Plugin API measurements and high-fidelity MCP reference code; screenshots are visual references only.",
+    "coordinates": "box is [x,y,width,height] in local parent coordinates. Figma transforms in contacts are mirrored; CSS applies equivalent transform to decorative background only.",
+    "rawNodes": [
+      "nodes-1920.json",
+      "nodes-390.json"
+    ],
+    "propertyBindings": "The raw nodes preserve boundVariables and fillStyleId/textStyleId, including empty values proving absence. Primitive geometry is used only when neither a variable nor a named style is present."
+  },
+  "tokenSource": "../../../instructions/events-figma-colors.json",
+  "colorMappings": [
+    {
+      "styleId": "S:e4a41e5f1fbcbe08380875ea88310ecc943068ce,",
+      "name": "Main/Blue/Blue 50% opacity",
+      "css": "--main-blue-blue-500-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:5e148466c39b724bfe9aeadd2313d7e50a5e0744,",
+      "name": "Main/White/White 20% Opacity",
+      "css": "--main-white-white-200-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "name": "Main/White/White 100",
+      "css": "--main-white-white-100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "name": "Main/White/White 70% Opacity",
+      "css": "--main-white-white-700-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "name": "Main/White/White 100",
+      "css": "--main-white-white-100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "css": "--main-blue-blue-100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "name": "Main/Blue/Blue 80",
+      "css": "--main-blue-blue-80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "name": "Main/Blue/Blue 5",
+      "css": "--main-blue-blue-5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:4134570ae1dc5276f0a799f4f091027b64235a8e,2706:1",
+      "name": "Main/Blue/Blue 5% opacity",
+      "css": "--events-blue-5-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+      "name": "Main/Blue/Blue 100",
+      "css": "--main-blue-blue-100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:664f1111bf4cae3d573e7c8e0f4418bc9e56282a,2084:38",
+      "name": "Main/Blue/Blue 50% opacity",
+      "css": "--main-blue-blue-500-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:a7d2060b391f0cc6f90ecfa0f67178c938a34c07,2084:31",
+      "name": "Main/White/White 5% Opacity",
+      "css": "--main-white-white-50-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:0c0fcd0ded7f00d9928eba4c1e0dab4d6628c81c,",
+      "name": "Main/White/White 70% Opacity",
+      "css": "--main-white-white-700-opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:7aff98c8371e773f1772131b599f7b052db15b81,",
+      "name": "Main/Accent/Accent 100",
+      "css": "--main-accent-accent-100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "source": "Figma Plugin API getStyleByIdAsync; existing project CSS names where values match"
+    },
+    {
+      "styleId": "S:cf4642ad54eaa3362bc3c6374cdbb4d987da9207,2084:5",
+      "name": "Main/Blue/Blue 70",
+      "css": "--main-blue-blue-70",
+      "value": "#546c83",
+      "source": "fresh direct fills of mobile result TEXT2069:3970"
+    }
+  ],
+  "typographyMappings": [
+    {
+      "id": "S:93d83f58705b5771af3e1fae5fe7367d025ca16c,",
+      "name": "Главная/Montserrat/XS 12 SemiBold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-tag-size",
+        "--events-tag-line"
+      ]
+    },
+    {
+      "id": "S:2b3e068eef2b0a1ccdabc9d351bd2d52eaa4cf6e,",
+      "name": "Главная/HS_LunaObscura/Title 3",
+      "type": "TEXT",
+      "fontName": {
+        "family": "HS_LunaObscura",
+        "style": "Regular"
+      },
+      "fontSize": 40,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 56
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssTokens": [
+        "--events-title-size",
+        "--events-title-line",
+        "--events-title-tracking"
+      ]
+    },
+    {
+      "id": "S:e7133f087b7dab8606e95b416488ff0b5f031d82,",
+      "name": "Главная/Montserrat/M 16 Medium",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-small-size",
+        "--events-small-line"
+      ]
+    },
+    {
+      "id": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      "name": "Montserrat/S 14 Medium",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-meta-size",
+        "--events-meta-line"
+      ]
+    },
+    {
+      "id": "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+      "name": "Montserrat/S 14 Semibold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-meta-size",
+        "--events-meta-line"
+      ]
+    },
+    {
+      "id": "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+      "name": "Главная/HS_LunaObscura/Title 4",
+      "type": "TEXT",
+      "fontName": {
+        "family": "HS_LunaObscura",
+        "style": "Regular"
+      },
+      "fontSize": 32,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 52
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssTokens": [
+        "--events-heading-size",
+        "--events-heading-line",
+        "--events-heading-tracking"
+      ]
+    },
+    {
+      "id": "S:ca2557ac32f9e01d505ed3c232d65356d135206f,1:21",
+      "name": "Montserrat/XXL 20 Regular",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-body-size",
+        "--events-body-line"
+      ]
+    },
+    {
+      "id": "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      "name": "Montserrat/M 16 Medium",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-small-size",
+        "--events-small-line"
+      ]
+    },
+    {
+      "id": "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      "name": "Montserrat/M 16 Semibold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-small-size",
+        "--events-small-line"
+      ]
+    },
+    {
+      "id": "S:f88d6390fe631745671e0eeeccf091ee00423421,",
+      "name": "Главная/HS_LunaObscura/SubTitle3",
+      "type": "TEXT",
+      "fontName": {
+        "family": "HS_LunaObscura",
+        "style": "Regular"
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssTokens": [
+        "--events-subheading-size",
+        "--events-subheading-line"
+      ]
+    },
+    {
+      "id": "S:d3b861dd18223c5b5a8201886da705666bcf2b36,",
+      "name": "Главная/Montserrat/XXL 20 Regular",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-body-size",
+        "--events-body-line"
+      ]
+    },
+    {
+      "id": "S:071375c716e04a2ff4afcaf9677f75008fc1bcd2,",
+      "name": "Главная/Montserrat/L 18 Semibold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-mobile-body-size",
+        "--events-mobile-body-line"
+      ]
+    },
+    {
+      "id": "S:2f0ef5c726974835cd59399f3cd0015794cce13c,2:26",
+      "name": "Montserrat/M 16 Medium",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-small-size",
+        "--events-small-line"
+      ]
+    },
+    {
+      "id": "S:b7f6d8b65bd491d3aa31e3c7e2ca1b0040b2e0d8,2:22",
+      "name": "Montserrat/L 18 Semibold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-mobile-body-size",
+        "--events-mobile-body-line"
+      ]
+    },
+    {
+      "id": "S:70ed6029d42f7cb495a73fc52f2c9b76d19b8e3a,2:29",
+      "name": "Montserrat/S 14 Medium",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-meta-size",
+        "--events-meta-line"
+      ]
+    },
+    {
+      "id": "S:b138becd9fd2c1a1e2dc4b5a2b9ac26bdd7589bf,",
+      "name": "Главная/HS_LunaObscura/SubTitle 1",
+      "type": "TEXT",
+      "fontName": {
+        "family": "HS_LunaObscura",
+        "style": "Regular"
+      },
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssTokens": [
+        "--events-mobile-heading-size",
+        "--events-mobile-heading-line"
+      ]
+    },
+    {
+      "id": "S:ac2eb610e45ae64215e83a7483681bebc35e7eec,",
+      "name": "Главная/Montserrat/S 14 Medium",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-meta-size",
+        "--events-meta-line"
+      ]
+    },
+    {
+      "id": "S:646d92b94ba0691c6f1ef39c48720d13c6f88f92,",
+      "name": "Главная/Montserrat/S 14 Semibold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-meta-size",
+        "--events-meta-line"
+      ]
+    },
+    {
+      "id": "S:e83bac135135809190e4d47a1e01c200d327654b,2:5",
+      "name": "HS_LunaObscura/SubTitle 1",
+      "type": "TEXT",
+      "fontName": {
+        "family": "HS_LunaObscura",
+        "style": "Regular"
+      },
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssTokens": [
+        "--events-mobile-heading-size",
+        "--events-mobile-heading-line"
+      ]
+    },
+    {
+      "id": "S:5cb9d7065622379e74c52d060953d5d2ce48bef8,2:24",
+      "name": "Montserrat/L 18 Regular",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-mobile-body-size",
+        "--events-mobile-body-line"
+      ]
+    },
+    {
+      "id": "S:550c2b70c30f39839116b0595499c12dadcb6c4c,",
+      "name": "Главная/Montserrat/L 18 Regular",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-mobile-body-size",
+        "--events-mobile-body-line"
+      ]
+    },
+    {
+      "id": "S:5b47d3a32f833578abf56378ad2c0ffcb3f45b82,",
+      "name": "Главная/Montserrat/M 16 Regular",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-small-size",
+        "--events-small-line"
+      ]
+    },
+    {
+      "id": "S:82b1fecfa62c4f4f60f23a96672ee459b356bcc2,",
+      "name": "Главная/Montserrat/M 16 Semibold",
+      "type": "TEXT",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssTokens": [
+        "--events-small-size",
+        "--events-small-line"
+      ]
+    }
+  ],
+  "variableMappings": [
+    {
+      "name": "spacing/0",
+      "css": "--spacing-0",
+      "value": 0,
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "spacing/4",
+      "css": "--spacing-4",
+      "value": 4,
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "spacing/16",
+      "css": "--spacing-16",
+      "value": 16,
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "spacing/24",
+      "css": "--spacing-24",
+      "value": 24,
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "spacing/40",
+      "css": "--spacing-40",
+      "value": 40,
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "color/surface/white",
+      "css": "--color-surface-white",
+      "value": "#ffffff",
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "color/brand/accent",
+      "css": "--color-brand-accent",
+      "value": "#00aeef",
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    },
+    {
+      "name": "color/surface/accent-tint",
+      "css": "--color-surface-accent-tint",
+      "value": "#e6f7fd",
+      "mode": "8:0",
+      "codeSyntax": "unset in source; slashes mapped to hyphens"
+    }
+  ],
+  "assets": [
+    {
+      "nodeId": "27:1991",
+      "file": "assets/img/hero/scene.png",
+      "purpose": "Exact parent IMG composition",
+      "scale": 1,
+      "width": 599,
+      "height": 422,
+      "nodeHeight": 423,
+      "exportNote": "Parent IMG extends from y=-1 to y=422; exported visible composition is 599x422."
+    },
+    {
+      "nodeId": "70:922",
+      "file": "assets/img/hero/scene-390.png",
+      "purpose": "Exact parent mobile IMG composition",
+      "scale": 1,
+      "width": 358,
+      "height": 239
+    }
+  ],
+  "buttonStates": {
+    "source": "../../../instructions/events-figma-button-states.json",
+    "secondary": [
+      "1:85",
+      "1:89",
+      "1:93"
+    ],
+    "primary": [
+      "95:412",
+      "95:416",
+      "95:420"
+    ],
+    "override": "Target secondary text line-height is 22px; bottom CTA instance has accent default fill. Named component default values do not erase target instance overrides.",
+    "hoverColor": "color(srgb 0.08284023404121399 0.3163461685180664 0.5384615659713745)",
+    "hoverColorPolicy": "Preserve source unrounded channels in CSS color(srgb); do not approximate with a nearby hex.",
+    "mobileEvidence": "mobile-button-states.json",
+    "mobileMain": "1:85 Secondary M; accent fill override on default; hover and pressed use exact Secondary blue; ease-in-out300ms."
+  },
+  "implementationNotes": [
+    "Common header/footer/container are reused unchanged.",
+    "No form, recommendation cards or separate map is included because these are absent from the authoritative desktop frame.",
+    "CTA URLs not supplied: href=\"#\".",
+    "Desktop typography is mapped to tokens by named text style; mobile style tokens use their corresponding frame nodes."
+  ],
+  "effects": "effects.json",
+  "opticalVerification": "optical-verification.json",
+  "ctaContentGeometry": {
+    "sourceNode": "2086:2069",
+    "frameWidth": 1720,
+    "paddingInline": 40,
+    "contentWidth": 1640,
+    "contentRowGap": 0,
+    "targetActionWidth": 259,
+    "targetCopyWidth": 1381,
+    "calculation": "1640 - 259 - 0 = 1381. Outer frame spacing24 applies to its sole Content child and is not an inner copy/action gap.",
+    "browserActionWidth": 259.78125,
+    "expectedBrowserCopyWidth": 1380.21875,
+    "tolerancePx": 1,
+    "responsive": "At <=992px Content becomes a column with spacing24; mobile gap24 is preserved."
+  },
+  "independentReaudit": {
+    "date": "2026-12-02",
+    "source": "reaudit-mobile.json",
+    "beforeBrowser": "../../../screenshots/event-reaudit/detail/mobile-details.json",
+    "status": "Verified after final root build:116caseGREEN; typography/geometry/visualsource-after checks complete",
+    "markerSource": "reaudit-list-marker.json",
+    "afterBrowser": "../../../screenshots/event-reaudit/detail/after-390.png",
+    "textRoleTable": "../../../screenshots/event-reaudit/text-correspondence.json"
+  },
+  "update2Audit": {
+    "date": "2026-12-02",
+    "source": "update2-source-delta.json",
+    "status": "Fresh source diff complete; no HTML/SCSS/assets changes needed",
+    "references": [
+      "update2-2026-12-02-1920.png",
+      "update2-2026-12-02-390.png"
+    ]
+  }
+}

@@ -75,43 +75,23 @@
       "file": "abiturient/assets/scss/blocks/topic-select.scss"
     },
     {
-      "id": "abiturient-hero-description-copy",
-      "page": "abiturient",
-      "block": "Hero абитуриента",
-      "selector": ".applicant-hero__description",
-      "states": [],
-      "description": "в локальных эталонах расходится окончание описания: в 1920 нет финальной точки, в 390 точка есть; требуется согласовать единый текст или отдельные текстовые варианты",
-      "fallback": "до уточнения сохранён текст настольного эталона без финальной точки",
-      "file": "abiturient/assets/scss/blocks/applicant-hero.scss"
-    },
-    {
       "id": "abiturient-contact-map-1440",
       "page": "abiturient",
       "block": "Контакты приёмной комиссии — карта на 1440",
       "selector": ".contact-map",
       "states": [],
-      "description": "Figma 4193:5045: карта 420×422px; имеющиеся групповые экспорты квадратные 560×560px. Сохранено пропорциональное масштабирование до 420×420px; отличие 2px не скрывается растяжением. Контекст повторно прочитан 2026-10-25.",
+      "description": "Figma 4193:5045: карта 420×422px; имеющиеся групповые экспорты квадратные 560×560px. Сохранено пропорциональное масштабирование до 420×420px; отличие 2px не скрывается растяжением. Контекст повторно прочитан 2026-10-25. Новый раздел «Правки 021226» содержит только desktop и 390 px; запись относится к историческому промежуточному кадру.",
       "fallback": "Карта масштабируется до 420×420px без растяжения; тень 4px задаётся отдельно в CSS.",
       "file": "abiturient/assets/scss/blocks/contacts.scss"
     },
     {
-      "id": "abiturient-390-bachelor-copy",
-      "page": "abiturient",
-      "block": "Уровни образования, 390 px",
-      "selector": ".education-card--accent",
-      "states": [],
-      "description": "В Figma 4209:32116 карточка бакалавриата повторяет описание СПО. Сохранён существующий текст про программы: высота242px вместо222px; следующие секции сдвинуты на20px.",
-      "fallback": "Сохранены содержательные данные страницы; высота карточки определяется текстом.",
-      "file": "abiturient/assets/scss/blocks/education-card.scss"
-    },
-    {
       "id": "abiturient-mobile-review-copy",
       "page": "abiturient",
-      "block": "Отзывы, семь адаптивов",
+      "block": "Моя история в САФУ",
       "selector": ".review-card__text",
       "states": [],
-      "description": "С согласия пользователя сохранён содержательный полный текст отзыва вместо повторяющегося демонстрационного текста Figma. Удалены препятствовавшие переносу связка «Арктике —» и неразрывный дефис; последние слова при обрезке могут отличаться.",
-      "fallback": "Единый осмысленный текст на всех ширинах; геометрия и типографика проверяются отдельно.",
+      "description": "Правки 021226: четыре уникальные истории. Удалены случайные повторы имён и текста макета; первая история сохраняет осмысленный полный текст. Последние слова при обрезке могут отличаться. Источники: 4398:6794, 4398:6571.",
+      "fallback": "Единый текст каждой истории на всех ширинах; чтение полного текста сохранено.",
       "file": "abiturient/assets/scss/blocks/reviews.scss"
     },
     {
@@ -120,7 +100,7 @@
       "block": "Уровни образования, различия содержимого адаптивов",
       "selector": ".education-card__count",
       "states": [],
-      "description": "По решению пользователя сохранены единые числа: бакалавриат 24 программы (Figma 1440: 12), магистратура 16 (Figma 390: 12), иностранные граждане 16 (Figma 1200: 12). Источники: 4193:4871, 4209:32116, 4193:7003. Это согласованное отличие содержимого, не ошибка адаптивности.",
+      "description": "Согласованное отличие: магистратура — 16 программ на всех ширинах; мобильный макет 4398:6516 показывает 12. Бакалавриат — 24, иностранные граждане — 16. Источник обновления: 4398:6732, 4398:6511.",
       "fallback": "Данные не меняются в зависимости от ширины экрана.",
       "file": "abiturient/assets/scss/blocks/education-card.scss"
     },
@@ -153,36 +133,6 @@
       "description": "Отдельные наборы логотипов трех дополнительных вкладок не предоставлены",
       "fallback": "По согласованию во всех четырех вкладках повторяется набор из макета",
       "file": "partners/assets/scss/blocks/partner-network.scss"
-    },
-    {
-      "id": "events-detail-glass",
-      "page": "events-detail",
-      "block": "Первый экран",
-      "selector": ".hero__card::before",
-      "states": [],
-      "fallback": "backdrop-filter: blur(25px) и заливка из макета",
-      "description": "Узлы Figma 27:1990 и 70:921 используют Glass (radius 25, refraction 0.8). CSS воспроизводит размытие и заливку; преломление отличается, поскольку прямого аналога Glass в браузере нет.",
-      "file": "events/detail/assets/scss/blocks/hero.scss"
-    },
-    {
-      "id": "events-detail-form-glass",
-      "page": "events-detail",
-      "block": "Форма регистрации",
-      "selector": ".contact-form",
-      "states": [],
-      "description": "Итоговые панели Figma 3473:845 и 3473:983 используют Glass с radius 38 и refraction 0.8 без отдельной обводки. CSS blur(38px) не воспроизводит преломление и световой кант Glass.",
-      "fallback": "Сохранены заливка, размеры и размытие; эффект преломления имеет ограничение браузера.",
-      "file": "events/detail/assets/scss/blocks/contact-form.scss"
-    },
-    {
-      "id": "events-detail-shared-footer",
-      "page": "events-detail",
-      "block": "Общий подвал",
-      "selector": ".footer",
-      "states": [],
-      "description": "Высота общего подвала 417px вместо 416px на 1920 и 1082px вместо 1072.6328125px на 390. Источники: 2002:2487, 2002:2434; начало подвала совпадает.",
-      "fallback": "Общий подвал сохранён согласно границам задачи.",
-      "file": "assets/scss/blocks/footer.scss"
     },
     {
       "id": "international-shared-footer",
@@ -313,6 +263,146 @@
       "fallback": "Общий подвал и панель сохранены без изменений",
       "description": "Начало нижней общей оболочки совпадает с Figma. Её суммарная высота в Chrome: 505 / 906 / 1250 px на ширинах 1920 / 768 / 390; в целевых кадрах: 416 / 776 / 1096.6328125 px. Отличается также распределение колонок и содержимое общей оболочки. Источники: 1:1293, 16:3056, 8:1137; сравнения screenshots/science-services-detail/comparison-*.png",
       "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-detail-hero-glass",
+      "page": "events-detail",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/detail/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/detail/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-detail-contacts-glass",
+      "page": "events-detail",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/detail/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/detail/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-detail-shared-shell",
+      "page": "events-detail",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-detail/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-overview-tour-hero-glass",
+      "page": "events-overview-tour",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/overview-tour/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/overview-tour/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-overview-tour-contacts-glass",
+      "page": "events-overview-tour",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/overview-tour/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/overview-tour/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-overview-tour-shared-shell",
+      "page": "events-overview-tour",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-overview-tour/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-university-day-hero-glass",
+      "page": "events-university-day",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/university-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/university-day/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-university-day-contacts-glass",
+      "page": "events-university-day",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/university-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/university-day/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-university-day-shared-shell",
+      "page": "events-university-day",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-university-day/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-open-day-hero-glass",
+      "page": "events-open-day",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/open-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/open-day/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-open-day-contacts-glass",
+      "page": "events-open-day",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/open-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/open-day/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-open-day-shared-shell",
+      "page": "events-open-day",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-open-day/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "pro-safu-shared-shell",
+      "page": "events-pro-safu",
+      "block": "Общая оболочка",
+      "selector": ".section--hero",
+      "states": [],
+      "description": "Общая шапка и подвал отличаются от кадров этого файла Figma; их правка вне задачи",
+      "fallback": "использована штатная общая оболочка без изменений",
+      "file": "events/pro-safu/assets/scss/blocks/section.scss"
+    },
+    {
+      "id": "pro-safu-glass",
+      "page": "events-pro-safu",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Эффект Figma Glass не имеет полного CSS-эквивалента",
+      "fallback": "применены исходная заливка и backdrop-filter blur(25px)",
+      "file": "events/pro-safu/assets/scss/blocks/hero.scss"
     }
   ]
 }

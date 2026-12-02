@@ -1,0 +1,300 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "date": "2026-12-02",
+  "contentSource": "2069:4930",
+  "contentPolicy": "Desktop 1920 authoritative on every width, mobile provides layout and styling. Explicit user decision.",
+  "frames": [
+    {
+      "nodeId": "2069:4930",
+      "width": 1920,
+      "state": "default",
+      "purpose": "Desktop content and layout reference",
+      "context": "context.json",
+      "generatedContext": "context-1920.txt",
+      "reference": "update2-1920.png",
+      "status": "current",
+      "retrievedAt": "2026-12-02",
+      "lastReaudit": "2026-12-02",
+      "auditReference": "audit-1920.png",
+      "auditReport": "../../../screenshots/event-reaudit/university-day/review.json",
+      "previousReference": "reference-1920.png",
+      "sourceUpdate2": "source-update2-1920.json",
+      "update2Report": "../../../screenshots/event-update2/university-day/review.json",
+      "update2RetrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:5050",
+      "width": 390,
+      "state": "default",
+      "purpose": "Mobile styling reference; content remains desktop",
+      "context": "context.json",
+      "generatedContext": "context-update2-390.txt",
+      "reference": "update2-390.png",
+      "status": "current",
+      "retrievedAt": "2026-12-02",
+      "lastReaudit": "2026-12-02",
+      "auditReference": "audit-390.png",
+      "auditReport": "../../../screenshots/event-reaudit/university-day/review.json",
+      "previousReference": "reference-390.png",
+      "sourceUpdate2": "source-update2-390.json",
+      "update2Report": "../../../screenshots/event-update2/university-day/review.json",
+      "previousGeneratedContext": "context-390.txt",
+      "update2RetrievedAt": "2026-12-02"
+    }
+  ],
+  "assets": [
+    {
+      "nodeId": "2069:4936",
+      "localFile": "../assets/img/hero/photo.png",
+      "method": "download_assets export of parent IMG; complete composition",
+      "scale": 1
+    },
+    {
+      "nodeId": "2069:5085",
+      "localFile": "../assets/img/hero/photo-390.png",
+      "method": "download_assets export of mobile parent IMG; complete composition",
+      "scale": 1
+    },
+    {
+      "nodeId": "2069:4934",
+      "localFile": "../assets/img/hero/texture.png",
+      "method": "get_design_context fill asset"
+    },
+    {
+      "nodeId": "2086:2194",
+      "localFile": "../assets/img/cta/background.png",
+      "method": "get_design_context fill asset"
+    },
+    {
+      "nodeId": "2086:2208",
+      "localFile": "../assets/img/cta/background-390.png",
+      "method": "get_design_context mobile fill asset"
+    },
+    {
+      "nodeId": "2069:4931",
+      "localFile": "../assets/img/hero/background.png",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:4937",
+      "localFile": "../assets/img/hero/glow.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:5055",
+      "localFile": "../assets/img/hero/glow-390.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:4943",
+      "localFile": "../assets/img/hero/sparkles.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:4947",
+      "localFile": "../assets/img/hero/graduation.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "I2101:2255;130:19075",
+      "localFile": "../assets/img/hero/breadcrumb-chevron.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:5028",
+      "localFile": "../assets/img/contacts/glow.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "nodeId": "2069:6612",
+      "localFile": "../assets/img/hero/users.svg",
+      "method": "get_design_context exact asset",
+      "retrievedAt": "2026-12-02"
+    }
+  ],
+  "references": [
+    "context.json",
+    "token-map.json",
+    "../../../instructions/events-figma-colors.json",
+    "../../../instructions/events-figma-button-states.json",
+    "bindings-audit.json",
+    "button-states.json"
+  ],
+  "layoutCalculations": [
+    {
+      "selector": ".hero::before",
+      "sourceNode": "2069:4931",
+      "calculation": "Figma Hero height 798 includes 168px shared header. Fill x=-12.89% of frame width; y=5.49%*798-168=-124.1898px in local hero coordinates; image height=.7704*798=614.7792px; width=116.77%. These values are derived from MCP fill geometry, not raw node offsets."
+    },
+    {
+      "selector": ".hero__glow--left",
+      "sourceNode": "2069:4937",
+      "calculation": "Mirrored ellipse bounds x=-141,y=117,size662; exported SVG includes 350px blur on each edge. Render SVG x=-491,y=-233,size1362."
+    },
+    {
+      "selector": ".hero__glow--right",
+      "sourceNode": "2069:4938",
+      "calculation": "Mirrored ellipse x=666,y=-395,size662 in1720px card; SVG x=316,y=-745. CSS left=(cardWidth/3)-257.333333px, DOM absolute positioning, not background-position percentage."
+    },
+    {
+      "selector": ".contacts__glow--left",
+      "sourceNode": "2069:5028",
+      "calculation": "Contacts parent is mirrored horizontally. Ellipse x=-267,y=-195,size662 -> SVG right=-617,top=-545."
+    },
+    {
+      "selector": ".contacts__glow--right",
+      "sourceNode": "2069:5047",
+      "calculation": "Mirrored contacts ellipse x=1469,y=360,size662 -> SVG right=1119,top=10."
+    },
+    {
+      "selector": ".feature-card__text",
+      "sourceNode": "2069:5015",
+      "calculation": "Figma ordered item has24px leading inset. Paragraph padding-left24px; number positioned4px from paragraph origin preserves hanging subsequent lines."
+    },
+    {
+      "selector": ".program-cta__inner",
+      "sourceNode": "2086:2195",
+      "calculation": "Content uses space-between and itemSpacing0. Outer frame spacing24 has only one Content child. Desktop gap0 preserves copy1380.21875 + button259.78125 =1640. Source1381+259=1640; tolerance1px for actual font advances. At <=992px column uses source mobile content gap24."
+    }
+  ],
+  "limitations": [
+    "Current desktop content produces different mobile heights from the mobile mockup where texts disagree, by explicit user decision.",
+    "Shared header/footer remain project sources; their pre-existing differences are outside the assigned page styles.",
+    "Figma GLASS effect radius=25, refraction=0.800000011920929, depth=20, lightAngle=-45, lightIntensity=0.800000011920929, dispersion=0.5, splay=0.33000001311302185 has no full CSS equivalent; backdrop/filter blur and source overlay reproduce the blur/tint, with residual refraction differences."
+  ],
+  "verification": {
+    "sass": "passed: pnpm exec sass for the assigned entry, 2026-12-02",
+    "visual": "Build2: reviewed1920/390 screenshots against current Figma; desktop section geometry matches, residual GLASS/AA/shared-shell limitations documented. Final small source-backed intro width/CTA gap fixes await final build verification."
+  },
+  "externalUpdate": {
+    "date": "2026-12-02",
+    "reason": "User removed extra mobile schools/colleges/additional sections",
+    "updatedNodes": [
+      {
+        "id": "2069:5050",
+        "name": "390",
+        "x": 7046,
+        "y": 179,
+        "width": 390,
+        "height": 5230.6328125
+      },
+      {
+        "id": "2069:5130",
+        "name": "section.event-outcomes",
+        "x": 16,
+        "y": 2460,
+        "width": 358,
+        "height": 752
+      },
+      {
+        "id": "2086:2207",
+        "name": "CTA",
+        "x": 16,
+        "y": 3282,
+        "width": 358,
+        "height": 242
+      },
+      {
+        "id": "2069:5144",
+        "name": "div.event-page__bottom",
+        "x": 0,
+        "y": 3594,
+        "width": 390,
+        "height": 1636.6328125
+      }
+    ]
+  },
+  "assetMetadata": [
+    {
+      "localFile": "assets/img/contacts/glow.svg",
+      "bytes": 735,
+      "width": 1362,
+      "height": 1362
+    },
+    {
+      "localFile": "assets/img/cta/background-390.png",
+      "bytes": 291439,
+      "width": 1024,
+      "height": 204
+    },
+    {
+      "localFile": "assets/img/cta/background.png",
+      "bytes": 278429,
+      "width": 1024,
+      "height": 204
+    },
+    {
+      "localFile": "assets/img/hero/background.png",
+      "bytes": 5366936,
+      "width": 4092,
+      "height": 1122
+    },
+    {
+      "localFile": "assets/img/hero/breadcrumb-chevron.svg",
+      "bytes": 585,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "localFile": "assets/img/hero/glow-390.svg",
+      "bytes": 722,
+      "width": 1362,
+      "height": 1362
+    },
+    {
+      "localFile": "assets/img/hero/glow.svg",
+      "bytes": 710,
+      "width": 1362,
+      "height": 1362
+    },
+    {
+      "localFile": "assets/img/hero/graduation.svg",
+      "bytes": 1462,
+      "width": 17,
+      "height": 15
+    },
+    {
+      "localFile": "assets/img/hero/photo-390.png",
+      "bytes": 172306,
+      "width": 358,
+      "height": 239
+    },
+    {
+      "localFile": "assets/img/hero/photo.png",
+      "bytes": 496879,
+      "width": 599,
+      "height": 478
+    },
+    {
+      "localFile": "assets/img/hero/sparkles.svg",
+      "bytes": 1931,
+      "width": 14,
+      "height": 14
+    },
+    {
+      "localFile": "assets/img/hero/texture.png",
+      "bytes": 1159137,
+      "width": 1905,
+      "height": 825
+    },
+    {
+      "localFile": "assets/img/hero/users.svg",
+      "bytes": 2516,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "update2": {
+    "previousContext": "context-pre-update2.json",
+    "previousProofPreserved": true,
+    "desktopCachedPropertyDifferences": 0,
+    "status": "verified final dist"
+  }
+}

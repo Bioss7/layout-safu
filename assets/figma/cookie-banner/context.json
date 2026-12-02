@@ -1,0 +1,2019 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-02",
+  "method": "Figma Plugin API, direct node properties",
+  "nodes": [
+    {
+      "id": "2641:16396",
+      "name": "aside.cookie-banner",
+      "type": "FRAME",
+      "width": 1720,
+      "height": 238,
+      "x": 100,
+      "y": 591,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeTopWeight": 0,
+      "strokeLeftWeight": 4,
+      "padding": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "gap": 16,
+      "layout": "VERTICAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2641:16397",
+      "name": "h2.cookie-banner__title",
+      "type": "TEXT",
+      "width": 984,
+      "height": 26,
+      "x": 32,
+      "y": 28,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "textStyleId": "S:fd32b0d7704b2dbc8e1304e1ad81044424230f8a,",
+      "characters": "Используем cookie",
+      "segments": [
+        {
+          "characters": "Используем cookie",
+          "start": 0,
+          "end": 17,
+          "fontSize": 18,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:fd32b0d7704b2dbc8e1304e1ad81044424230f8a,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        }
+      ]
+    },
+    {
+      "id": "2641:16398",
+      "name": "p.cookie-banner__description",
+      "type": "TEXT",
+      "width": 1660,
+      "height": 72,
+      "x": 32,
+      "y": 70,
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "characters": "Продолжая просмотр сайта, я даю согласие на обработку персональных данных и использование файлов для сохранения настроек и статистики посещений (куки-файлы/cookie- файлы) владельцем сайта и метрическими программами Яндекс.Метрика, top.mail.ru (Рейтинг) и Спутник, в соответствие с Политикой в отношении куки-файлы/cookie- файлы и метрическими программами и их данным, в том числе их передачу (предоставление, доступ) третьим лицам (статистическим службам сети Интернет).",
+      "segments": [
+        {
+          "characters": "Продолжая просмотр сайта, я даю ",
+          "start": 0,
+          "end": 32,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:bef3ff312a58907500e94e16bacf83b00867e633,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        },
+        {
+          "characters": "согласие на обработку персональных данных",
+          "start": 32,
+          "end": 73,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "UNDERLINE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:393bc3ef0e1525d48625c65c1ea9e851f7bbe585,"
+        },
+        {
+          "characters": " и использование файлов для сохранения настроек и статистики посещений (куки-файлы/cookie- файлы) владельцем сайта и метрическими программами Яндекс.Метрика, top.mail.ru (Рейтинг) и Спутник, в соответствие с Политикой в отношении куки-файлы/cookie- файлы и метрическими программами и их данным, в том числе их передачу (предоставление, доступ) третьим лицам (статистическим службам сети Интернет).",
+          "start": 73,
+          "end": 470,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:bef3ff312a58907500e94e16bacf83b00867e633,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        }
+      ]
+    },
+    {
+      "id": "2641:16401",
+      "name": "div.cookie-banner__actions",
+      "type": "FRAME",
+      "width": 460,
+      "height": 52,
+      "x": 32,
+      "y": 158,
+      "fills": [],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 12,
+      "layout": "HORIZONTAL",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "2641:16402",
+      "name": "button.cookie-banner__accept",
+      "type": "INSTANCE",
+      "width": 200,
+      "height": 52,
+      "x": 0,
+      "y": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+    },
+    {
+      "id": "I2641:16402;2011:2209",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 107,
+      "height": 24,
+      "x": 46.5,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Принять все",
+      "segments": [
+        {
+          "characters": "Принять все",
+          "start": 0,
+          "end": 11,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+        }
+      ]
+    },
+    {
+      "id": "2641:16408",
+      "name": "button.cookie-banner__necessary",
+      "type": "INSTANCE",
+      "width": 248,
+      "height": 52,
+      "x": 212,
+      "y": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "I2641:16408;2011:2225",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 180,
+      "height": 24,
+      "x": 34,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Только необходимые",
+      "segments": [
+        {
+          "characters": "Только необходимые",
+          "start": 0,
+          "end": 18,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        }
+      ]
+    },
+    {
+      "id": "2641:16416",
+      "name": "aside.cookie-banner",
+      "type": "FRAME",
+      "width": 358,
+      "height": 502,
+      "x": 16,
+      "y": 215,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeTopWeight": 4,
+      "strokeLeftWeight": 0,
+      "padding": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "gap": 16,
+      "layout": "VERTICAL",
+      "radius": 8,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2641:16417",
+      "name": "h2.cookie-banner__title",
+      "type": "TEXT",
+      "width": 318,
+      "height": 26,
+      "x": 20,
+      "y": 24,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "textStyleId": "S:fd32b0d7704b2dbc8e1304e1ad81044424230f8a,",
+      "characters": "Используем cookie",
+      "segments": [
+        {
+          "characters": "Используем cookie",
+          "start": 0,
+          "end": 17,
+          "fontSize": 18,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "SemiBold",
+            "variationSettings": {
+              "wght": 600
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 26
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:fd32b0d7704b2dbc8e1304e1ad81044424230f8a,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        }
+      ]
+    },
+    {
+      "id": "2675:18112",
+      "name": "p.cookie-banner__description",
+      "type": "TEXT",
+      "width": 318,
+      "height": 284,
+      "x": 20,
+      "y": 66,
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "characters": "Продолжая просмотр сайта, я даю согласие на обработку персональных данных и использование файлов для сохранения настроек и статистики посещений (куки-файлы/cookie- файлы) владельцем сайта и метрическими программами Яндекс.Метрика, top.mail.ru (Рейтинг) и Спутник, в соответствие с Политикой в отношении куки-файлы/cookie- файлы и метрическими программами и их данным, в том числе их передачу (предоставление, доступ) третьим лицам (статистическим службам сети Интернет).",
+      "segments": [
+        {
+          "characters": "Продолжая просмотр сайта, я даю ",
+          "start": 0,
+          "end": 32,
+          "fontSize": 14,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:dfa6046e7763248b6e95c1fac5342c5f5c978a7a,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        },
+        {
+          "characters": "согласие на обработку персональных данных",
+          "start": 32,
+          "end": 73,
+          "fontSize": 14,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "UNDERLINE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6823529601097107,
+                "b": 0.9372549057006836
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:28e0228c08342b06366e6f76585f8eb1e9216f0f,",
+          "fillStyleId": "S:393bc3ef0e1525d48625c65c1ea9e851f7bbe585,"
+        },
+        {
+          "characters": " ",
+          "start": 73,
+          "end": 74,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:bef3ff312a58907500e94e16bacf83b00867e633,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        },
+        {
+          "characters": "и использование файлов для сохранения настроек и статистики посещений (куки-файлы/cookie- файлы) владельцем сайта и метрическими программами Яндекс.Метрика, top.mail.ru (Рейтинг) и Спутник, в соответствие с Политикой в отношении куки-файлы/cookie- файлы и метрическими программами и их данным, в том числе их передачу (предоставление, доступ) третьим лицам (статистическим службам сети Интернет).",
+          "start": 74,
+          "end": 470,
+          "fontSize": 14,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:dfa6046e7763248b6e95c1fac5342c5f5c978a7a,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        }
+      ]
+    },
+    {
+      "id": "2641:16421",
+      "name": "div.cookie-banner__actions",
+      "type": "FRAME",
+      "width": 318,
+      "height": 116,
+      "x": 20,
+      "y": 366,
+      "fills": [],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 12,
+      "layout": "VERTICAL",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "2641:16422",
+      "name": "button.cookie-banner__accept",
+      "type": "INSTANCE",
+      "width": 318,
+      "height": 52,
+      "x": 0,
+      "y": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+    },
+    {
+      "id": "I2641:16422;2011:2209",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 107,
+      "height": 24,
+      "x": 105.5,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Принять все",
+      "segments": [
+        {
+          "characters": "Принять все",
+          "start": 0,
+          "end": 11,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+        }
+      ]
+    },
+    {
+      "id": "2641:16428",
+      "name": "button.cookie-banner__necessary",
+      "type": "INSTANCE",
+      "width": 318,
+      "height": 52,
+      "x": 0,
+      "y": 64,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "I2641:16428;2011:2225",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 180,
+      "height": 24,
+      "x": 69,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Только необходимые",
+      "segments": [
+        {
+          "characters": "Только необходимые",
+          "start": 0,
+          "end": 18,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "NONE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,"
+        }
+      ]
+    },
+    {
+      "id": "2011:2211",
+      "name": "Size=M, State=Hover, Type=Primary",
+      "type": "COMPONENT",
+      "width": 185,
+      "height": 52,
+      "x": 245,
+      "y": 432,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:393bc3ef0e1525d48625c65c1ea9e851f7bbe585,"
+    },
+    {
+      "id": "2011:2212",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 34,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2212;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2213",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 57,
+      "height": 24,
+      "x": 64,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Button",
+      "segments": [
+        {
+          "characters": "Button",
+          "start": 0,
+          "end": 6,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "UNDERLINE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+        }
+      ]
+    },
+    {
+      "id": "2011:2214",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 131,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2214;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2215",
+      "name": "Size=M, State=Pressed, Type=Primary",
+      "type": "COMPONENT",
+      "width": 185,
+      "height": 52,
+      "x": 470,
+      "y": 432,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:1941dcbc33d2006feedeb6a3572cc34574f9cc64,"
+    },
+    {
+      "id": "2011:2216",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 34,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2216;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2217",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 57,
+      "height": 24,
+      "x": 64,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Button",
+      "segments": [
+        {
+          "characters": "Button",
+          "start": 0,
+          "end": 6,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "UNDERLINE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+        }
+      ]
+    },
+    {
+      "id": "2011:2218",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 131,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2218;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2227",
+      "name": "Size=M, State=Hover, Type=Secondary",
+      "type": "COMPONENT",
+      "width": 185,
+      "height": 52,
+      "x": 245,
+      "y": 524,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:393bc3ef0e1525d48625c65c1ea9e851f7bbe585,"
+    },
+    {
+      "id": "2011:2228",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 34,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2228;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2229",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 57,
+      "height": 24,
+      "x": 64,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Button",
+      "segments": [
+        {
+          "characters": "Button",
+          "start": 0,
+          "end": 6,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "UNDERLINE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+        }
+      ]
+    },
+    {
+      "id": "2011:2230",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 131,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2230;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2231",
+      "name": "Size=M, State=Pressed, Type=Secondary",
+      "type": "COMPONENT",
+      "width": 185,
+      "height": 52,
+      "x": 470,
+      "y": 524,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7137255072593689,
+            "g": 0.7529411911964417,
+            "b": 0.7921568751335144
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "gap": 10,
+      "layout": "HORIZONTAL",
+      "radius": 4,
+      "bindings": {},
+      "fillStyleId": "S:80c1a5cef575c1dd2e533fcd311b2c68c402baed,"
+    },
+    {
+      "id": "2011:2232",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 34,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2232;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    },
+    {
+      "id": "2011:2233",
+      "name": "Button",
+      "type": "TEXT",
+      "width": 57,
+      "height": 24,
+      "x": 64,
+      "y": 14,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "characters": "Button",
+      "segments": [
+        {
+          "characters": "Button",
+          "start": 0,
+          "end": 6,
+          "fontSize": 16,
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textDecoration": "UNDERLINE",
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "textStyleId": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+        }
+      ]
+    },
+    {
+      "id": "2011:2234",
+      "name": "Icon / placeholder",
+      "type": "INSTANCE",
+      "width": 20,
+      "height": 20,
+      "x": 131,
+      "y": 16,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "strokeTopWeight": 1,
+      "strokeLeftWeight": 1,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gap": 0,
+      "layout": "NONE",
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": ""
+    },
+    {
+      "id": "I2011:2234;2011:1202",
+      "name": "Icon (Stroke)",
+      "type": "VECTOR",
+      "width": 18.33333396911621,
+      "height": 18.33333396911621,
+      "x": 0.8333333134651184,
+      "y": 0.8333333134651184,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "padding": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "radius": 0,
+      "bindings": {},
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,"
+    }
+  ],
+  "frames": [
+    {
+      "nodeId": "2641:16396",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "rect": {
+        "x": 100,
+        "y": 591,
+        "width": 1720,
+        "height": 238
+      },
+      "screenshot": "desktop.png"
+    },
+    {
+      "nodeId": "2641:16416",
+      "viewport": {
+        "width": 390,
+        "height": 733
+      },
+      "rect": {
+        "x": 16,
+        "y": 215,
+        "width": 358,
+        "height": 502
+      },
+      "screenshot": "mobile.png"
+    }
+  ]
+}

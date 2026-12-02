@@ -3,7 +3,7 @@ import { chromium } from "@playwright/test";
 
 const browser = await chromium.launch({
   headless: true,
-  ...(process.platform === "win32" ? { channel: "chrome" } : {}),
+  ...(process.platform === "win32" ? { executablePath: process.env.CHROME_PATH || "C:/Program Files/Google/Chrome/Application/chrome.exe" } : {}),
 });
 try {
   const page = await browser.newPage({ reducedMotion: "reduce" });
@@ -13,7 +13,9 @@ try {
       waitUntil: "networkidle",
     });
     const dots = page.locator(".js-review-dot");
-    const center = width === 390 ? 1 : 2;
+    const center = Math.floor(await dots.count() / 2);
+    assert.equal(await page.locator(".reviews-slider__pagination").isVisible(), width <= 1200);
+    if (width > 1200) continue;
     assert.equal(
       await page.locator(".js-reviews").evaluate((e) => e.swiper.realIndex),
       0,
@@ -32,7 +34,7 @@ try {
       const expected = Number((await dots.nth(i).getAttribute("aria-label")).match(/\d+/)[0]) - 1;
       await dots.nth(i).click();
       await page.waitForFunction(
-        (expected) => document.querySelector(".js-reviews").swiper.realIndex === expected,
+        (expected) => document.querySelector(".js-reviews").swiper.snapIndex === expected,
         expected,
       );
       assert.equal(await page.locator('.js-review-dot[aria-current="true"]').count(), 1);

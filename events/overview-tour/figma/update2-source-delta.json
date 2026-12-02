@@ -1,0 +1,350 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "retrievedAt": "2026-12-02",
+  "phase": "update2 after user reported Figma corrections",
+  "method": "Fresh direct PluginAPI properties for every previously cached node; all TEXT.characters compared to previous direct audit or high-fidelity context; fresh full-frame PNG pixel diff; changed-area browser visual/geometry audit. No PluginAPI writes.",
+  "sourceFrames": {
+    "1920": "2069:3988",
+    "390": "2069:4109"
+  },
+  "frames": {
+    "1920": {
+      "cachedNodesRead": 134,
+      "propertyChanges": [],
+      "existingTEXTcompared": 47,
+      "existingTEXTchanges": [],
+      "textBaselineMissing": [],
+      "pixelDelta": {
+        "slug": "overview-tour",
+        "width": 1920,
+        "changedPixels": 0,
+        "sourceChangedBox": null
+      }
+    },
+    "390": {
+      "cachedNodesRead": 121,
+      "propertyChanges": [
+        {
+          "id": "2069:6616",
+          "missing": true
+        },
+        {
+          "id": "2069:6617",
+          "missing": true
+        },
+        {
+          "id": "2069:6618",
+          "missing": true
+        }
+      ],
+      "existingTEXTcompared": 46,
+      "existingTEXTchanges": [],
+      "textBaselineMissing": [],
+      "pixelDelta": {
+        "slug": "overview-tour",
+        "width": 390,
+        "changedPixels": 2326,
+        "sourceChangedBox": [
+          44,
+          356,
+          236,
+          387
+        ]
+      }
+    }
+  },
+  "priorCanonicalCachesPreserved": true,
+  "latestOverlay": "This additive record supersedes deleted/replaced source IDs; unchanged canonical nodes remain valid.",
+  "references": [
+    "update2-2026-12-02-1920.png",
+    "update2-2026-12-02-390.png"
+  ],
+  "implementationChanges": {
+    "HTML": false,
+    "SCSS": false,
+    "assets": false
+  },
+  "sourceDeltaPolicy": "Desktop content and mobile styling unchanged; old mobile/desktop wording discrepancies remain governed by accepted policy.",
+  "replacement": {
+    "deleted": [
+      "2069:6616",
+      "2069:6617",
+      "2069:6618"
+    ],
+    "added": [
+      "4243:1955",
+      "4243:1956",
+      "4243:1957"
+    ],
+    "oldLabel": "Индивидуальная заявка",
+    "newLabel": "Групповая заявка",
+    "newSource": [
+      {
+        "id": "4243:1955",
+        "name": "Tag",
+        "type": "FRAME",
+        "box": [
+          0,
+          44,
+          162,
+          32
+        ],
+        "parent": "2069:4678",
+        "characters": null,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.20000000298023224,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "fillStyleId": "S:5e148466c39b724bfe9aeadd2313d7e50a5e0744,",
+        "boundVariables": {},
+        "padding": [
+          8,
+          12,
+          8,
+          12
+        ],
+        "gap": 8
+      },
+      {
+        "id": "4243:1956",
+        "name": "Icon / users-02",
+        "type": "INSTANCE",
+        "box": [
+          12,
+          8,
+          16,
+          16
+        ],
+        "parent": "4243:1955",
+        "characters": null,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": false,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "fillStyleId": "",
+        "boundVariables": {},
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gap": 0
+      },
+      {
+        "id": "I4243:1956;2067:1543",
+        "name": "Icon (Stroke)",
+        "type": "VECTOR",
+        "box": [
+          0.666015625,
+          1.333343505859375,
+          14.666667938232422,
+          13.333333015441895
+        ],
+        "parent": "4243:1956",
+        "characters": null,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+        "boundVariables": {},
+        "padding": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "4243:1957",
+        "name": "Групповая заявка",
+        "type": "TEXT",
+        "box": [
+          36,
+          8,
+          114,
+          16
+        ],
+        "parent": "4243:1955",
+        "characters": "Групповая заявка",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "fillStyleId": "S:d780663a15362660c45c5889da1bcc129740e792,",
+        "textStyleId": "S:93d83f58705b5771af3e1fae5fe7367d025ca16c,",
+        "boundVariables": {},
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "padding": [
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "iconReuse": [
+      {
+        "id": "4243:1956",
+        "mainComponentId": "2067:1542",
+        "mainComponentName": "Icon / users-02",
+        "box": [
+          12,
+          8,
+          16,
+          16
+        ],
+        "children": [
+          {
+            "id": "I4243:1956;2067:1543",
+            "type": "VECTOR",
+            "box": [
+              0.666015625,
+              1.333343505859375,
+              14.666667938232422,
+              13.333333015441895
+            ],
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "2086:2109",
+        "mainComponentId": "2067:1542",
+        "mainComponentName": "Icon / users-02",
+        "box": [
+          12,
+          8,
+          16,
+          16
+        ],
+        "children": [
+          {
+            "id": "I2086:2109;2067:1543",
+            "type": "VECTOR",
+            "box": [
+              0.666015625,
+              1.333343505859375,
+              14.666667938232422,
+              13.333333015441895
+            ],
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "highFidelityContext": "context-update2-tags-390.txt",
+    "visualComparison": "../../../screenshots/event-update2/overview-tour/changed-tag-compare390.png"
+  },
+  "browserAudit": {
+    "sourceTagBox": [
+      32,
+      356,
+      162,
+      32
+    ],
+    "actualTagBox": [
+      32,
+      356,
+      161.828125,
+      32
+    ],
+    "differenceWidth": -0.171875,
+    "font": "Montserrat SemiBold60012px/16px tracking0",
+    "textColor": "#ffffff",
+    "background": "rgba(255,255,255,.2)",
+    "padding": [
+      8,
+      12,
+      8,
+      12
+    ],
+    "gap": 8,
+    "actualReusedFile": "assets/img/hero/users.svg",
+    "componentId": "2067:1542",
+    "matched": true,
+    "remainingOnly": "Previously recorded Glass and <=1px font rasterization; common shell and desktop-content policy unchanged."
+  }
+}

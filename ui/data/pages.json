@@ -62,8 +62,8 @@
     "id": "abiturient",
     "name": "Абитуриент",
     "url": "/abiturient/",
-    "status": "Реализована; есть замечания к отсутствующим состояниям",
-    "design": "https://www.figma.com/design/aVwbPxZ5FUxYkvTcvME566/?node-id=4147-4873",
+    "status": "Обновлена по «Правкам 021226»: визуальная сверка desktop/390, 42 ширины, четыре истории, FAQ и согласие формы; ограничения — в замечаниях",
+    "design": "https://www.figma.com/design/aVwbPxZ5FUxYkvTcvME566/?node-id=4398-6440",
     "remarksReport": "abiturient/STYLE-REMARKS.md"
   },
   {
@@ -118,10 +118,10 @@
   },
   {
     "id": "events-detail",
-    "name": "Детальная страница мероприятия",
+    "name": "Студент на один день",
     "url": "/events/detail/",
-    "status": "Реализована; сверены 1920/390 и новые состояния формы; проверены 25 ширин; демоотправка; ограничения Glass и общего подвала",
-    "design": "https://www.figma.com/design/r5VxFY5XneRjDWvVD1P8kZ/?node-id=27-1920",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=27-1920",
     "remarksReport": "events/detail/STYLE-REMARKS.md"
   },
   {
@@ -178,5 +178,37 @@
     "status": "Реализована и визуально сверена на 1920, 768 и 390 px. Проверена на 27 ширинах; CTA — ссылки #; пагинация — локальная демонстрация. Отличия общей оболочки зафиксированы.",
     "design": "https://www.figma.com/design/gGWAV38qPEesPVNs7IMr4e/?node-id=1-1127",
     "remarksReport": "science-services/detail/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-overview-tour",
+    "name": "Обзорная экскурсия",
+    "url": "/events/overview-tour/",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-3988",
+    "remarksReport": "events/overview-tour/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-university-day",
+    "name": "Экскурсия «Университетский день»",
+    "url": "/events/university-day/",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-4930",
+    "remarksReport": "events/university-day/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-open-day",
+    "name": "День открытых дверей САФУ",
+    "url": "/events/open-day/",
+    "status": "Реализована; сверены 1920/390, проверены 29 ширин и состояния CTA. Содержание — по десктопу; ссылки #; ограничения Glass и общей оболочки.",
+    "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-6046",
+    "remarksReport": "events/open-day/STYLE-REMARKS.md"
+  },
+  {
+    "id": "events-pro-safu",
+    "name": "ПроСАФУ — каталог мероприятий",
+    "url": "/events/pro-safu/",
+    "status": "Реализована; сверены 1920/768/390 с допуском геометрии 1px; проверены 26 ширин и состояния каталога. 15 локальных демозаписей; карта исключена; общая оболочка сохранена.",
+    "design": "https://www.figma.com/design/7tWlGFLHGXy5wFFbQIyTMQ/?node-id=154-4304",
+    "remarksReport": "events/pro-safu/STYLE-REMARKS.md"
   }
 ]

@@ -1,0 +1,101 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.program-cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: var(--events-spacing-4);
+  padding: var(--events-spacing-40);
+  color: var(--events-white);
+  background-color: var(--events-navy);
+  background-image:
+    linear-gradient(var(--events-navy-70-opacity), var(--events-navy-70-opacity)),
+    url("../../img/cta/background.png");
+  background-size: 100% 100%;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+.program-cta__inner {
+  padding: var(--events-spacing-0);
+  border-radius: var(--events-spacing-0);
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--events-spacing-0);
+}
+.program-cta__copy {
+  padding: var(--events-spacing-0);
+  border-radius: var(--events-spacing-0);
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--events-spacing-16);
+}
+.program-cta__title {
+  position: relative;
+  top: 7px;
+  font-family: var(--events-display);
+  font-size: var(--events-title-4-size);
+  font-weight: 400;
+  line-height: var(--events-title-4-line);
+  letter-spacing: var(--events-display-tracking);
+}
+.program-cta__description {
+  font-size: var(--events-montserrat-18);
+  line-height: var(--events-montserrat-18-line);
+  font-weight: 600;
+  color: var(--events-accent-tint);
+}
+.program-cta__description--open {
+  font-weight: 500;
+  color: var(--events-white);
+}
+@include breakpoint($bp-1400) {
+  .program-cta__title {
+    font-size: 28px;
+    line-height: 40px;
+  }
+}
+@include breakpoint($bp-992) {
+  .program-cta {
+    padding: 28px;
+  }
+  .program-cta__inner {
+    gap: var(--events-spacing-24);
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .program-cta__action {
+    align-self: flex-start;
+  }
+}
+@include breakpoint($bp-576) {
+  .program-cta {
+    padding: 16px;
+    background-size: cover;
+    background-image:
+      linear-gradient(var(--events-navy-70-opacity), var(--events-navy-70-opacity)),
+      url("../../img/cta/background-390.png");
+  }
+  .program-cta__title {
+    top: 4px;
+    font-size: var(--events-subtitle-size);
+    line-height: var(--events-subtitle-line);
+  }
+  .program-cta__copy {
+    gap: 24px;
+  }
+  .program-cta__description--open {
+    color: var(--events-accent-tint);
+    font-weight: 600;
+  }
+  .program-cta__description {
+    font-size: var(--events-montserrat-16);
+    line-height: var(--events-montserrat-16-line);
+  }
+}

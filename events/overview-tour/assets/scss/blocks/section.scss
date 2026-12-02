@@ -1,0 +1,47 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.section--hero {
+  padding-top: 56px;
+  padding-bottom: 0;
+}
+.section--overview,
+.section--schools,
+.section--extra,
+.section--outcomes,
+.section--application {
+  padding-top: 80px;
+  padding-bottom: 0;
+}
+.section--application {
+  padding-bottom: 80px;
+}
+.section--contacts {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+@include breakpoint($bp-992) {
+  .section--hero {
+    padding-top: 40px;
+  }
+}
+@include breakpoint($bp-576) {
+  .section--hero {
+    padding-top: 32px;
+  }
+  .section--overview,
+  .section--schools,
+  .section--extra,
+  .section--outcomes,
+  .section--application {
+    padding-top: 70px;
+  }
+  .section--application {
+    padding-bottom: 70px;
+  }
+  .section--contacts {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+}

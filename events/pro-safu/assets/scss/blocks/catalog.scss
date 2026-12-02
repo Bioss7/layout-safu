@@ -1,0 +1,107 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.catalog__title {
+  position: relative;
+  top: 6px;
+  margin-bottom: 60px;
+  font-family: var(--events-display);
+  font-size: var(--events-heading-size);
+  line-height: var(--events-heading-line);
+  letter-spacing: 0.06em;
+  font-weight: var(--events-regular);
+}
+.catalog {
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+}
+.catalog__results {
+  flex: 1;
+  min-width: 0;
+}
+.catalog__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 78px;
+  padding: 16px 24px;
+  margin-bottom: 28px;
+  background-color: var(--main-white-white-100);
+  border-radius: 4px;
+}
+.catalog__count {
+  font-size: var(--events-small-size);
+  font-weight: var(--events-medium);
+  line-height: var(--events-meta-line);
+}
+.catalog__sort {
+  width: 164px;
+  flex-shrink: 0;
+}
+.catalog__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.catalog__empty {
+  padding: 40px 24px;
+  background-color: var(--main-white-white-100);
+  text-align: center;
+}
+.catalog__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+@include breakpoint($bp-1400) {
+  .catalog {
+    gap: 32px;
+  }
+}
+@include breakpoint($bp-992) {
+  .catalog {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .catalog__title {
+    font-size: var(--events-tablet-heading-size);
+    line-height: var(--events-tablet-heading-line);
+    margin-bottom: 24px;
+  }
+  .catalog__results {
+    width: 100%;
+  }
+  .catalog__toolbar {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .catalog__toolbar:focus-within {
+    position: relative;
+    width: auto;
+    height: auto;
+    padding: 16px;
+    margin-bottom: 24px;
+    clip-path: none;
+    overflow: visible;
+    flex-wrap: wrap;
+  }
+  .catalog__cards {
+    gap: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .catalog__title {
+    top: 5px;
+    font-size: var(--events-mobile-heading-size);
+    line-height: var(--events-mobile-heading-line);
+  }
+}

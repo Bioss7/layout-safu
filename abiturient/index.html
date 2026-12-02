@@ -15,6 +15,74 @@
 
   <body>
     <!-- safu:header -->
+    <div class="demo-menu-anchor" hidden>
+      <details class="demo-menu js-demo-menu">
+        <summary class="demo-menu__toggle">Тест состояний</summary>
+        <div class="demo-menu__body">
+          <div class="demo-menu__group" role="group" aria-label="Состояния формы">
+            <p class="demo-menu__title">Форма вопроса</p>
+            <button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="default"
+              aria-pressed="false"
+            >
+              Пустая</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="filled"
+              aria-pressed="false"
+            >
+              Заполненная</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="select"
+              aria-pressed="false"
+            >
+              Открытый select</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="invalid"
+              aria-pressed="false"
+            >
+              Ошибки полей</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="pending"
+              aria-pressed="false"
+            >
+              Отправка</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="success"
+              aria-pressed="false"
+            >
+              Успех</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="error"
+              aria-pressed="false"
+            >
+              Ошибка отправки</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-state="retry"
+              aria-pressed="false"
+            >
+              Повтор
+            </button>
+          </div>
+          <p class="demo-menu__note">Демонстрация: данные не отправляются и не сохраняются.</p>
+        </div>
+      </details>
+    </div>
     <main id="main">
       <div
         class="marquee"
@@ -88,7 +156,7 @@
             <p class="applicant-hero__description">
               Найди свой путь в&nbsp;Арктике. Получи востребованное образование
               <br class="br br-above-992" />
-              на&nbsp;современном экологичном кампусе европейского уровня
+              на&nbsp;современном экологичном кампусе европейского уровня.
             </p>
             <div class="applicant-hero__links">
               <a class="hero-link" href="/programs/">
@@ -140,9 +208,7 @@
         <div class="container container--banner">
           <div class="apply-banner">
             <div class="apply-banner__copy">
-              <h2 class="apply-banner__title">
-                ПОДАЙ ДОКУМЕНТЫ ОНЛАЙН <br class="br-992-above-768" />ЗА&nbsp;15&nbsp;МИНУТ
-              </h2>
+              <h2 class="apply-banner__title">Подай документы онлайн за 15 минут</h2>
               <p class="apply-banner__text">Через личный кабинет абитуриента</p>
             </div>
             <button
@@ -177,7 +243,7 @@
                   </p>
                 </div>
                 <div class="education-card__bottom">
-                  <span class="education-card__count"> 12 ПРОГРАММ </span>
+                  <span class="education-card__count">12 программ</span>
                   <span class="card-arrow" aria-hidden="true"></span>
                 </div>
               </a>
@@ -188,9 +254,7 @@
                     <span> ОСНОВНОЙ ПОТОК </span>
                   </div>
                   <h3 class="education-card__title education-card__title--accent">
-                    БАКАЛАВРИАТ
-                    <br class="br" />
-                    И СПЕЦИАЛИТЕТ
+                    Бакалавриат<br />и специалитет
                   </h3>
                   <p class="education-card__description education-card__description--accent">
                     Более 120 программ: арктическое судостроение, лесная инженерия, лечебное дело,
@@ -198,9 +262,9 @@
                   </p>
                 </div>
                 <div class="education-card__bottom">
-                  <span class="education-card__count education-card__count--accent">
-                    24 ПРОГРАММ
-                  </span>
+                  <span class="education-card__count education-card__count--accent"
+                    >24 программы</span
+                  >
                   <span class="card-arrow" aria-hidden="true"></span>
                 </div>
               </a>
@@ -212,12 +276,13 @@
                   </div>
                   <h3 class="education-card__title">МАГИСТРАТУРА</h3>
                   <p class="education-card__description">
-                    Углублённые и междисциплинарные программы - <br class="br-576" />с научными
-                    институтами и индустриальными партнёрами Севера.
+                    Углублённые <br class="br-390" />и междисциплинарные программы
+                    <br class="br-390" />- <br class="br-576" />с научными институтами
+                    <br class="br-390" />и индустриальными партнёрами Севера.
                   </p>
                 </div>
                 <div class="education-card__bottom">
-                  <span class="education-card__count"> 16 ПРОГРАММ </span>
+                  <span class="education-card__count">16 программ</span>
                   <span class="card-arrow" aria-hidden="true"></span>
                 </div>
               </a>
@@ -233,7 +298,7 @@
                   </p>
                 </div>
                 <div class="education-card__bottom">
-                  <span class="education-card__count"> 8 ПРОГРАММ </span>
+                  <span class="education-card__count">8 программ</span>
                   <span class="card-arrow" aria-hidden="true"></span>
                 </div>
               </a>
@@ -252,7 +317,7 @@
                 </p>
               </div>
               <div class="education-card__bottom">
-                <span class="education-card__count"> 16 ПРОГРАММ </span>
+                <span class="education-card__count">16 программ</span>
                 <span class="card-arrow" aria-hidden="true"></span>
               </div>
             </a>
@@ -474,9 +539,12 @@
           <div class="opportunities-list">
             <a class="feature-card feature-card--1" href="#">
               <picture class="feature-card__picture"
-                ><img
+                ><source
+                  media="(max-width: 576px)"
+                  srcset="/abiturient/assets/img/opportunities/revision-mobile-01.png" />
+                <img
                   class="feature-card__image"
-                  src="/abiturient/assets/img/opportunities/01.png"
+                  src="/abiturient/assets/img/opportunities/revision-desktop-01.png"
                   alt=""
                   aria-hidden="true"
               /></picture>
@@ -495,9 +563,12 @@
             </a>
             <a class="feature-card feature-card--2" href="#">
               <picture class="feature-card__picture"
-                ><img
+                ><source
+                  media="(max-width: 576px)"
+                  srcset="/abiturient/assets/img/opportunities/revision-mobile-02.png" />
+                <img
                   class="feature-card__image"
-                  src="/abiturient/assets/img/opportunities/02.png"
+                  src="/abiturient/assets/img/opportunities/revision-desktop-02.png"
                   alt=""
                   aria-hidden="true"
               /></picture>
@@ -514,9 +585,12 @@
             </a>
             <a class="feature-card feature-card--3" href="#">
               <picture class="feature-card__picture"
-                ><img
+                ><source
+                  media="(max-width: 576px)"
+                  srcset="/abiturient/assets/img/opportunities/revision-mobile-03.png" />
+                <img
                   class="feature-card__image"
-                  src="/abiturient/assets/img/opportunities/03.png"
+                  src="/abiturient/assets/img/opportunities/revision-desktop-03.png"
                   alt=""
                   aria-hidden="true"
               /></picture>
@@ -536,9 +610,12 @@
             </a>
             <a class="feature-card feature-card--4" href="#">
               <picture class="feature-card__picture"
-                ><img
+                ><source
+                  media="(max-width: 576px)"
+                  srcset="/abiturient/assets/img/opportunities/revision-mobile-04.png" />
+                <img
                   class="feature-card__image"
-                  src="/abiturient/assets/img/opportunities/04.png"
+                  src="/abiturient/assets/img/opportunities/revision-desktop-04.png"
                   alt=""
                   aria-hidden="true"
               /></picture>
@@ -583,7 +660,7 @@
                 class="tabs tabs--contacts js-tablist js-drag-scroll"
                 role="tablist"
                 aria-label="Площадка приёмной комиссии"
-                aria-description="Список можно прокручивать по горизонтали и перетаскивать мышью."
+                aria-description="Выберите категорию вопросов."
               >
                 <button
                   class="tabs__tab tabs__tab--contacts tabs__tab--active js-tab"
@@ -839,10 +916,10 @@
           </div>
         </div>
       </section>
-      <section class="section section--reviews">
+      <section class="section section--reviews" aria-labelledby="reviews-title">
         <div class="container">
           <div class="section-header section-header--reviews">
-            <h2 class="title-2 title-2--reviews">Гордость САФУ</h2>
+            <h2 class="title-2 title-2--reviews" id="reviews-title">Моя история в САФУ</h2>
           </div>
           <div class="reviews-slider swiper js-reviews" data-reviews-slider="">
             <div
@@ -851,20 +928,18 @@
             >
               <div class="reviews-slider__slide swiper-slide">
                 <div class="reviews-slider__group">
-                  <!-- Карточка 1 -->
                   <article class="review-card">
                     <div class="review-card__media">
-                      <video
+                      <img
                         class="review-card__video"
-                        poster="/abiturient/assets/img/review/01.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
+                        src="/abiturient/assets/img/review/story-01.png"
+                        alt="Александр Морозов"
+                        width="240"
+                        height="240"
+                      /><button
                         class="review-card__play js-review-play"
                         type="button"
-                        aria-label="Воспроизвести видео"
+                        aria-label="Воспроизвести видео: Александр Морозов"
                       >
                         <svg
                           width="24"
@@ -881,52 +956,51 @@
                         </svg>
                       </button>
                     </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
+                    <div class="review-card__information">
+                      <div class="review-card__author">
+                        <h3 class="review-card__title">Александр Морозов</h3>
+                        <ul class="review-card__meta">
+                          <li>Выпуск 2024</li>
+                          <li>Судовой механик</li>
+                          <li>Росатом</li>
+                        </ul>
+                      </div>
+                      <p class="review-card__text">
+                        Студенты узнали о профессиях, связанных с морем и судостроением в Арктике от
+                        инженеров-судостроителей, проектирующих ледокольные суда, до специалистов по
+                        морской навигации и экологии, обеспечивающих безопасное и устойчивое
+                        освоение северных морских путей.
+                      </p>
+                      <a href="#" class="review-card__link js-review-read"
+                        ><span class="review-card__link-text">Читать далее</span
+                        ><svg
+                          class="review-card__link-icon"
+                          width="18"
+                          height="18"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
+                            fill="#00AEEF"
+                          ></path></svg
+                      ></a>
                     </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
                   </article>
-                  <!-- Карточка 2 -->
                   <article class="review-card">
                     <div class="review-card__media">
-                      <video
+                      <img
                         class="review-card__video"
-                        poster="/abiturient/assets/img/review/02.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
+                        src="/abiturient/assets/img/review/story-02.png"
+                        alt="Дмитрий Соколов"
+                        width="240"
+                        height="240"
+                      /><button
                         class="review-card__play js-review-play"
                         type="button"
-                        aria-label="Воспроизвести видео"
+                        aria-label="Воспроизвести видео: Дмитрий Соколов"
                       >
                         <svg
                           width="24"
@@ -943,52 +1017,49 @@
                         </svg>
                       </button>
                     </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
+                    <div class="review-card__information">
+                      <div class="review-card__author">
+                        <h3 class="review-card__title">Дмитрий Соколов</h3>
+                        <ul class="review-card__meta">
+                          <li>Выпуск 2022</li>
+                          <li>Инженер по автоматизации технологических процессов и производств</li>
+                          <li>Севмаш</li>
+                        </ul>
+                      </div>
+                      <p class="review-card__text">
+                        Настраивает системы управления на производстве. Делится опытом первой работы
+                        и объясняет, почему инженеру важно уметь находить общий язык с командой.
+                      </p>
+                      <a href="#" class="review-card__link js-review-read"
+                        ><span class="review-card__link-text">Читать далее</span
+                        ><svg
+                          class="review-card__link-icon"
+                          width="18"
+                          height="18"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
+                            fill="#00AEEF"
+                          ></path></svg
+                      ></a>
                     </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
                   </article>
-                  <!-- Карточка 3 -->
                   <article class="review-card">
                     <div class="review-card__media">
-                      <video
+                      <img
                         class="review-card__video"
-                        poster="/abiturient/assets/img/review/03.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
+                        src="/abiturient/assets/img/review/story-03.png"
+                        alt="Анна Кузнецова"
+                        width="240"
+                        height="240"
+                      /><button
                         class="review-card__play js-review-play"
                         type="button"
-                        aria-label="Воспроизвести видео"
+                        aria-label="Воспроизвести видео: Анна Кузнецова"
                       >
                         <svg
                           width="24"
@@ -1005,52 +1076,50 @@
                         </svg>
                       </button>
                     </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
+                    <div class="review-card__information">
+                      <div class="review-card__author">
+                        <h3 class="review-card__title">Анна Кузнецова</h3>
+                        <ul class="review-card__meta">
+                          <li>Выпуск 2023</li>
+                          <li>Эколог</li>
+                          <li>Национальный парк «Русская Арктика»</li>
+                        </ul>
+                      </div>
+                      <p class="review-card__text">
+                        Изучает природу северных территорий и участвует в полевых исследованиях.
+                        Рассказывает об экспедициях, работе с данными и выборе своего
+                        профессионального пути.
+                      </p>
+                      <a href="#" class="review-card__link js-review-read"
+                        ><span class="review-card__link-text">Читать далее</span
+                        ><svg
+                          class="review-card__link-icon"
+                          width="18"
+                          height="18"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
+                            fill="#00AEEF"
+                          ></path></svg
+                      ></a>
                     </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
                   </article>
-                  <!-- Карточка 4 -->
                   <article class="review-card">
                     <div class="review-card__media">
-                      <video
+                      <img
                         class="review-card__video"
-                        poster="/abiturient/assets/img/review/04.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
+                        src="/abiturient/assets/img/review/story-04.png"
+                        alt="Екатерина Волкова"
+                        width="240"
+                        height="240"
+                      /><button
                         class="review-card__play js-review-play"
                         type="button"
-                        aria-label="Воспроизвести видео"
+                        aria-label="Воспроизвести видео: Екатерина Волкова"
                       >
                         <svg
                           width="24"
@@ -1067,1053 +1136,43 @@
                         </svg>
                       </button>
                     </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                </div>
-              </div>
-              <div class="reviews-slider__slide swiper-slide">
-                <div class="reviews-slider__group">
-                  <!-- Карточка 1 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/01.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
+                    <div class="review-card__information">
+                      <div class="review-card__author">
+                        <h3 class="review-card__title">Екатерина Волкова</h3>
+                        <ul class="review-card__meta">
+                          <li>Выпуск 2021</li>
+                          <li>
+                            Специалист по информационной безопасности автоматизированных систем
+                          </li>
+                          <li>Ростелеком</li>
+                        </ul>
+                      </div>
+                      <p class="review-card__text">
+                        Помогает защищать корпоративные системы и разбирать инциденты. Объясняет,
+                        как попасть в профессию и какие навыки стоит развивать ещё во время учёбы.
+                      </p>
+                      <a href="#" class="review-card__link js-review-read"
+                        ><span class="review-card__link-text">Читать далее</span
+                        ><svg
+                          class="review-card__link-icon"
+                          width="18"
+                          height="18"
+                          viewBox="0 0 18 18"
                           fill="none"
                           xmlns="http://www.w3.org/2000/svg"
                           aria-hidden="true"
                         >
                           <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
+                            d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
+                            fill="#00AEEF"
+                          ></path></svg
+                      ></a>
                     </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 2 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/02.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 3 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/03.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 4 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/04.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                </div>
-              </div>
-              <div class="reviews-slider__slide swiper-slide">
-                <div class="reviews-slider__group">
-                  <!-- Карточка 1 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/01.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 2 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/02.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 3 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/03.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 4 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/04.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                </div>
-              </div>
-              <div class="reviews-slider__slide swiper-slide">
-                <div class="reviews-slider__group">
-                  <!-- Карточка 1 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/01.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 2 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/02.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 3 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/03.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 4 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/04.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                </div>
-              </div>
-              <div class="reviews-slider__slide swiper-slide">
-                <div class="reviews-slider__group">
-                  <!-- Карточка 1 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/01.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 2 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/02.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 3 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/03.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
-                  </article>
-                  <!-- Карточка 4 -->
-                  <article class="review-card">
-                    <div class="review-card__media">
-                      <video
-                        class="review-card__video"
-                        poster="/abiturient/assets/img/review/04.png"
-                        muted=""
-                        playsinline=""
-                        preload="none"
-                      ></video>
-                      <button
-                        class="review-card__play js-review-play"
-                        type="button"
-                        aria-label="Воспроизвести видео"
-                      >
-                        <svg
-                          width="24"
-                          height="27"
-                          viewBox="0 0 24 27"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M22.2384 10.9891C23.5691 11.7305 23.6157 13.6278 22.323 14.4336L3.60811 26.0991C2.29457 26.9179 0.588752 25.9983 0.550757 24.4509L0.000759503 2.05243C-0.0372362 0.505061 1.62139 -0.497129 2.97354 0.256187L22.2384 10.9891Z"
-                            fill="white"
-                          ></path>
-                        </svg>
-                      </button>
-                    </div>
-                    <h3 class="review-card__title">Николай Иванов</h3>
-                    <div class="review-card__meta">
-                      <span class="review-card__meta-item"> Выпуск 2024 </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Судовой механик </span>
-                      <span class="review-card__meta-dot"> · </span>
-                      <span class="review-card__meta-item"> Росатом </span>
-                    </div>
-                    <p class="review-card__text">
-                      Студенты узнали о&nbsp;профессиях, связанных с&nbsp;морем и&nbsp;судостроением
-                      в&nbsp;Арктике от инженеров-судостроителей, проектирующих ледокольные суда,
-                      до&nbsp;специалистов по&nbsp;морской навигации и&nbsp;экологии, обеспечивающих
-                      безопасное и&nbsp;устойчивое освоение северных морских путей
-                    </p>
-                    <a href="#" class="review-card__link js-review-read">
-                      <span class="review-card__link-text"> Читать далее </span>
-                      <svg
-                        class="review-card__link-icon"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M6.21967 3.96967C6.51256 3.67678 6.98732 3.67678 7.28022 3.96967L11.7802 8.46967C12.0731 8.76256 12.0731 9.23732 11.7802 9.53022L7.28022 14.0302C6.98732 14.3231 6.51256 14.3231 6.21967 14.0302C5.92678 13.7373 5.92678 13.2626 6.21967 12.9697L10.1894 8.99994L6.21967 5.03022C5.92678 4.73732 5.92678 4.26256 6.21967 3.96967Z"
-                          fill="#00AEEF"
-                        ></path>
-                      </svg>
-                    </a>
                   </article>
                 </div>
               </div>
             </div>
             <div class="reviews-slider__pagination">
-              <a href="#" class="link-arrow link-arrow--stories js-review-all">
-                <span class="link-arrow__text"> ВСЕ ИСТОРИИ </span>
-              </a>
               <div class="reviews-slider__controls">
                 <button
                   class="arrow-btn arrow-btn--stories arrow-btn--blue reviews-slider__arrow--prev js-reviews-prev"
@@ -2160,7 +1219,7 @@
           </div>
           <div class="faq__content">
             <div
-              class="tabs tabs--line js-tablist js-drag-scroll"
+              class="tabs tabs--faq js-tablist"
               role="tablist"
               aria-label="Категория вопросов"
               aria-description="Список можно прокручивать по горизонтали и перетаскивать мышью."
@@ -3575,9 +2634,23 @@
                   >
                     ОТПРАВИТЬ ВОПРОС
                   </button>
-                  <p class="question-form__consent">
-                    Отправляя вопрос, вы соглашаетесь на обработку персональных данных
-                  </p>
+                  <div class="question-form__consent">
+                    <label class="question-form__consent-label"
+                      ><input
+                        class="question-form__checkbox js-consent"
+                        id="applicant-consent"
+                        name="consent"
+                        type="checkbox"
+                        required
+                        aria-describedby="error-consent"
+                      /><span
+                        >Я ознакомлен(а) с
+                        <a href="#">Положением об обработке персональных данных САФУ</a> и даю
+                        <a href="#">согласие на обработку моих персональных данных</a>, подтверждая
+                        право на их предоставление</span
+                      ></label
+                    ><span class="form-field__error" id="error-consent" aria-live="polite"></span>
+                  </div>
                 </div>
                 <p class="question-form__status js-form-status" role="status" hidden=""></p>
               </form>
@@ -3631,6 +2704,7 @@
     <script defer src="/abiturient/assets/js/accordion.js"></script>
     <script defer src="/abiturient/assets/js/topic-select.js"></script>
     <script defer src="/abiturient/assets/js/question-form.js"></script>
+    <script defer src="/abiturient/assets/js/demo-menu.js"></script>
     <script defer src="/assets/vendor/swiper-bundle.min.js"></script>
     <script defer src="/abiturient/assets/js/reviews.js"></script>
     <script defer src="/abiturient/assets/js/info-dialog.js"></script>

@@ -2,7 +2,7 @@
 @use "../_vars" as *;
 
 .applicant-hero {
-  --hero-height: 993px;
+  --hero-height: 945px;
   --hero-overlay-height: calc(var(--applicant-header-height) + var(--applicant-marquee-height));
   position: relative;
   min-height: var(--hero-height);
@@ -85,8 +85,8 @@
   font-style: normal;
   font-weight: 800;
   font-size: 104px;
-  line-height: 104px;
-  letter-spacing: 0.04em;
+  line-height: 90px;
+  letter-spacing: 0;
   text-shadow: 3px 4px 0px var(--main-black);
   color: var(--main-white-white-100);
 }
@@ -829,5 +829,62 @@
 
   .applicant-hero__status li {
     gap: 6px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .applicant-hero__title {
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.04em;
+  }
+}
+@include breakpoint($bp-390) {
+  .applicant-hero__status {
+    gap: 6px;
+  }
+  .applicant-hero__year {
+    margin-top: 12px;
+  }
+  .applicant-hero__description {
+    margin-bottom: 32px;
+  }
+}
+
+@include breakpoint($bp-390) {
+  :root {
+    --applicant-header-height: 112px;
+  }
+  .applicant-hero__copy {
+    padding-top: 36px;
+  }
+  .applicant-hero__links {
+    width: calc(100% + 6px);
+    max-width: none;
+  }
+}
+
+@media (min-width: 1441px) {
+  .applicant-hero {
+    background-position: center top;
+  }
+  .applicant-hero::after {
+    bottom: -28px;
+  }
+  .applicant-hero__building {
+    top: 29px;
+  }
+  .applicant-hero__people {
+    top: 34px;
+  }
+  .applicant-hero__status {
+    line-height: 22px;
+  }
+  .applicant-hero__description {
+    margin-bottom: 32px;
+  }
+  .hero-link {
+    font-size: 18px;
+    font-weight: 700;
   }
 }

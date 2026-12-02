@@ -1,0 +1,42 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "date": "2026-12-02",
+  "freshNodes": [
+    {
+      "id": "2005:793",
+      "name": "Hero",
+      "type": "FRAME",
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4671",
+      "name": "Hero",
+      "type": "FRAME",
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    }
+  ],
+  "measuredBefore": {
+    "region": [
+      20,
+      270,
+      350,
+      15
+    ],
+    "sourceRGB": [
+      243,
+      245,
+      246
+    ],
+    "browserRGB": [
+      245,
+      247,
+      248
+    ],
+    "differingPixels": 5250
+  },
+  "correction": "Disable the external hero decorative image at <=576px. Keep the opaque source surface fill. Do not alter inner card texture or glows."
+}

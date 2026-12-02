@@ -1,0 +1,122 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "date": "2026-12-02",
+  "source": "Direct node properties, supplement to ../../../instructions/events-figma-button-states.json",
+  "pressed": [
+    {
+      "id": "1:93",
+      "name": "Size=M, State=Pressed, Type=Secondary",
+      "type": "COMPONENT",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.08284023404121399,
+            "g": 0.3163461685180664,
+            "b": 0.5384615659713745
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "",
+      "boundVariables": {},
+      "strokes": [],
+      "opacity": 1,
+      "reactions": [],
+      "text": [
+        {
+          "id": "1:95",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "95:420",
+      "name": "Size=L, State=Pressed, Type=Primary",
+      "type": "COMPONENT",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:11d225620671a197da763af90dfbd08d9290084c,2084:3",
+      "boundVariables": {},
+      "strokes": [],
+      "opacity": 1,
+      "reactions": [],
+      "text": [
+        {
+          "id": "95:422",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          }
+        }
+      ]
+    }
+  ],
+  "instanceOverrides": "CTA defaults accent instead of component navy. Secondary M text line-height in page instances 22px overrides main component 20px; unchanged on hover/pressed."
+}

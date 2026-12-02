@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-02",
+  "source": "Direct Plugin API inspection after visual mismatch",
+  "nodes": [
+    {
+      "id": "2069:4867",
+      "effect": {
+        "type": "GLASS",
+        "radius": 25,
+        "refraction": 0.800000011920929,
+        "depth": 20,
+        "dispersion": 0.5,
+        "splay": 0.33000001311302185
+      },
+      "css": {
+        "selector": ".hero__card::before",
+        "backdropFilter": "blur(25px)",
+        "fill": "rgba(11,45,78,0.5)"
+      }
+    },
+    {
+      "id": "2069:4086",
+      "effect": {
+        "type": "GLASS",
+        "radius": 25,
+        "refraction": 0.800000011920929,
+        "depth": 20,
+        "dispersion": 0.5,
+        "splay": 0.33000001311302185
+      },
+      "css": {
+        "selector": ".contacts::before",
+        "backdropFilter": "blur(25px)",
+        "fill": "rgba(11,45,78,0.5)"
+      }
+    }
+  ],
+  "layers": {
+    "hero": "MainCard fill → Blur → IMG → Glow → TextContent; mobile IMG sits after text and glow as in the mobile tree.",
+    "contacts": "Mirrored texture at opacity0.6 → Blur at blue opacity0.5 → mirrored Glow → normal text"
+  },
+  "glowGeometry": {
+    "export": {
+      "nodeSize": 662,
+      "layerBlur": 350,
+      "imageCanvas": 1362,
+      "halo": 350
+    },
+    "heroLeft": {
+      "node": [
+        -141,
+        117
+      ],
+      "image": [
+        -491,
+        -233
+      ]
+    },
+    "heroRight": {
+      "nodeX": "containerWidth/3 + 92.6666666667",
+      "nodeY": -395,
+      "imageX": "containerWidth/3 - 257.3333333333",
+      "imageY": -745,
+      "cssBackgroundX": "calc(33.3333333333% + 196.6666666667px)",
+      "formula": "Background percentages are relative to (containerWidth-imageWidth): (W-1362)/3+196.6666666667 = W/3-257.3333333333."
+    },
+    "contactsMirrored": {
+      "leftImage": [
+        -561,
+        10
+      ],
+      "rightImageOffset": -617,
+      "top": -545
+    }
+  },
+  "cta": {
+    "sourceNode": "2093:2402",
+    "fillScaleMode": "CROP",
+    "imageTransform": [
+      [
+        1.000012993812561,
+        0,
+        0
+      ],
+      [
+        0,
+        0.5732393860816956,
+        0.21338029205799103
+      ]
+    ],
+    "assetDimensions": [
+      1024,
+      204
+    ],
+    "targetDimensions": [
+      1720,
+      174
+    ],
+    "mcpRepresentation": "absolute size-full object-bottom (no object-cover) on desktop; object-cover on mobile",
+    "css": {
+      "desktop": "background-size:100% 100%",
+      "mobile": "background-size:cover"
+    },
+    "note": "Processed asset follows MCP presentation; no additional exposure/contrast filter is applied twice."
+  },
+  "limitations": [
+    "CSS background blur reproduces the source radius and layers; Figma Glass refraction/dispersion is not pixel-identical."
+  ]
+}

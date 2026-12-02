@@ -50,7 +50,12 @@ test("Ресурсы страниц и общая оболочка собира�
     outputs.every(
       (name) =>
         !/^assets\/(?:css|js)\//.test(name) ||
-        ["assets/css/common.css", "assets/js/header.js", "assets/js/footer.js"].includes(name),
+        [
+          "assets/css/common.css",
+          "assets/js/header.js",
+          "assets/js/footer.js",
+          "assets/js/cookie-banner.js",
+        ].includes(name),
     ),
   );
   await access(resolve(dist, "assets/css/common.css"));

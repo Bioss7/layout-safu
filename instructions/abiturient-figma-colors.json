@@ -1,0 +1,624 @@
+{
+  "fileKey": "aVwbPxZ5FUxYkvTcvME566",
+  "date": "2026-12-02",
+  "collections": [
+    {
+      "id": "VariableCollectionId:6:402",
+      "name": "Colors",
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": "6:0"
+        }
+      ]
+    },
+    {
+      "id": "VariableCollectionId:6:425",
+      "name": "Spacing",
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": "6:1"
+        }
+      ]
+    },
+    {
+      "id": "VariableCollectionId:6:439",
+      "name": "Radius",
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": "6:2"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:6:426",
+      "name": "Spacing/4",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 4
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:427",
+      "name": "Spacing/8",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 8
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:428",
+      "name": "Spacing/12",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 12
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:429",
+      "name": "Spacing/16",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 16
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:430",
+      "name": "Spacing/20",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 20
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:431",
+      "name": "Spacing/24",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 24
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:432",
+      "name": "Spacing/32",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 32
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:433",
+      "name": "Spacing/40",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 40
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:434",
+      "name": "Spacing/48",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 48
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:435",
+      "name": "Spacing/64",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 64
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:436",
+      "name": "Spacing/80",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 80
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:437",
+      "name": "Spacing/96",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 96
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:438",
+      "name": "Spacing/120",
+      "variableCollectionId": "VariableCollectionId:6:425",
+      "valuesByMode": {
+        "6:1": 120
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:440",
+      "name": "Radius/XS",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 4
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:441",
+      "name": "Radius/S",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 8
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:442",
+      "name": "Radius/M",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 12
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:443",
+      "name": "Radius/L",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 16
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:444",
+      "name": "Radius/XL",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 24
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:445",
+      "name": "Radius/2XL",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 32
+      },
+      "codeSyntax": {}
+    },
+    {
+      "id": "VariableID:6:446",
+      "name": "Radius/Full",
+      "variableCollectionId": "VariableCollectionId:6:439",
+      "valuesByMode": {
+        "6:2": 9999
+      },
+      "codeSyntax": {}
+    }
+  ],
+  "paintStyles": [
+    {
+      "id": "S:c3bfeb82b6593c2186d09060e00c5568ef21a8e4,",
+      "name": "White",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:436cb20280ccc6ebf3f4599ba5f306f62f7fc146,",
+      "name": "White 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0cf32fa5a2cb4f4ea8efb75bd3880315b9f35d82,",
+      "name": "White 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:dce2c04b8f152a315b0cc572ab92bf098ef20d06,",
+      "name": "Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:05ad3fa0820f34123e7e6085b43920fc3b1f3872,",
+      "name": "White 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:be184e12d570386bc64a661dfd24b1bf20b42eca,",
+      "name": "Accent",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:017e24846445d3d9e106113aefb12f1fc816650c,",
+      "name": "Gradient",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1.1111111640930176, 0.1111111119389534, -0.1111111119389534],
+            [-0.5555555820465088, 0.4444444477558136, 0.5555555820465088]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:d8b3c7a118ead77f1f712a146e0734c007bbf4b9,",
+      "name": "Blue",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:aacede4c66c7b5a2d51f93dfe5af2914653fbb9f,",
+      "name": "Blue 40%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:36b09f3da90193ab3e3727b8aa36e9f53551d119,",
+      "name": "Blue 60%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.6000000238418579,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f13a12954160b09e33098fcd10a8238373043588,",
+      "name": "Blue 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2219c16b21b801b953e6829ac9b20854ee114801,",
+      "name": "White 80% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.800000011920929,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6ab1c18c933ec84900fa6ff95b63f8c253bd4144,",
+      "name": "Blue 30%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9098039269447327,
+            "g": 0.9333333373069763,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:92517c594f75afb15b10aa60b56382d9cb5dd45c,",
+      "name": "Blue 40%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "cssMappings": {
+    "Blue": "--main-blue-blue-100",
+    "Accent": "--main-accent-accent-100",
+    "White": "--main-white-white-100",
+    "Blue 30%": "--main-panel",
+    "Blue 40% (#C2D7E8)": "--main-blue-blue-40",
+    "Blue 60% (paint alpha 0.6)": "--abit-blue-60-opacity",
+    "White 80% opacity": "--abit-white-80-opacity"
+  },
+  "externalStyleDefinitions": {
+    "desktop": {
+      "White": "#FFFFFF",
+      "White 50% opacity": "#FFFFFF",
+      "White 20% opacity": "#FFFFFF",
+      "White 40% opacity": "#FFFFFF",
+      "Typography/Body Small/Medium": "Font(family: \"Montserrat\", style: Medium, size: 14, weight: 500, lineHeight: 22, letterSpacing: 0)",
+      "Typography/Display/Desktop": "Font(family: \"Unbounded\", style: Black, size: 104, weight: 900, lineHeight: 90, letterSpacing: 0)",
+      "Typography/Body/Regular": "Font(family: \"Montserrat\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+      "Typography/Title 4/Mobile": "Font(family: \"Unbounded\", style: Bold, size: 18, weight: 700, lineHeight: 24, letterSpacing: 4)",
+      "Главная/Text Body/M 16  Semibold": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0)",
+      "Typography/Button/Default": "Font(family: \"Unbounded\", style: Bold, size: 16, weight: 700, lineHeight: 24, letterSpacing: 4)",
+      "Blue 10% opacity": "#0B2D4E",
+      "Главная/Blue/Blue 100": "#0B2D4E",
+      "Главная/Blue/Blue 20% opacity": "#0B2D4E",
+      "Главная/Text Body/M 16 Medium": "Font(family: \"Montserrat\", style: Medium, size: 16, weight: 500, lineHeight: 24, letterSpacing: 6)",
+      "Главная/Text Body/XS 12 Medium": "Font(family: \"Montserrat\", style: Medium, size: 12, weight: 500, lineHeight: 16, letterSpacing: 0)",
+      "Главная/Accent/Accent 5": "#F2FBFE",
+      "Главная/Accent/Accent 100": "#00AEEF",
+      "Typography/Display/Mobile": "Font(family: \"Unbounded\", style: Black, size: 32, weight: 900, lineHeight: 48, letterSpacing: 0)",
+      "Typography/Body/SemiBold": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0)",
+      "Blue": "#0B2D4E",
+      "Gradient": "",
+      "Typography/Title 1/Desktop": "Font(family: \"Unbounded\", style: ExtraBold, size: 52, weight: 800, lineHeight: 90, letterSpacing: 0)",
+      "Blue 40%": "#C2D7E8",
+      "Typography/Caption/SemiBold": "Font(family: \"Montserrat\", style: SemiBold, size: 12, weight: 600, lineHeight: 16, letterSpacing: 0)",
+      "Typography/Title 2/Tablet": "Font(family: \"Unbounded\", style: ExtraBold, size: 36, weight: 800, lineHeight: 48, letterSpacing: 0)",
+      "Blue 60%": "#0B2D4E",
+      "Typography/Body/Medium": "Font(family: \"Montserrat\", style: Medium, size: 16, weight: 500, lineHeight: 24, letterSpacing: 0)",
+      "Typography/Title 3/Mobile": "Font(family: \"Unbounded\", style: ExtraBold, size: 18, weight: 800, lineHeight: 100, letterSpacing: 0)",
+      "Blue 5": "#F3F5F6",
+      "White 80% opacity": "#FFFFFF",
+      "Accent": "#00AEEF",
+      "Blue 30%": "#E8EEF6",
+      "Typography/Title 3/Tablet": "Font(family: \"Unbounded\", style: ExtraBold, size: 20, weight: 800, lineHeight: 32, letterSpacing: 0)",
+      "Typography/Body Large/Medium": "Font(family: \"Montserrat\", style: Medium, size: 18, weight: 500, lineHeight: 28, letterSpacing: 0)",
+      "Typography/Title 2/Mobile": "Font(family: \"Unbounded\", style: ExtraBold, size: 24, weight: 800, lineHeight: 32, letterSpacing: 0)",
+      "Typography/Subtitle/Desktop": "Font(family: \"Montserrat\", style: SemiBold, size: 20, weight: 600, lineHeight: 28, letterSpacing: 0)",
+      "Typography/Title 4/Desktop": "Font(family: \"Unbounded\", style: Bold, size: 24, weight: 700, lineHeight: 100, letterSpacing: 0)",
+      "Typography/Body Small/Regular": "Font(family: \"Montserrat\", style: Regular, size: 14, weight: 400, lineHeight: 22, letterSpacing: 0)",
+      "Типографика абитуриент/Tilda Sans/S 14 Regular": "Font(family: \"Montserrat\", style: Regular, size: 14, weight: 400, lineHeight: 20, letterSpacing: 0)",
+      "Typography/Caption/Regular": "Font(family: \"Montserrat\", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0)",
+      "Typography/Subtitle/Mobile": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 22, letterSpacing: 0)",
+      "Typography/Subtitle/Tablet": "Font(family: \"Montserrat\", style: SemiBold, size: 18, weight: 600, lineHeight: 26, letterSpacing: 0)",
+      "Главная/Linear/LinearBord": "",
+      "Главная/Blue/Blue 20": "#CED5DC",
+      "Сolor Abit./White": "#FFFFFF",
+      "Сolor Abit./Accent": "#00AEEF",
+      "Сolor Abit./Blue": "#0B2D4E",
+      "Сolor Abit./Blue 30%": "#E8EEF6",
+      "Typography/Body Small/SemiBold": "Font(family: \"Montserrat\", style: SemiBold, size: 14, weight: 600, lineHeight: 22, letterSpacing: 0)",
+      "Typography/Body Large/Regular": "Font(family: \"Montserrat\", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0)",
+      "Typography/Button/Large": "Font(family: \"Unbounded\", style: Bold, size: 20, weight: 700, lineHeight: 28, letterSpacing: 4)",
+      "Цвета Главной/Blue/Blue 60": "#6D8195",
+      "Main/Blue/Blue 100": "#0B2D4E",
+      "Цвета Абитуриент/Blue": "#0B2D4E",
+      "Главная/Text Body/M 16 Regular": "Font(family: \"Montserrat\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+      "Главная/Component/Button S": "Font(family: \"HS_LunaObscura\", style: Regular, size: 12, weight: 400, lineHeight: 18, letterSpacing: 6)",
+      "Главная/Blue/Blue 70": "#546C83",
+      "Главная/Text Body/XS 12 Regular": "Font(family: \"Montserrat\", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0)",
+      "Stroke": ""
+    },
+    "mobile": {
+      "Blue": "#0B2D4E",
+      "Accent": "#00AEEF",
+      "Main/Text Body/M 16 Medium": "Font(family: \"Montserrat\", style: Medium, size: 16, weight: 500, lineHeight: 24, letterSpacing: 6)",
+      "Main/Text Body/XS 12 Medium": "Font(family: \"Montserrat\", style: Medium, size: 12, weight: 500, lineHeight: 16, letterSpacing: 0)",
+      "White": "#FFFFFF",
+      "White 20% opacity": "#FFFFFF",
+      "White 40% opacity": "#FFFFFF",
+      "Typography/Caption/Regular": "Font(family: \"Montserrat\", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0)",
+      "Typography/Title 1/Tablet": "Font(family: \"Unbounded\", style: ExtraBold, size: 40, weight: 800, lineHeight: 48, letterSpacing: -4)",
+      "Typography/Body/Regular": "Font(family: \"Montserrat\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+      "Главная/Text Body/M 16  Semibold": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0)",
+      "Typography/Button/Default": "Font(family: \"Unbounded\", style: Bold, size: 16, weight: 700, lineHeight: 24, letterSpacing: 4)",
+      "Typography/Title 2/Mobile": "Font(family: \"Unbounded\", style: ExtraBold, size: 24, weight: 800, lineHeight: 32, letterSpacing: 0)",
+      "White 80% opacity": "#FFFFFF",
+      "Typography/Body/SemiBold": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0)",
+      "Главная/Blue/Blue 100": "#0B2D4E",
+      "Главная/White/White 100": "#FFFFFF",
+      "Gradient": "",
+      "Typography/Title 1/Mobile": "Font(family: \"Unbounded\", style: ExtraBold, size: 28, weight: 800, lineHeight: 40, letterSpacing: -4)",
+      "Blue 40%": "#C2D7E8",
+      "Typography/Caption/SemiBold": "Font(family: \"Montserrat\", style: SemiBold, size: 12, weight: 600, lineHeight: 16, letterSpacing: 0)",
+      "Typography/Title 3/Tablet": "Font(family: \"Unbounded\", style: ExtraBold, size: 20, weight: 800, lineHeight: 32, letterSpacing: 0)",
+      "Blue 60%": "#0B2D4E",
+      "Typography/Body/Medium": "Font(family: \"Montserrat\", style: Medium, size: 16, weight: 500, lineHeight: 24, letterSpacing: 0)",
+      "Typography/Title 3/Mobile": "Font(family: \"Unbounded\", style: ExtraBold, size: 18, weight: 800, lineHeight: 100, letterSpacing: 0)",
+      "Blue 5": "#F3F5F6",
+      "Blue 30%": "#E8EEF6",
+      "Typography/Body Small/Medium": "Font(family: \"Montserrat\", style: Medium, size: 14, weight: 500, lineHeight: 22, letterSpacing: 0)",
+      "Typography/Body Large/Medium": "Font(family: \"Montserrat\", style: Medium, size: 18, weight: 500, lineHeight: 28, letterSpacing: 0)",
+      "Typography/Title 4/Mobile": "Font(family: \"Unbounded\", style: Bold, size: 18, weight: 700, lineHeight: 24, letterSpacing: 4)",
+      "Typography/Subtitle/Mobile": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 22, letterSpacing: 0)",
+      "Главная/Accent/Accent 100": "#00AEEF",
+      "Главная/Text Body/L 18 Semibold": "Font(family: \"Montserrat\", style: SemiBold, size: 18, weight: 600, lineHeight: 26, letterSpacing: 0)",
+      "Главная/Linear/LinearBord": "",
+      "Главная/Blue/Blue 20": "#CED5DC",
+      "Главная/Blue/Blue 30": "#B6C0CA",
+      "Сolor Abit./White": "#FFFFFF",
+      "Абитуриент/Unbounded/L": "Font(family: \"Unbounded\", style: ExtraBold, size: 16, weight: 800, lineHeight: 24, letterSpacing: 4)",
+      "Сolor Abit./Accent": "#00AEEF",
+      "Сolor Abit./Blue": "#0B2D4E",
+      "Сolor Abit./Blue 30%": "#E8EEF6",
+      "Typography/Subtitle/Tablet": "Font(family: \"Montserrat\", style: SemiBold, size: 18, weight: 600, lineHeight: 26, letterSpacing: 0)",
+      "Typography/Body Small/SemiBold": "Font(family: \"Montserrat\", style: SemiBold, size: 14, weight: 600, lineHeight: 22, letterSpacing: 0)",
+      "Typography/Body Large/Regular": "Font(family: \"Montserrat\", style: Regular, size: 18, weight: 400, lineHeight: 28, letterSpacing: 0)",
+      "Typography/Button/Large": "Font(family: \"Unbounded\", style: Bold, size: 20, weight: 700, lineHeight: 28, letterSpacing: 4)",
+      "Цвета Главной/Blue/Blue 60": "#6D8195",
+      "Typography/Caption/Small": "Font(family: \"Montserrat\", style: SemiBold, size: 12, weight: 600, lineHeight: 16, letterSpacing: 8)",
+      "Typography/Display/Mobile": "Font(family: \"Unbounded\", style: Black, size: 32, weight: 900, lineHeight: 48, letterSpacing: 0)",
+      "Blue 10% opacity": "#0B2D4E",
+      "Main/Blue/Blue 100": "#0B2D4E",
+      "Цвета Абитуриент/Blue": "#0B2D4E",
+      "Main/White/White 100": "#FFFFFF",
+      "Main/Linear/LinearBord": "",
+      "Main/Text Body/M 16  Semibold": "Font(family: \"Montserrat\", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0)",
+      "Main/Text Body/M 16 Regular": "Font(family: \"Montserrat\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+      "Main/Component/Button S": "Font(family: \"HS_LunaObscura\", style: Regular, size: 12, weight: 400, lineHeight: 18, letterSpacing: 6)",
+      "Main/Blue/Blue 70": "#546C83",
+      "Stroke": ""
+    }
+  }
+}

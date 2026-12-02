@@ -38,6 +38,12 @@ export default defineConfig({
         "foreign-students": resolve("foreign-students/index.html"),
         "events-detail": resolve("events/detail/index.html"),
         "css-events-detail": resolve("events/detail/assets/scss/events-detail.scss"),
+        ...Object.fromEntries(
+          ["overview-tour", "university-day", "open-day", "pro-safu"].flatMap((page) => [
+            [`events-${page}`, resolve(`events/${page}/index.html`)],
+            [`css-events-${page}`, resolve(`events/${page}/assets/scss/events-${page}.scss`)],
+          ]),
+        ),
         "template-main": resolve("template-main/index.html"),
         "template-abiturient": resolve("template-abiturient/index.html"),
         "template-international": resolve("template-international/index.html"),

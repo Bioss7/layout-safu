@@ -199,12 +199,6 @@
 }
 
 @include breakpoint($bp-390) {
-  .title-2--faq {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: 0.04em;
-  }
-
   .accordion__trigger {
     padding: 16px;
   }
@@ -239,5 +233,30 @@
 
   .faq__content {
     background-color: transparent;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .accordion__trigger {
+    padding: 24px;
+  }
+  .accordion__body {
+    padding: 0 24px 24px;
+  }
+  .accordion--open .accordion__trigger {
+    padding: 24px 24px 16px;
+  }
+  .faq__columns {
+    gap: 24px;
+  }
+  .faq__panel {
+    margin-top: 24px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  #faq-panel-budget .faq__column:nth-child(2) .accordion:nth-child(3) .accordion__trigger {
+    height: auto;
+    padding: 24px;
   }
 }

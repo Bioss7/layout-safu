@@ -1,12 +1,14 @@
 (() => {
   function initReviews() {
     const root = document.querySelector(".js-reviews");
-    if (!root) return;
+    if (!root || root.dataset.reviewsInitialized) return;
+    root.dataset.reviewsInitialized = "true";
     const viewport = root.querySelector(".js-reviews-viewport");
     const cards = [...viewport.querySelectorAll(".review-card")];
     const dots = root.querySelector(".js-reviews-dots");
     const previous = root.querySelector(".js-reviews-prev");
     const next = root.querySelector(".js-reviews-next");
+    const pagination = root.querySelector(".reviews-slider__pagination");
     const queries = [1200, 992, 768, 390].map((width) =>
       window.matchMedia(`(max-width: ${width}px)`),
     );
@@ -20,22 +22,16 @@
 
     function updateDots() {
       if (!swiper) return;
-      const count = Math.ceil(cards.length / groupSize);
+      const count = swiper.snapGrid.length;
       const active =
         count <= maxDots
-          ? swiper.realIndex
-          : Math.round((swiper.realIndex * (maxDots - 1)) / (count - 1));
+          ? swiper.snapIndex
+          : Math.round((swiper.snapIndex * (maxDots - 1)) / (count - 1));
       const dotCount = Math.min(maxDots, count);
       const displayActive = (active + Math.floor(dotCount / 2)) % dotCount;
-      const lastOffset = swiper.snapGrid.at(-1) || 0;
-      const lastReachable = swiper.slidesGrid.reduce(
-        (best, offset, index, offsets) =>
-          Math.abs(offset - lastOffset) < Math.abs(offsets[best] - lastOffset) ? index : best,
-        0,
-      );
       dots.querySelectorAll(".js-review-dot").forEach((dot, index) => {
         const logicalIndex = (index + dotCount - Math.floor(dotCount / 2)) % dotCount;
-        const slideIndex = Math.min(targetSlide(logicalIndex, count), lastReachable);
+        const slideIndex = targetSlide(logicalIndex, count);
         dot.dataset.reviewSlide = String(slideIndex);
         dot.setAttribute("aria-label", `Слайд ${slideIndex + 1}`);
         dot.classList.toggle("slider-dots__dot--active", index === displayActive);
@@ -51,8 +47,9 @@
       // Сохраняем первую видимую карточку при изменении числа колонок.
       const firstCard = (swiper?.realIndex || 0) * groupSize;
       swiper?.destroy(true, true);
+      swiper = undefined;
       groupSize = queries[2].matches ? 1 : queries[1].matches ? 2 : queries[0].matches ? 3 : 4;
-      maxDots = queries[3].matches ? 3 : 5;
+      maxDots = 5;
       viewport.replaceChildren();
       for (let index = 0; index < cards.length; index += groupSize) {
         const slide = document.createElement("div");
@@ -65,7 +62,18 @@
       }
       dots.replaceChildren();
       const slideCount = Math.ceil(cards.length / groupSize);
-      const dotCount = Math.min(maxDots, slideCount);
+      swiper = new Swiper(root, {
+        slidesPerView: queries[2].matches ? "auto" : 1,
+        // Зазор совпадает с местом под тень в reviews.scss: соседний слайд её не перекрывает.
+        spaceBetween: queries[2].matches ? 16 : 4,
+        speed: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 600,
+        initialSlide: Math.min(Math.floor(firstCard / groupSize), slideCount - 1),
+        rewind: true,
+        keyboard: { enabled: true, onlyInViewport: true },
+        a11y: { enabled: true },
+        on: { snapIndexChange: updateDots },
+      });
+      const dotCount = Math.min(maxDots, swiper.snapGrid.length);
       for (let index = 0; index < dotCount; index += 1) {
         const item = document.createElement("li");
         const dot = document.createElement("button");
@@ -76,18 +84,9 @@
         item.append(dot);
         dots.append(item);
       }
-      swiper = new Swiper(root, {
-        slidesPerView: queries[2].matches ? "auto" : 1,
-        // Зазор совпадает с местом под тень в reviews.scss: соседний слайд её не перекрывает.
-        spaceBetween: queries[2].matches ? 16 : 4,
-        speed: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 600,
-        initialSlide: Math.min(Math.floor(firstCard / groupSize), slideCount - 1),
-        rewind: true,
-        keyboard: { enabled: true, onlyInViewport: true },
-        a11y: { enabled: true },
-        on: { slideChange: updateDots },
-      });
       updateDots();
+      pagination.hidden = swiper.snapGrid.length <= 1;
+      root.classList.toggle("reviews-slider--static", pagination.hidden);
     }
 
     previous.addEventListener("click", () => swiper.slidePrev());

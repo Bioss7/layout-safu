@@ -1,0 +1,95 @@
+{
+  "source": "Figma full-frame PNG and Chrome headless source server at 1920px, fonts ready",
+  "font": "HS_LunaObscura.woff2; explicit Regular400; browser checks confirm loaded font and no fallback",
+  "method": "Non-background pixel row bounding box; dark navy threshold R<40 G<90 B<130, light title threshold R/G/B>220; anti-aliasing variation up to 1px retained",
+  "checks": [
+    {
+      "name": "hero-title",
+      "crop": {
+        "left": 160,
+        "top": 428,
+        "width": 985,
+        "height": 56
+      },
+      "figmaGlyphY": [
+        445,
+        480
+      ],
+      "browserGlyphY": [
+        445,
+        480
+      ],
+      "offsetPx": 6
+    },
+    {
+      "name": "panel-title",
+      "crop": {
+        "left": 128,
+        "top": 850,
+        "width": 700,
+        "height": 52
+      },
+      "figmaGlyphY": [
+        868,
+        891
+      ],
+      "browserGlyphY": [
+        867,
+        892
+      ],
+      "offsetPx": 6
+    },
+    {
+      "name": "school-subtitle",
+      "crop": {
+        "left": 128,
+        "top": 1386,
+        "width": 600,
+        "height": 26
+      },
+      "figmaGlyphY": [
+        1394,
+        1407
+      ],
+      "browserGlyphY": [
+        1394,
+        1408
+      ],
+      "offsetPx": 4
+    },
+    {
+      "name": "button-label",
+      "crop": {
+        "left": 176,
+        "top": 646,
+        "width": 228,
+        "height": 22
+      },
+      "figmaGlyphY": [
+        654,
+        663
+      ],
+      "browserGlyphY": [
+        654,
+        664
+      ],
+      "offsetPx": 3
+    }
+  ],
+  "mobile": {
+    "nodeId": "70:975",
+    "figmaGlyphY": [
+      422,
+      474
+    ],
+    "browserBefore": [
+      417,
+      470
+    ],
+    "offsetPx": 5
+  },
+  "notes": [
+    "Offsets affect glyph position only; line-height, padding and document flow remain unchanged.",
+    "CSS blur(25px) approximates GLASS radius25. Figma refraction and dispersion have no CSS equivalent."
+  ]
+}

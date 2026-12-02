@@ -1,201 +1,61 @@
 @use "../_mixins" as *;
 @use "../_vars" as *;
-
+:root {
+  --abit-section-gap: 120px;
+  --abit-section-heading-gap: 80px;
+}
 .section {
   padding-top: 0;
   padding-bottom: 0;
 }
-
 .section--banner {
-  padding-top: 120px;
+  padding-top: var(--abit-section-gap);
 }
-
-.section--education {
-  padding-top: 120px;
-  padding-bottom: 120px;
-}
-
-.section--opportunities {
-  padding-top: 120px;
-  padding-bottom: 120px;
-}
-
+.section--education,
+.section--opportunities,
+.section--reviews,
 .section--question {
-  padding-top: 120px;
-  padding-bottom: 120px;
+  padding-top: var(--abit-section-gap);
+  padding-bottom: var(--abit-section-gap);
 }
-
-.section-header {
-  margin-bottom: 80px;
-}
-
-.section--contacts {
-  padding-top: 40px;
-  padding-bottom: 40px;
-  background-color: var(--main-white-white-100);
-}
-
 .section--reviews {
   overflow: hidden;
-  padding-top: 120px;
-  padding-bottom: 120px;
 }
-
+.section--contacts {
+  background-color: var(--main-white-white-100);
+}
+.section-header {
+  margin-bottom: var(--abit-section-heading-gap);
+}
 @include breakpoint($bp-1440) {
-  .section--banner {
-    padding-top: 96px;
-  }
-
-  .section--education {
-    padding-top: 96px;
-    padding-bottom: 96px;
-  }
-
-  .section--opportunities {
-    padding-top: 96px;
-    padding-bottom: 96px;
-  }
-
-  .section--reviews {
-    padding-top: 96px;
-    padding-bottom: 96px;
-  }
-
-  .section--question {
-    padding-top: 96px;
-    padding-bottom: 96px;
-  }
-
-  .section-header {
-    margin-bottom: 48px;
+  :root {
+    --abit-section-gap: 96px;
+    --abit-section-heading-gap: 48px;
   }
 }
-
 @include breakpoint($bp-1200) {
-  .section--banner {
-    padding-top: 72px;
-  }
-
-  .section--education {
-    padding-top: 72px;
-    padding-bottom: 72px;
-  }
-
-  .section--opportunities {
-    padding-top: 72px;
-    padding-bottom: 72px;
-  }
-
-  .section--reviews {
-    padding-top: 72px;
-    padding-bottom: 72px;
-  }
-
-  .section--question {
-    padding-top: 72px;
-    padding-bottom: 72px;
+  :root {
+    --abit-section-gap: 72px;
   }
 }
-
 @include breakpoint($bp-992) {
-  .section--banner {
-    padding-top: 64px;
-  }
-
-  .section--education {
-    padding-top: 64px;
-    padding-bottom: 64px;
-  }
-
-  .section--opportunities {
-    padding-top: 64px;
-    padding-bottom: 64px;
-  }
-
-  .section--reviews {
-    padding-top: 64px;
-    padding-bottom: 64px;
-  }
-
-  .section--question {
-    padding-top: 64px;
-    padding-bottom: 64px;
-  }
-
-  .section-header {
-    margin-bottom: 40px;
+  :root {
+    --abit-section-gap: 64px;
+    --abit-section-heading-gap: 40px;
   }
 }
-
 @include breakpoint($bp-768) {
-  .section-header {
-    margin-bottom: 32px;
-  }
-
-  .section--contacts {
-    padding-top: 24px;
-    padding-bottom: 24px;
+  :root {
+    --abit-section-heading-gap: 32px;
   }
 }
-
 @include breakpoint($bp-576) {
-  .section--banner {
-    padding-top: 80px;
+  :root {
+    --abit-section-gap: 80px;
   }
-
-  .section--education {
-    padding-top: 80px;
-    padding-bottom: 80px;
-  }
-
-  .section--opportunities {
-    padding-top: 80px;
-    padding-bottom: 80px;
-  }
-
-  .section--reviews {
-    padding-top: 80px;
-    padding-bottom: 80px;
-  }
-
-  .section--question {
-    padding-top: 80px;
-    padding-bottom: 80px;
-  }
-
-  .section--contacts {
-    padding-top: 20px;
-    padding-bottom: 20px;
-  }
-}
-
-@include breakpoint($bp-390) {
-  .section--banner {
-    padding-top: 70px;
-  }
-
-  .section--education {
-    padding-top: 70px;
-    padding-bottom: 70px;
-  }
-
-  .section--opportunities {
-    padding-top: 70px;
-    padding-bottom: 70px;
-  }
-
-  .section--reviews {
-    padding-top: 70px;
-    padding-bottom: 70px;
-  }
-
-  .section--question {
-    padding-top: 70px;
-    padding-bottom: 70px;
-  }
-
   .section-header--education,
-  .section-header--opportunities {
+  .section-header--opportunities,
+  .section-header--contacts {
     margin-bottom: 40px;
   }
 }

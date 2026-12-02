@@ -11,7 +11,12 @@
     "science-services",
     "career-guidance",
     "questions-and-answers",
-    "science-services-detail"
+    "science-services-detail",
+    "events-detail",
+    "events-overview-tour",
+    "events-university-day",
+    "events-open-day",
+    "events-pro-safu"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
@@ -721,7 +726,7 @@
       "addedAt": null,
       "phase": null,
       "taskId": null,
-      "purpose": "Слайдер отзывов",
+      "purpose": "Четыре уникальные истории с адаптивной навигацией",
       "files": [
         "abiturient/index.html",
         "abiturient/assets/scss/blocks/reviews.scss",
@@ -741,7 +746,7 @@
       "addedAt": null,
       "phase": null,
       "taskId": null,
-      "purpose": "Карточка отзыва",
+      "purpose": "Карточка истории выпускника: фото, сведения и текст",
       "files": [
         "abiturient/index.html",
         "abiturient/assets/scss/blocks/reviews.scss",
@@ -1635,13 +1640,13 @@
     },
     {
       "id": "hero",
-      "name": "Первый экран",
+      "name": "Первый экран мероприятия",
       "origin": "existing",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Первый экран",
+      "purpose": "Первый экран мероприятия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"],
       "reuseSource": {
         "page": "events",
@@ -1667,13 +1672,13 @@
     },
     {
       "id": "button",
-      "name": "Кнопки",
+      "name": "Кнопки и ссылки CTA",
       "origin": "existing",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Кнопки",
+      "purpose": "Кнопки и ссылки CTA",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"],
       "reuseSource": {
         "page": "events",
@@ -1682,30 +1687,14 @@
       }
     },
     {
-      "id": "event-card",
-      "name": "Карточка мероприятия",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Карточка мероприятия",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-card.scss"],
-      "reuseSource": {
-        "page": "events",
-        "id": "event-card",
-        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
-      }
-    },
-    {
       "id": "contacts",
-      "name": "Контакты",
+      "name": "Контакты мероприятия",
       "origin": "existing",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Контакты",
+      "purpose": "Контакты мероприятия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"],
       "reuseSource": {
         "page": "events",
@@ -1714,134 +1703,37 @@
       }
     },
     {
-      "id": "contact-form",
-      "name": "Форма регистрации",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Форма регистрации",
-      "files": [
-        "events/detail/index.html",
-        "events/detail/assets/scss/blocks/contact-form.scss",
-        "events/detail/assets/js/registration-form.js"
-      ],
-      "reuseSource": {
-        "page": "events",
-        "id": "contact-form",
-        "files": [
-          "events/index.html",
-          "events/assets/scss/blocks/contact-form.scss",
-          "events/assets/js/question-form.js"
-        ]
-      }
-    },
-    {
-      "id": "form-field",
-      "name": "Поле формы",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Поле формы",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/form-field.scss"],
-      "reuseSource": {
-        "page": "events",
-        "id": "form-field",
-        "files": ["events/index.html", "events/assets/scss/blocks/form-field.scss"]
-      }
-    },
-    {
-      "id": "demo-menu",
-      "name": "Меню проверки состояний",
-      "origin": "existing",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Меню проверки состояний",
-      "files": [
-        "events/detail/index.html",
-        "events/detail/assets/scss/blocks/demo-menu.scss",
-        "events/detail/assets/js/demo-menu.js"
-      ],
-      "reuseSource": {
-        "page": "events",
-        "id": "demo-menu",
-        "files": [
-          "events/index.html",
-          "events/assets/scss/blocks/demo-menu.scss",
-          "events/assets/js/demo-menu.js"
-        ]
-      }
-    },
-    {
       "id": "event-info",
-      "name": "Сведения о мероприятии",
+      "name": "Условия участия",
       "origin": "new",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Сведения о мероприятии",
+      "purpose": "Условия участия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
     },
     {
       "id": "event-panel",
-      "name": "Содержательные панели детальной",
+      "name": "Содержательные панели мероприятия",
       "origin": "new",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Содержательные панели детальной",
+      "purpose": "Содержательные панели мероприятия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
     },
     {
-      "id": "feature-card",
-      "name": "Текстовый пункт программы встречи",
-      "origin": "new",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Текстовый пункт программы встречи",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/feature-card.scss"]
-    },
-    {
       "id": "step-card",
-      "name": "Шаг подачи заявки",
+      "name": "Результат участия",
       "origin": "new",
       "page": "events-detail",
       "addedAt": "2026-11-02",
       "phase": "implementation",
       "taskId": "events-detail-figma-27-1920",
-      "purpose": "Шаг подачи заявки",
+      "purpose": "Результат участия",
       "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
-    },
-    {
-      "id": "event-location",
-      "name": "Адрес и статическая карта",
-      "origin": "new",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Адрес и статическая карта",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-location.scss"]
-    },
-    {
-      "id": "related-events",
-      "name": "Похожие мероприятия",
-      "origin": "new",
-      "page": "events-detail",
-      "addedAt": "2026-11-02",
-      "phase": "implementation",
-      "taskId": "events-detail-figma-27-1920",
-      "purpose": "Похожие мероприятия",
-      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/related-events.scss"]
     },
     {
       "id": "hero",
@@ -3488,6 +3380,750 @@
         "science-services/detail/index.html",
         "science-services/detail/assets/scss/blocks/service-deliverables.scss"
       ]
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-detail",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/program-cta.scss"],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Первый экран мероприятия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Условия участия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/event-info.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "step-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Результат участия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/step-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "step-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-overview-tour",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Контакты мероприятия",
+      "files": [
+        "events/overview-tour/index.html",
+        "events/overview-tour/assets/scss/blocks/contacts.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Первый экран мероприятия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/hero.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Условия участия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/event-info.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "feature-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Результат участия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/feature-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "feature-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/feature-card.scss"]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-university-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Контакты мероприятия",
+      "files": [
+        "events/university-day/index.html",
+        "events/university-day/assets/scss/blocks/contacts.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки CTA",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Кнопки и ссылки CTA",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран мероприятия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Первый экран мероприятия",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "Условия участия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Условия участия",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/event-info.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "Содержательные панели мероприятия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Содержательные панели мероприятия",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "feature-card",
+      "name": "Результат участия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Результат участия",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/feature-card.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "feature-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/feature-card.scss"]
+      }
+    },
+    {
+      "id": "program-cta",
+      "name": "Заявка на участие",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Заявка на участие",
+      "files": [
+        "events/open-day/index.html",
+        "events/open-day/assets/scss/blocks/program-cta.scss"
+      ],
+      "reuseSource": {
+        "page": "foreign-students",
+        "id": "program-cta",
+        "files": ["foreign-students/index.html", "foreign-students/assets/scss/blocks/content.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "Контакты мероприятия",
+      "origin": "existing",
+      "page": "events-open-day",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "event-details-figma-2023-3444",
+      "purpose": "Контакты мероприятия",
+      "files": ["events/open-day/index.html", "events/open-day/assets/scss/blocks/contacts.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "ПроСАФУ: hero",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация hero по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "hero",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "ПроСАФУ: breadcrumbs",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация breadcrumbs по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "breadcrumbs",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "event-info",
+      "name": "ПроСАФУ: event-info",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация event-info по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/event-info.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-info",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-info.scss"]
+      }
+    },
+    {
+      "id": "event-panel",
+      "name": "ПроСАФУ: event-panel",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация event-panel по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/event-panel.scss"
+      ],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "event-panel",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/event-panel.scss"]
+      }
+    },
+    {
+      "id": "step-card",
+      "name": "ПроСАФУ: step-card",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация step-card по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/step-card.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "step-card",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/step-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "ПроСАФУ: button",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация button по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "button",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "contacts",
+      "name": "ПроСАФУ: contacts",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация contacts по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/contacts.scss"],
+      "reuseSource": {
+        "page": "events-detail",
+        "id": "contacts",
+        "files": ["events/detail/index.html", "events/detail/assets/scss/blocks/contacts.scss"]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "ПроСАФУ: filters",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация filters по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/filters.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "filters",
+        "files": ["events/index.html", "events/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "ПроСАФУ: topic-select",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация topic-select по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/topic-select.scss",
+        "events/pro-safu/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "topic-select",
+        "files": ["events/index.html", "events/assets/scss/blocks/topic-select.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "ПроСАФУ: catalog",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация catalog по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/catalog.scss",
+        "events/pro-safu/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "catalog",
+        "files": ["events/index.html", "events/assets/scss/blocks/catalog.scss"]
+      }
+    },
+    {
+      "id": "event-card",
+      "name": "ПроСАФУ: event-card",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация event-card по трём кадрам ПроСАФУ",
+      "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/event-card.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "event-card",
+        "files": ["events/index.html", "events/assets/scss/blocks/event-card.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "ПроСАФУ: pagination",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация pagination по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/pagination.scss",
+        "events/pro-safu/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "ПроСАФУ: demo-menu",
+      "origin": "existing",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Адаптация demo-menu по трём кадрам ПроСАФУ",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/demo-menu.scss",
+        "events/pro-safu/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": ["events/index.html", "events/assets/scss/blocks/demo-menu.scss"]
+      }
+    },
+    {
+      "id": "admission-step",
+      "name": "Шаг подачи групповой заявки",
+      "origin": "new",
+      "page": "events-pro-safu",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "pro-safu-figma-154-4304",
+      "purpose": "Четыре шага с декоративными цифрами из Figma",
+      "files": [
+        "events/pro-safu/index.html",
+        "events/pro-safu/assets/scss/blocks/admission-step.scss"
+      ]
+    },
+    {
+      "id": "cookie-banner",
+      "name": "Уведомление об использовании cookie",
+      "origin": "new",
+      "page": "main",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "cookie-figma-2641-16396",
+      "purpose": "Общий фиксированный баннер публичных страниц с сохранением выбора cookie",
+      "files": [
+        "assets/html/cookie-banner.html",
+        "assets/scss/blocks/cookie-banner.scss",
+        "assets/js/cookie-banner.js"
+      ],
+      "reuseSource": null
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки формы вопроса",
+      "origin": "existing",
+      "page": "abiturient",
+      "addedAt": "2026-12-02",
+      "phase": "implementation",
+      "taskId": "abiturient-figma-4398-6440",
+      "purpose": "Состояния формы вопроса в режиме ?demo=form без отправки и сохранения данных",
+      "files": [
+        "abiturient/index.html",
+        "abiturient/assets/scss/blocks/demo-menu.scss",
+        "abiturient/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/demo-menu.scss",
+          "events/assets/js/demo-menu.js"
+        ]
+      }
     }
   ],
   "reusableComponents": [
@@ -3568,6 +4204,16 @@
         "abiturient/assets/scss/blocks/education-card.scss",
         "abiturient/assets/scss/blocks/feature-card.scss",
         "abiturient/assets/scss/blocks/typography.scss"
+      ]
+    },
+    {
+      "page": "main",
+      "id": "cookie-banner",
+      "purpose": "Общий cookie-баннер; автоматически подключается обработчиком публичных страниц",
+      "files": [
+        "assets/html/cookie-banner.html",
+        "assets/scss/blocks/cookie-banner.scss",
+        "assets/js/cookie-banner.js"
       ]
     }
   ]
