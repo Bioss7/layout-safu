@@ -48,7 +48,10 @@ pages.forEach((page, index) => {
   card.className = "catalog__card";
   number.className = "catalog__number";
   number.textContent = `№ ${index + 1}`;
-  link.href = page.url;
+  link.href =
+    document.documentElement.dataset.staticPreview === "true" && page.staticUrl
+      ? page.staticUrl
+      : page.url;
   link.textContent = page.name;
   heading.append(link);
   status.textContent = page.status;
