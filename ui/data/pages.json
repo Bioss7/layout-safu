@@ -159,8 +159,16 @@
     "id": "science-services-detail",
     "name": "Карточка научной услуги",
     "url": "/science-services/detail/",
-    "status": "Реализована и визуально сверена на 1920, 768 и 390 px. Проверена на 27 ширинах; CTA — ссылки #; пагинация — локальная демонстрация. Отличия общей оболочки зафиксированы.",
+    "status": "Обновлена по Figma 03.12.2026 и визуально сверена на 1920, 768 и 390 px. Проверена на 27 ширинах; CTA — ссылки #; пагинация — локальная демонстрация. Отличия общей оболочки и существующего эффекта GLASS зафиксированы.",
     "design": "https://www.figma.com/design/gGWAV38qPEesPVNs7IMr4e/?node-id=1-1127",
     "remarksReport": "science-services/detail/STYLE-REMARKS.md"
+  },
+  {
+    "id": "science-equipment-detail",
+    "name": "Карточка оборудования",
+    "url": "/science-equipment/detail/",
+    "status": "Реализована и визуально сверена на 1920, 768 и 390 px. Собранная страница проверена на 27 ширинах; hover/pressed, клавиатура и свайп работают. Фото и дополнительные страницы услуг — согласованная демонстрация; отличия Glass и общей оболочки зафиксированы.",
+    "design": "https://www.figma.com/design/WFw52QwhZk3mVUlW5B7m9O/?node-id=2116-1327",
+    "remarksReport": "science-equipment/detail/STYLE-REMARKS.md"
   }
 ]

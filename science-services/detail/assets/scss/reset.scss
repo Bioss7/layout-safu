@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Montserrat Service Text";
+  src: url("../../../../assets/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
   font-family: "Montserrat Price";
   src: url("../../../../assets/fonts/Montserrat-SemiBold.ttf") format("truetype");
   font-style: normal;
@@ -19,7 +26,7 @@ body {
   --main-title-title-2-line-height: 60px;
   --main-title-title-2-letter-spacing: 0.06em;
   --main-title-title-3-font-size: 40px;
-  --main-title-title-3-line-height: 48px;
+  --main-title-title-3-line-height: 56px;
   --main-title-title-3-letter-spacing: 0.06em;
   --main-title-title-4-font-size: 32px;
   --main-title-title-4-line-height: 52px;
@@ -37,10 +44,10 @@ body {
   --main-component-button-l-line-height: 24px;
   --main-component-button-l-letter-spacing: 0.06em;
   --main-component-button-m-font-size: 14px;
-  --main-component-button-m-line-height: 20px;
+  --main-component-button-m-line-height: 22px;
   --main-component-button-m-letter-spacing: 0.06em;
   --main-component-button-s-font-size: 12px;
-  --main-component-button-s-line-height: 18px;
+  --main-component-button-s-line-height: 20px;
   --main-component-button-s-letter-spacing: 0.06em;
   --main-text-body-xxl-20-medium-font-size: 20px;
   --main-text-body-xxl-20-medium-line-height: 28px;
@@ -82,7 +89,7 @@ body {
   --service-card-body-line-height: 24px;
   --service-card-body-letter-spacing: 0em;
   --service-card-caption-font-size: 12px;
-  --service-card-caption-line-height: 20px;
+  --service-card-caption-line-height: 16px;
   --service-card-caption-letter-spacing: 0em;
   --service-typography-montserrat-16-24-semibold-link-font-size: 16px;
   --service-typography-montserrat-16-24-semibold-link-line-height: 24px;
@@ -131,6 +138,8 @@ body {
   --main-white-white-20-opacity: rgba(255, 255, 255, 0.20000000298023224);
   --main-white-white-5-opacity: rgba(255, 255, 255, 0.05000000074505806);
   --service-colors-tag: rgba(255, 255, 255, 0.9333333373069763);
+  --service-document-hover: #e0edf7;
+  --service-document-active: #c9e1f1;
   --spacing-24: 24px;
   --radius-4: 4px;
   --spacing-16: 16px;

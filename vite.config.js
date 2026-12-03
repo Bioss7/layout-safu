@@ -28,6 +28,10 @@ export default defineConfig({
         "science-events": resolve("science-events/index.html"),
         "science-services": resolve("science-services/index.html"),
         "science-services-detail": resolve("science-services/detail/index.html"),
+        "science-equipment-detail": resolve("science-equipment/detail/index.html"),
+        "css-science-equipment-detail": resolve(
+          "science-equipment/detail/assets/scss/science-equipment-detail.scss",
+        ),
         "css-science-services-detail": resolve(
           "science-services/detail/assets/scss/science-services-detail.scss",
         ),

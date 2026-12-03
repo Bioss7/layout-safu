@@ -9,7 +9,8 @@
     "science",
     "science-events",
     "science-services",
-    "science-services-detail"
+    "science-services-detail",
+    "science-equipment-detail"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
@@ -3299,6 +3300,199 @@
         "science-services/detail/index.html",
         "science-services/detail/assets/scss/blocks/service-deliverables.scss"
       ]
+    },
+    {
+      "id": "equipment-hero",
+      "name": "Первый экран оборудования",
+      "page": "science-equipment-detail",
+      "origin": "new",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Первый экран с заголовком, метками и сведениями; отдельная компоновка по трём кадрам Figma",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/equipment-hero.scss"
+      ]
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Крошки со всеми пунктами и переносом на телефоне",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "breadcrumbs",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/breadcrumbs.scss"
+        ]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки и ссылки",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Адаптация Primary, Secondary и текстовых ссылок с состояниями",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/button.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "button",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/button.scss"
+        ]
+      }
+    },
+    {
+      "id": "service-results",
+      "name": "Технические характеристики",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Адаптация семантической таблицы протокола под характеристики оборудования",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/service-results.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "service-results",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/service-results.scss"
+        ]
+      }
+    },
+    {
+      "id": "service-card",
+      "name": "Карточка услуги",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Адаптация карточек: четыре, две и одна на странице",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/service-card.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "service-card",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/service-card.scss"
+        ]
+      }
+    },
+    {
+      "id": "service-request",
+      "name": "Обсуждение исследовательской задачи",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Адаптация фонового блока обращения с CTA",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/service-request.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "service-request",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/service-request.scss"
+        ]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация услуг",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Шесть демонстрационных наборов услуг с клавиатурой и aria-current",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/pagination.scss",
+        "science-equipment/detail/assets/js/catalog-pagination.js"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "pagination",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/pagination.scss"
+        ]
+      }
+    },
+    {
+      "id": "center-heading",
+      "name": "Заголовки разделов",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Заголовки с маркером и адаптивной типографикой",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/section.scss"
+      ],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "center-heading",
+        "files": [
+          "science-services/detail/index.html",
+          "science-services/detail/assets/scss/blocks/section.scss"
+        ]
+      }
+    },
+    {
+      "id": "center-gallery",
+      "name": "Галерея оборудования",
+      "page": "science-equipment-detail",
+      "origin": "existing",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": null,
+      "purpose": "Адаптация стрелок, точек, счётчика и циклического переключения под один видимый снимок",
+      "files": [
+        "science-equipment/detail/index.html",
+        "science-equipment/detail/assets/scss/blocks/center-gallery.scss",
+        "science-equipment/detail/assets/js/center-gallery.js"
+      ],
+      "reuseSource": {
+        "page": "science-research-center",
+        "id": "center-gallery",
+        "files": [
+          "science/research-center/render-preview.mjs",
+          "science/research-center/assets/scss/blocks/reviews-slider.scss",
+          "science/research-center/assets/js/center-gallery.js"
+        ]
+      }
     }
   ],
   "reusableComponents": [

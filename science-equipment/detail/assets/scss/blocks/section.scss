@@ -1,0 +1,124 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.section {
+  padding-top: 120px;
+  padding-bottom: 0;
+}
+.section--equipment-intro {
+  padding-top: 50px;
+  padding-bottom: 11px;
+}
+.section--equipment-services {
+  padding-bottom: 120px;
+}
+.section--equipment-request {
+  padding-top: var(--spacing-60);
+  padding-bottom: var(--spacing-60);
+  min-height: 294px;
+  display: flex;
+  align-items: center;
+}
+.center-heading {
+  @include display-type(28px, 40px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+.center-heading::before {
+  flex: 0 0 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: currentColor;
+  content: "";
+}
+.center-heading__text {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  position: relative;
+  top: 5px;
+}
+.equipment-note {
+  margin-top: 16px;
+  color: var(--main-blue-blue-70);
+  font-size: var(--montserrat-m-16-regular-font-size);
+  line-height: var(--montserrat-m-16-regular-line-height);
+}
+.equipment-note--services {
+  max-width: 992px;
+  margin-top: -16px;
+  margin-bottom: 40px;
+}
+@include breakpoint($bp-1200) {
+  .section {
+    padding-top: 52px;
+  }
+  .section--equipment-intro {
+    padding-top: 32px;
+    padding-bottom: 0;
+  }
+  .section--equipment-services {
+    padding-bottom: 52px;
+  }
+  .section--equipment-request {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    min-height: 292px;
+  }
+  .center-heading {
+    font-size: var(--hs-lunaobscura-subtitle-1-font-size);
+    line-height: var(--hs-lunaobscura-subtitle-1-line-height);
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+  .center-heading::before {
+    flex-basis: 10px;
+    height: 10px;
+  }
+  .center-heading__text {
+    top: 4px;
+  }
+  .equipment-note--services {
+    margin-top: -8px;
+    margin-bottom: 32px;
+  }
+}
+@include breakpoint($bp-768) {
+  .container--equipment-content {
+    padding-inline: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .container--equipment-content {
+    padding-inline: 0;
+  }
+  .section {
+    padding-top: 40px;
+  }
+  .section--equipment-intro {
+    padding-top: 32px;
+  }
+  .section--equipment-services {
+    padding-bottom: 40px;
+  }
+  .section--equipment-request {
+    padding-top: 32px;
+    padding-bottom: 32px;
+    min-height: 308px;
+  }
+  .center-heading {
+    font-size: var(--hs-lunaobscura-subtitle-2-font-size);
+    line-height: var(--hs-lunaobscura-subtitle-2-line-height);
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .equipment-note {
+    font-size: var(--montserrat-s-14-regular-font-size);
+    line-height: var(--montserrat-s-14-regular-line-height);
+  }
+  .equipment-note--services {
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
+}

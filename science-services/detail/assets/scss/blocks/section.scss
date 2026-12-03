@@ -15,7 +15,7 @@
   padding-bottom: 60px;
 }
 .center-heading {
-  @include display-type(40px, 48px);
+  @include display-type(var(--main-title-title-3-font-size), var(--main-title-title-3-line-height));
   display: flex;
   align-items: center;
   gap: 14px;
@@ -33,7 +33,13 @@
   position: relative;
   top: 6px;
 }
+.center-heading--compact {
+  height: 48px;
+}
 @include breakpoint($bp-992) {
+  .center-heading--compact {
+    height: auto;
+  }
   .center-heading__text {
     top: 5px;
   }

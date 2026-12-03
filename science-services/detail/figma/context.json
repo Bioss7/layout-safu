@@ -1,12 +1,12 @@
 {
   "fileKey": "gGWAV38qPEesPVNs7IMr4e",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "coordinateSystem": "Absolute canvas positions minus root-frame position; page coordinates including shared header.",
   "frames": [
     {
       "nodeId": "1:1127",
       "width": 1920,
-      "height": 5492,
+      "height": 5478,
       "hero": {
         "nodeId": "1:1159",
         "x": 100,
@@ -16,72 +16,93 @@
       },
       "headings": [
         974,
-        2304,
-        2908,
-        3348,
-        4186
+        2306,
+        2912,
+        3360,
+        4208
       ],
       "request": {
-        "y": 4832,
-        "height": 244
+        "y": 4858,
+        "height": 252
       },
       "cardWidths": {
         "equipment": 418,
         "services": 418
+      },
+      "equipmentHeight": 532,
+      "serviceHeight": 414,
+      "documentHeight": 98,
+      "requestButton": {
+        "nodeId": "1:1292",
+        "height": 60
       }
     },
     {
       "nodeId": "8:892",
       "width": 768,
-      "height": 6766,
+      "height": 6714,
       "hero": {
         "nodeId": "8:894",
         "x": 32,
         "y": 216,
         "width": 704,
-        "height": 620
+        "height": 622
       },
       "headings": [
-        1004,
-        2472,
-        3090,
-        3444,
-        4766
+        1006,
+        2476,
+        3096,
+        3450,
+        4776
       ],
       "request": {
-        "y": 5712,
-        "height": 278
+        "y": 5706,
+        "height": 280
       },
       "cardWidths": {
         "equipment": 344,
         "services": 344
+      },
+      "equipmentHeight": 532,
+      "serviceHeight": 386,
+      "documentHeight": 98,
+      "requestButton": {
+        "nodeId": "8:1012",
+        "height": 50
       }
     },
     {
       "nodeId": "8:1016",
       "width": 390,
-      "height": 9836.6328125,
+      "height": 9788.6328125,
       "hero": {
         "nodeId": "8:1018",
         "x": 16,
         "y": 260,
         "width": 358,
-        "height": 880
+        "height": 884
       },
       "headings": [
-        1338,
-        3132,
-        4056,
-        4348,
-        6656
+        1344,
+        3140,
+        4068,
+        4392,
+        6708
       ],
       "request": {
-        "y": 8392,
-        "height": 348
+        "y": 8412,
+        "height": 350
       },
       "cardWidths": {
         "equipment": 358,
         "services": 344
+      },
+      "equipmentHeight": 532,
+      "serviceHeight": 386,
+      "documentHeight": 98,
+      "requestButton": {
+        "nodeId": "8:1136",
+        "height": 42
       }
     }
   ],
@@ -186,7 +207,9 @@
         "768": 5,
         "1920": 5
       }
-    }
+    },
+    "date": "2026-12-01",
+    "currentVerification": "2026-12-03: intro-*.png and changed-*.png; existing offsets retained, updated line boxes verified separately."
   },
   "media": [
     {
@@ -240,19 +263,21 @@
     },
     {
       "file": "assets/img/document.svg",
-      "nodeId": "I1:6708;1:6700",
+      "nodeId": "2140:1587",
       "use": [
         "Документы"
       ],
-      "source": "get_design_context"
+      "source": "get_design_context 1:1127, current Document component",
+      "date": "2026-12-03"
     },
     {
       "file": "assets/img/download.svg",
-      "nodeId": "I1:6708;1:6705",
+      "nodeId": "2140:1591",
       "use": [
         "Скачивание документа"
       ],
-      "source": "get_design_context"
+      "source": "get_design_context 1:1127, current Document component",
+      "date": "2026-12-03"
     },
     {
       "file": "assets/img/globe.svg",
@@ -336,5 +361,78 @@
         -430
       ]
     ]
+  },
+  "currentProperties": {
+    "source": "property-bindings-current.json",
+    "smallButton": {
+      "nodeId": "I1:1172;2011:988",
+      "fontSize": 12,
+      "lineHeight": 20,
+      "height": 42,
+      "padding": [
+        11,
+        14,
+        11,
+        14
+      ]
+    },
+    "detailsButton": {
+      "nodeId": "I4:1943;1:6785;2011:1020",
+      "fontSize": 14,
+      "lineHeight": 22,
+      "height": 44,
+      "padding": [
+        11,
+        0,
+        11,
+        0
+      ]
+    },
+    "priceLabel": {
+      "nodeId": "I4:1943;41:1693",
+      "fontSize": 12,
+      "lineHeight": 16
+    },
+    "desktopHeading": {
+      "nodeId": "1:1243",
+      "fontSize": 40,
+      "lineHeight": 56
+    },
+    "documents": {
+      "nodeId": "2140:1586",
+      "height": 98,
+      "padding": 24,
+      "fontSize": 18,
+      "lineHeight": 26
+    },
+    "equipmentText": {
+      "source": "card-text-audit.json",
+      "fontSize": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "availableHeight": 70,
+      "visibleLines": 2,
+      "localFont": "assets/fonts/Montserrat-Regular.ttf",
+      "fontMetrics": {
+        "phrase": "Элементный анализ водных проб. Параметры",
+        "availableWidth": 386,
+        "variableWidth": 386.1580810546875,
+        "staticWidth": 385.9197082519531
+      }
+    }
+  },
+  "adaptedStates": {
+    "document": {
+      "source": "science/research-center/assets/scss/blocks/center.scss; existing document-link component",
+      "hover": {
+        "cssName": "--service-document-hover",
+        "value": "#E0EDF7"
+      },
+      "active": {
+        "cssName": "--service-document-active",
+        "value": "#C9E1F1"
+      },
+      "reason": "Target Document has no own interaction variants; reuse source component states."
+    }
   }
 }

@@ -1,0 +1,19 @@
+@use "./tokens";
+@use "./reset";
+@use "./blocks/section";
+@use "./blocks/breadcrumbs";
+@use "./blocks/equipment-hero";
+@use "./blocks/center-gallery";
+@use "./blocks/service-results";
+@use "./blocks/service-card";
+@use "./blocks/service-request";
+@use "./blocks/button";
+@use "./blocks/pagination";
+
+@media (prefers-reduced-motion: reduce) {
+  .equipment-page *,
+  .equipment-page *::before,
+  .equipment-page *::after {
+    transition: none;
+  }
+}

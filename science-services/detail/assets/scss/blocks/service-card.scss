@@ -11,7 +11,7 @@
   min-width: 0;
   flex-direction: column;
   gap: var(--spacing-16);
-  min-height: 418px;
+  min-height: 414px;
   padding: 28px;
   border-radius: var(--radius-4);
   background-color: var(--main-white-white-50-opacity);
@@ -78,7 +78,7 @@
   color: var(--main-blue-blue-70);
   font-size: 12px;
   font-weight: 500;
-  line-height: 20px;
+  line-height: var(--main-text-body-xs-12-medium-line-height);
 }
 .service-card__title-text {
   display: block;
@@ -110,7 +110,7 @@
   }
   .service-card {
     flex-basis: calc((100% - 16px) / 2);
-    min-height: 394px;
+    min-height: 386px;
     padding: var(--spacing-16);
   }
   .service-card__title {

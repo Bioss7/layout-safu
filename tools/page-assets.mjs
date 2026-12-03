@@ -17,6 +17,7 @@ const owners = [
   "science-events",
   "science-services",
   "science-services/detail",
+  "science-equipment/detail",
   "events",
   "international",
   "foreign-students",
@@ -79,7 +80,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|science-equipment\/detail|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -129,7 +130,7 @@ export function pageAssets() {
         if (!building) return html;
         // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
         if (
-          /[\\/](?:science|science-events|science-services(?:[\\/]detail)?)[\\/]index\.html$/.test(
+          /[\\/](?:science|science-events|science-services(?:[\\/]detail)?|science-equipment[\\/]detail)[\\/]index\.html$/.test(
             context.filename,
           )
         ) {

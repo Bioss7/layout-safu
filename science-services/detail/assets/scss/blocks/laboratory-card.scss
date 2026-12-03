@@ -11,7 +11,7 @@
   min-width: 0;
   flex-direction: column;
   overflow: hidden;
-  min-height: 530px;
+  min-height: 532px;
   border-radius: var(--radius-4);
   background-color: var(--main-white-white-50-opacity);
 }
@@ -27,7 +27,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--spacing-16);
-  min-height: 296px;
+  min-height: 298px;
   padding: var(--spacing-16);
 }
 .laboratory-card__body {
@@ -64,6 +64,7 @@
   line-height: 26px;
 }
 .laboratory-card__description {
+  font-family: "Montserrat Service Text", var(--font-family);
   flex: 1;
   min-height: 0;
   display: -webkit-box;
@@ -77,6 +78,12 @@
 .laboratory-card__link {
   margin-top: auto;
 }
+.laboratory-card__description-text {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+}
 @include breakpoint($bp-1200) {
   .laboratory-card {
     flex-basis: calc((100% - 16px) / 2);
@@ -89,7 +96,7 @@
   .laboratory-card__title-label--narrow {
     display: inline;
   }
-  .laboratory-card__description--long-title {
+  .laboratory-card__description-text {
     -webkit-line-clamp: 2;
   }
 }

@@ -65,6 +65,20 @@ try {
     await ready();
     const metrics = await page.evaluate(() => {
       const box = (selector) => document.querySelector(selector).getBoundingClientRect().toJSON();
+      const control = (selector) => {
+        const element = document.querySelector(selector);
+        const style = getComputedStyle(element);
+        return {
+          box: element.getBoundingClientRect().toJSON(),
+          fontSize: Number.parseFloat(style.fontSize),
+          lineHeight: Number.parseFloat(style.lineHeight),
+          padding: [style.paddingTop, style.paddingRight, style.paddingBottom, style.paddingLeft],
+          border: style.borderWidth,
+          color: style.color,
+          backgroundColor: style.backgroundColor,
+          fontFamily: style.fontFamily,
+        };
+      };
       return {
         width: innerWidth,
         overflow: document.documentElement.scrollWidth > innerWidth,
@@ -75,6 +89,24 @@ try {
         request: box(".service-request"),
         equipment: box(".laboratory-card"),
         service: box(".service-card"),
+        apply: control(".service-hero__actions .button--accent"),
+        details: control(".service-document .button--details"),
+        document: control(".document-link"),
+        documentTitle: control(".document-link__title"),
+        priceLabel: control(".service-card__price-label"),
+        documentIcons: [box(".document-link img"), box(".document-link__download")],
+        equipmentText: control(".laboratory-card__description-text"),
+        headingLineHeight: Number.parseFloat(
+          getComputedStyle(document.querySelector(".center-heading")).lineHeight,
+        ),
+        requestButton: control(".button--request"),
+        images: [...document.querySelectorAll("main img")].map((image) => ({
+          src: image.getAttribute("src"),
+          naturalWidth: image.naturalWidth,
+          naturalHeight: image.naturalHeight,
+          box: image.getBoundingClientRect().toJSON(),
+          objectFit: getComputedStyle(image).objectFit,
+        })),
         equipmentBody: box(".laboratory-card__body"),
         equipmentDescription: box(".laboratory-card__description"),
         equipmentTitle: document.querySelector(".laboratory-card__title").innerText.trim(),
@@ -104,7 +136,70 @@ try {
       close(metrics.request.height, frame.request.height, width + " request height");
       close(metrics.equipment.width, frame.cardWidths.equipment, width + " equipment");
       close(metrics.service.width, frame.cardWidths.services, width + " services");
-      close(metrics.equipment.height, 530, width + " equipment height");
+      close(metrics.equipment.height, frame.equipmentHeight, width + " equipment height");
+      close(metrics.service.height, frame.serviceHeight, width + " service height");
+      close(
+        metrics.apply.box.height,
+        expected.currentProperties.smallButton.height,
+        width + " apply",
+      );
+      close(
+        metrics.apply.lineHeight,
+        expected.currentProperties.smallButton.lineHeight,
+        width + " apply line",
+      );
+      assert.deepEqual(
+        metrics.apply.padding,
+        expected.currentProperties.smallButton.padding.map((value) => value + "px"),
+      );
+      close(
+        metrics.details.box.height,
+        expected.currentProperties.detailsButton.height,
+        width + " details",
+      );
+      close(
+        metrics.details.lineHeight,
+        expected.currentProperties.detailsButton.lineHeight,
+        width + " details line",
+      );
+      assert.deepEqual(
+        metrics.details.padding,
+        expected.currentProperties.detailsButton.padding.map((value) => value + "px"),
+      );
+      close(metrics.document.box.height, frame.documentHeight, width + " document height");
+      assert.deepEqual(metrics.document.padding, ["24px", "24px", "24px", "24px"]);
+      close(
+        metrics.documentTitle.fontSize,
+        expected.currentProperties.documents.fontSize,
+        width + " document font",
+      );
+      close(
+        metrics.documentTitle.lineHeight,
+        expected.currentProperties.documents.lineHeight,
+        width + " document line",
+      );
+      close(
+        metrics.priceLabel.lineHeight,
+        expected.currentProperties.priceLabel.lineHeight,
+        width + " price line",
+      );
+      for (const icon of metrics.documentIcons) {
+        close(icon.width, 24, width + " document icon width");
+        close(icon.height, 24, width + " document icon height");
+      }
+      close(
+        metrics.requestButton.box.height,
+        frame.requestButton.height,
+        width + " request button",
+      );
+      if (width === 1920)
+        close(
+          metrics.headingLineHeight,
+          expected.currentProperties.desktopHeading.lineHeight,
+          "desktop heading line",
+        );
+      if (width <= 768)
+        close(metrics.equipmentText.box.height, 48, width + " equipment visible text");
       close(
         metrics.equipmentBody.height,
         expected.responsiveCards.equipmentBody.height,
@@ -191,6 +286,93 @@ try {
   assert.ok(await page.evaluate(() => document.activeElement.matches(":focus-visible")));
   await page.keyboard.press("Escape");
 
+  const states = [];
+  const stateCases = [
+    {
+      name: "hero-apply",
+      selector: ".service-hero__actions .button--accent",
+      property: "backgroundColor",
+      hover: "rgb(0, 174, 239)",
+      active: "rgb(35, 66, 96)",
+    },
+    {
+      name: "hero-question",
+      selector: ".service-hero__actions .button--secondary",
+      property: "backgroundColor",
+      hover: "rgb(35, 66, 96)",
+      active: "rgb(182, 192, 202)",
+    },
+    {
+      name: "service-details",
+      selector: ".service-card__footer .button--details",
+      property: "color",
+      hover: "rgb(0, 174, 239)",
+      active: "rgb(35, 66, 96)",
+    },
+    {
+      name: "request",
+      selector: ".button--request",
+      property: "backgroundColor",
+      hover: "rgb(0, 174, 239)",
+      active: "rgb(182, 192, 202)",
+    },
+    {
+      name: "document",
+      selector: ".document-link",
+      property: "backgroundColor",
+      hover: "rgb(224, 237, 247)",
+      active: "rgb(201, 225, 241)",
+    },
+    {
+      name: "pagination-arrow",
+      selector: ".js-page-next",
+      property: "backgroundColor",
+      hover: "rgb(0, 174, 239)",
+      active: "rgb(102, 206, 245)",
+    },
+  ];
+  for (const test of stateCases) {
+    const element = page.locator(test.selector).first();
+    await element.hover();
+    await page.waitForTimeout(200);
+    const hover = await element.evaluate(
+      (node, property) => getComputedStyle(node)[property],
+      test.property,
+    );
+    assert.equal(hover, test.hover, test.name + " hover");
+    await element.screenshot({ path: fileURLToPath(new URL(test.name + "-hover.png", output)) });
+    await page.mouse.down();
+    try {
+      await page.waitForTimeout(200);
+      const active = await element.evaluate(
+        (node, property) => getComputedStyle(node)[property],
+        test.property,
+      );
+      assert.equal(active, test.active, test.name + " active");
+      states.push({ name: test.name, hover, active });
+      await element.screenshot({ path: fileURLToPath(new URL(test.name + "-active.png", output)) });
+    } finally {
+      await page.mouse.up();
+    }
+  }
+  const documentLink = page.locator(".document-link").first();
+  await documentLink.focus();
+  await page.keyboard.press("Tab");
+  await page.keyboard.press("Shift+Tab");
+  assert.ok(
+    await documentLink.evaluate((node) => {
+      const style = getComputedStyle(node);
+      return (
+        node.matches(":focus-visible") &&
+        Number.parseFloat(style.outlineWidth) >= 2 &&
+        style.outlineStyle !== "none"
+      );
+    }),
+    "Документ имеет видимый клавиатурный фокус",
+  );
+
+  await page.getByRole("button", { name: "Страница 1", exact: true }).click();
+
   // Повторное подключение адаптированного компонента не дублирует обработчики.
   const pagination = await readFile(
     new URL("../science-services/detail/assets/js/catalog-pagination.js", import.meta.url),
@@ -228,6 +410,7 @@ try {
     JSON.stringify(
       {
         widths: results,
+        states,
         errors,
         checks: [
           "Figma geometry",

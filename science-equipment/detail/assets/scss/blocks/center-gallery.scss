@@ -1,0 +1,101 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+.center-gallery--equipment {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  width: 100%;
+  min-width: 0;
+}
+.center-gallery__viewport {
+  overflow: hidden;
+  border-radius: var(--spacing-4);
+  touch-action: pan-y;
+}
+.center-gallery__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 736 / 421.5586853027344;
+  object-fit: cover;
+  border-radius: var(--spacing-4);
+}
+.center-gallery__navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-24);
+  margin-top: var(--spacing-24);
+}
+.center-gallery__count {
+  flex-shrink: 0;
+  font-size: var(--montserrat-l-18-semibold-font-size);
+  font-weight: 600;
+  line-height: var(--montserrat-l-18-semibold-line-height);
+}
+.reviews-slider__controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.reviews-slider__arrow {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--main-white-white-20-opacity);
+  border-radius: var(--radius-4);
+  background-color: var(--main-blue-blue-5-opacity);
+  transition: background-color 160ms;
+}
+.reviews-slider__arrow--prev img {
+  transform: rotate(180deg);
+}
+.reviews-slider__arrow:hover {
+  background-color: var(--main-accent-accent-100);
+}
+.reviews-slider__arrow:active {
+  background-color: var(--main-accent-accent-60);
+}
+.reviews-slider__arrow:is(:hover, :active) img {
+  filter: brightness(0) invert(1);
+}
+.slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.slider-dots__dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+}
+.slider-dots__dot::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--main-blue-blue-30);
+  transition: background-color 160ms;
+  content: "";
+}
+.slider-dots__dot--edge::before {
+  background-color: var(--main-blue-blue-20);
+}
+.slider-dots__dot:hover::before {
+  background-color: var(--main-accent-accent-100);
+}
+.slider-dots__dot[aria-current]::before {
+  background-color: var(--main-blue-blue-100);
+}
+@include breakpoint($bp-576) {
+  .center-gallery__navigation {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

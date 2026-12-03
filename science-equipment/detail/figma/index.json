@@ -1,0 +1,39 @@
+{
+  "fileKey": "WFw52QwhZk3mVUlW5B7m9O",
+  "retrievedAt": "2026-12-03",
+  "frames": [
+    {
+      "nodeId": "2116:1327",
+      "width": 1920,
+      "state": "default",
+      "purpose": "Карточка оборудования",
+      "context": "context.json",
+      "raw": "design-1920.json",
+      "screenshot": "1920.png"
+    },
+    {
+      "nodeId": "2116:1572",
+      "width": 768,
+      "state": "default",
+      "purpose": "Карточка оборудования",
+      "context": "context.json",
+      "raw": "design-768.json",
+      "screenshot": "768.png"
+    },
+    {
+      "nodeId": "2116:1654",
+      "width": 390,
+      "state": "default",
+      "purpose": "Карточка оборудования",
+      "context": "context.json",
+      "raw": "design-390.json",
+      "screenshot": "390.png"
+    }
+  ],
+  "states": {
+    "purpose": "Buttons, links, gallery and service pagination",
+    "localFile": "states.json",
+    "source": "context.json"
+  },
+  "palette": "../../../instructions/science-equipment-detail-figma-colors.json"
+}

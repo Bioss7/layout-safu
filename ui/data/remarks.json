@@ -271,8 +271,48 @@
       "selector": ".footer",
       "states": [],
       "fallback": "Общий подвал и панель сохранены без изменений",
-      "description": "Начало нижней общей оболочки совпадает с Figma. Её суммарная высота в Chrome: 505 / 906 / 1250 px на ширинах 1920 / 768 / 390; в целевых кадрах: 416 / 776 / 1096.6328125 px. Отличается также распределение колонок и содержимое общей оболочки. Источники: 1:1293, 16:3056, 8:1137; сравнения screenshots/science-services-detail/comparison-*.png",
+      "description": "Начало нижней общей оболочки совпадает с Figma. Её суммарная высота в Chrome: 505 / 906 / 1250 px на ширинах 1920 / 768 / 390; в актуальных кадрах: 368 / 728 / 1026.6328125 px. Отличается также распределение колонок и содержимое общей оболочки. Источники: 1:1293, 16:3056, 8:1137; сверка 2026-12-03, screenshots/science-services-detail/comparison-*.png",
       "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "science-equipment-detail-shared-header",
+      "page": "science-equipment-detail",
+      "block": "Общая шапка",
+      "selector": ".header",
+      "states": [],
+      "description": "На 1920 px общая шапка имеет высоту 168 px вместо 178 px; на 768 px её боковые поля 16 px вместо 32 px. Источники 2116:1329 и 2116:1574. Положение основного содержимого согласовано локальным отступом; сравнения screenshots/science-equipment-detail/comparison-*.png",
+      "fallback": "Общая шапка подключена без изменения исходников",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "science-equipment-detail-shared-footer",
+      "page": "science-equipment-detail",
+      "block": "Общий подвал",
+      "selector": ".footer",
+      "states": [],
+      "description": "Общая нижняя оболочка имеет высоту 505 / 906 / 1250 px вместо 368 / 728 / 1026.6328125 px на 1920 / 768 / 390. Включает дополнительную общую панель; различаются колонки, отступы и типографика. Источники 2116:1415, 2116:1653 и 2116:1735",
+      "fallback": "Общий подвал сохранён без изменений",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "science-equipment-detail-glass",
+      "page": "science-equipment-detail",
+      "block": "Фон блока обращения",
+      "selector": ".service-request::after",
+      "states": [],
+      "description": "Figma GLASS в узле 2116:1728 и соответствующих адаптивах использует radius 25, refraction 0.8, depth 20, lightAngle -45, lightIntensity 0.8, dispersion 0.5. CSS backdrop-filter повторяет размытие, но не оптическое преломление и подсветку границ",
+      "fallback": "Исходные изображение, цвет и прозрачность сохранены; для стеклянного слоя применён backdrop-filter blur(25px)",
+      "file": "science-equipment/detail/assets/scss/blocks/service-request.scss"
+    },
+    {
+      "id": "science-services-detail-summary-glass",
+      "page": "science-services-detail",
+      "block": "Сводка условий услуги",
+      "selector": ".service-summary",
+      "states": [],
+      "fallback": "Сохранена существующая заливка White 20%; эффект GLASS не имитируется другим оформлением",
+      "description": "В Figma 1:1174 и 8:1031 задан GLASS: radius 38, refraction 0.8, depth 20, lightAngle -45, lightIntensity 0.8, dispersion 0.5. В CSS эффект не воспроизводится: на снимках отличается преломление фона и светлая кромка. Свойства подтверждены Figma MCP 2026-12-03, outline-effects-current.json; comparisons intro-*.png. Геометрия и цвета заливки сохранены",
+      "file": "science-services/detail/assets/scss/blocks/service-hero.scss"
     }
   ]
 }
