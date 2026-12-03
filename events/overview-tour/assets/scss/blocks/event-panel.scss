@@ -1,0 +1,126 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.event-about__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.event-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  min-width: 0;
+  padding: 28px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+}
+.event-panel--about,
+.event-panel--conditions {
+  flex: 1;
+}
+.event-panel--about {
+  align-self: stretch;
+}
+.event-panel--conditions {
+  min-height: 376px;
+}
+.event-panel--schools {
+  gap: 24px;
+}
+.event-panel--outcomes {
+  gap: 40px;
+}
+.event-panel__title {
+  position: relative;
+  top: 6px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-family: var(--events-display);
+  font-weight: var(--events-regular);
+  font-size: var(--events-heading-size);
+  line-height: var(--events-heading-line);
+  letter-spacing: var(--events-heading-tracking);
+}
+.event-panel__description {
+  width: 100%;
+  max-width: 750px;
+  font-size: var(--events-body-size);
+  line-height: var(--events-body-line);
+  font-weight: var(--events-regular);
+}
+.event-panel__description--wide {
+  max-width: 1280px;
+}
+.event-panel__paragraph + .event-panel__paragraph {
+  margin-top: 28px;
+}
+.event-panel__group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.event-panel__subtitle {
+  position: relative;
+  top: 4px;
+  font-family: var(--events-display);
+  font-weight: var(--events-regular);
+  font-size: var(--events-subheading-size);
+  line-height: var(--events-subheading-line);
+  letter-spacing: 0.06em;
+}
+.event-panel__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding-left: 30px;
+  list-style: disc;
+  font-size: var(--events-body-size);
+  line-height: var(--events-body-line);
+}
+.event-panel__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  counter-reset: outcomes;
+}
+
+@include breakpoint($bp-992) {
+  .event-about__inner {
+    flex-direction: column;
+    gap: 19px;
+  }
+  .event-panel--about,
+  .event-panel--conditions {
+    width: 100%;
+    min-height: 0;
+  }
+}
+@include breakpoint($bp-576) {
+  .event-panel {
+    padding: 16px;
+  }
+  .event-panel--schools {
+    gap: 20px;
+  }
+  .event-panel--outcomes {
+    gap: 20px;
+  }
+  .event-panel__title {
+    top: 5px;
+    font-size: var(--events-mobile-heading-size);
+    line-height: var(--events-mobile-heading-line);
+  }
+  .event-panel__description,
+  .event-panel__list {
+    font-size: var(--events-mobile-body-size);
+    line-height: var(--events-mobile-body-line);
+  }
+  .event-panel__paragraph + .event-panel__paragraph {
+    margin-top: 26px;
+  }
+}

@@ -1,3 +1,4 @@
+// Настраивает каталог и его фильтры в изолированной области видимости.
 (() => {
   // Данные дополнительных страниц для проверки поиска и сочетаний фильтров.
   const demoEvents = [
@@ -253,9 +254,12 @@
     timeZone: "UTC",
   });
 
+  // Создаёт демонстрационную карточку мероприятия на основе образца.
   function createCard(example, [title, date, event, city, topic, type, audience]) {
     const card = example.cloneNode(true);
+
     Object.assign(card.dataset, { event, city, topic, type, audience });
+
     const dateLabel = dayOfMonth.format(new Date(date));
     const [day, month] = dateLabel.split(" ");
     const time = card.querySelector("time");
@@ -264,14 +268,19 @@
     card.querySelector(".event-card__date-end").textContent = month;
     card.querySelector(".event-card__time").textContent = "14:00 - 16:00";
     card.querySelector(".event-card__title").textContent = title;
+
     const [location, organizer, lecturer] = venues[city];
+
     card.querySelector(".event-card__location").textContent = location;
+
     card.querySelectorAll(".event-card__value").forEach((item, index) => {
       item.textContent = [types[type], organizer, lecturer][index];
     });
+
     return card;
   }
 
+  // Собирает данные карточки для поиска, фильтрации и сортировки.
   function describeCard(card) {
     const [firstDate, lastDate = firstDate] = [...card.querySelectorAll("time")].map(
       (time) => time.dateTime,
@@ -282,33 +291,45 @@
     const searchable = [...card.querySelectorAll(".event-card__location, .event-card__value")]
       .map((item) => item.textContent)
       .join(" ");
+
     return { card, firstDate, lastDate, title, searchText: normalize(`${title} ${searchable}`) };
   }
 
+  // Приводит текст к единому виду для поиска и сравнения.
   function normalize(value) {
     return value.toLocaleLowerCase("ru").replace(/\s+/g, " ").trim();
   }
 
+  // Проверяет соответствие записи выбранному фильтру.
   function matchFilter(entry, name, selected) {
     if (name === "date") {
       const firstMonth = entry.firstDate.slice(0, 7);
       const lastMonth = entry.lastDate.slice(0, 7);
+
       return selected.some((month) => firstMonth <= months[month] && months[month] <= lastMonth);
     }
+
     return selected.includes(entry.card.dataset[name]);
   }
 
+  // Выбирает форму слова «мероприятие» для указанного количества.
   function countUnit(count) {
     const ending = new Intl.PluralRules("ru").select(count);
     const names = { one: "мероприятие", few: "мероприятия", many: "мероприятий" };
+
     return names[ending] ?? names.many;
   }
 
+  // Подключает поиск, фильтры и постраничное отображение каталога.
   function initCatalog() {
     const root = document.querySelector(".js-catalog");
+
     if (!root || root.dataset.initialized) return;
+
     const examples = [...root.querySelectorAll(".js-event-card")];
+
     if (!examples.length) return;
+
     root.dataset.initialized = "true";
 
     const searchForm = root.querySelector(".js-search-form");
@@ -332,7 +353,10 @@
     const narrow = window.matchMedia("(width < 390px)");
     const tabletPageSize = 3;
     const defaultPageSize = 5;
+
+    // Возвращает число карточек на странице для текущего адаптива.
     const pageSizeForViewport = () => (tablet.matches ? tabletPageSize : defaultPageSize);
+
     const entries = [...examples, ...demoEvents.map((event) => createCard(examples[0], event))].map(
       describeCard,
     );
@@ -344,10 +368,13 @@
         button.className = "pagination__button";
         button.textContent = String(index + 1).padStart(2, "0");
         button.setAttribute("aria-label", `Страница ${index + 1}`);
+
         button.addEventListener("click", () => goToPage(index + 1));
+
         return button;
       },
     );
+
     pageList.append(...pageButtons);
 
     let query = "";
@@ -355,6 +382,7 @@
     let pageCount = 0;
     let pageSize = pageSizeForViewport();
 
+    // Обновляет карточки и навигацию с учётом текущих фильтров.
     function render() {
       const selected = filterFields
         .filter((field) => field.value)
@@ -364,24 +392,32 @@
           entry.searchText.includes(query) &&
           selected.every(([name, values]) => matchFilter(entry, name, values)),
       );
+
       if (sort.value === "date-asc") matched.sort((a, b) => a.firstDate.localeCompare(b.firstDate));
+
       if (sort.value === "date-desc")
         matched.sort((a, b) => b.firstDate.localeCompare(a.firstDate));
+
       if (sort.value === "title") matched.sort((a, b) => a.title.localeCompare(b.title, "ru"));
 
       pageCount = Math.ceil(matched.length / pageSize);
       page = Math.min(page, Math.max(1, pageCount));
+
       const offset = (page - 1) * pageSize;
+
       cards.replaceChildren(...matched.slice(offset, offset + pageSize).map((entry) => entry.card));
       cards.hidden = matched.length === 0;
       empty.hidden = matched.length > 0;
+
       // В демокаталоге показываем подпись из макета до применения поиска или фильтров.
       const isFiltered = Boolean(query || selected.length);
+
       countValue.textContent = isFiltered ? matched.length : defaultCountValue;
       countUnitLabel.textContent = isFiltered ? ` ${countUnit(matched.length)}` : defaultCountUnit;
       renderPagination();
     }
 
+    // Обновляет видимость, номера и доступность кнопок навигации.
     function renderPagination() {
       pagination.hidden = pageCount <= 1;
       prev.disabled = page === 1;
@@ -389,53 +425,69 @@
 
       const visiblePages = narrow.matches ? 4 : 6;
       const firstPage = Math.max(1, Math.min(page - 1, pageCount - visiblePages + 1));
+
       pageButtons.forEach((button, index) => {
         const number = index + 1;
+
         button.hidden =
           number < firstPage || number > pageCount || number >= firstPage + visiblePages;
+
         if (number === page) button.setAttribute("aria-current", "page");
         else button.removeAttribute("aria-current");
       });
     }
 
+    // Возвращает каталог на первую страницу и обновляет результаты.
     function resetPage() {
       page = 1;
       render();
     }
 
+    // Пересчитывает размер страницы и навигацию при смене адаптива.
     function updateViewport() {
       const nextPageSize = pageSizeForViewport();
+
       if (nextPageSize === pageSize) {
         renderPagination();
         return;
       }
+
       // При смене ширины сохраняем страницу, содержащую первое показанное мероприятие.
       const offset = (page - 1) * pageSize;
+
       pageSize = nextPageSize;
       page = Math.floor(offset / pageSize) + 1;
       render();
     }
 
+    // Проверяет номер страницы и обновляет каталог и положение фокуса.
     function goToPage(number) {
       if (number < 1 || number > pageCount || number === page) return;
+
       page = number;
       render();
       count.focus({ preventScroll: true });
       count.scrollIntoView({ block: "center" });
     }
 
+    // Обновляет состояние компонента при вводе значения.
     search.addEventListener("input", () => {
       clear.hidden = !search.value;
+
       if (!search.value && query) {
         query = "";
         resetPage();
       }
     });
+
+    // Обрабатывает отправку формы без стандартного перехода страницы.
     searchForm.addEventListener("submit", (event) => {
       event.preventDefault();
       query = normalize(search.value);
       resetPage();
     });
+
+    // Очищает поисковый запрос и возвращает первую страницу мероприятий.
     clear.addEventListener("click", () => {
       search.value = "";
       query = "";
@@ -443,17 +495,27 @@
       resetPage();
       search.focus();
     });
+
     filters.addEventListener("submit", (event) => event.preventDefault());
+
     filters.addEventListener("change", resetPage);
+
     filters.addEventListener("reset", () => queueMicrotask(resetPage));
+
     sort.addEventListener("change", resetPage);
+
     prev.addEventListener("click", () => goToPage(page - 1));
+
     next.addEventListener("click", () => goToPage(page + 1));
+
     tablet.addEventListener("change", updateViewport);
+
     narrow.addEventListener("change", renderPagination);
 
+    // Синхронизирует компонент с данными пользовательского события.
     root.addEventListener("catalog:demo-search", (event) => {
       const { state } = event.detail;
+
       filters.reset();
       sort.closest(".js-topic").dispatchEvent(new Event("catalog:reset-select"));
       search.value =
@@ -466,6 +528,7 @@
       clear.hidden = !search.value;
       resetPage();
       root.scrollIntoView({ block: "start" });
+
       if (state === "select") {
         const trigger = filters.querySelector(".js-topic-trigger");
         trigger.focus();
@@ -474,6 +537,7 @@
         search.focus({ preventScroll: true });
       }
     });
+
     render();
   }
 

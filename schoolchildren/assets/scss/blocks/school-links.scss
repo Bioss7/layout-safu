@@ -34,23 +34,23 @@
   opacity: 0.1;
 }
 .school-links__card--pupils::before {
-  background-image: url("../../img/figma/desktop-card6.png");
+  background-image: url("../../img/desktop-card6.png");
   background-size: cover;
   background-position: center 37.7546%;
 }
 .school-links__card--parents::before {
-  background-image: url("../../img/figma/desktop-card7.png");
+  background-image: url("../../img/desktop-card7.png");
   background-size: cover;
   background-position: center 37.5846%;
 }
 .school-links__card--teachers::before {
-  background-image: url("../../img/figma/desktop-card8.png");
+  background-image: url("../../img/desktop-card8.png");
   background-size: cover;
   background-position: center 22.28797%;
 }
 .school-links__card--partners::before {
   opacity: 0.2;
-  background-image: url("../../img/figma/desktop-card9.png");
+  background-image: url("../../img/desktop-card9.png");
   background-size: cover;
   background-position: center 8.6237%;
 }
@@ -116,6 +116,7 @@
   }
   .school-links__card--partners {
     min-height: 808px;
+    padding: 20px;
   }
   .school-links__card::before {
     opacity: 0.1;
@@ -129,13 +130,13 @@
   }
   .school-links__card--teachers::before,
   .school-links__card--partners::before {
-    background-image: url("../../img/figma/mobile-card8.png");
+    background-image: url("../../img/mobile-card8.png");
     background-position: 94.1857% center;
   }
   .school-links__card--partners::after {
     content: "";
     opacity: 0.2;
-    background-image: url("../../img/figma/mobile-card9.png");
+    background-image: url("../../img/mobile-card9.png");
     background-size: auto 100%;
     background-position: 98.7826% center;
   }
@@ -151,11 +152,14 @@
     width: 100%;
     flex-direction: column;
   }
+  .school-links__card--partners .school-links__tags {
+    margin-top: 8px;
+  }
   .school-links__tag {
     width: 100%;
     font-size: 16px;
     line-height: 24px;
-    text-align: center;
+    text-align: left;
     overflow-wrap: anywhere;
   }
 }

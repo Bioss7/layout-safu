@@ -1,0 +1,137 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-02",
+  "source": "Figma Plugin API: getStyleByIdAsync; direct node properties in context.json",
+  "typography": [
+    {
+      "id": "S:fd32b0d7704b2dbc8e1304e1ad81044424230f8a,",
+      "name": "Main/Text Body/L 18 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "cssTokens": [
+        "--cookie-banner-title-font",
+        "--main---text--body---l-18--semibold"
+      ],
+      "cssNameSource": "Existing project font-size tokens and component font shorthands"
+    },
+    {
+      "id": "S:bef3ff312a58907500e94e16bacf83b00867e633,",
+      "name": "Main/Text Body/M 16 Regular",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "cssTokens": [
+        "--cookie-banner-body-font",
+        "--main---text--body---m-16--regular"
+      ],
+      "cssNameSource": "Existing project font-size tokens and component font shorthands"
+    },
+    {
+      "id": "S:e2e28c393e641103582b9c1adaf88eb6716b7253,",
+      "name": "Main/Text Body/M 16 Medium",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "cssTokens": [
+        "--cookie-banner-link-font",
+        "--cookie-banner-button-font",
+        "--main---text--body---m-16--medium"
+      ],
+      "cssNameSource": "Existing project font-size tokens and component font shorthands"
+    },
+    {
+      "id": "S:dfa6046e7763248b6e95c1fac5342c5f5c978a7a,",
+      "name": "Main/Text Body/S 14 Regular",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "cssTokens": [
+        "--cookie-banner-body-font",
+        "--main---text--body---s-14--regular"
+      ],
+      "cssNameSource": "Existing project font-size tokens and component font shorthands"
+    },
+    {
+      "id": "S:28e0228c08342b06366e6f76585f8eb1e9216f0f,",
+      "name": "Main/Text Body/S 14 Medium",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "cssTokens": [
+        "--cookie-banner-link-font",
+        "--main---text--body---s-14--medium"
+      ],
+      "cssNameSource": "Existing project font-size tokens and component font shorthands"
+    }
+  ],
+  "geometry": {
+    "boundVariables": false,
+    "sourceNodes": [
+      "2641:16396",
+      "2641:16416"
+    ],
+    "values": "context.json",
+    "positioning": {
+      "desktopBottom": {
+        "frameHeight": 900,
+        "nodeY": 591,
+        "nodeHeight": 238,
+        "computed": 71
+      },
+      "mobileBottom": {
+        "frameHeight": 733,
+        "nodeY": 215,
+        "nodeHeight": 502,
+        "computed": 16
+      }
+    },
+    "container": "assets/scss/blocks/container.scss"
+  },
+  "colors": "../../../instructions/cookie-figma-colors.json"
+}

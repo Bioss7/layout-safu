@@ -1,0 +1,64 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 10px;
+  border: 0;
+  border-radius: 4px;
+  font-family: var(--events-display);
+  font-weight: 400;
+  text-align: center;
+  transition:
+    background-color 300ms ease-in-out,
+    color 300ms ease-in-out;
+}
+.button--white {
+  padding: 14px 16px;
+  background-color: var(--events-white);
+  color: var(--events-navy);
+  font-size: var(--events-button-m-size);
+  line-height: var(--events-button-m-line);
+  letter-spacing: var(--events-display-tracking);
+  &:hover,
+  &:active {
+    background-color: var(--events-secondary-hover);
+    color: var(--events-white);
+  }
+}
+.button--accent {
+  padding: 18px 24px;
+  background-color: var(--events-accent);
+  color: var(--events-white);
+  font-size: var(--events-button-l-size);
+  line-height: var(--events-button-l-line);
+  letter-spacing: var(--events-display-tracking);
+  &:hover {
+    background-color: var(--events-accent);
+  }
+  &:active {
+    background-color: var(--events-primary-pressed);
+  }
+}
+.button__text {
+  position: relative;
+  top: 3px;
+}
+@include breakpoint($bp-576) {
+  .button--white {
+    align-self: stretch;
+  }
+  .button--accent {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: var(--events-button-m-size);
+    line-height: var(--events-button-m-line);
+    &:hover,
+    &:active {
+      background-color: var(--events-secondary-hover);
+    }
+  }
+}

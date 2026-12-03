@@ -1,0 +1,114 @@
+{
+  "fileKey": "7tWlGFLHGXy5wFFbQIyTMQ",
+  "capturedAt": "2026-12-02",
+  "frames": [
+    {
+      "nodeId": "154:3414",
+      "width": 1920,
+      "state": "default",
+      "purpose": "Desktop",
+      "reference": "references/1920.png"
+    },
+    {
+      "nodeId": "154:3808",
+      "width": 768,
+      "state": "default",
+      "purpose": "Tablet",
+      "reference": "references/768.png"
+    },
+    {
+      "nodeId": "154:3661",
+      "width": 390,
+      "state": "default",
+      "purpose": "Mobile",
+      "reference": "references/390.png"
+    }
+  ],
+  "directProperties": [
+    "hero.json",
+    "overview.json",
+    "outcomes.json",
+    "steps.json",
+    "catalog.json",
+    "catalogAdaptive.json",
+    "contacts.json"
+  ],
+  "states": "states.json",
+  "assets": "assets.json",
+  "structure": "structure.json",
+  "colorStyles": "../../../instructions/pro-safu-figma-colors.json",
+  "agreements": [
+    "Карта исключена на всех ширинах",
+    "15 записей с реальной локальной пагинацией",
+    "Общая оболочка без изменений"
+  ],
+  "calculations": [
+    {
+      "property": "section--hero padding-top desktop",
+      "value": 50,
+      "unit": "px",
+      "formula": "314 (Figma hero y) - 168 (shared header height) - 40 (breadcrumbs) - 56 (card gap)",
+      "source": "154:3444",
+      "note": "Компенсация разницы общей шапки: 168px в проекте и 178px в макете; свойство не выдаётся за исходный padding Figma"
+    },
+    {
+      "property": "hero background-size and position",
+      "source": "hero.json: imageTransform / glow SVG root dimensions",
+      "method": "Size=100/scale. Position=100*translation/(1-scale). Glow export has 350px blur margins on every side."
+    },
+    {
+      "property": "hero glows positions",
+      "method": "Reflected node left=x-width; top=y. Export blur adds 350px on each side. CSS left=x-width-350, top=y-350.",
+      "sources": [
+        "154:3447",
+        "154:3448",
+        "154:3676",
+        "154:3677",
+        "154:3823",
+        "154:3824"
+      ]
+    },
+    {
+      "property": "admission-step tablet description width",
+      "sources": [
+        "3513:2823",
+        "3513:2829",
+        "3513:2834",
+        "3513:2838"
+      ],
+      "values": [
+        516.05712890625,
+        514.2857055664062,
+        514,
+        500.1142578125
+      ],
+      "method": "Content width minus source number width minus 8px gap; mobile restores full width."
+    }
+  ],
+  "tokenMap": "token-map.json",
+  "namedStyles": "named-styles.json",
+  "mixedTypography": "notice-contacts.json",
+  "transforms": [
+    "transforms.json",
+    "tablet-transforms.json"
+  ],
+  "visibility": {
+    "hiddenNodes": [
+      "3506:2631",
+      "3506:2609"
+    ],
+    "reason": "Notes are hidden in Figma; the contact cards retain their original minimum height."
+  },
+  "aboutTypography": "about-notice.json",
+  "filterRecheck": {
+    "capturedAt": "2026-12-02",
+    "nodeId": "161:5657",
+    "width": 390,
+    "source": "filters-390-recheck.json",
+    "context": "filters-390-context.txt",
+    "change": "padding 16px 0 → 16px on all sides; controls width 358px → 326px",
+    "previousReference": "references/390-before-filters.png",
+    "currentReference": "references/390.png",
+    "typography": "filters-390-text.json"
+  }
+}

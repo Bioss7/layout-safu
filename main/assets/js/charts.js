@@ -1,4 +1,4 @@
-// assets/js/charts.js
+// Инициализирует диаграммы и форматирование их подписей после загрузки разметки.
 document.addEventListener("DOMContentLoaded", () => {
   const BRAND = {
     blue: "#00aeef",
@@ -102,6 +102,8 @@ document.addEventListener("DOMContentLoaded", () => {
         plugins: [
           {
             id: "barValueLabels",
+
+            // Рисует подписи значений поверх готовых столбцов диаграммы.
             afterDatasetsDraw(chart) {
               const { ctx } = chart;
               const meta = chart.getDatasetMeta(0);
@@ -114,6 +116,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
               meta.data.forEach((bar, i) => {
                 const value = chart.data.datasets[0].data[i];
+
                 ctx.fillText(fmt(value), bar.x, bar.y - 6);
               });
 

@@ -2,7 +2,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   margin-top: 28px;
 }
 
@@ -16,18 +16,18 @@
   height: 40px;
   border: 0;
   border-radius: 4px;
-  background-color: #00aeef1a;
+  background-color: transparent;
   font-size: 14px;
   font-weight: 500;
 }
 
 .pagination__button:hover:not(:disabled) {
-  background-color: #00aeef33;
+  background-color: var(--programs-field-bg);
 }
 
 .pagination__button:active:not(:disabled),
 .pagination__button[aria-current="page"] {
-  background-color: #00aeef80;
+  background-color: rgba(0, 174, 239, 0.15);
 }
 
 .pagination__button--next {
@@ -36,4 +36,11 @@
 
 .pagination__button--previous img {
   transform: rotate(180deg);
+}
+
+.pagination__button--previous {
+  background-color: var(--programs-field-bg);
+}
+.pagination__button[aria-current="page"] {
+  color: var(--accent);
 }

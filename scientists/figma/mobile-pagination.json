@@ -1,0 +1,501 @@
+{
+  "fileKey": "aGu9M5odzkInCNIp1z74Aa",
+  "nodeId": "926:1718",
+  "retrievedAt": "2026-12-03",
+  "tool": "use_figma (read-only)",
+  "source": {
+    "id": "926:1718",
+    "name": "Pagination",
+    "type": "INSTANCE",
+    "visible": true,
+    "box": {
+      "x": 3036,
+      "y": 5257,
+      "width": 320,
+      "height": 40
+    },
+    "fills": [],
+    "boundVariables": {},
+    "children": [
+      {
+        "id": "I926:1718;55:2646",
+        "name": "LeftButton",
+        "type": "INSTANCE",
+        "visible": true,
+        "box": {
+          "x": 3036,
+          "y": 5257,
+          "width": 40,
+          "height": 40
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "boundVariables": {},
+        "children": [
+          {
+            "id": "I926:1718;55:2646;55:2624",
+            "name": "Icon / chevron-right",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3044,
+              "y": 5265,
+              "width": 24,
+              "height": 24
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": false,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2646;55:2624;262:769",
+                "name": "Icon (Stroke)",
+                "type": "VECTOR",
+                "visible": true,
+                "box": {
+                  "x": 3052.000151157379,
+                  "y": 5270,
+                  "width": 7.99984884262085,
+                  "height": 13.999849319458008
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I926:1718;55:2647",
+        "name": "Dots",
+        "type": "FRAME",
+        "visible": true,
+        "box": {
+          "x": 3088,
+          "y": 5257,
+          "width": 216,
+          "height": 40
+        },
+        "fills": [],
+        "boundVariables": {},
+        "children": [
+          {
+            "id": "I926:1718;55:2648",
+            "name": "Button",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3088,
+              "y": 5257,
+              "width": 40,
+              "height": 40
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.15000000596046448,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0.6823529601097107,
+                  "b": 0.9372549057006836
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2648;55:2657",
+                "name": "24",
+                "type": "TEXT",
+                "visible": true,
+                "box": {
+                  "x": 3091,
+                  "y": 5265,
+                  "width": 34,
+                  "height": 24
+                },
+                "text": "01",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "SemiBold",
+                  "variationSettings": {
+                    "wght": 600
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.6823529601097107,
+                      "b": 0.9372549057006836
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          },
+          {
+            "id": "I926:1718;55:2649",
+            "name": "Button",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3132,
+              "y": 5257,
+              "width": 40,
+              "height": 40
+            },
+            "fills": [],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2649;55:2659",
+                "name": "24",
+                "type": "TEXT",
+                "visible": true,
+                "box": {
+                  "x": 3135,
+                  "y": 5265,
+                  "width": 34,
+                  "height": 24
+                },
+                "text": "02",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          },
+          {
+            "id": "I926:1718;55:2650",
+            "name": "Button",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3176,
+              "y": 5257,
+              "width": 40,
+              "height": 40
+            },
+            "fills": [],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2650;55:2659",
+                "name": "24",
+                "type": "TEXT",
+                "visible": true,
+                "box": {
+                  "x": 3179,
+                  "y": 5265,
+                  "width": 34,
+                  "height": 24
+                },
+                "text": "03",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          },
+          {
+            "id": "I926:1718;55:2652",
+            "name": "Button",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3220,
+              "y": 5257,
+              "width": 40,
+              "height": 40
+            },
+            "fills": [],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2652;55:2659",
+                "name": "24",
+                "type": "TEXT",
+                "visible": true,
+                "box": {
+                  "x": 3223,
+                  "y": 5265,
+                  "width": 34,
+                  "height": 24
+                },
+                "text": "...",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          },
+          {
+            "id": "I926:1718;55:2653",
+            "name": "Button",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3264,
+              "y": 5257,
+              "width": 40,
+              "height": 40
+            },
+            "fills": [],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2653;55:2659",
+                "name": "24",
+                "type": "TEXT",
+                "visible": true,
+                "box": {
+                  "x": 3267,
+                  "y": 5265,
+                  "width": 34,
+                  "height": 24
+                },
+                "text": "06",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I926:1718;55:2654",
+        "name": "RightButton",
+        "type": "INSTANCE",
+        "visible": true,
+        "box": {
+          "x": 3316,
+          "y": 5257,
+          "width": 40,
+          "height": 40
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "boundVariables": {},
+        "children": [
+          {
+            "id": "I926:1718;55:2654;55:2631",
+            "name": "Icon / chevron-right",
+            "type": "INSTANCE",
+            "visible": true,
+            "box": {
+              "x": 3324,
+              "y": 5265,
+              "width": 24,
+              "height": 24
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": false,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "children": [
+              {
+                "id": "I926:1718;55:2654;55:2631;262:769",
+                "name": "Icon (Stroke)",
+                "type": "VECTOR",
+                "visible": true,
+                "box": {
+                  "x": 3332,
+                  "y": 5270,
+                  "width": 7.99984884262085,
+                  "height": 13.999849319458008
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "boundVariables": {}
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

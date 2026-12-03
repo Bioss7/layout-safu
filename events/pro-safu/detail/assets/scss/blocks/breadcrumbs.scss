@@ -1,0 +1,41 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  font-size: var(--events-montserrat-16);
+  line-height: var(--events-montserrat-16-line);
+}
+.breadcrumbs__link {
+  flex-shrink: 0;
+  padding-block: 8px;
+  font-weight: 500;
+  letter-spacing: var(--events-display-tracking);
+  transition: color 160ms;
+  &:hover {
+    color: var(--events-accent);
+  }
+}
+.breadcrumbs__current {
+  min-width: 0;
+  padding-block: 8px;
+  font-weight: 600;
+}
+.breadcrumbs__icon {
+  flex-shrink: 0;
+}
+@include breakpoint($bp-576) {
+  .breadcrumbs__link {
+    letter-spacing: 0;
+  }
+  .breadcrumbs__current {
+    flex-basis: 100%;
+    max-width: min(100%, 316px);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}

@@ -1,0 +1,2345 @@
+{
+  "fileKey": "aGu9M5odzkInCNIp1z74Aa",
+  "retrievedAt": "2026-12-03",
+  "data": {
+    "nodes": [
+      {
+        "id": "926:643",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 667,
+          "y": 184,
+          "width": 356,
+          "height": 43
+        },
+        "children": [
+          {
+            "id": "926:644",
+            "name": "Input Field Panel",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+            "box": {
+              "x": 667,
+              "y": 184,
+              "width": 356,
+              "height": 43
+            },
+            "children": [
+              {
+                "id": "926:645",
+                "name": "Icon / search",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 681,
+                  "y": 193.5,
+                  "width": 24,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:646",
+                "name": "Поиск по сайту",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+                "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                "characters": "Поиск по сайту",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 713,
+                  "y": 193.5,
+                  "width": 300,
+                  "height": 24
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:647",
+        "name": "State=Hover",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 667,
+          "y": 259,
+          "width": 356,
+          "height": 43
+        },
+        "children": [
+          {
+            "id": "926:648",
+            "name": "Input Field Panel",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9019607901573181,
+                  "g": 0.9686274528503418,
+                  "b": 0.9921568632125854
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:51e8ee812e0e722cc9ac8f891650ca3c02728b3d,2738:20",
+            "box": {
+              "x": 667,
+              "y": 259,
+              "width": 356,
+              "height": 43
+            },
+            "children": [
+              {
+                "id": "926:649",
+                "name": "Icon / search",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 681,
+                  "y": 268.5,
+                  "width": 24,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:650",
+                "name": "Поиск по сайту",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.4274509847164154,
+                      "g": 0.5058823823928833,
+                      "b": 0.5843137502670288
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:f9e772b43f57b2a8da5e10b832f317b5582a43ff,2084:6",
+                "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                "characters": "Поиск по сайту",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 713,
+                  "y": 268.5,
+                  "width": 300,
+                  "height": 24
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:651",
+        "name": "State=Focus",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 667,
+          "y": 334,
+          "width": 356,
+          "height": 43
+        },
+        "children": [
+          {
+            "id": "926:652",
+            "name": "Input Field Panel",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+            "box": {
+              "x": 667,
+              "y": 334,
+              "width": 356,
+              "height": 43
+            },
+            "children": [
+              {
+                "id": "926:653",
+                "name": "Icon / search",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 681,
+                  "y": 343.5,
+                  "width": 24,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:654",
+                "name": "|",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+                "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                "characters": "|",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 713,
+                  "y": 343.5,
+                  "width": 268,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:655",
+                "name": "Icon / close",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 989,
+                  "y": 343.5,
+                  "width": 24,
+                  "height": 24
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:656",
+        "name": "State=Filled",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 667,
+          "y": 409,
+          "width": 356,
+          "height": 43
+        },
+        "children": [
+          {
+            "id": "926:657",
+            "name": "Input Field Panel",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+            "box": {
+              "x": 667,
+              "y": 409,
+              "width": 356,
+              "height": 43
+            },
+            "children": [
+              {
+                "id": "926:658",
+                "name": "Icon / search",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 681,
+                  "y": 418.5,
+                  "width": 24,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:659",
+                "name": "vjedskghvkjersdgh|",
+                "type": "TEXT",
+                "strokes": [],
+                "boundVariables": {},
+                "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                "characters": "vjedskghvkjersdgh|",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 713,
+                  "y": 418.5,
+                  "width": 268,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:660",
+                "name": "Icon / close",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 989,
+                  "y": 418.5,
+                  "width": 24,
+                  "height": 24
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:661",
+        "name": "State=Filled End",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 667,
+          "y": 484,
+          "width": 356,
+          "height": 43
+        },
+        "children": [
+          {
+            "id": "926:662",
+            "name": "Input Field Panel",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+            "box": {
+              "x": 667,
+              "y": 484,
+              "width": 356,
+              "height": 43
+            },
+            "children": [
+              {
+                "id": "926:663",
+                "name": "Вопрос вопроса рапрарыви",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+                "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                "characters": "Вопрос вопроса рапрарыви",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 681,
+                  "y": 493.5,
+                  "width": 300,
+                  "height": 24
+                }
+              },
+              {
+                "id": "926:664",
+                "name": "Icon / close",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 989,
+                  "y": 493.5,
+                  "width": 24,
+                  "height": 24
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:865",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.05000000074505806,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.10000000149011612,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "boundVariables": {},
+        "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+        "box": {
+          "x": 160,
+          "y": 1195,
+          "width": 365,
+          "height": 48
+        },
+        "children": [
+          {
+            "id": "926:866",
+            "name": "Consent Text",
+            "type": "TEXT",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+            "textStyleId": "S:54b7114b261cc6f828dc50ae41d3f70c41991d16,228:106",
+            "characters": "Область знаний",
+            "font": {
+              "family": "Montserrat",
+              "style": "Medium",
+              "variationSettings": {
+                "wght": 500
+              }
+            },
+            "size": 16,
+            "line": {
+              "unit": "PIXELS",
+              "value": 20
+            },
+            "box": {
+              "x": 177,
+              "y": 1209,
+              "width": 137,
+              "height": 20
+            }
+          },
+          {
+            "id": "926:867",
+            "name": "Icon / chevron-down",
+            "type": "INSTANCE",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": false,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 492,
+              "y": 1211,
+              "width": 16,
+              "height": 16
+            },
+            "children": [
+              {
+                "id": "I926:867;231:6602",
+                "name": "Icon (Stroke)",
+                "type": "VECTOR",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+                "box": {
+                  "x": 495.3333740234375,
+                  "y": 1216.3333740234375,
+                  "width": 9.333232879638672,
+                  "height": 5.333232402801514
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:873",
+        "name": "State=Hover",
+        "type": "COMPONENT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.10000000149011612,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.20000000298023224,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0,
+              "g": 0.6823529601097107,
+              "b": 0.9372549057006836
+            },
+            "boundVariables": {}
+          }
+        ],
+        "boundVariables": {},
+        "fillStyleId": "S:51ad6a9729af3c0bbcce00fe62e591f7e54fe73d,231:109",
+        "box": {
+          "x": 160,
+          "y": 1343,
+          "width": 365,
+          "height": 48
+        },
+        "children": [
+          {
+            "id": "926:874",
+            "name": "Consent Text",
+            "type": "TEXT",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0.6823529601097107,
+                  "b": 0.9372549057006836
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+            "textStyleId": "S:54b7114b261cc6f828dc50ae41d3f70c41991d16,228:106",
+            "characters": "Область знаний",
+            "font": {
+              "family": "Montserrat",
+              "style": "Medium",
+              "variationSettings": {
+                "wght": 500
+              }
+            },
+            "size": 16,
+            "line": {
+              "unit": "PIXELS",
+              "value": 20
+            },
+            "box": {
+              "x": 177,
+              "y": 1357,
+              "width": 137,
+              "height": 20
+            }
+          },
+          {
+            "id": "926:875",
+            "name": "Icon / chevron-down",
+            "type": "INSTANCE",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 492,
+              "y": 1359,
+              "width": 16,
+              "height": 16
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "926:876",
+        "name": "State=Open",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 160,
+          "y": 1417,
+          "width": 365,
+          "height": 266
+        },
+        "children": [
+          {
+            "id": "926:877",
+            "name": "DropDown",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9309999942779541,
+                  "g": 0.9558656811714172,
+                  "b": 0.9800000190734863
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.10000000149011612,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "fillStyleId": "S:46041c4bfc2f483dc28564f166a3d8a9ba0f55e1,233:118",
+            "box": {
+              "x": 160,
+              "y": 1417,
+              "width": 365,
+              "height": 48
+            },
+            "children": [
+              {
+                "id": "926:878",
+                "name": "Consent Text",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.6823529601097107,
+                      "b": 0.9372549057006836
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+                "textStyleId": "S:54b7114b261cc6f828dc50ae41d3f70c41991d16,228:106",
+                "characters": "Область знаний",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "box": {
+                  "x": 177,
+                  "y": 1431,
+                  "width": 137,
+                  "height": 20
+                }
+              },
+              {
+                "id": "926:879",
+                "name": "Icon / chevron-down",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 492,
+                  "y": 1433,
+                  "width": 16,
+                  "height": 16
+                }
+              }
+            ]
+          },
+          {
+            "id": "926:880",
+            "name": "List",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.05000000074505806,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.10000000149011612,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+            "box": {
+              "x": 160,
+              "y": 1477,
+              "width": 365,
+              "height": 206
+            },
+            "children": [
+              {
+                "id": "926:881",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1490,
+                  "width": 363,
+                  "height": 36
+                }
+              },
+              {
+                "id": "926:882",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1538,
+                  "width": 363,
+                  "height": 36
+                }
+              },
+              {
+                "id": "926:883",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1586,
+                  "width": 363,
+                  "height": 36
+                }
+              },
+              {
+                "id": "926:884",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1634,
+                  "width": 363,
+                  "height": 36
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:885",
+        "name": "State=Open Select",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 160,
+          "y": 1709,
+          "width": 365,
+          "height": 266
+        },
+        "children": [
+          {
+            "id": "926:886",
+            "name": "DropDown",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9309999942779541,
+                  "g": 0.9558656811714172,
+                  "b": 0.9800000190734863
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.10000000149011612,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "fillStyleId": "S:46041c4bfc2f483dc28564f166a3d8a9ba0f55e1,233:118",
+            "box": {
+              "x": 160,
+              "y": 1709,
+              "width": 365,
+              "height": 48
+            },
+            "children": [
+              {
+                "id": "926:887",
+                "name": "LeftBox",
+                "type": "FRAME",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 177,
+                  "y": 1723,
+                  "width": 173,
+                  "height": 20
+                }
+              },
+              {
+                "id": "926:890",
+                "name": "Icon / chevron-down",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 492,
+                  "y": 1725,
+                  "width": 16,
+                  "height": 16
+                }
+              }
+            ]
+          },
+          {
+            "id": "926:891",
+            "name": "List",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.05000000074505806,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.10000000149011612,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.04313725605607033,
+                  "g": 0.1764705926179886,
+                  "b": 0.30588236451148987
+                },
+                "boundVariables": {}
+              }
+            ],
+            "boundVariables": {},
+            "fillStyleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+            "box": {
+              "x": 160,
+              "y": 1769,
+              "width": 365,
+              "height": 206
+            },
+            "children": [
+              {
+                "id": "926:892",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.10000000149011612,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.6823529601097107,
+                      "b": 0.9372549057006836
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:51ad6a9729af3c0bbcce00fe62e591f7e54fe73d,231:109",
+                "box": {
+                  "x": 161,
+                  "y": 1782,
+                  "width": 363,
+                  "height": 36
+                }
+              },
+              {
+                "id": "926:893",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1830,
+                  "width": 363,
+                  "height": 36
+                }
+              },
+              {
+                "id": "926:894",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1878,
+                  "width": 363,
+                  "height": 36
+                }
+              },
+              {
+                "id": "926:895",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 161,
+                  "y": 1926,
+                  "width": 363,
+                  "height": 36
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:1084",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 1076,
+          "y": 1195,
+          "width": 164,
+          "height": 46
+        },
+        "children": [
+          {
+            "id": "926:1085",
+            "name": "Button Basic",
+            "type": "INSTANCE",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 1076,
+              "y": 1195,
+              "width": 164,
+              "height": 46
+            },
+            "children": [
+              {
+                "id": "I926:1085;2011:2297",
+                "name": "Button",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+                "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                "characters": "Сортировка",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 1090,
+                  "y": 1206,
+                  "width": 110,
+                  "height": 24
+                }
+              },
+              {
+                "id": "I926:1085;2011:2298",
+                "name": "Icon / chevron-down",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1210,
+                  "y": 1210,
+                  "width": 16,
+                  "height": 16
+                }
+              }
+            ]
+          },
+          {
+            "id": "926:1086",
+            "name": "List",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9490196108818054,
+                  "g": 0.9843137264251709,
+                  "b": 0.9960784316062927
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:1dbdbeba48dac626e15c35ade9f01368d87ac773,2084:22",
+            "box": {
+              "x": 1076,
+              "y": 1245,
+              "width": 143,
+              "height": 104
+            },
+            "children": [
+              {
+                "id": "926:1087",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1076,
+                  "y": 1245,
+                  "width": 143,
+                  "height": 32
+                }
+              },
+              {
+                "id": "926:1088",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1076,
+                  "y": 1281,
+                  "width": 143,
+                  "height": 32
+                }
+              },
+              {
+                "id": "926:1089",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1076,
+                  "y": 1317,
+                  "width": 143,
+                  "height": 32
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:1090",
+        "name": "State=Open",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 1260,
+          "y": 1195,
+          "width": 28,
+          "height": 46
+        },
+        "children": [
+          {
+            "id": "926:1091",
+            "name": "Button Basic",
+            "type": "INSTANCE",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 1260,
+              "y": 1195,
+              "width": 28,
+              "height": 46
+            },
+            "children": []
+          },
+          {
+            "id": "926:1092",
+            "name": "List",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+            "box": {
+              "x": 1260,
+              "y": 1245,
+              "width": 164,
+              "height": 190
+            },
+            "children": [
+              {
+                "id": "926:1093",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1272,
+                  "y": 1257,
+                  "width": 140,
+                  "height": 34
+                }
+              },
+              {
+                "id": "926:1094",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1272,
+                  "y": 1295,
+                  "width": 140,
+                  "height": 40
+                }
+              },
+              {
+                "id": "926:1095",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1272,
+                  "y": 1339,
+                  "width": 140,
+                  "height": 40
+                }
+              },
+              {
+                "id": "926:1096",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.20000000298023224,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.6823529601097107,
+                      "b": 0.9372549057006836
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+                "box": {
+                  "x": 1272,
+                  "y": 1383,
+                  "width": 140,
+                  "height": 40
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "926:1097",
+        "name": "State=State3",
+        "type": "COMPONENT",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 1308,
+          "y": 1195,
+          "width": 164,
+          "height": 46
+        },
+        "children": [
+          {
+            "id": "926:1098",
+            "name": "Button Basic",
+            "type": "INSTANCE",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 1308,
+              "y": 1195,
+              "width": 164,
+              "height": 46
+            },
+            "children": []
+          },
+          {
+            "id": "926:1099",
+            "name": "List",
+            "type": "FRAME",
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9490196108818054,
+                  "g": 0.9843137264251709,
+                  "b": 0.9960784316062927
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "S:1dbdbeba48dac626e15c35ade9f01368d87ac773,2084:22",
+            "box": {
+              "x": 1308,
+              "y": 1245,
+              "width": 143,
+              "height": 104
+            },
+            "children": [
+              {
+                "id": "926:1100",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1308,
+                  "y": 1245,
+                  "width": 143,
+                  "height": 32
+                }
+              },
+              {
+                "id": "926:1101",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1308,
+                  "y": 1281,
+                  "width": 143,
+                  "height": 32
+                }
+              },
+              {
+                "id": "926:1102",
+                "name": "Link",
+                "type": "INSTANCE",
+                "fills": [],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "",
+                "box": {
+                  "x": 1308,
+                  "y": 1317,
+                  "width": 143,
+                  "height": 32
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I926:1604;926:1624",
+        "name": "Academic title label",
+        "type": "TEXT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.3294117748737335,
+              "g": 0.42352941632270813,
+              "b": 0.5137255191802979
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "S:e04cffd526474b2335644ed116c22dd79462aca3,2738:4",
+        "textStyleId": "S:fa7f131fca28685e677ad5b73b3625d12dd288af,6:27",
+        "characters": "Должность",
+        "font": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "size": 12,
+        "line": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "box": {
+          "x": 855,
+          "y": 1095,
+          "width": 454,
+          "height": 16
+        }
+      },
+      {
+        "id": "I926:1604;926:1625",
+        "name": "Academic title",
+        "type": "TEXT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "S:68cfe40e6bc551a40a89dcea72387d80927aace1,2738:0",
+        "textStyleId": "S:1a2daaedfd7ab8d960b980c48c94a596949246f3,6:21",
+        "characters": "Доцент ",
+        "font": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "size": 16,
+        "line": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "box": {
+          "x": 855,
+          "y": 1115,
+          "width": 454,
+          "height": 24
+        }
+      },
+      {
+        "id": "I926:1604;926:1627",
+        "name": "Department label",
+        "type": "TEXT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.3294117748737335,
+              "g": 0.42352941632270813,
+              "b": 0.5137255191802979
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "S:e04cffd526474b2335644ed116c22dd79462aca3,2738:4",
+        "textStyleId": "S:fa7f131fca28685e677ad5b73b3625d12dd288af,6:27",
+        "characters": "Подразделение",
+        "font": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "size": 12,
+        "line": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "box": {
+          "x": 855,
+          "y": 1147,
+          "width": 454,
+          "height": 16
+        }
+      },
+      {
+        "id": "I926:1604;926:1628",
+        "name": "Department",
+        "type": "TEXT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "S:68cfe40e6bc551a40a89dcea72387d80927aace1,2738:0",
+        "textStyleId": "S:1a2daaedfd7ab8d960b980c48c94a596949246f3,6:21",
+        "characters": "Высшая школа естественных наук и технологий",
+        "font": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "size": 16,
+        "line": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "box": {
+          "x": 855,
+          "y": 1167,
+          "width": 454,
+          "height": 24
+        }
+      },
+      {
+        "id": "I926:1604;926:1630",
+        "name": "Academic degree label",
+        "type": "TEXT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.3294117748737335,
+              "g": 0.42352941632270813,
+              "b": 0.5137255191802979
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "S:e04cffd526474b2335644ed116c22dd79462aca3,2738:4",
+        "textStyleId": "S:fa7f131fca28685e677ad5b73b3625d12dd288af,6:27",
+        "characters": "Ученая степень",
+        "font": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "size": 12,
+        "line": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "box": {
+          "x": 855,
+          "y": 1199,
+          "width": 454,
+          "height": 16
+        }
+      },
+      {
+        "id": "I926:1604;926:1631",
+        "name": "Academic degree",
+        "type": "TEXT",
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "S:68cfe40e6bc551a40a89dcea72387d80927aace1,2738:0",
+        "textStyleId": "S:1a2daaedfd7ab8d960b980c48c94a596949246f3,6:21",
+        "characters": "Кандидат технических наук",
+        "font": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "size": 16,
+        "line": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "box": {
+          "x": 855,
+          "y": 1219,
+          "width": 454,
+          "height": 24
+        }
+      },
+      {
+        "id": "I926:1712;926:1830",
+        "name": "meta-rows",
+        "type": "FRAME",
+        "fills": [],
+        "strokes": [],
+        "boundVariables": {},
+        "fillStyleId": "",
+        "box": {
+          "x": 3037,
+          "y": 1705,
+          "width": 318,
+          "height": 172
+        },
+        "children": [
+          {
+            "id": "I926:1712;926:1831",
+            "name": "Info",
+            "type": "FRAME",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 3037,
+              "y": 1705,
+              "width": 318,
+              "height": 44
+            },
+            "children": [
+              {
+                "id": "I926:1712;926:1832",
+                "name": "Научное направление",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.3294117748737335,
+                      "g": 0.42352941632270813,
+                      "b": 0.5137255191802979
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:e04cffd526474b2335644ed116c22dd79462aca3,2738:4",
+                "textStyleId": "S:fa7f131fca28685e677ad5b73b3625d12dd288af,6:27",
+                "characters": "Должность",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 12,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 16
+                },
+                "box": {
+                  "x": 3037,
+                  "y": 1705,
+                  "width": 318,
+                  "height": 16
+                }
+              },
+              {
+                "id": "I926:1712;926:1833",
+                "name": "Доктор биологических наук",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:68cfe40e6bc551a40a89dcea72387d80927aace1,2738:0",
+                "textStyleId": "S:1a2daaedfd7ab8d960b980c48c94a596949246f3,6:21",
+                "characters": "Доцент ",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 3037,
+                  "y": 1725,
+                  "width": 318,
+                  "height": 24
+                }
+              }
+            ]
+          },
+          {
+            "id": "I926:1712;926:1834",
+            "name": "Info",
+            "type": "FRAME",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 3037,
+              "y": 1757,
+              "width": 318,
+              "height": 68
+            },
+            "children": [
+              {
+                "id": "I926:1712;926:1835",
+                "name": "Подразделение",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.3294117748737335,
+                      "g": 0.42352941632270813,
+                      "b": 0.5137255191802979
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:e04cffd526474b2335644ed116c22dd79462aca3,2738:4",
+                "textStyleId": "S:fa7f131fca28685e677ad5b73b3625d12dd288af,6:27",
+                "characters": "Подразделение",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 12,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 16
+                },
+                "box": {
+                  "x": 3037,
+                  "y": 1757,
+                  "width": 318,
+                  "height": 16
+                }
+              },
+              {
+                "id": "I926:1712;926:1836",
+                "name": "10.09.2026",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:68cfe40e6bc551a40a89dcea72387d80927aace1,2738:0",
+                "textStyleId": "S:1a2daaedfd7ab8d960b980c48c94a596949246f3,6:21",
+                "characters": "Высшая школа естественных наук и технологий",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 3037,
+                  "y": 1777,
+                  "width": 318,
+                  "height": 48
+                }
+              }
+            ]
+          },
+          {
+            "id": "I926:1712;926:1840",
+            "name": "Info",
+            "type": "FRAME",
+            "fills": [],
+            "strokes": [],
+            "boundVariables": {},
+            "fillStyleId": "",
+            "box": {
+              "x": 3037,
+              "y": 1833,
+              "width": 318,
+              "height": 44
+            },
+            "children": [
+              {
+                "id": "I926:1712;926:1841",
+                "name": "Ученая степень",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.3294117748737335,
+                      "g": 0.42352941632270813,
+                      "b": 0.5137255191802979
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:e04cffd526474b2335644ed116c22dd79462aca3,2738:4",
+                "textStyleId": "S:fa7f131fca28685e677ad5b73b3625d12dd288af,6:27",
+                "characters": "Ученая степень",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 12,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 16
+                },
+                "box": {
+                  "x": 3037,
+                  "y": 1833,
+                  "width": 318,
+                  "height": 16
+                }
+              },
+              {
+                "id": "I926:1712;926:1842",
+                "name": "По запросу",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.04313725605607033,
+                      "g": 0.1764705926179886,
+                      "b": 0.30588236451148987
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "strokes": [],
+                "boundVariables": {},
+                "fillStyleId": "S:68cfe40e6bc551a40a89dcea72387d80927aace1,2738:0",
+                "textStyleId": "S:1a2daaedfd7ab8d960b980c48c94a596949246f3,6:21",
+                "characters": "Кандидат технических наук",
+                "font": {
+                  "family": "Montserrat",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "box": {
+                  "x": 3037,
+                  "y": 1853,
+                  "width": 318,
+                  "height": 24
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:b8fedf44a77895213bfc96931e4d276f95d79993/6:7",
+        "name": "brand/navy",
+        "codeSyntax": {},
+        "valuesByMode": {
+          "6:0": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987,
+            "a": 1
+          }
+        },
+        "collection": {
+          "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+          "name": "САФУ / Foundations",
+          "modes": [
+            {
+              "name": "Default",
+              "modeId": "6:0"
+            }
+          ]
+        }
+      },
+      {
+        "id": "VariableID:ae26cd0a92e45a6cdb0fb1c99a1ff75d9574616f/1474:86",
+        "name": "White",
+        "codeSyntax": {},
+        "valuesByMode": {
+          "124:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55"
+          }
+        },
+        "collection": {
+          "id": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+          "name": "Tokens",
+          "modes": [
+            {
+              "name": "Mode 1",
+              "modeId": "124:0"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

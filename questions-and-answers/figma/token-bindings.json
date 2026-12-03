@@ -1,0 +1,364 @@
+{
+  "fileKey": "SFoIl0XWLUDNjejI4kX2BK",
+  "retrievedAt": "2026-12-01",
+  "variables": [
+    {
+      "id": "VariableID:f1b93d5689f55e0ad1a50a1145f1e173f6ee3dec/6:49",
+      "name": "spacing/100",
+      "resolvedType": "FLOAT",
+      "values": {
+        "6:0": 100
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VariableID:6f4999bc23ae036258c139198b8ded2f9bd7960c/6:31",
+      "name": "radius/12",
+      "resolvedType": "FLOAT",
+      "values": {
+        "6:0": 12
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VariableID:a16e442e908f1e021e317d75f4681eaae20f3997/2005:7",
+      "name": "Brand/Black",
+      "resolvedType": "COLOR",
+      "values": {
+        "2005:0": {
+          "r": 0.10196078568696976,
+          "g": 0.10196078568696976,
+          "b": 0.09803921729326248,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--bmstu-brand-black)"
+      },
+      "collection": {
+        "id": "VariableCollectionId:e8a46ffa83c7f13edd9bb628144524050c190815/2005:2",
+        "name": "МГТУ / Цвета",
+        "modes": [
+          {
+            "name": "Бренд",
+            "modeId": "2005:0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "VariableID:030d24323094179e08435a25ad6ba3ab1d53966d/2005:906",
+      "name": "Palette/Gray/500",
+      "resolvedType": "COLOR",
+      "values": {
+        "2005:0": {
+          "r": 0.2823529541492462,
+          "g": 0.2823529541492462,
+          "b": 0.27843138575553894,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--bmstu-palette-gray-500)"
+      },
+      "collection": {
+        "id": "VariableCollectionId:e8a46ffa83c7f13edd9bb628144524050c190815/2005:2",
+        "name": "МГТУ / Цвета",
+        "modes": [
+          {
+            "name": "Бренд",
+            "modeId": "2005:0"
+          }
+        ]
+      }
+    }
+  ],
+  "typography": [
+    {
+      "id": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+      "name": "Main/Text Body/M 16 Medium",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "cssPrefix": "--main-text-body-m-16-medium"
+    },
+    {
+      "id": "S:c48fc6dfa1f378ed4ed8c7e4b1e023bad3d8a4d2,",
+      "name": "Montserrat/XXL 20 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--montserrat-xxl-20-semibold"
+    },
+    {
+      "id": "S:8477f0940d89d59def2ff08b1b859eb2b124a668,4151:18",
+      "name": "Unbounded/L",
+      "fontName": {
+        "family": "Unbounded",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "cssPrefix": "--unbounded-l"
+    },
+    {
+      "id": "S:eeb9af7da31bdce6a2fd2ffbd7973d3a6beb8330,",
+      "name": "Unbounded/SubTitle 3",
+      "fontName": {
+        "family": "Unbounded",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "cssPrefix": "--unbounded-subtitle-3"
+    },
+    {
+      "id": "S:e2e24d0dd188fc353bb3eb708bc56fd6f64578f8,",
+      "name": "Montserrat/M 16 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--montserrat-m-16-semibold"
+    },
+    {
+      "id": "S:72c273faebf76a2b08fe2cf3277b0deeb5f50ffb,4151:19",
+      "name": "Unbounded/M",
+      "fontName": {
+        "family": "Unbounded",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "cssPrefix": "--unbounded-m"
+    },
+    {
+      "id": "S:8eaf75a5ba2ee92ae6bc3b9dcaed1669228b9b12,",
+      "name": "Montserrat/S 14 Semibold",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--montserrat-s-14-semibold"
+    },
+    {
+      "id": "S:5a289ea027b7d38b84932fc34464d60358052074,4193:12",
+      "name": "Typography/Subtitle/Tablet",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 26
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--typography-subtitle-tablet"
+    },
+    {
+      "id": "S:314355e513f7e78c5b47da731606817e29156fac,2084:59",
+      "name": "Main/Text Body/M 16 Regular",
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "cssPrefix": "--main-text-body-m-16-regular"
+    }
+  ],
+  "colors": [
+    {
+      "cssName": "--faq-white",
+      "style": "Сolor Abit./White",
+      "value": "#ffffff",
+      "nameSource": "Figma named paint style; project mapping"
+    },
+    {
+      "cssName": "--faq-blue",
+      "style": "Сolor Abit./Blue",
+      "value": "#0b2d4e",
+      "nameSource": "Figma named paint style; project mapping"
+    },
+    {
+      "cssName": "--faq-blue-5",
+      "style": "Сolor Abit./Blue 5",
+      "value": "#f3f5f6",
+      "nameSource": "Figma named paint style; project mapping"
+    },
+    {
+      "cssName": "--faq-blue-10",
+      "style": "Сolor Abit./Blue 10% opacity",
+      "value": "rgba(11,45,78,0.1)",
+      "nameSource": "Figma named paint style; project mapping"
+    },
+    {
+      "cssName": "--faq-accent",
+      "style": "Сolor Abit./Accent",
+      "value": "#00aeef",
+      "nameSource": "Figma named paint style; project mapping"
+    },
+    {
+      "cssName": "--faq-accent-20",
+      "style": "Сolor Abit./Accent 20",
+      "value": "#cceffc",
+      "nameSource": "Figma named paint style; project mapping"
+    },
+    {
+      "cssName": "--faq-navigation",
+      "style": null,
+      "value": "#f8f9fa",
+      "nameSource": "Direct target node paint, no variable binding"
+    },
+    {
+      "cssName": "--faq-divider",
+      "style": null,
+      "value": "#ced5dc",
+      "nameSource": "Direct target node paint, no variable binding"
+    },
+    {
+      "cssName": "--faq-blue-30",
+      "style": null,
+      "value": "#b6c0ca",
+      "nameSource": "Direct target node paint, no variable binding"
+    },
+    {
+      "cssName": "--faq-blue-90",
+      "style": null,
+      "value": "#234260",
+      "nameSource": "Direct target node paint, no variable binding"
+    },
+    {
+      "cssName": "--faq-blue-60",
+      "style": "Main/Blue/Blue 60",
+      "value": "#6d8195",
+      "nameSource": "Figma named paint style; project mapping"
+    }
+  ],
+  "sources": [
+    "11-2730-properties.json",
+    "26-1072-properties.json",
+    "26-1134-properties.json",
+    "states.json",
+    "interaction-properties.json",
+    "empty-and-open-properties.json"
+  ],
+  "note": "spacing/100 governs the desktop layout margin through the shared container; no page override. Local collections empty; external referenced variables resolved separately. Explicit Web Code Syntax preserved for empty-state colors."
+}

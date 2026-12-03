@@ -1,0 +1,186 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.hero {
+  overflow: hidden;
+  color: var(--faq-white);
+  background-image: url("../../img/hero.png");
+  background-size: cover;
+  background-position: center;
+}
+.hero__tint {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+  pointer-events: none;
+}
+// Обратная матрица imageTransform слоя 11:2730; размеры относительно его рамки.
+.hero__gradient {
+  position: absolute;
+  width: calc(100cqh / 0.11415844410657883);
+  height: calc(100cqw / 0.699198842048645);
+  max-width: none;
+  left: calc(100cqw / 0.699198842048645);
+  top: calc(-100cqh * 0.4429207742214203 / 0.11415844410657883);
+  transform-origin: 0 0;
+  transform: rotate(90deg);
+  opacity: 0.8;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+    268.803756201518deg,
+    rgba(100, 84, 190, 0) 0.37992%,
+    rgba(100, 84, 190, 0.5) 44.014%
+  );
+  pointer-events: none;
+}
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+.hero__breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.96px;
+}
+.hero__crumb {
+  padding-block: 8px;
+}
+.hero__crumb--current {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.hero__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  width: 980px;
+  max-width: 100%;
+  border-radius: var(--radius-12);
+}
+.hero__title {
+  width: 900px;
+  max-width: 100%;
+  font-family: var(--faq-heading-font);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 68px;
+  letter-spacing: 3.6px;
+  text-shadow: 3px 4px 0 var(--faq-black);
+}
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.hero__greeting {
+  @include text-style("montserrat-xxl-20-semibold");
+}
+.hero__paragraph + .hero__paragraph {
+  margin-top: 12px;
+}
+.hero__link {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-position: from-font;
+}
+.hero__button {
+  @include text-style("unbounded-l");
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 28px;
+  padding: 12px 14px;
+  border: 2px solid var(--faq-white);
+  background-color: var(--faq-white);
+  color: var(--faq-blue);
+  box-shadow: 3px 4px 0 var(--faq-black);
+  font-family: var(--faq-heading-font);
+  text-align: center;
+  &:hover {
+    background-color: var(--faq-accent);
+    color: var(--faq-white);
+  }
+  &:active {
+    background-color: var(--faq-blue-30);
+    color: var(--faq-white);
+  }
+}
+@include breakpoint($bp-1400) {
+  .hero__title {
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 1.92px;
+  }
+}
+@include breakpoint($bp-992) {
+  .hero {
+    background-position: 90.7% center;
+  }
+  .hero__inner {
+    gap: 24px;
+  }
+  .hero__intro {
+    gap: 28px;
+  }
+  .hero__breadcrumbs {
+    gap: 0 4px;
+    letter-spacing: 0;
+  }
+  .hero__title {
+    font-size: 40px;
+    width: 100%;
+    font-weight: 800;
+    line-height: 48px;
+    letter-spacing: 1.6px;
+  }
+  .hero__text {
+    gap: 24px;
+  }
+  .hero__greeting {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .hero__button {
+    margin-top: 12px;
+  }
+}
+@include breakpoint($bp-768) {
+  // Макет 768 использует поля 32px; общая геометрия container не переопределяется.
+  .hero__inner {
+    padding-inline: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .hero {
+    background-position: center;
+  }
+  .hero__inner {
+    padding-inline: 0;
+  }
+  .hero__title {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 1.44px;
+    overflow-wrap: anywhere;
+  }
+  .hero__text {
+    gap: 16px;
+  }
+  .hero__button {
+    width: 100%;
+    margin-top: 4px;
+  }
+}

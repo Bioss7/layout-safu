@@ -1,0 +1,401 @@
+{
+  "fileKey": "echSZGexMfKXmMoXiqvgn3",
+  "retrievedAt": "2026-12-01",
+  "states": [
+    {
+      "id": "107:1539",
+      "name": "Size=M, State=Default, Type=Primary",
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "107:1543",
+            "navigation": "CHANGE_TO",
+            "transition": {
+              "type": "SMART_ANIMATE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.30000001192092896
+            },
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "107:1543",
+              "navigation": "CHANGE_TO",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "EASE_IN_AND_OUT"
+                },
+                "duration": 0.30000001192092896
+              },
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ],
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "strokeStyleId": "",
+      "effects": [],
+      "effectStyleId": "",
+      "opacity": 1,
+      "cornerRadius": 4,
+      "paddingLeft": 16,
+      "paddingRight": 16,
+      "paddingTop": 14,
+      "paddingBottom": 14,
+      "itemSpacing": 10,
+      "width": 209,
+      "height": 48,
+      "children": [
+        {
+          "id": "107:1540",
+          "name": "Icon / placeholder",
+          "type": "INSTANCE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "opacity": 1
+        },
+        {
+          "id": "107:1541",
+          "name": "Button",
+          "type": "TEXT",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "fontSize": 14,
+          "textStyleId": "S:a7e466814718bdcde56e9dc865c3f0c9c15da833,2084:46",
+          "opacity": 1
+        },
+        {
+          "id": "107:1542",
+          "name": "Icon / placeholder",
+          "type": "INSTANCE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "107:1543",
+      "name": "Size=M, State=Hover, Type=Primary",
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "107:1547",
+            "navigation": "CHANGE_TO",
+            "transition": {
+              "type": "SMART_ANIMATE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.30000001192092896
+            },
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "107:1547",
+              "navigation": "CHANGE_TO",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "EASE_IN_AND_OUT"
+                },
+                "duration": 0.30000001192092896
+              },
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_PRESS"
+          }
+        }
+      ],
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "fillStyleId": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+      "strokeStyleId": "",
+      "effects": [],
+      "effectStyleId": "",
+      "opacity": 1,
+      "cornerRadius": 4,
+      "paddingLeft": 16,
+      "paddingRight": 16,
+      "paddingTop": 14,
+      "paddingBottom": 14,
+      "itemSpacing": 10,
+      "width": 209,
+      "height": 48,
+      "children": [
+        {
+          "id": "107:1544",
+          "name": "Icon / placeholder",
+          "type": "INSTANCE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "opacity": 1
+        },
+        {
+          "id": "107:1545",
+          "name": "Button",
+          "type": "TEXT",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "fontSize": 14,
+          "textStyleId": "S:a7e466814718bdcde56e9dc865c3f0c9c15da833,2084:46",
+          "opacity": 1
+        },
+        {
+          "id": "107:1546",
+          "name": "Icon / placeholder",
+          "type": "INSTANCE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "id": "107:1547",
+      "name": "Size=M, State=Pressed, Type=Primary",
+      "reactions": [],
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokes": [],
+      "fillStyleId": "S:11d225620671a197da763af90dfbd08d9290084c,2084:3",
+      "strokeStyleId": "",
+      "effects": [],
+      "effectStyleId": "",
+      "opacity": 1,
+      "cornerRadius": 4,
+      "paddingLeft": 16,
+      "paddingRight": 16,
+      "paddingTop": 14,
+      "paddingBottom": 14,
+      "itemSpacing": 10,
+      "width": 209,
+      "height": 48,
+      "children": [
+        {
+          "id": "107:1548",
+          "name": "Icon / placeholder",
+          "type": "INSTANCE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "opacity": 1
+        },
+        {
+          "id": "107:1549",
+          "name": "Button",
+          "type": "TEXT",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "fontSize": 14,
+          "textStyleId": "S:a7e466814718bdcde56e9dc865c3f0c9c15da833,2084:46",
+          "opacity": 1
+        },
+        {
+          "id": "107:1550",
+          "name": "Icon / placeholder",
+          "type": "INSTANCE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "fillStyleId": "",
+          "strokes": [],
+          "strokeStyleId": "",
+          "effects": [],
+          "opacity": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1760 @@
+{
+  "fileKey": "AyN401BgRiXnzZGf7nXE3E",
+  "source": "Figma Plugin API",
+  "coordinates": "Координаты x/y относительно родительского узла",
+  "frames": [
+    {
+      "frame": {
+        "id": "1:678",
+        "name": "404•1920",
+        "x": 590,
+        "y": 28,
+        "width": 1920,
+        "height": 1591,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fillStyleId": "S:96b6e5742824212debdf16f2b26b95bd05d9aa30,"
+      },
+      "main": {
+        "id": "2004:3834",
+        "name": "Блок ошибки",
+        "x": 0,
+        "y": 208,
+        "width": 1918,
+        "height": 975,
+        "spacing": 87,
+        "padding": [
+          0,
+          100,
+          0,
+          100
+        ]
+      },
+      "hero": {
+        "id": "1:696",
+        "name": "Главный блок",
+        "x": 100,
+        "y": 0,
+        "width": 1718,
+        "height": 432,
+        "spacing": 70,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heroParts": [
+        {
+          "id": "2004:3933",
+          "name": "768 PNG",
+          "x": 0,
+          "y": 0,
+          "width": 595,
+          "height": 432
+        },
+        {
+          "id": "1:785",
+          "name": "Frame 4",
+          "x": 665,
+          "y": 68,
+          "width": 1053,
+          "height": 296,
+          "spacing": 24,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": [
+            {
+              "id": "1:786",
+              "name": "Ошибка 404",
+              "x": 0,
+              "y": 0,
+              "width": 1053,
+              "height": 24,
+              "fillStyleId": "S:eec36412e313b263e7a085c9ddd5d424fad5efa1,",
+              "text": [
+                "ОШИБКА 404 · СТРАНИЦА НЕ НАЙДЕНА",
+                16,
+                {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:77656eec7afb630669386c8cf6e096fe3c872d96,",
+                null
+              ]
+            },
+            {
+              "id": "1:787",
+              "name": "Заголовок · Концепция Ломоносова",
+              "x": 0,
+              "y": 48,
+              "width": 1053,
+              "height": 168,
+              "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+              "text": [
+                "Даже Михаил Васильевич\nне смог разглядеть эту страницу в подзорную трубу",
+                40,
+                {
+                  "unit": "PIXELS",
+                  "value": 56
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:228e3425a23fdf1bf61f5bed53e0f0860862e6bb,",
+                null
+              ]
+            },
+            {
+              "id": "1:788",
+              "name": "Как продолжить",
+              "x": 0,
+              "y": 240,
+              "width": 810,
+              "height": 56,
+              "fillStyleId": "S:0f3e7a639f67cd3bda05abaf1b51307e9904a3a9,",
+              "text": [
+                "Возможно, она переехала или больше не существует.\nПродолжите поиск в одном из разделов сайта.",
+                20,
+                {
+                  "unit": "PIXELS",
+                  "value": 28
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "S:3cbbafd875741bdd6cc64c84e413de2b0b18f417,",
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "nav": {
+        "id": "2004:3833",
+        "name": "Переходы",
+        "x": 100,
+        "y": 519,
+        "width": 1718,
+        "height": 456,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "grid": {
+        "id": "2004:3832",
+        "name": "Список",
+        "x": 0,
+        "y": 0,
+        "width": 1718,
+        "height": 288,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gridParts": [
+        {
+          "id": "1:681",
+          "name": "Навигация · Заголовок",
+          "x": 0,
+          "y": 0,
+          "width": 1718,
+          "height": 40,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+          "text": [
+            "Куда вы хотите перейти?",
+            28,
+            {
+              "unit": "PIXELS",
+              "value": 40
+            },
+            {
+              "unit": "PERCENT",
+              "value": 6
+            },
+            "S:3e867689d3e332a41608c9964b2e71372cdcfe5e,",
+            null
+          ]
+        },
+        {
+          "id": "1:682",
+          "name": "Быстрые переходы · 8 разделов",
+          "x": 0,
+          "y": 64,
+          "width": 1718,
+          "height": 224,
+          "spacing": 16,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "help": {
+        "id": "1:693",
+        "name": "Помощь · Обращение в отдел веб-разработки",
+        "x": 0,
+        "y": 328,
+        "width": 1718,
+        "height": 128,
+        "spacing": 48,
+        "padding": [
+          24,
+          32,
+          24,
+          32
+        ],
+        "fillStyleId": "S:ca50435ccfdc53c22b233d5345e87038e28b7f6c,"
+      },
+      "helpParts": [
+        {
+          "id": "1:694",
+          "name": "Ссылка · Помощь веб-мастера",
+          "x": 32,
+          "y": 36,
+          "width": 1120,
+          "height": 56,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,"
+        },
+        {
+          "id": "1:695",
+          "name": "Обратиться к веб-мастеру",
+          "x": 1286,
+          "y": 35,
+          "width": 400,
+          "height": 58,
+          "spacing": 10,
+          "padding": [
+            18,
+            24,
+            18,
+            24
+          ],
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "text": [
+            {
+              "id": "I1:695;2011:876",
+              "name": "Button",
+              "x": 19,
+              "y": 18,
+              "width": 332,
+              "height": 22,
+              "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+              "text": [
+                "Обратиться к веб-мастеру",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:68f8b8f7491b5c72318b4dfc41f9278228d6b419,",
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2002:1523",
+        "name": "1440",
+        "x": -4651,
+        "y": 3136,
+        "width": 1440,
+        "height": 1785,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fillStyleId": "S:96b6e5742824212debdf16f2b26b95bd05d9aa30,"
+      },
+      "main": {
+        "id": "2002:1830",
+        "name": "Frame 24",
+        "x": 0,
+        "y": 208,
+        "width": 1440,
+        "height": 1073,
+        "spacing": 87,
+        "padding": [
+          0,
+          80,
+          0,
+          80
+        ]
+      },
+      "hero": {
+        "id": "2002:1540",
+        "name": "Frame 5",
+        "x": 80,
+        "y": 0,
+        "width": 1280,
+        "height": 410,
+        "spacing": 80,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heroParts": [
+        {
+          "id": "2002:1541",
+          "name": "Vector",
+          "x": 0,
+          "y": 0,
+          "width": 500,
+          "height": 410,
+          "spacing": 0,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": []
+        },
+        {
+          "id": "2002:1629",
+          "name": "Frame 4",
+          "x": 580,
+          "y": 35,
+          "width": 700,
+          "height": 340,
+          "spacing": 24,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": [
+            {
+              "id": "2002:1630",
+              "name": "Ошибка 404",
+              "x": 0,
+              "y": 0,
+              "width": 700,
+              "height": 24,
+              "fillStyleId": "S:eec36412e313b263e7a085c9ddd5d424fad5efa1,",
+              "text": [
+                "ОШИБКА 404 · СТРАНИЦА НЕ НАЙДЕНА",
+                16,
+                {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            },
+            {
+              "id": "2002:1631",
+              "name": "Заголовок · Концепция Ломоносова",
+              "x": 0,
+              "y": 48,
+              "width": 700,
+              "height": 208,
+              "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+              "text": [
+                "Даже Михаил Васильевич\nне смог разглядеть эту страницу в подзорную трубу",
+                32,
+                {
+                  "unit": "PIXELS",
+                  "value": 52
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            },
+            {
+              "id": "2002:1632",
+              "name": "Как продолжить",
+              "x": 0,
+              "y": 280,
+              "width": 700,
+              "height": 60,
+              "fillStyleId": "S:0f3e7a639f67cd3bda05abaf1b51307e9904a3a9,",
+              "text": [
+                "Возможно, она переехала или больше не существует.\nПродолжите поиск в одном из разделов сайта.",
+                20,
+                {
+                  "unit": "PIXELS",
+                  "value": 30
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "nav": {
+        "id": "2002:1829",
+        "name": "Frame 23",
+        "x": 80,
+        "y": 497,
+        "width": 1280,
+        "height": 576,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "grid": {
+        "id": "2002:1828",
+        "name": "Frame 22",
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 408,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gridParts": [
+        {
+          "id": "2002:1526",
+          "name": "Навигация · Заголовок",
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 40,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+          "text": [
+            "Куда вы хотите перейти?",
+            28,
+            {
+              "unit": "PIXELS",
+              "value": 40
+            },
+            {
+              "unit": "PERCENT",
+              "value": 0
+            },
+            "",
+            null
+          ]
+        },
+        {
+          "id": "2002:1527",
+          "name": "Быстрые переходы · 8 разделов",
+          "x": 0,
+          "y": 64,
+          "width": 1280,
+          "height": 344,
+          "spacing": 16,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "help": {
+        "id": "2002:1537",
+        "name": "Помощь · Обращение в отдел веб-разработки",
+        "x": 0,
+        "y": 448,
+        "width": 1280,
+        "height": 128,
+        "spacing": 48,
+        "padding": [
+          24,
+          32,
+          24,
+          32
+        ],
+        "fillStyleId": "S:ca50435ccfdc53c22b233d5345e87038e28b7f6c,"
+      },
+      "helpParts": [
+        {
+          "id": "2002:1538",
+          "name": "Ссылка · Помощь веб-мастера",
+          "x": 32,
+          "y": 36,
+          "width": 816,
+          "height": 56,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,"
+        },
+        {
+          "id": "2002:1539",
+          "name": "Обратиться к веб-мастеру",
+          "x": 848,
+          "y": 36,
+          "width": 400,
+          "height": 56,
+          "spacing": 10,
+          "padding": [
+            18,
+            24,
+            18,
+            24
+          ],
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "text": [
+            {
+              "id": "I2002:1539;2011:876",
+              "name": "Button",
+              "x": 19,
+              "y": 18,
+              "width": 332,
+              "height": 20,
+              "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+              "text": [
+                "Обратиться к веб-мастеру",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "",
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2003:2996",
+        "name": "1200",
+        "x": -2811,
+        "y": 3136,
+        "width": 1200,
+        "height": 1795,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fillStyleId": "S:96b6e5742824212debdf16f2b26b95bd05d9aa30,"
+      },
+      "main": {
+        "id": "2003:3016",
+        "name": "Frame 2131329301",
+        "x": 0,
+        "y": 182,
+        "width": 1200,
+        "height": 1085,
+        "spacing": 87,
+        "padding": [
+          0,
+          32,
+          0,
+          32
+        ]
+      },
+      "hero": {
+        "id": "2003:3017",
+        "name": "Frame 5",
+        "x": 32,
+        "y": 0,
+        "width": 1136,
+        "height": 422,
+        "spacing": 117,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heroParts": [
+        {
+          "id": "2003:3018",
+          "name": "Vector",
+          "x": 0,
+          "y": 35,
+          "width": 486,
+          "height": 352,
+          "spacing": 0,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": []
+        },
+        {
+          "id": "2003:3106",
+          "name": "Frame 4",
+          "x": 603,
+          "y": 0,
+          "width": 533,
+          "height": 422,
+          "spacing": 24,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": [
+            {
+              "id": "2003:3107",
+              "name": "Ошибка 404",
+              "x": 0,
+              "y": 0,
+              "width": 533,
+              "height": 24,
+              "fillStyleId": "S:eec36412e313b263e7a085c9ddd5d424fad5efa1,",
+              "text": [
+                "ОШИБКА 404 · СТРАНИЦА НЕ НАЙДЕНА",
+                16,
+                {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            },
+            {
+              "id": "2003:3108",
+              "name": "Заголовок · Концепция Ломоносова",
+              "x": 0,
+              "y": 48,
+              "width": 533,
+              "height": 260,
+              "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+              "text": [
+                "Даже Михаил Васильевич\nне смог разглядеть эту страницу в подзорную трубу",
+                32,
+                {
+                  "unit": "PIXELS",
+                  "value": 52
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            },
+            {
+              "id": "2003:3109",
+              "name": "Как продолжить",
+              "x": 0,
+              "y": 332,
+              "width": 533,
+              "height": 90,
+              "fillStyleId": "S:0f3e7a639f67cd3bda05abaf1b51307e9904a3a9,",
+              "text": [
+                "Возможно, она переехала или больше не существует. Продолжите поиск в одном из разделов сайта.",
+                20,
+                {
+                  "unit": "PIXELS",
+                  "value": 30
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "nav": {
+        "id": "2003:3110",
+        "name": "Frame 2131329300",
+        "x": 32,
+        "y": 509,
+        "width": 1136,
+        "height": 576,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "grid": {
+        "id": "2003:3111",
+        "name": "Frame 2131329299",
+        "x": 0,
+        "y": 0,
+        "width": 1136,
+        "height": 408,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gridParts": [
+        {
+          "id": "2003:3112",
+          "name": "Навигация · Заголовок",
+          "x": 0,
+          "y": 0,
+          "width": 1136,
+          "height": 40,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+          "text": [
+            "Куда вы хотите перейти?",
+            28,
+            {
+              "unit": "PIXELS",
+              "value": 40
+            },
+            {
+              "unit": "PERCENT",
+              "value": 0
+            },
+            "",
+            null
+          ]
+        },
+        {
+          "id": "2003:3113",
+          "name": "Быстрые переходы · 8 разделов",
+          "x": 0,
+          "y": 64,
+          "width": 1136,
+          "height": 344,
+          "spacing": 16,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "help": {
+        "id": "2003:3123",
+        "name": "Помощь · Обращение в отдел веб-разработки",
+        "x": 0,
+        "y": 448,
+        "width": 1136,
+        "height": 128,
+        "spacing": 48,
+        "padding": [
+          24,
+          32,
+          24,
+          32
+        ],
+        "fillStyleId": "S:ca50435ccfdc53c22b233d5345e87038e28b7f6c,"
+      },
+      "helpParts": [
+        {
+          "id": "2003:3124",
+          "name": "Ссылка · Помощь веб-мастера",
+          "x": 32,
+          "y": 36,
+          "width": 672,
+          "height": 56,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,"
+        },
+        {
+          "id": "2003:3125",
+          "name": "Обратиться к веб-мастеру",
+          "x": 704,
+          "y": 36,
+          "width": 400,
+          "height": 56,
+          "spacing": 10,
+          "padding": [
+            18,
+            24,
+            18,
+            24
+          ],
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "text": [
+            {
+              "id": "I2003:3125;2011:876",
+              "name": "Button",
+              "x": 19,
+              "y": 18,
+              "width": 332,
+              "height": 20,
+              "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+              "text": [
+                "Обратиться к веб-мастеру",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "",
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2003:2262",
+        "name": "992",
+        "x": -1211,
+        "y": 3136,
+        "width": 992,
+        "height": 2337,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fillStyleId": "S:96b6e5742824212debdf16f2b26b95bd05d9aa30,"
+      },
+      "main": {
+        "id": "2003:2282",
+        "name": "Frame 2131329301",
+        "x": 0,
+        "y": 182,
+        "width": 992,
+        "height": 1411,
+        "spacing": 87,
+        "padding": [
+          0,
+          32,
+          0,
+          32
+        ]
+      },
+      "hero": {
+        "id": "2003:2283",
+        "name": "Frame 5",
+        "x": 32,
+        "y": 0,
+        "width": 928,
+        "height": 748,
+        "spacing": 64,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heroParts": [
+        {
+          "id": "2003:2284",
+          "name": "Vector",
+          "x": 166.5,
+          "y": 0,
+          "width": 595,
+          "height": 432,
+          "spacing": 0,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": []
+        },
+        {
+          "id": "2003:2372",
+          "name": "Frame 4",
+          "x": 0,
+          "y": 496,
+          "width": 928,
+          "height": 252,
+          "spacing": 24,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": [
+            {
+              "id": "2003:2373",
+              "name": "Ошибка 404",
+              "x": 0,
+              "y": 0,
+              "width": 928,
+              "height": 24,
+              "fillStyleId": "S:eec36412e313b263e7a085c9ddd5d424fad5efa1,",
+              "text": [
+                "ОШИБКА 404 · СТРАНИЦА НЕ НАЙДЕНА",
+                16,
+                {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            },
+            {
+              "id": "2003:2374",
+              "name": "Заголовок · Концепция Ломоносова",
+              "x": 0,
+              "y": 48,
+              "width": 928,
+              "height": 120,
+              "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+              "text": [
+                "Даже Михаил Васильевич  не смог разглядеть эту страницу  в подзорную трубу",
+                28,
+                {
+                  "unit": "PIXELS",
+                  "value": 40
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:3e867689d3e332a41608c9964b2e71372cdcfe5e,",
+                null
+              ]
+            },
+            {
+              "id": "2003:2375",
+              "name": "Как продолжить",
+              "x": 0,
+              "y": 192,
+              "width": 810,
+              "height": 60,
+              "fillStyleId": "S:0f3e7a639f67cd3bda05abaf1b51307e9904a3a9,",
+              "text": [
+                "Возможно, она переехала или больше не существует.\nПродолжите поиск в одном из разделов сайта.",
+                20,
+                {
+                  "unit": "PIXELS",
+                  "value": 30
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "",
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "nav": {
+        "id": "2003:2376",
+        "name": "Frame 2131329300",
+        "x": 32,
+        "y": 835,
+        "width": 928,
+        "height": 576,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "grid": {
+        "id": "2003:2377",
+        "name": "Frame 2131329299",
+        "x": 0,
+        "y": 0,
+        "width": 928,
+        "height": 408,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gridParts": [
+        {
+          "id": "2003:2378",
+          "name": "Навигация · Заголовок",
+          "x": 0,
+          "y": 0,
+          "width": 928,
+          "height": 40,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+          "text": [
+            "Куда вы хотите перейти?",
+            28,
+            {
+              "unit": "PIXELS",
+              "value": 40
+            },
+            {
+              "unit": "PERCENT",
+              "value": 0
+            },
+            "",
+            null
+          ]
+        },
+        {
+          "id": "2003:2379",
+          "name": "Быстрые переходы · 8 разделов",
+          "x": 0,
+          "y": 64,
+          "width": 928,
+          "height": 344,
+          "spacing": 16,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "help": {
+        "id": "2003:2389",
+        "name": "Помощь · Обращение в отдел веб-разработки",
+        "x": 0,
+        "y": 448,
+        "width": 928,
+        "height": 128,
+        "spacing": 48,
+        "padding": [
+          24,
+          32,
+          24,
+          32
+        ],
+        "fillStyleId": "S:ca50435ccfdc53c22b233d5345e87038e28b7f6c,"
+      },
+      "helpParts": [
+        {
+          "id": "2003:2390",
+          "name": "Ссылка · Помощь веб-мастера",
+          "x": 32,
+          "y": 22,
+          "width": 464,
+          "height": 84,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,"
+        },
+        {
+          "id": "2003:2391",
+          "name": "Обратиться к веб-мастеру",
+          "x": 496,
+          "y": 36,
+          "width": 400,
+          "height": 56,
+          "spacing": 10,
+          "padding": [
+            18,
+            24,
+            18,
+            24
+          ],
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "text": [
+            {
+              "id": "I2003:2391;2011:876",
+              "name": "Button",
+              "x": 19,
+              "y": 18,
+              "width": 332,
+              "height": 20,
+              "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+              "text": [
+                "Обратиться к веб-мастеру",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "",
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2002:608",
+        "name": "768",
+        "x": 3787,
+        "y": 28,
+        "width": 768,
+        "height": 2378,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fillStyleId": "S:96b6e5742824212debdf16f2b26b95bd05d9aa30,"
+      },
+      "main": {
+        "id": "2003:1510",
+        "name": "Блок ошибки",
+        "x": 0,
+        "y": 136,
+        "width": 768,
+        "height": 1490,
+        "spacing": 40,
+        "padding": [
+          0,
+          16,
+          0,
+          16
+        ]
+      },
+      "hero": {
+        "id": "2002:625",
+        "name": "Главный блок",
+        "x": 16,
+        "y": 0,
+        "width": 736,
+        "height": 680,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heroParts": [
+        {
+          "id": "2004:3820",
+          "name": "768 PNG",
+          "x": 70.5,
+          "y": 0,
+          "width": 595,
+          "height": 432
+        },
+        {
+          "id": "2002:714",
+          "name": "Text",
+          "x": 0,
+          "y": 456,
+          "width": 736,
+          "height": 224,
+          "spacing": 24,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": [
+            {
+              "id": "2002:715",
+              "name": "Ошибка 404",
+              "x": 0,
+              "y": 0,
+              "width": 736,
+              "height": 24,
+              "fillStyleId": "S:eec36412e313b263e7a085c9ddd5d424fad5efa1,",
+              "text": [
+                "ОШИБКА 404 · СТРАНИЦА НЕ НАЙДЕНА",
+                16,
+                {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "S:992dc47d204dc7d07ea2039cd05d52d6724be351,",
+                null
+              ]
+            },
+            {
+              "id": "2002:716",
+              "name": "Заголовок · Концепция Ломоносова",
+              "x": 0,
+              "y": 48,
+              "width": 736,
+              "height": 96,
+              "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+              "text": [
+                "Даже Михаил Васильевич\nне смог разглядеть эту страницу  в подзорную трубу",
+                24,
+                {
+                  "unit": "PIXELS",
+                  "value": 32
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:3a436435d6bcca619ca03dc19e1bb6c92d5c1927,",
+                null
+              ]
+            },
+            {
+              "id": "2002:717",
+              "name": "Как продолжить",
+              "x": 0,
+              "y": 168,
+              "width": 736,
+              "height": 56,
+              "fillStyleId": "S:0f3e7a639f67cd3bda05abaf1b51307e9904a3a9,",
+              "text": [
+                "Возможно, она переехала или больше не существует.\nПродолжите поиск в одном из разделов сайта.",
+                20,
+                {
+                  "unit": "PIXELS",
+                  "value": 28
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "S:3cbbafd875741bdd6cc64c84e413de2b0b18f417,",
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "nav": {
+        "id": "2004:3836",
+        "name": "Переходы",
+        "x": 16,
+        "y": 720,
+        "width": 736,
+        "height": 770,
+        "spacing": 40,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "grid": {
+        "id": "2003:1509",
+        "name": "Список",
+        "x": 0,
+        "y": 0,
+        "width": 736,
+        "height": 520,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gridParts": [
+        {
+          "id": "2002:611",
+          "name": "Навигация · Заголовок",
+          "x": 0,
+          "y": 0,
+          "width": 736,
+          "height": 32,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+          "text": [
+            "Куда вы хотите перейти?",
+            24,
+            {
+              "unit": "PIXELS",
+              "value": 32
+            },
+            {
+              "unit": "PERCENT",
+              "value": 6
+            },
+            "S:3a436435d6bcca619ca03dc19e1bb6c92d5c1927,",
+            null
+          ]
+        },
+        {
+          "id": "2002:612",
+          "name": "Быстрые переходы · 8 разделов",
+          "x": 0,
+          "y": 56,
+          "width": 736,
+          "height": 464,
+          "spacing": 16,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "help": {
+        "id": "2002:622",
+        "name": "Помощь · Обращение в отдел веб-разработки",
+        "x": 0,
+        "y": 560,
+        "width": 736,
+        "height": 210,
+        "spacing": 48,
+        "padding": [
+          24,
+          32,
+          24,
+          32
+        ],
+        "fillStyleId": "S:ca50435ccfdc53c22b233d5345e87038e28b7f6c,"
+      },
+      "helpParts": [
+        {
+          "id": "2002:623",
+          "name": "Ссылка · Помощь веб-мастера",
+          "x": 32,
+          "y": 24,
+          "width": 672,
+          "height": 56,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,"
+        },
+        {
+          "id": "2002:624",
+          "name": "Обратиться к веб-мастеру",
+          "x": 32,
+          "y": 128,
+          "width": 400,
+          "height": 58,
+          "spacing": 10,
+          "padding": [
+            18,
+            24,
+            18,
+            24
+          ],
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "text": [
+            {
+              "id": "I2002:624;2011:876",
+              "name": "Button",
+              "x": 19,
+              "y": 18,
+              "width": 332,
+              "height": 22,
+              "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+              "text": [
+                "Обратиться к веб-мастеру",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:68f8b8f7491b5c72318b4dfc41f9278228d6b419,",
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2003:1511",
+        "name": "390",
+        "x": 5722,
+        "y": 28,
+        "width": 390,
+        "height": 2764.6328125,
+        "spacing": 16,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fillStyleId": "S:96b6e5742824212debdf16f2b26b95bd05d9aa30,"
+      },
+      "main": {
+        "id": "2003:1513",
+        "name": "Блок ошибки",
+        "x": 0,
+        "y": 128,
+        "width": 390,
+        "height": 1596,
+        "spacing": 32,
+        "padding": [
+          0,
+          16,
+          0,
+          16
+        ]
+      },
+      "hero": {
+        "id": "2003:1514",
+        "name": "Главный блок",
+        "x": 16,
+        "y": 0,
+        "width": 358,
+        "height": 540,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heroParts": [
+        {
+          "id": "2004:3631",
+          "name": "390 Vector 1",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 260
+        },
+        {
+          "id": "2003:1603",
+          "name": "Text",
+          "x": 0,
+          "y": 284,
+          "width": 358,
+          "height": 256,
+          "spacing": 12,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": [
+            {
+              "id": "2003:1604",
+              "name": "Ошибка 404",
+              "x": 0,
+              "y": 0,
+              "width": 358,
+              "height": 20,
+              "fillStyleId": "S:eec36412e313b263e7a085c9ddd5d424fad5efa1,",
+              "text": [
+                "ОШИБКА 404 · СТРАНИЦА НЕ НАЙДЕНА",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "S:b36f41fde98962661db821b35174c868588ad7fe,",
+                null
+              ]
+            },
+            {
+              "id": "2003:1605",
+              "name": "Заголовок · Концепция Ломоносова",
+              "x": 0,
+              "y": 32,
+              "width": 358,
+              "height": 140,
+              "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+              "text": [
+                "Даже Михаил Васильевич\nне смог разглядеть эту страницу в подзорную трубу",
+                20,
+                {
+                  "unit": "PIXELS",
+                  "value": 28
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:e894113cfe76d5efa1bdb48d50d201b3a5827dbe,",
+                null
+              ]
+            },
+            {
+              "id": "2003:1606",
+              "name": "Как продолжить",
+              "x": 0,
+              "y": 184,
+              "width": 358,
+              "height": 72,
+              "fillStyleId": "S:0f3e7a639f67cd3bda05abaf1b51307e9904a3a9,",
+              "text": [
+                "Возможно, она переехала или больше не существует. Продолжите поиск в одном из разделов сайта.",
+                16,
+                {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "S:68f77f7624fee8a5bdd0979c0c68c7eda1f410c3,",
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "nav": {
+        "id": "2004:3837",
+        "name": "Переходы",
+        "x": 16,
+        "y": 572,
+        "width": 358,
+        "height": 1024,
+        "spacing": 32,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "grid": {
+        "id": "2003:1607",
+        "name": "Список",
+        "x": 0,
+        "y": 0,
+        "width": 358,
+        "height": 796,
+        "spacing": 24,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gridParts": [
+        {
+          "id": "2003:1608",
+          "name": "Навигация · Заголовок",
+          "x": 0,
+          "y": 0,
+          "width": 358,
+          "height": 48,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,",
+          "text": [
+            "Куда вы хотите перейти?",
+            16,
+            {
+              "unit": "PIXELS",
+              "value": 24
+            },
+            {
+              "unit": "PERCENT",
+              "value": 6
+            },
+            "S:77656eec7afb630669386c8cf6e096fe3c872d96,",
+            null
+          ]
+        },
+        {
+          "id": "2003:1609",
+          "name": "Быстрые переходы · 8 разделов",
+          "x": 0,
+          "y": 72,
+          "width": 358,
+          "height": 724,
+          "spacing": 12,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "help": {
+        "id": "2003:1619",
+        "name": "Помощь · Обращение в отдел веб-разработки",
+        "x": 0,
+        "y": 828,
+        "width": 358,
+        "height": 196,
+        "spacing": 24,
+        "padding": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "fillStyleId": "S:ca50435ccfdc53c22b233d5345e87038e28b7f6c,"
+      },
+      "helpParts": [
+        {
+          "id": "2003:1620",
+          "name": "Ссылка · Помощь веб-мастера",
+          "x": 16,
+          "y": 16,
+          "width": 326,
+          "height": 60,
+          "fillStyleId": "S:a194cef34f449a2f1ffa0358b0020888ea58747b,"
+        },
+        {
+          "id": "2003:1621",
+          "name": "Обратиться к веб-мастеру",
+          "x": 16,
+          "y": 100,
+          "width": 326,
+          "height": 80,
+          "spacing": 10,
+          "padding": [
+            18,
+            24,
+            18,
+            24
+          ],
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "text": [
+            {
+              "id": "I2003:1621;2011:876",
+              "name": "Button",
+              "x": 24,
+              "y": 18,
+              "width": 248,
+              "height": 44,
+              "fillStyleId": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+              "text": [
+                "Обратиться к веб-мастеру",
+                14,
+                {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                {
+                  "unit": "PERCENT",
+                  "value": 6
+                },
+                "S:68f8b8f7491b5c72318b4dfc41f9278228d6b419,",
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "nodeId": "1:918",
+      "state": "default",
+      "component": "Быстрый переход",
+      "background": "#ffffff",
+      "foreground": "#0b2d4e"
+    },
+    {
+      "nodeId": "3:376",
+      "state": "hover",
+      "component": "Быстрый переход",
+      "background": "#00aeef",
+      "foreground": "#edf4fa"
+    },
+    {
+      "nodeId": "1:297",
+      "state": "default",
+      "component": "Основная кнопка L",
+      "background": "#0b2d4e",
+      "foreground": "#ffffff"
+    },
+    {
+      "nodeId": "1:301",
+      "state": "hover",
+      "component": "Основная кнопка L",
+      "background": "#00aeef",
+      "foreground": "#ffffff"
+    },
+    {
+      "nodeId": "1:305",
+      "state": "pressed",
+      "component": "Основная кнопка L",
+      "background": "#234260",
+      "foreground": "#ffffff"
+    }
+  ]
+}

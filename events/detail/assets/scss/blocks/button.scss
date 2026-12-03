@@ -2,90 +2,62 @@
 @use "../_mixins" as *;
 
 .button {
-  display: flex;
-  justify-content: center;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   gap: 10px;
-  padding: 13px 14px;
+  padding: 14px 16px;
   border: 0;
   border-radius: 4px;
   font-family: var(--events-display);
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 16px;
+  font-weight: var(--events-regular);
+  font-size: var(--events-button-size);
+  line-height: var(--events-button-line);
+  letter-spacing: 0.06em;
+  text-align: center;
   transition:
-    background-color 160ms,
-    color 160ms;
+    background-color 300ms ease-in-out,
+    color 300ms ease-in-out;
 }
-
-.button--reset {
-  padding: 11px 14px;
-  background-color: #ffffff;
-  &:hover {
-    background-color: rgba(0, 174, 239, 0.1);
-    color: #00aeef;
-  }
-}
-
 .button--white {
-  align-self: flex-start;
-  padding: 14px 16px;
-  background-color: #fff;
-  color: #0b2d4e;
-  font-size: 14px;
-  line-height: 22px;
-  letter-spacing: 0.84px;
-  &:hover {
-    background-color: #00aeef;
-    color: #fff;
-  }
-  &:active {
-    background-color: #008fc5;
-    color: #fff;
-  }
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-white-white-100);
 }
-
-.button--submit {
-  width: 100%;
-  padding: 18px 24px;
-  background-color: #ffffff;
-  color: #0b2d4e;
-  font-size: 16px;
-  line-height: 1;
-  &:hover {
-    background-color: #00aeef;
-    color: #ffffff;
-  }
-  &:active {
-    background-color: #008fc5;
-  }
-  &:disabled {
-    cursor: wait;
-    background-color: #ffffff;
-    opacity: 0.8;
-    color: #0b2d4e;
-  }
-}
-.button--form-submit {
-  margin-top: 8px;
-}
-
-// Поправка метрик HS Luna: видимая надпись Figma на 3px ниже при том же line-box.
 .button__text {
   position: relative;
   top: 3px;
 }
-
+.button--white:hover,
+.button--white:active {
+  color: var(--main-white-white-100);
+  background-color: var(--events-secondary-hover);
+}
+.button--accent {
+  padding: 18px 24px;
+  color: var(--color-surface-white);
+  background-color: var(--color-brand-accent);
+  font-size: var(--events-button-large-size);
+  line-height: var(--events-button-large-line);
+}
+.button--accent:hover {
+  background-color: var(--main-accent-accent-100);
+}
+.button--accent:active {
+  background-color: var(--main-blue-blue-90);
+}
 @include breakpoint($bp-576) {
-  .button--question {
-    padding: 11px 14px;
-  }
   .button--white {
-    align-self: stretch;
+    width: 100%;
   }
-  .button--submit {
-    padding: 18px 24px;
-    font-size: 12px;
-    font-weight: 400;
+  .button--accent {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: var(--events-button-size);
+    line-height: var(--events-button-line);
+  }
+  .button--accent:hover,
+  .button--accent:active {
+    background-color: var(--events-secondary-hover);
   }
 }

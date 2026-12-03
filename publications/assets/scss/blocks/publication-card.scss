@@ -1,0 +1,146 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.publication-card {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  padding: var(--spacing-24, 24px);
+  border-radius: var(--spacing-4, 4px);
+  background-color: var(--main-white-white-100);
+}
+
+.publication-card__content {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.publication-card__title {
+  @include display-type(24px, 32px);
+  // По review-glyph-measurements.json верх глифов в браузере выше эталона на 4px.
+  position: relative;
+  top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.publication-card__metadata {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px 24px;
+}
+
+.publication-card__datum {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.publication-card__authors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  min-width: 0;
+}
+
+.publication-card__authors
+  > .publication-card__datum
+  + .publication-card__datum
+  .publication-card__label {
+  visibility: hidden;
+}
+
+.publication-card__datum--author:has(+ .publication-card__datum--author:not([hidden]))
+  .publication-card__value::after {
+  content: ",";
+}
+
+.publication-card__label {
+  color: var(--main-blue-blue-70);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.publication-card__value {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  overflow-wrap: anywhere;
+}
+
+.publication-card__details {
+  flex: 0 0 230px;
+  width: 230px;
+}
+
+@include breakpoint($bp-1200) {
+  .publication-card {
+    gap: 24px;
+  }
+
+  .publication-card__details {
+    flex-basis: 200px;
+    width: 200px;
+  }
+}
+
+@include breakpoint($bp-992) {
+  .publication-card__authors {
+    display: contents;
+  }
+
+  .publication-card__authors
+    > .publication-card__datum
+    + .publication-card__datum
+    .publication-card__label {
+    visibility: visible;
+  }
+
+  .publication-card__datum--author:has(+ .publication-card__datum--author:not([hidden]))
+    .publication-card__value::after {
+    content: none;
+  }
+
+  .publication-card {
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .publication-card__title {
+    @include display-type(20px, 28px);
+  }
+
+  .publication-card__metadata {
+    gap: 16px;
+  }
+
+  .publication-card__datum--author {
+    flex: 0 0 128px;
+  }
+
+  .publication-card__datum--journal {
+    flex: 0 0 75px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .publication-card {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .publication-card__title {
+    @include display-type(16px, 24px);
+  }
+
+  .publication-card__details {
+    flex-basis: auto;
+    width: 230px;
+  }
+}

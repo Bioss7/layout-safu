@@ -109,3 +109,23 @@ test("исходники детальной научной услуги разр
     validateComponentMetadata({ files: ["science-services/private/secret.json"] }),
   );
 });
+
+test("исходники детальной ПроСАФУ разрешены только внутри страницы", () => {
+  const file = "events/pro-safu/detail/assets/scss/blocks/hero.scss";
+  assert.deepEqual(validateComponentMetadata({ files: [file] }).files, [file]);
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["events/pro-safu/detail/../../secret.json"] }),
+  );
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["events/pro-safu/private/assets/secret.json"] }),
+  );
+});
+
+test("скрипты детальной программы разрешены только внутри её ресурсов", () => {
+  const file = "programs/detail/assets/js/hero-variants.js";
+  assert.deepEqual(validateComponentMetadata({ files: [file] }).files, [file]);
+  assert.throws(() => validateComponentMetadata({ files: ["programs/detail/../../secret.json"] }));
+  assert.throws(() =>
+    validateComponentMetadata({ files: ["programs/private/assets/js/secret.js"] }),
+  );
+});

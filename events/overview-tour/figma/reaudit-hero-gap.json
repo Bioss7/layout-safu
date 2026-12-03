@@ -1,0 +1,51 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "date": "2026-12-02",
+  "sourceNodes": [
+    {
+      "id": "2069:4678",
+      "name": "Tags",
+      "parent": "2069:4677",
+      "box": [
+        16,
+        16,
+        326,
+        76
+      ]
+    },
+    {
+      "id": "2069:4690",
+      "name": "Text",
+      "parent": "2069:4677",
+      "box": [
+        16,
+        108,
+        326,
+        344
+      ]
+    },
+    {
+      "id": "2069:4693",
+      "name": "InfoButton",
+      "parent": "2069:4677",
+      "box": [
+        16,
+        468,
+        326,
+        274
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "selector": ".hero__copy",
+      "sourceKind": "Computed for an HTML-only wrapper, not a Figma node property",
+      "formula": "Text2069:4690.y108 - (Tags2069:4678.y16 +height76) =16"
+    },
+    {
+      "selector": ".hero__content",
+      "sourceKind": "Direct parent gap and verified neighbor interval",
+      "formula": "InfoButton2069:4693.y468 - (Text2069:4690.y108+height344)=16"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-03",
+  "nodeId": "2729:16581",
+  "sources": ["get_design_context", "get_metadata", "get_variable_defs", "get_screenshot"],
+  "geometry": {
+    "method": "get_metadata, node-local coordinates",
+    "width": 60,
+    "height": 60,
+    "icon": { "nodeId": "2729:16587", "x": 18, "y": 18, "width": 24, "height": 24 }
+  },
+  "appearance": {
+    "method": "Generated MCP representation; direct Plugin API unavailable",
+    "padding": 18,
+    "cornerRadius": 4,
+    "background": "rgba(255,255,255,0.5)",
+    "shadow": "1px 1px 4px 0 rgba(11,45,78,0.15)",
+    "iconStyle": "Main/Blue/Blue 100",
+    "iconColor": "#0B2D4E",
+    "asset": "../../img/back-to-top/arrow-up.svg"
+  },
+  "cssMappings": {
+    "Main/Blue/Blue 100": "--main-blue-blue-100",
+    "rgba(255,255,255,0.5)": "--main-white-white--500-opacity"
+  },
+  "cssNameSource": "Existing project tokens; blue style name and value confirmed by get_variable_defs; white token matched by generated value",
+  "limitations": [
+    "use_figma read-only request rejected: Full seat required",
+    "Bound variables, named geometry/effect styles and component hover/pressed states cannot be inspected",
+    "Hover and active retain the confirmed default appearance"
+  ],
+  "behaviorSource": "User-approved plan: all public pages; threshold scrollY >= innerHeight; fixed bottom-right; 24px gap, 16px at <=768px; stop above complete footer; smooth scroll unless reduced motion",
+  "verification": {
+    "date": "2026-12-03",
+    "command": "node tools/check-back-to-top.mjs",
+    "publicPages": 30,
+    "widths": [1920, 1400, 993, 992, 769, 768, 767, 576, 390, 320],
+    "geometryTolerancePx": 1,
+    "measurements": "../../../screenshots/back-to-top/measurements.json",
+    "screenshots": [
+      "../../../screenshots/back-to-top/1920-button.png",
+      "../../../screenshots/back-to-top/1920-footer.png",
+      "../../../screenshots/back-to-top/390-button.png",
+      "../../../screenshots/back-to-top/390-footer.png"
+    ],
+    "result": "Passed: threshold, footer expanded/collapsed, orientations, keyboard, reduced motion, short page, no page errors; button and footer screenshots visually inspected against Figma reference",
+    "additionalChecks": "pnpm build; 14 project-data/typograf/cookie tests; 4 built-asset tests"
+  }
+}

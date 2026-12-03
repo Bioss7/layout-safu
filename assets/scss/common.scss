@@ -1,11 +1,15 @@
 @use "./vars";
+@use "./mixins";
 @use "./fonts";
 @use "./blocks/header";
 @use "./blocks/header-panels";
 @use "./blocks/search-input";
+@use "./blocks/header-search";
 @use "./blocks/footer";
 @use "./blocks/site-frame";
 @use "./blocks/container";
+@use "./blocks/cookie-banner";
+@use "./blocks/back-to-top";
 
 :is(.header, .header-panels, .footer) {
   font-family: var(--font-family);
@@ -16,7 +20,17 @@
 
 .header--overlay {
   position: absolute;
+  background-color: var(--main-white-white-700-opacity);
+}
+
+.header--overlay.header--search-open {
   background-color: var(--main-white-white-100);
+}
+
+@include mixins.breakpoint(vars.$bp-1200) {
+  .header--overlay {
+    background-color: var(--main-white-white-100);
+  }
 }
 
 .header--overlay.header--open {
@@ -25,7 +39,7 @@
 }
 
 .header--overlay.header--open.header--menu-open {
-  background-color: transparent;
+  background-color: var(--main-white-white-700-opacity);
 }
 
 .skip-link {

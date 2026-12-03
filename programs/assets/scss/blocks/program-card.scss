@@ -1,266 +1,271 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
 .program-card {
-  background-color: white;
-  border: 1px solid #ffffff33;
-  border-radius: 4px;
   padding: 24px;
+  background-color: var(--programs-white);
+  box-shadow: var(--programs-shadow);
 }
-
 .program-card__top {
   display: flex;
   align-items: center;
   gap: 16px;
   margin-bottom: 16px;
 }
-
 .program-card__category {
-  background-image: linear-gradient(100deg, #3d60c4, #889dd7);
-  color: white;
+  max-width: 100%;
   padding: 8px 10px;
   border-radius: 4px;
+  background-image: var(--programs-category-engineering);
+  color: var(--programs-white);
   font-size: 12px;
-  line-height: 1.4;
+  line-height: 17px;
   font-weight: 600;
-  max-width: 100%;
 }
-
 .program-card__category--humanities {
-  background-image: linear-gradient(100deg, #ff8109, #ffc736);
+  background-image: var(--programs-category-humanities);
 }
-
+.program-card__category--agriculture {
+  background-image: var(--programs-category-agriculture);
+}
+.program-card__category--society {
+  background-image: var(--programs-category-society);
+}
+.program-card__category--math {
+  background-image: var(--programs-category-math);
+}
+.program-card__category--health {
+  background-image: var(--programs-category-health);
+}
 .program-card__accreditation {
   display: flex;
   align-items: center;
   gap: 8px;
   margin-left: auto;
-  color: #0b2d4e80;
-  font-size: 12px;
-  line-height: 18px;
-}
-
-.program-card__save {
-  width: 32px;
-  height: 32px;
-  padding: 8px;
-  background-color: #00aeef1a;
-  flex-shrink: 0;
-}
-
-.program-card__save[aria-pressed="true"] img {
-  transform: rotate(45deg);
-}
-
-.program-card__body {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 372px;
-  gap: 40px;
-  align-items: center;
-}
-
-.program-card__direction {
+  color: var(--programs-muted);
   font-size: 14px;
-  line-height: 1.6;
-  color: #0b2d4e80;
-  margin-bottom: 12px;
+  line-height: 20px;
+  font-weight: 400;
 }
-
+.program-card__accreditation-icon {
+  position: relative;
+  flex: 0 0 12px;
+  width: 12px;
+  height: 12px;
+}
+.program-card__accreditation-icon img {
+  position: absolute;
+  left: -1px;
+  top: -1px;
+  max-width: none;
+}
+.program-card__body {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.program-card__content {
+  flex: 1;
+  min-width: 0;
+}
+.program-card__direction {
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--programs-muted);
+}
 .program-card__title {
   font-size: 20px;
   font-weight: 600;
   line-height: 28px;
 }
-
 .program-card__profile {
-  margin-top: 18px;
-  color: #0b2d4eb3;
-  font-size: 14px;
-  line-height: 1.6;
+  margin-top: 20px;
+  color: var(--navy);
+  font-size: 16px;
+  line-height: 26px;
+}
+.program-card__profile p {
+  color: var(--programs-secondary);
 }
 
 .program-card__profile-title {
-  font-family: var(--display);
-  font-size: 14px;
-  font-weight: normal;
-  font-style: normal;
-  font-variant: normal;
-  font-stretch: normal;
-  line-height: 1;
   margin: 0 0 12px;
+  font-family: Montserrat, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 14px;
 }
-
 .program-card__exams {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
   margin-top: 24px;
 }
-
 .program-card__tags {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
   font-size: 14px;
-  color: #0b2d4eb3;
+  line-height: 22px;
+  color: var(--programs-secondary);
 }
-
 .program-card__tag {
-  background-color: #0b2d4e1a;
-  color: var(--navy);
-  border-radius: 4px;
   padding: 3px 10px;
+  border-radius: 4px;
+  background-color: var(--programs-field-border);
+  color: var(--navy);
   font-size: 12px;
   line-height: 18px;
   font-weight: 500;
 }
-
 .program-card__tag--choice {
-  background-color: #00aeef33;
+  background-color: var(--programs-chip);
 }
-
 .program-card__facts {
   display: flex;
+  flex: 0 0 376px;
   flex-direction: column;
+  align-items: stretch;
   gap: 8px;
-  align-self: start;
-  background-color: #00aeef1a;
-  padding: 20px;
+  padding: 16px;
   border-radius: 4px;
+  background-color: var(--programs-panel);
   font-size: 16px;
   line-height: 20px;
   font-weight: 500;
 }
-
 .program-card__fact {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
   align-items: center;
+  gap: 6px;
+  min-height: 40px;
   padding-block: 4px;
 }
-
 .program-card__value {
   display: inline-block;
-  color: var(--accent);
-  background-color: #00aeef1a;
+  padding: 4px 10px;
   border-radius: 40px;
-  padding: 6px 12px;
+  color: var(--accent);
+  background-color: var(--programs-panel);
   white-space: nowrap;
+}
+.program-card__fact:last-child {
+  flex-wrap: nowrap;
+}
+.program-card__fact-label {
+  flex-shrink: 0;
+  width: 222px;
+}
+.program-card__fact:last-child .program-card__value {
+  flex-shrink: 0;
 }
 
 .program-card__quota-toggle {
   display: flex;
-  gap: 6px;
   align-items: center;
   flex-wrap: wrap;
+  gap: 6px;
+  min-height: 40px;
+  padding-block: 4px;
   cursor: pointer;
   list-style: none;
 }
-
+.program-card__quota-toggle::-webkit-details-marker {
+  display: none;
+}
+.program-card__quota-icon {
+  width: 24px;
+  height: 24px;
+}
 .program-card__quotas[open] .program-card__quota-icon {
   transform: rotate(180deg);
 }
-
 .program-card__quota-description {
+  margin-top: 8px;
   font-size: 12px;
   line-height: 18px;
-  margin-top: 8px;
 }
-
 .program-card__quota-value {
   color: var(--accent);
 }
-
-.program-card--related {
-  min-width: 0;
-}
-
-.program-card--related:nth-child(2) .program-card__category {
-  background-image: linear-gradient(90deg, #d7e15a, #48b749);
-}
-
-.program-card--related:nth-child(3) {
-  display: none;
-}
-
-.program-card__body--related {
-  grid-template-columns: minmax(0, 1fr) 372px;
-}
-
-@media (max-width: 1450px) {
+@include breakpoint($bp-1400) {
+  .program-card__fact-label {
+    width: 194px;
+  }
   .program-card__body {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 24px;
   }
-
   .program-card__facts {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    flex: auto;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: 8px 16px;
+    font-size: 14px;
+    line-height: 22px;
   }
-
-  .program-card__accreditation {
-    max-width: 230px;
+  .program-card__fact,
+  .program-card__quotas {
+    flex: 0 0 calc(50% - 8px);
+    min-width: 0;
   }
-
-  .program-card__body--related {
-    grid-template-columns: minmax(0, 1fr) 372px;
-  }
-}
-
-@media (max-width: 1100px) {
-  .program-card__body--related {
-    grid-template-columns: 1fr;
+  .program-card__fact,
+  .program-card__quota-toggle {
+    min-height: 38px;
   }
 }
-
-@media (max-width: 600px) {
+@include breakpoint($bp-992) {
+  .program-card__profile {
+    margin-top: 18px;
+  }
   .program-card {
     padding: 16px;
   }
-
   .program-card__top {
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-bottom: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
   }
-
+  .program-card__accreditation {
+    margin-left: 0;
+    font-size: 12px;
+    line-height: 18px;
+  }
+  .program-card__profile {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .program-card__direction {
+    margin-bottom: 12px;
+  }
+}
+@include breakpoint($bp-576) {
+  .program-card__fact-label {
+    max-width: calc(100vw - 196px);
+  }
   .program-card__category {
-    flex: 1;
-    min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-
-  .program-card__save {
-    order: 1;
-  }
-
-  .program-card__accreditation {
-    order: 2;
-    width: 100%;
-    max-width: none;
-    margin-left: 0;
-  }
-
   .program-card__facts {
-    display: flex;
-    padding: 16px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .program-card__fact,
+  .program-card__quotas {
+    flex: auto;
+  }
+  .program-card__exams {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .program-card__profile {
+    margin-top: 18px;
     font-size: 14px;
-    line-height: 1.6;
-  }
-
-  .program-card__value {
-    padding: 4px 10px;
-  }
-}
-
-@media (max-width: 460px) {
-  .program-card--related:nth-child(3) {
-    display: block;
-  }
-
-  .program-card--related:nth-child(3) .program-card__category {
-    background-image: linear-gradient(90deg, #e02b37, #fd5c60);
+    line-height: 22px;
   }
 }

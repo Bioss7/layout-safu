@@ -1,9 +1,26 @@
 @forward "./chrome-vars";
 
 :root {
-  --navy: #0b2d4e;
+  --brand-navy: #0b2d4e;
+  --navy: var(--brand-navy);
   --accent: #00aeef;
   --canvas: #f2fbfe;
-  --gutter: clamp(16px, 5.208333vw, 100px);
+  --gutter: max(16px, calc((100vw - 1720px) / 2));
   --display: "HS Luna", Montserrat, sans-serif;
+  --programs-title-font: "Unbounded", sans-serif;
+  --programs-white: #fff;
+  --programs-field-bg: rgba(11, 45, 78, 0.05);
+  --programs-field-border: rgba(11, 45, 78, 0.1);
+  --programs-muted: rgba(11, 45, 78, 0.5);
+  --programs-secondary: rgba(11, 45, 78, 0.7);
+  --programs-panel: rgba(0, 174, 239, 0.1);
+  --programs-chip: rgba(0, 174, 239, 0.2);
+  --programs-open: #edf4fa;
+  --programs-shadow: 3px 3px 0 #000;
+  --programs-category-engineering: linear-gradient(90deg, #3d60c4, #889dd7);
+  --programs-category-humanities: linear-gradient(90deg, #ff8109, #ffc736);
+  --programs-category-agriculture: linear-gradient(90deg, #d7e15a, #48b749);
+  --programs-category-society: linear-gradient(90deg, #ff532f, #f0961a);
+  --programs-category-math: linear-gradient(90deg, #e02b37, #fd5c60);
+  --programs-category-health: linear-gradient(90deg, #03f0a0, #00cee6);
 }

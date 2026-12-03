@@ -19,6 +19,24 @@ body {
   display: flex;
   gap: 24px;
 }
+.service--catalog {
+  max-width: none;
+  padding: clamp(16px, 2vw, 32px);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.service--catalog h1 {
+  margin-block: 20px 12px;
+  font-size: clamp(26px, 3vw, 36px);
+}
+.catalog-total {
+  margin-block: 16px;
+  font-size: 16px;
+}
+.catalog-total strong {
+  color: #075a9c;
+  font-size: 24px;
+}
 a {
   color: #075a9c;
   transition: color 160ms;
@@ -42,13 +60,11 @@ h2 {
 section {
   padding-block: 32px;
 }
-.catalog,
 .metrics {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
 }
-.catalog__card,
 .metric {
   flex: 1 1 260px;
   padding: 24px;
@@ -60,7 +76,60 @@ section {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #c2d7e8;
+  background-color: white;
+  border-radius: 8px;
+  direction: ltr;
+  overflow-wrap: anywhere;
+}
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 12px;
+  direction: ltr;
+}
+.catalog__card h2 {
+  font-size: 18px;
+  line-height: 1.3;
+}
+.catalog__number {
+  color: #075a9c;
+  font-size: 14px;
+  font-weight: 700;
+}
+.catalog__dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+  font-size: 12px;
+}
+.catalog__dates dt {
+  font-size: inherit;
+}
+.catalog__dates dd {
+  margin: 2px 0 0;
+}
+.catalog-remarks {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #c2d7e8;
+  border-radius: 8px;
+  background-color: white;
+}
+.catalog-remarks summary {
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+}
+.catalog-remarks summary:hover {
+  color: #007ca9;
+}
+.catalog-remarks summary:active {
+  color: #173654;
 }
 .catalog__card h2,
 .catalog__card p {

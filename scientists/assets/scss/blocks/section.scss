@@ -1,0 +1,32 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.section--hero {
+  // В кадре 926:1577 хлебные крошки начинаются через 42px после шапки.
+  padding-block: 42px 77px;
+}
+
+.section--catalog {
+  padding-block: 60px 56px;
+}
+
+@include breakpoint($bp-768) {
+  // В макете каталога 926:1651 поля по 32px при ширине 768px.
+  .container--scientists {
+    width: calc(100% - 64px);
+  }
+
+  .section--hero {
+    padding-block: 24px 48px;
+  }
+
+  .section--catalog {
+    padding-block: 32px 48px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .container--scientists {
+    width: calc(100% - 32px);
+  }
+}

@@ -1,0 +1,2560 @@
+{
+  "id": "16:4033",
+  "name": "768 / Баннер / Здравоохранение и медицинские науки",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 768,
+  "height": 758,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "paddingRight": 0,
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "layoutWrap": "NO_WRAP",
+  "fills": [],
+  "strokes": [],
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "effects": [],
+  "opacity": 1,
+  "blendMode": "PASS_THROUGH",
+  "cornerRadius": 0,
+  "clipsContent": false,
+  "relativeTransform": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "boundVariables": {},
+  "fillStyleId": "",
+  "strokeStyleId": "",
+  "effectStyleId": "",
+  "children": [
+    {
+      "id": "16:4034",
+      "name": "Фон и описание программы",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 758,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutWrap": "NO_WRAP",
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "scaleMode": "FILL",
+          "scalingFactor": 1,
+          "rotation": 0,
+          "filters": {
+            "exposure": 0,
+            "contrast": 0,
+            "saturation": 0,
+            "temperature": 0,
+            "tint": 0,
+            "highlights": 0,
+            "shadows": 0
+          },
+          "imageTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "imageHash": "bafadebbc6ca70ce7263159b905526b713dbfab8"
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "effects": [],
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "cornerRadius": 0,
+      "clipsContent": false,
+      "relativeTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "boundVariables": {},
+      "fillStyleId": "",
+      "strokeStyleId": "",
+      "effectStyleId": "",
+      "children": [
+        {
+          "id": "16:4035",
+          "name": "Header",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 112,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 50,
+          "paddingBottom": 16,
+          "paddingLeft": 24,
+          "paddingRight": 24,
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "layoutWrap": "NO_WRAP",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "effects": [
+            {
+              "type": "GLASS",
+              "visible": true,
+              "radius": 10,
+              "boundVariables": {},
+              "refraction": 0.800000011920929,
+              "depth": 20,
+              "lightAngle": -45,
+              "lightIntensity": 0.800000011920929,
+              "dispersion": 0.5,
+              "splay": 0
+            },
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "radius": 20,
+              "boundVariables": {},
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987,
+                "a": 0.20000000298023224
+              },
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": false
+            }
+          ],
+          "opacity": 1,
+          "blendMode": "PASS_THROUGH",
+          "cornerRadius": 0,
+          "clipsContent": false,
+          "relativeTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "boundVariables": {},
+          "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+          "strokeStyleId": "",
+          "effectStyleId": "",
+          "sharedShell": true
+        },
+        {
+          "id": "16:4036",
+          "name": "Breadcrumbs",
+          "type": "INSTANCE",
+          "x": 24,
+          "y": 144,
+          "width": 720,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "layoutWrap": "WRAP",
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "effects": [],
+          "opacity": 1,
+          "blendMode": "PASS_THROUGH",
+          "cornerRadius": 0,
+          "clipsContent": false,
+          "relativeTransform": [
+            [
+              1,
+              0,
+              24
+            ],
+            [
+              0,
+              1,
+              144
+            ]
+          ],
+          "boundVariables": {},
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "effectStyleId": "",
+          "children": [
+            {
+              "id": "I16:4036;4:6199",
+              "name": "Link",
+              "type": "INSTANCE",
+              "x": 0,
+              "y": 0,
+              "width": 73,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "CENTER",
+              "counterAxisAlignItems": "CENTER",
+              "layoutWrap": "NO_WRAP",
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": false,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "I16:4036;4:6199;4:6193",
+                  "name": "Link",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 8,
+                  "width": 73,
+                  "height": 24,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "strokeAlign": "OUTSIDE",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      8
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                  "fontName": {
+                    "family": "Montserrat",
+                    "style": "Medium",
+                    "variationSettings": {
+                      "wght": 500
+                    }
+                  },
+                  "fontSize": 16,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 24
+                  },
+                  "letterSpacing": {
+                    "unit": "PERCENT",
+                    "value": 6
+                  },
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "text": "Главная"
+                }
+              ]
+            },
+            {
+              "id": "I16:4036;4:6200",
+              "name": "Icon / chevron-right",
+              "type": "INSTANCE",
+              "x": 81,
+              "y": 8,
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutWrap": "NO_WRAP",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": false,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": true,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  81
+                ],
+                [
+                  0,
+                  1,
+                  8
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "I16:4036;4:6200;2011:1210",
+                  "name": "Icon (Stroke)",
+                  "type": "VECTOR",
+                  "x": 8.000075340270996,
+                  "y": 5.000075340270996,
+                  "width": 7.99984884262085,
+                  "height": 13.999849319458008,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 0.699999988079071,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 2,
+                  "strokeAlign": "CENTER",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "cornerRadius": 0,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      8.000075340270996
+                    ],
+                    [
+                      0,
+                      1,
+                      5.000075340270996
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": ""
+                }
+              ]
+            },
+            {
+              "id": "I16:4036;4:6201",
+              "name": "Link",
+              "type": "INSTANCE",
+              "x": 113,
+              "y": 0,
+              "width": 111,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "CENTER",
+              "counterAxisAlignItems": "CENTER",
+              "layoutWrap": "NO_WRAP",
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": false,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  113
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "I16:4036;4:6201;4:6193",
+                  "name": "Link",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 8,
+                  "width": 111,
+                  "height": 24,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "strokeAlign": "OUTSIDE",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      8
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "textStyleId": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+                  "fontName": {
+                    "family": "Montserrat",
+                    "style": "Medium",
+                    "variationSettings": {
+                      "wght": 500
+                    }
+                  },
+                  "fontSize": 16,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 24
+                  },
+                  "letterSpacing": {
+                    "unit": "PERCENT",
+                    "value": 6
+                  },
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "text": "Абитуриент"
+                }
+              ]
+            },
+            {
+              "id": "I16:4036;4:6202",
+              "name": "Icon / chevron-right",
+              "type": "INSTANCE",
+              "x": 232,
+              "y": 8,
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutWrap": "NO_WRAP",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": false,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": true,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  232
+                ],
+                [
+                  0,
+                  1,
+                  8
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "I16:4036;4:6202;2011:1210",
+                  "name": "Icon (Stroke)",
+                  "type": "VECTOR",
+                  "x": 8.000075340270996,
+                  "y": 5.000075340270996,
+                  "width": 7.99984884262085,
+                  "height": 13.999849319458008,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 2,
+                  "strokeAlign": "CENTER",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "cornerRadius": 0,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      8.000075340270996
+                    ],
+                    [
+                      0,
+                      1,
+                      5.000075340270996
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": ""
+                }
+              ]
+            },
+            {
+              "id": "I16:4036;4:6203",
+              "name": "Link",
+              "type": "INSTANCE",
+              "x": 264,
+              "y": 0,
+              "width": 159,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "CENTER",
+              "counterAxisAlignItems": "CENTER",
+              "layoutWrap": "NO_WRAP",
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": false,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  264
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "I16:4036;4:6203;48:25349",
+                  "name": "Link",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 8,
+                  "width": 159,
+                  "height": 24,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "strokeAlign": "OUTSIDE",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      8
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "textStyleId": "S:8de3784569034e72910a9a2b93da8fe7e01aaf97,48:2",
+                  "fontName": {
+                    "family": "Montserrat",
+                    "style": "SemiBold",
+                    "variationSettings": {
+                      "wght": 600
+                    }
+                  },
+                  "fontSize": 16,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 24
+                  },
+                  "letterSpacing": {
+                    "unit": "PERCENT",
+                    "value": 0
+                  },
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "text": "Каталог программ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16:4037",
+          "name": "Название и описание",
+          "type": "FRAME",
+          "x": 24,
+          "y": 208,
+          "width": 720,
+          "height": 516,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutWrap": "NO_WRAP",
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "effects": [],
+          "opacity": 1,
+          "blendMode": "PASS_THROUGH",
+          "cornerRadius": 0,
+          "clipsContent": false,
+          "relativeTransform": [
+            [
+              1,
+              0,
+              24
+            ],
+            [
+              0,
+              1,
+              208
+            ]
+          ],
+          "boundVariables": {},
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "effectStyleId": "",
+          "children": [
+            {
+              "id": "16:4038",
+              "name": "Title",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutWrap": "NO_WRAP",
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": false,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "16:4039",
+                  "name": "ПЕДАГОГИЧЕСКОЕ ОБРАЗОВАНИЕ ( С ДВУМЯ ПРОФИЛЯМИ ПОДГОТОВИКИ)",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 0,
+                  "width": 720,
+                  "height": 80,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "strokeAlign": "OUTSIDE",
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "visible": true,
+                      "radius": 0,
+                      "boundVariables": {},
+                      "color": {
+                        "r": 0,
+                        "g": 0,
+                        "b": 0,
+                        "a": 1
+                      },
+                      "offset": {
+                        "x": 2,
+                        "y": 2
+                      },
+                      "spread": 0,
+                      "blendMode": "NORMAL",
+                      "showShadowBehindNode": false
+                    }
+                  ],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "textStyleId": "S:ea60bc524ab87a8c105fd14e95c6f85e0122f806,2929:344",
+                  "fontName": {
+                    "family": "Unbounded",
+                    "style": "ExtraBold",
+                    "variationSettings": {
+                      "wght": 800
+                    }
+                  },
+                  "fontSize": 28,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 40
+                  },
+                  "letterSpacing": {
+                    "unit": "PERCENT",
+                    "value": 0
+                  },
+                  "textAutoResize": "HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "text": "ПЕДАГОГИЧЕСКОЕ ОБРАЗОВАНИЕ ( С ДВУМЯ ПРОФИЛЯМИ ПОДГОТОВИКИ)"
+                }
+              ]
+            },
+            {
+              "id": "16:4040",
+              "name": "Event tag",
+              "type": "FRAME",
+              "x": 0,
+              "y": 96,
+              "width": 326,
+              "height": 72,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 12,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "CENTER",
+              "counterAxisAlignItems": "MIN",
+              "layoutWrap": "NO_WRAP",
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [
+                {
+                  "type": "BACKGROUND_BLUR",
+                  "visible": true,
+                  "radius": 141.53004455566406,
+                  "boundVariables": {},
+                  "blurType": "NORMAL"
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "radius": 0,
+                  "boundVariables": {},
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 0.10000000149011612
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": -5.6612019538879395
+                  },
+                  "spread": 0,
+                  "blendMode": "NORMAL"
+                }
+              ],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": false,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  96
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "16:4041",
+                  "name": "Профиль",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 0,
+                  "width": 60,
+                  "height": 20,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1.4153004884719849,
+                  "strokeAlign": "OUTSIDE",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "S:8318b4797687dd765bcdbcee174e491d756db046,2738:22",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "textStyleId": "S:9470906aef5c7c6605ce90976f0a51335fd4e1bd,2929:351",
+                  "fontName": {
+                    "family": "Montserrat",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "fontSize": 12,
+                  "lineHeight": {
+                    "unit": "PIXELS",
+                    "value": 20
+                  },
+                  "letterSpacing": {
+                    "unit": "PIXELS",
+                    "value": 0
+                  },
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "text": "Профиль"
+                },
+                {
+                  "id": "16:4042",
+                  "name": "Education form icon",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 32,
+                  "width": 326,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "primaryAxisAlignItems": "MIN",
+                  "counterAxisAlignItems": "CENTER",
+                  "layoutWrap": "NO_WRAP",
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "strokeAlign": "INSIDE",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "cornerRadius": 0,
+                  "clipsContent": false,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      32
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "children": [
+                    {
+                      "id": "16:4043",
+                      "name": "Online",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "width": 326,
+                      "height": 40,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 1,
+                            "g": 1,
+                            "b": 1
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "strokeAlign": "OUTSIDE",
+                      "effects": [],
+                      "opacity": 1,
+                      "blendMode": "PASS_THROUGH",
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "boundVariables": {},
+                      "fillStyleId": "S:8318b4797687dd765bcdbcee174e491d756db046,2738:22",
+                      "strokeStyleId": "",
+                      "effectStyleId": "",
+                      "textStyleId": "S:742684eec5fdcb76aaa80b2a9b78e429aee40dbd,2929:359",
+                      "fontName": {
+                        "family": "Montserrat",
+                        "style": "SemiBold",
+                        "variationSettings": {
+                          "wght": 600
+                        }
+                      },
+                      "fontSize": 14,
+                      "lineHeight": {
+                        "unit": "PIXELS",
+                        "value": 20
+                      },
+                      "letterSpacing": {
+                        "unit": "PIXELS",
+                        "value": 0
+                      },
+                      "textAutoResize": "HEIGHT",
+                      "textTruncation": "DISABLED",
+                      "maxLines": null,
+                      "textAlignHorizontal": "LEFT",
+                      "textAlignVertical": "TOP",
+                      "text": "«Иностранный язык (первый язык)»  и «Иностранный язык (второй язык)»"
+                    },
+                    {
+                      "id": "16:4044",
+                      "name": "Dropdown Filed Tag",
+                      "type": "INSTANCE",
+                      "x": 105,
+                      "y": 0,
+                      "width": 57,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "paddingTop": 6,
+                      "paddingBottom": 6,
+                      "paddingLeft": 6,
+                      "paddingRight": 6,
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 0.05000000074505806,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 1,
+                            "g": 1,
+                            "b": 1
+                          },
+                          "boundVariables": {
+                            "color": {
+                              "type": "VARIABLE_ALIAS",
+                              "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                            }
+                          }
+                        }
+                      ],
+                      "strokes": [
+                        {
+                          "type": "SOLID",
+                          "visible": false,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.7208333611488342,
+                            "g": 0.7208333611488342,
+                            "b": 0.7208333611488342
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokeWeight": 1,
+                      "strokeAlign": "INSIDE",
+                      "effects": [],
+                      "opacity": 1,
+                      "blendMode": "PASS_THROUGH",
+                      "cornerRadius": 40,
+                      "clipsContent": false,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          105
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "boundVariables": {
+                        "fills": [
+                          {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                          }
+                        ]
+                      },
+                      "fillStyleId": "",
+                      "strokeStyleId": "",
+                      "effectStyleId": "",
+                      "children": []
+                    },
+                    {
+                      "id": "16:4045",
+                      "name": "Dropdown Filed Tag",
+                      "type": "INSTANCE",
+                      "x": 105,
+                      "y": 0,
+                      "width": 57,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "paddingTop": 6,
+                      "paddingBottom": 6,
+                      "paddingLeft": 6,
+                      "paddingRight": 6,
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 0.05000000074505806,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 1,
+                            "g": 1,
+                            "b": 1
+                          },
+                          "boundVariables": {
+                            "color": {
+                              "type": "VARIABLE_ALIAS",
+                              "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                            }
+                          }
+                        }
+                      ],
+                      "strokes": [
+                        {
+                          "type": "SOLID",
+                          "visible": false,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.7208333611488342,
+                            "g": 0.7208333611488342,
+                            "b": 0.7208333611488342
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokeWeight": 1,
+                      "strokeAlign": "INSIDE",
+                      "effects": [],
+                      "opacity": 1,
+                      "blendMode": "PASS_THROUGH",
+                      "cornerRadius": 40,
+                      "clipsContent": false,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          105
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "boundVariables": {
+                        "fills": [
+                          {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                          }
+                        ]
+                      },
+                      "fillStyleId": "",
+                      "strokeStyleId": "",
+                      "effectStyleId": "",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "16:4046",
+              "name": "Найди мероприятия для школьников и абитуриентов: экскурсии, дни открытых дв",
+              "type": "TEXT",
+              "x": 0,
+              "y": 184,
+              "width": 720,
+              "height": 44,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "OUTSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  184
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "S:1e630eb518fb88b0a8c9fa698897ba2c5b990e1f,326:8",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "textStyleId": "S:eea9074c340a601f22e4b23098ffc45c6300c3da,2929:365",
+              "fontName": {
+                "family": "Montserrat",
+                "style": "Medium",
+                "variationSettings": {
+                  "wght": 500
+                }
+              },
+              "fontSize": 16,
+              "lineHeight": {
+                "unit": "PERCENT",
+                "value": 139.9999976158142
+              },
+              "letterSpacing": {
+                "unit": "PERCENT",
+                "value": 0
+              },
+              "textAutoResize": "HEIGHT",
+              "textTruncation": "DISABLED",
+              "maxLines": null,
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "text": "Найди мероприятия для школьников и абитуриентов: экскурсии, дни открытых дверей и профориентационные проекты. Выбери интересное и запишись онлайн!"
+            },
+            {
+              "id": "16:4047",
+              "name": "Блок / ЗАДАТЬ ВОПРОС О ПРОГРАММЕ",
+              "type": "FRAME",
+              "x": 0,
+              "y": 244,
+              "width": 720,
+              "height": 272,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 24,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutWrap": "NO_WRAP",
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "effects": [],
+              "opacity": 1,
+              "blendMode": "PASS_THROUGH",
+              "cornerRadius": 0,
+              "clipsContent": false,
+              "relativeTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  244
+                ]
+              ],
+              "boundVariables": {},
+              "fillStyleId": "",
+              "strokeStyleId": "",
+              "effectStyleId": "",
+              "children": [
+                {
+                  "id": "16:4048",
+                  "name": "Блок / ЗАДАТЬ ВОПРОС О ПРОГРАММЕ",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "width": 720,
+                  "height": 272,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 16,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 16,
+                  "primaryAxisAlignItems": "MIN",
+                  "counterAxisAlignItems": "CENTER",
+                  "layoutWrap": "NO_WRAP",
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "strokeAlign": "INSIDE",
+                  "effects": [],
+                  "opacity": 1,
+                  "blendMode": "PASS_THROUGH",
+                  "cornerRadius": 0,
+                  "clipsContent": false,
+                  "relativeTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "boundVariables": {},
+                  "fillStyleId": "",
+                  "strokeStyleId": "",
+                  "effectStyleId": "",
+                  "children": [
+                    {
+                      "id": "16:4049",
+                      "name": "Блок / ЗАДАТЬ ВОПРОС О ПРОГРАММЕ",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "width": 704,
+                      "height": 272,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 40,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "MIN",
+                      "layoutWrap": "NO_WRAP",
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "strokeAlign": "INSIDE",
+                      "effects": [],
+                      "opacity": 1,
+                      "blendMode": "PASS_THROUGH",
+                      "cornerRadius": 0,
+                      "clipsContent": false,
+                      "relativeTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "boundVariables": {},
+                      "fillStyleId": "",
+                      "strokeStyleId": "",
+                      "effectStyleId": "",
+                      "children": [
+                        {
+                          "id": "16:4050",
+                          "name": "Блок / Квалификация",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "width": 704,
+                          "height": 192,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 16,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "MIN",
+                          "layoutWrap": "NO_WRAP",
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "strokeAlign": "INSIDE",
+                          "effects": [],
+                          "opacity": 1,
+                          "blendMode": "PASS_THROUGH",
+                          "cornerRadius": 4,
+                          "clipsContent": false,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              0
+                            ]
+                          ],
+                          "boundVariables": {},
+                          "fillStyleId": "",
+                          "strokeStyleId": "",
+                          "effectStyleId": "",
+                          "children": [
+                            {
+                              "id": "16:4051",
+                              "name": "Event tag",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 0,
+                              "width": 704,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 16,
+                              "paddingTop": 16,
+                              "paddingBottom": 16,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "primaryAxisAlignItems": "CENTER",
+                              "counterAxisAlignItems": "MIN",
+                              "layoutWrap": "NO_WRAP",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 0.20000000298023224,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 1,
+                                    "g": 1,
+                                    "b": 1
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 0.20000000298023224,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 1,
+                                    "g": 1,
+                                    "b": 1
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokeAlign": "INSIDE",
+                              "effects": [
+                                {
+                                  "type": "BACKGROUND_BLUR",
+                                  "visible": true,
+                                  "radius": 141.53004455566406,
+                                  "boundVariables": {},
+                                  "blurType": "NORMAL"
+                                },
+                                {
+                                  "type": "INNER_SHADOW",
+                                  "visible": false,
+                                  "radius": 0,
+                                  "boundVariables": {},
+                                  "color": {
+                                    "r": 1,
+                                    "g": 1,
+                                    "b": 1,
+                                    "a": 0.10000000149011612
+                                  },
+                                  "offset": {
+                                    "x": 0,
+                                    "y": -5.6612019538879395
+                                  },
+                                  "spread": 0,
+                                  "blendMode": "NORMAL"
+                                }
+                              ],
+                              "opacity": 1,
+                              "blendMode": "PASS_THROUGH",
+                              "cornerRadius": 4,
+                              "clipsContent": false,
+                              "relativeTransform": [
+                                [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  0
+                                ]
+                              ],
+                              "boundVariables": {},
+                              "fillStyleId": "S:d3d5a9b17c2c1582d372b3b03da870573f8d8f0e,2738:29",
+                              "strokeStyleId": "S:d3d5a9b17c2c1582d372b3b03da870573f8d8f0e,2738:29",
+                              "effectStyleId": "",
+                              "children": [
+                                {
+                                  "id": "16:4052",
+                                  "name": "Квалификация",
+                                  "type": "TEXT",
+                                  "x": 16,
+                                  "y": 16,
+                                  "width": 115,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokes": [],
+                                  "strokeWeight": 1.4153004884719849,
+                                  "strokeAlign": "OUTSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      16
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      16
+                                    ]
+                                  ],
+                                  "boundVariables": {},
+                                  "fillStyleId": "S:8318b4797687dd765bcdbcee174e491d756db046,2738:22",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "textStyleId": "S:5ecfa57a1c32aec7b44811fa8e89af99ace95927,2929:103",
+                                  "fontName": {
+                                    "family": "Montserrat",
+                                    "style": "Bold",
+                                    "variationSettings": {
+                                      "wght": 700
+                                    }
+                                  },
+                                  "fontSize": 14,
+                                  "lineHeight": {
+                                    "unit": "PIXELS",
+                                    "value": 20
+                                  },
+                                  "letterSpacing": {
+                                    "unit": "PIXELS",
+                                    "value": 0
+                                  },
+                                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                                  "textTruncation": "DISABLED",
+                                  "maxLines": null,
+                                  "textAlignHorizontal": "LEFT",
+                                  "textAlignVertical": "TOP",
+                                  "text": "Квалификация"
+                                },
+                                {
+                                  "id": "16:4053",
+                                  "name": "Online",
+                                  "type": "TEXT",
+                                  "x": 16,
+                                  "y": 52,
+                                  "width": 672,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokes": [],
+                                  "strokeWeight": 1,
+                                  "strokeAlign": "OUTSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      16
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      52
+                                    ]
+                                  ],
+                                  "boundVariables": {},
+                                  "fillStyleId": "S:8318b4797687dd765bcdbcee174e491d756db046,2738:22",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "textStyleId": "S:3da0efc5d49424532846d120667d2ee9ec306c5c,2929:111",
+                                  "fontName": {
+                                    "family": "Montserrat",
+                                    "style": "Medium",
+                                    "variationSettings": {
+                                      "wght": 500
+                                    }
+                                  },
+                                  "fontSize": 14,
+                                  "lineHeight": {
+                                    "unit": "PIXELS",
+                                    "value": 20
+                                  },
+                                  "letterSpacing": {
+                                    "unit": "PIXELS",
+                                    "value": 0
+                                  },
+                                  "textAutoResize": "HEIGHT",
+                                  "textTruncation": "DISABLED",
+                                  "maxLines": null,
+                                  "textAlignHorizontal": "LEFT",
+                                  "textAlignVertical": "TOP",
+                                  "text": "Бакалавр"
+                                },
+                                {
+                                  "id": "16:4054",
+                                  "name": "Dropdown Filed Tag",
+                                  "type": "INSTANCE",
+                                  "x": 105,
+                                  "y": 14,
+                                  "width": 57,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 10,
+                                  "paddingTop": 6,
+                                  "paddingBottom": 6,
+                                  "paddingLeft": 6,
+                                  "paddingRight": 6,
+                                  "primaryAxisAlignItems": "CENTER",
+                                  "counterAxisAlignItems": "CENTER",
+                                  "layoutWrap": "NO_WRAP",
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 0.05000000074505806,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {
+                                        "color": {
+                                          "type": "VARIABLE_ALIAS",
+                                          "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                        }
+                                      }
+                                    }
+                                  ],
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": false,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 0.7208333611488342,
+                                        "g": 0.7208333611488342,
+                                        "b": 0.7208333611488342
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokeWeight": 1,
+                                  "strokeAlign": "INSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "cornerRadius": 40,
+                                  "clipsContent": false,
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      105
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      14
+                                    ]
+                                  ],
+                                  "boundVariables": {
+                                    "fills": [
+                                      {
+                                        "type": "VARIABLE_ALIAS",
+                                        "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                      }
+                                    ]
+                                  },
+                                  "fillStyleId": "",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "children": []
+                                },
+                                {
+                                  "id": "16:4055",
+                                  "name": "Dropdown Filed Tag",
+                                  "type": "INSTANCE",
+                                  "x": 105,
+                                  "y": 14,
+                                  "width": 57,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 10,
+                                  "paddingTop": 6,
+                                  "paddingBottom": 6,
+                                  "paddingLeft": 6,
+                                  "paddingRight": 6,
+                                  "primaryAxisAlignItems": "CENTER",
+                                  "counterAxisAlignItems": "CENTER",
+                                  "layoutWrap": "NO_WRAP",
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 0.05000000074505806,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {
+                                        "color": {
+                                          "type": "VARIABLE_ALIAS",
+                                          "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                        }
+                                      }
+                                    }
+                                  ],
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": false,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 0.7208333611488342,
+                                        "g": 0.7208333611488342,
+                                        "b": 0.7208333611488342
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokeWeight": 1,
+                                  "strokeAlign": "INSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "cornerRadius": 40,
+                                  "clipsContent": false,
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      105
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      14
+                                    ]
+                                  ],
+                                  "boundVariables": {
+                                    "fills": [
+                                      {
+                                        "type": "VARIABLE_ALIAS",
+                                        "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                      }
+                                    ]
+                                  },
+                                  "fillStyleId": "",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "16:4056",
+                              "name": "Event tag",
+                              "type": "FRAME",
+                              "x": 0,
+                              "y": 104,
+                              "width": 704,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 16,
+                              "paddingTop": 16,
+                              "paddingBottom": 16,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "primaryAxisAlignItems": "CENTER",
+                              "counterAxisAlignItems": "MIN",
+                              "layoutWrap": "NO_WRAP",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 0.20000000298023224,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 1,
+                                    "g": 1,
+                                    "b": 1
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 0.20000000298023224,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 1,
+                                    "g": 1,
+                                    "b": 1
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokeAlign": "INSIDE",
+                              "effects": [
+                                {
+                                  "type": "BACKGROUND_BLUR",
+                                  "visible": true,
+                                  "radius": 141.53004455566406,
+                                  "boundVariables": {},
+                                  "blurType": "NORMAL"
+                                },
+                                {
+                                  "type": "INNER_SHADOW",
+                                  "visible": false,
+                                  "radius": 0,
+                                  "boundVariables": {},
+                                  "color": {
+                                    "r": 1,
+                                    "g": 1,
+                                    "b": 1,
+                                    "a": 0.10000000149011612
+                                  },
+                                  "offset": {
+                                    "x": 0,
+                                    "y": -5.6612019538879395
+                                  },
+                                  "spread": 0,
+                                  "blendMode": "NORMAL"
+                                }
+                              ],
+                              "opacity": 1,
+                              "blendMode": "PASS_THROUGH",
+                              "cornerRadius": 4,
+                              "clipsContent": false,
+                              "relativeTransform": [
+                                [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  104
+                                ]
+                              ],
+                              "boundVariables": {},
+                              "fillStyleId": "S:d3d5a9b17c2c1582d372b3b03da870573f8d8f0e,2738:29",
+                              "strokeStyleId": "S:d3d5a9b17c2c1582d372b3b03da870573f8d8f0e,2738:29",
+                              "effectStyleId": "",
+                              "children": [
+                                {
+                                  "id": "16:4057",
+                                  "name": "Высшая школа / Институт",
+                                  "type": "TEXT",
+                                  "x": 16,
+                                  "y": 16,
+                                  "width": 199,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokes": [],
+                                  "strokeWeight": 1.4153004884719849,
+                                  "strokeAlign": "OUTSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      16
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      16
+                                    ]
+                                  ],
+                                  "boundVariables": {},
+                                  "fillStyleId": "S:8318b4797687dd765bcdbcee174e491d756db046,2738:22",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "textStyleId": "S:5ecfa57a1c32aec7b44811fa8e89af99ace95927,2929:103",
+                                  "fontName": {
+                                    "family": "Montserrat",
+                                    "style": "Bold",
+                                    "variationSettings": {
+                                      "wght": 700
+                                    }
+                                  },
+                                  "fontSize": 14,
+                                  "lineHeight": {
+                                    "unit": "PIXELS",
+                                    "value": 20
+                                  },
+                                  "letterSpacing": {
+                                    "unit": "PIXELS",
+                                    "value": 0
+                                  },
+                                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                                  "textTruncation": "DISABLED",
+                                  "maxLines": null,
+                                  "textAlignHorizontal": "LEFT",
+                                  "textAlignVertical": "TOP",
+                                  "text": "Высшая школа / Институт"
+                                },
+                                {
+                                  "id": "16:4058",
+                                  "name": "Online",
+                                  "type": "TEXT",
+                                  "x": 16,
+                                  "y": 52,
+                                  "width": 672,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokes": [],
+                                  "strokeWeight": 1,
+                                  "strokeAlign": "OUTSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      16
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      52
+                                    ]
+                                  ],
+                                  "boundVariables": {},
+                                  "fillStyleId": "S:8318b4797687dd765bcdbcee174e491d756db046,2738:22",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "textStyleId": "S:3da0efc5d49424532846d120667d2ee9ec306c5c,2929:111",
+                                  "fontName": {
+                                    "family": "Montserrat",
+                                    "style": "Medium",
+                                    "variationSettings": {
+                                      "wght": 500
+                                    }
+                                  },
+                                  "fontSize": 14,
+                                  "lineHeight": {
+                                    "unit": "PIXELS",
+                                    "value": 20
+                                  },
+                                  "letterSpacing": {
+                                    "unit": "PIXELS",
+                                    "value": 0
+                                  },
+                                  "textAutoResize": "HEIGHT",
+                                  "textTruncation": "DISABLED",
+                                  "maxLines": null,
+                                  "textAlignHorizontal": "LEFT",
+                                  "textAlignVertical": "TOP",
+                                  "text": "Высшая школа социально-гуманитарных наук и международной коммуникации"
+                                },
+                                {
+                                  "id": "16:4059",
+                                  "name": "Dropdown Filed Tag",
+                                  "type": "INSTANCE",
+                                  "x": 105,
+                                  "y": 14,
+                                  "width": 57,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 10,
+                                  "paddingTop": 6,
+                                  "paddingBottom": 6,
+                                  "paddingLeft": 6,
+                                  "paddingRight": 6,
+                                  "primaryAxisAlignItems": "CENTER",
+                                  "counterAxisAlignItems": "CENTER",
+                                  "layoutWrap": "NO_WRAP",
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 0.05000000074505806,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {
+                                        "color": {
+                                          "type": "VARIABLE_ALIAS",
+                                          "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                        }
+                                      }
+                                    }
+                                  ],
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": false,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 0.7208333611488342,
+                                        "g": 0.7208333611488342,
+                                        "b": 0.7208333611488342
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokeWeight": 1,
+                                  "strokeAlign": "INSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "cornerRadius": 40,
+                                  "clipsContent": false,
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      105
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      14
+                                    ]
+                                  ],
+                                  "boundVariables": {
+                                    "fills": [
+                                      {
+                                        "type": "VARIABLE_ALIAS",
+                                        "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                      }
+                                    ]
+                                  },
+                                  "fillStyleId": "",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "children": []
+                                },
+                                {
+                                  "id": "16:4060",
+                                  "name": "Dropdown Filed Tag",
+                                  "type": "INSTANCE",
+                                  "x": 105,
+                                  "y": 14,
+                                  "width": 57,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 10,
+                                  "paddingTop": 6,
+                                  "paddingBottom": 6,
+                                  "paddingLeft": 6,
+                                  "paddingRight": 6,
+                                  "primaryAxisAlignItems": "CENTER",
+                                  "counterAxisAlignItems": "CENTER",
+                                  "layoutWrap": "NO_WRAP",
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": true,
+                                      "opacity": 0.05000000074505806,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 1,
+                                        "g": 1,
+                                        "b": 1
+                                      },
+                                      "boundVariables": {
+                                        "color": {
+                                          "type": "VARIABLE_ALIAS",
+                                          "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                        }
+                                      }
+                                    }
+                                  ],
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "visible": false,
+                                      "opacity": 1,
+                                      "blendMode": "NORMAL",
+                                      "color": {
+                                        "r": 0.7208333611488342,
+                                        "g": 0.7208333611488342,
+                                        "b": 0.7208333611488342
+                                      },
+                                      "boundVariables": {}
+                                    }
+                                  ],
+                                  "strokeWeight": 1,
+                                  "strokeAlign": "INSIDE",
+                                  "effects": [],
+                                  "opacity": 1,
+                                  "blendMode": "PASS_THROUGH",
+                                  "cornerRadius": 40,
+                                  "clipsContent": false,
+                                  "relativeTransform": [
+                                    [
+                                      1,
+                                      0,
+                                      105
+                                    ],
+                                    [
+                                      0,
+                                      1,
+                                      14
+                                    ]
+                                  ],
+                                  "boundVariables": {
+                                    "fills": [
+                                      {
+                                        "type": "VARIABLE_ALIAS",
+                                        "id": "VariableID:df1eeca8c6f44b0629fb63885190fbd8321592a3/423:19"
+                                      }
+                                    ]
+                                  },
+                                  "fillStyleId": "",
+                                  "strokeStyleId": "",
+                                  "effectStyleId": "",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "16:4061",
+                          "name": "Button Accent",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 232,
+                          "width": 329,
+                          "height": 40,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 10,
+                          "paddingTop": 11,
+                          "paddingBottom": 11,
+                          "paddingLeft": 14,
+                          "paddingRight": 14,
+                          "primaryAxisAlignItems": "CENTER",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "strokeAlign": "INSIDE",
+                          "effects": [],
+                          "opacity": 1,
+                          "blendMode": "PASS_THROUGH",
+                          "cornerRadius": 4,
+                          "clipsContent": false,
+                          "relativeTransform": [
+                            [
+                              1,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              1,
+                              232
+                            ]
+                          ],
+                          "boundVariables": {},
+                          "fillStyleId": "S:1e630eb518fb88b0a8c9fa698897ba2c5b990e1f,326:8",
+                          "strokeStyleId": "",
+                          "effectStyleId": "",
+                          "children": [
+                            {
+                              "id": "I16:4061;4:3745",
+                              "name": "Button",
+                              "type": "TEXT",
+                              "x": 14,
+                              "y": 11,
+                              "width": 301,
+                              "height": 18,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.04313725605607033,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.30588236451148987
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "strokeAlign": "OUTSIDE",
+                              "effects": [],
+                              "opacity": 1,
+                              "blendMode": "PASS_THROUGH",
+                              "relativeTransform": [
+                                [
+                                  1,
+                                  0,
+                                  14
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  11
+                                ]
+                              ],
+                              "boundVariables": {},
+                              "fillStyleId": "S:f64d47835a30b4272ace39603c7201f9a310cced,326:4",
+                              "strokeStyleId": "",
+                              "effectStyleId": "",
+                              "textStyleId": "S:caec2a7d5a27336250c058194c0fb14c6eb3ea81,2084:47",
+                              "fontName": {
+                                "family": "HS_LunaObscura",
+                                "style": "Regular"
+                              },
+                              "fontSize": 12,
+                              "lineHeight": {
+                                "unit": "PIXELS",
+                                "value": 18
+                              },
+                              "letterSpacing": {
+                                "unit": "PERCENT",
+                                "value": 6
+                              },
+                              "textAutoResize": "WIDTH_AND_HEIGHT",
+                              "textTruncation": "DISABLED",
+                              "maxLines": null,
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "text": "ЗАДАТЬ ВОПРОС О ПРОГРАММЕ"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

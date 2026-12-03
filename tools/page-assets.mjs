@@ -7,14 +7,20 @@ const owners = [
   "",
   "main",
   "about",
+  "404",
+  "web-form",
   "programs",
   "abiturient",
   "students",
   "partners",
   "stp",
   "schoolchildren",
+  "career-guidance",
+  "questions-and-answers",
   "science",
   "science-events",
+  "scientists",
+  "publications",
   "science-services",
   "science-services/detail",
   "science-equipment/detail",
@@ -22,6 +28,11 @@ const owners = [
   "international",
   "foreign-students",
   "events/detail",
+  "events/overview-tour",
+  "events/university-day",
+  "events/open-day",
+  "events/pro-safu",
+  "events/pro-safu/detail",
   "template-main",
   "template-abiturient",
   "template-international",
@@ -58,6 +69,7 @@ function files(directory) {
 export function scriptInputs() {
   return Object.fromEntries(
     owners
+      .concat("programs/detail")
       .flatMap((owner) => {
         const directory = resolve(root, owner, "assets/js");
         return existsSync(directory) ? files(directory) : [];
@@ -71,6 +83,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
   const name = names[0] || "";
   if (name.endsWith(".css")) {
     const stem = name.slice(0, -4).replace(/^css-/, "");
+    if (stem === "programs-detail") return "programs/assets/css/programs-detail.css";
     if (stem === "common") return "assets/css/common.css";
     if (stylesheetOwners[stem]) return `${stylesheetOwners[stem]}/assets/css/${stem}.css`;
     if (/^(?:ui|pages)/.test(stem)) return "ui/assets/[name][extname]";
@@ -80,7 +93,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|events(?:\/detail)?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|science-equipment\/detail|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|scientists|publications|science-events|science-services(?:\/detail)?|science-equipment\/detail|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -103,12 +116,25 @@ export function pageAssets() {
         const pageDirectory = dirname(context.filename);
         const overlay =
           posix(context.filename) === posix(resolve(root, "index.html")) ||
-          /[\\/](?:abiturient|students|partners|stp|schoolchildren)[\\/]index\.html$/.test(
+          /[\\/](?:abiturient|students|partners|stp|schoolchildren|career-guidance)[\\/]index\.html$/.test(
             context.filename,
           );
-        const schoolchildren = /[\\/]schoolchildren[\\/]index\.html$/.test(context.filename);
+        const schoolchildren = /[\\/](?:schoolchildren|career-guidance)[\\/]index\.html$/.test(
+          context.filename,
+        );
         const science = posix(context.filename) === posix(resolve(root, "science/index.html"));
         html = renderSharedHtml(html, overlay, schoolchildren, science);
+        if (!local(context.filename).startsWith("ui/") && !html.includes("js-back-to-top")) {
+          const button = readFileSync(resolve(root, "assets/html/back-to-top.html"), "utf8");
+          html = html.replace(/<\/body>/i, `${button}\n</body>`);
+        }
+        if (
+          !local(context.filename).startsWith("ui/") &&
+          !html.includes('class="cookie-banner js-cookie-banner"')
+        ) {
+          const banner = readFileSync(resolve(root, "assets/html/cookie-banner.html"), "utf8");
+          html = html.replace(/<\/body>/i, `${banner}\n</body>`);
+        }
         html = html.replace(/<!-- safu:research-center(-without-stats)? -->/g, (_, withoutStats) =>
           renderResearchCenterPreview(!withoutStats),
         );
@@ -130,7 +156,7 @@ export function pageAssets() {
         if (!building) return html;
         // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
         if (
-          /[\\/](?:science|science-events|science-services(?:[\\/]detail)?|science-equipment[\\/]detail)[\\/]index\.html$/.test(
+          /[\\/](?:scientists|publications|science|science-events|science-services(?:[\\/]detail)?|science-equipment[\\/]detail)[\\/]index\.html$/.test(
             context.filename,
           )
         ) {
@@ -153,7 +179,11 @@ export function pageAssets() {
       server.watcher.add(resolve(root, "assets/html"));
       server.watcher.add(resolve(root, "foreign-students/assets/html"));
       server.watcher.on("change", (file) => {
-        if (local(file).startsWith("assets/html/") || local(file).startsWith("foreign-students/assets/html/")) server.ws.send({ type: "full-reload" });
+        if (
+          local(file).startsWith("assets/html/") ||
+          local(file).startsWith("foreign-students/assets/html/")
+        )
+          server.ws.send({ type: "full-reload" });
       });
     },
     generateBundle: {

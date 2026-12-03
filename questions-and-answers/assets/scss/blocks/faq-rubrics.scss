@@ -1,0 +1,144 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.faq-rubrics {
+  flex: 0 0 415px;
+  background-color: var(--faq-navigation);
+  box-shadow: 3px 3px 0 var(--faq-black);
+}
+.faq-rubrics__title {
+  @include text-style("unbounded-subtitle-3");
+  padding: 24px;
+  font-family: var(--faq-heading-font);
+}
+.faq-rubrics__toggle {
+  display: none;
+}
+.faq-rubrics__search {
+  display: none;
+  padding: 16px;
+}
+.faq-rubrics__field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background-color: var(--faq-blue-5);
+}
+.faq-rubrics__input {
+  @include text-style("main-text-body-m-16-medium");
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  &::placeholder {
+    color: inherit;
+    opacity: 1;
+  }
+}
+.faq-rubrics__option {
+  @include text-style("montserrat-m-16-semibold");
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 24px 32px;
+  border: 0;
+  border-bottom: 1px solid var(--faq-divider);
+  background-color: transparent;
+  text-align: left;
+  &:hover,
+  &[aria-pressed="true"] {
+    background-color: var(--faq-accent);
+    color: var(--faq-white);
+  }
+}
+.faq-rubrics__arrow {
+  flex-shrink: 0;
+}
+.faq-rubrics__arrow--white {
+  display: none;
+}
+.faq-rubrics__option:hover .faq-rubrics__arrow,
+.faq-rubrics__option[aria-pressed="true"] .faq-rubrics__arrow {
+  display: none;
+}
+.faq-rubrics__option:hover .faq-rubrics__arrow--white,
+.faq-rubrics__option[aria-pressed="true"] .faq-rubrics__arrow--white {
+  display: block;
+}
+.faq-rubrics__no-match {
+  padding: 16px;
+}
+@include breakpoint($bp-1400) {
+  .faq-rubrics {
+    position: relative;
+    flex-basis: 300px;
+  }
+  .faq-rubrics__option {
+    padding-inline: 24px;
+  }
+}
+@include breakpoint($bp-992) {
+  .faq-rubrics {
+    flex-basis: auto;
+    background-color: var(--faq-white);
+    box-shadow: none;
+  }
+  .faq-rubrics__title {
+    display: none;
+  }
+  .faq-rubrics__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 16px;
+    border: 0;
+    background-color: var(--faq-accent);
+    color: var(--faq-white);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    text-align: left;
+  }
+  .faq-rubrics__chevron {
+    transform: rotate(90deg);
+    flex-shrink: 0;
+  }
+  .faq-rubrics__toggle[aria-expanded="true"] .faq-rubrics__chevron {
+    transform: rotate(-90deg);
+  }
+  .faq-rubrics__panel {
+    display: none;
+    position: absolute;
+    z-index: 4;
+    top: 56px;
+    left: 0;
+    width: 100%;
+    background-color: var(--faq-white);
+  }
+  .faq-rubrics--open .faq-rubrics__panel {
+    display: block;
+  }
+  .faq-rubrics__search {
+    display: block;
+  }
+  .faq-rubrics__list {
+    max-height: 399px;
+    overflow-y: auto;
+    scrollbar-color: var(--faq-blue-10) var(--faq-blue-10);
+    scrollbar-width: thin;
+  }
+  .faq-rubrics__option {
+    padding: 16px;
+  }
+  .faq-rubrics__arrow,
+  .faq-rubrics__arrow--white,
+  .faq-rubrics__option:hover .faq-rubrics__arrow--white,
+  .faq-rubrics__option[aria-pressed="true"] .faq-rubrics__arrow--white {
+    display: none;
+  }
+}

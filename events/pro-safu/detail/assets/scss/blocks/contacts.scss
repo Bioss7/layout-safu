@@ -1,0 +1,132 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.contacts {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--events-navy);
+  color: var(--events-white);
+  overflow: hidden;
+}
+.contacts::before {
+  content: "";
+  position: absolute;
+  z-index: -3;
+  inset: -25px;
+  background-image: url("../../img/contacts/texture.png");
+  background-position: 54.3% 62.6%;
+  background-size: 126.93% 127.92%;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+  opacity: 0.6;
+  filter: blur(25px);
+}
+.contacts::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-color: var(--events-navy-50-opacity);
+}
+.contacts__decoration {
+  position: absolute;
+  z-index: auto;
+  inset: 0;
+  pointer-events: none;
+}
+.contacts__glow {
+  position: absolute;
+  z-index: -1;
+  max-width: none;
+  mix-blend-mode: color-dodge;
+}
+.contacts__glow--left {
+  right: -617px;
+  top: -545px;
+}
+.contacts__glow--right {
+  right: 1119px;
+  top: 10px;
+}
+.contacts__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.contacts__title {
+  position: relative;
+  top: 7px;
+  font-family: var(--events-display);
+  font-size: var(--events-title-3-size);
+  line-height: var(--events-contacts-title-line);
+  font-weight: 400;
+  letter-spacing: var(--events-display-tracking);
+}
+.contacts__details {
+  display: flex;
+  gap: 24px;
+}
+.contacts__item {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 12px;
+  border-left: 2px solid var(--events-white-20);
+  border-radius: 4px;
+  background-color: var(--events-white-5);
+}
+.contacts__label {
+  color: var(--events-white-70);
+  font-size: var(--events-montserrat-16);
+  line-height: var(--events-montserrat-16-line);
+  font-weight: 500;
+}
+.contacts__value {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--events-montserrat-18);
+  line-height: var(--events-montserrat-18-line);
+  font-weight: 600;
+}
+.contacts__link {
+  transition: color 160ms;
+  &:hover {
+    color: var(--events-accent);
+  }
+}
+.contacts__note {
+  color: var(--events-white-70);
+  font-size: var(--events-montserrat-14);
+  line-height: var(--events-montserrat-14-line);
+  font-weight: 500;
+}
+@include breakpoint($bp-992) {
+  .contacts__details {
+    flex-wrap: wrap;
+  }
+  .contacts__item {
+    flex-basis: 40%;
+  }
+}
+@include breakpoint($bp-576) {
+  .contacts__inner {
+    gap: 20px;
+  }
+  .contacts__title {
+    top: 4px;
+    font-size: var(--events-subtitle-size);
+    line-height: var(--events-subtitle-line);
+  }
+  .contacts__details {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contacts__value {
+    font-size: var(--events-montserrat-18);
+    line-height: var(--events-montserrat-18-line);
+  }
+}

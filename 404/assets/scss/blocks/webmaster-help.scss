@@ -1,0 +1,70 @@
+@use "../vars" as *;
+@use "../../../../assets/scss/mixins" as *;
+
+.webmaster-help {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 128px;
+  margin-top: 40px;
+  padding: 24px 32px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+}
+
+.webmaster-help__text {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.webmaster-help__compact-break {
+  display: none;
+}
+
+@include breakpoint($bp-992) {
+  .webmaster-help {
+    gap: 16px;
+    padding-block: 22px;
+  }
+
+  .webmaster-help__break {
+    display: none;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .webmaster-help {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    padding-block: 24px;
+  }
+
+  .webmaster-help__break {
+    display: initial;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .webmaster-help {
+    gap: 24px;
+    margin-top: 32px;
+    padding: 16px;
+  }
+
+  .webmaster-help__compact-break {
+    display: initial;
+  }
+
+  .webmaster-help__text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .webmaster-help__break {
+    display: none;
+  }
+}

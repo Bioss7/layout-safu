@@ -1,0 +1,91 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "date": "2026-12-02",
+  "source": "get_metadata section 2023:3444 compared with initial get_design_context metadata",
+  "desktopChanged": false,
+  "deletedNodes": [
+    {
+      "id": "2069:4180",
+      "sourceXml": "<frame id=\"2069:4180\" name=\"section.event-extra\" x=\"16\" y=\"2402\" width=\"358\" height=\"900\">"
+    },
+    {
+      "id": "2069:4181",
+      "sourceXml": "<text id=\"2069:4181\" name=\"h2.event-outcomes__title\" x=\"16\" y=\"16\" width=\"326\" height=\"64\" />"
+    },
+    {
+      "id": "2069:4182",
+      "sourceXml": "<text id=\"2069:4182\" name=\"p.event-extra__description\" x=\"16\" y=\"100\" width=\"326\" height=\"784\" />"
+    },
+    {
+      "id": "2069:4183",
+      "sourceXml": "<frame id=\"2069:4183\" name=\"section.event-extra\" x=\"16\" y=\"3372\" width=\"358\" height=\"200\">"
+    },
+    {
+      "id": "2069:4184",
+      "sourceXml": "<text id=\"2069:4184\" name=\"h2.event-outcomes__title\" x=\"16\" y=\"16\" width=\"326\" height=\"32\" />"
+    },
+    {
+      "id": "2069:4185",
+      "sourceXml": "<text id=\"2069:4185\" name=\"p.event-extra__description\" x=\"16\" y=\"68\" width=\"326\" height=\"116\" />"
+    },
+    {
+      "id": "2069:4186",
+      "sourceXml": "<frame id=\"2069:4186\" name=\"section.event-extra\" x=\"16\" y=\"3642\" width=\"358\" height=\"402\">"
+    },
+    {
+      "id": "2069:4187",
+      "sourceXml": "<text id=\"2069:4187\" name=\"h2.event-outcomes__title\" x=\"16\" y=\"16\" width=\"326\" height=\"64\" />"
+    },
+    {
+      "id": "2069:4188",
+      "sourceXml": "<text id=\"2069:4188\" name=\"p.event-extra__description\" x=\"16\" y=\"100\" width=\"326\" height=\"286\" />"
+    },
+    {
+      "id": "2069:5121",
+      "sourceXml": "<frame id=\"2069:5121\" name=\"section.event-extra\" x=\"16\" y=\"2460\" width=\"358\" height=\"900\">"
+    },
+    {
+      "id": "2069:5122",
+      "sourceXml": "<text id=\"2069:5122\" name=\"h2.event-outcomes__title\" x=\"16\" y=\"16\" width=\"326\" height=\"64\" />"
+    },
+    {
+      "id": "2069:5123",
+      "sourceXml": "<text id=\"2069:5123\" name=\"p.event-extra__description\" x=\"16\" y=\"100\" width=\"326\" height=\"784\" />"
+    },
+    {
+      "id": "2069:5124",
+      "sourceXml": "<frame id=\"2069:5124\" name=\"section.event-extra\" x=\"16\" y=\"3430\" width=\"358\" height=\"200\">"
+    },
+    {
+      "id": "2069:5125",
+      "sourceXml": "<text id=\"2069:5125\" name=\"h2.event-outcomes__title\" x=\"16\" y=\"16\" width=\"326\" height=\"32\" />"
+    },
+    {
+      "id": "2069:5126",
+      "sourceXml": "<text id=\"2069:5126\" name=\"p.event-extra__description\" x=\"16\" y=\"68\" width=\"326\" height=\"116\" />"
+    },
+    {
+      "id": "2069:5127",
+      "sourceXml": "<frame id=\"2069:5127\" name=\"section.event-extra\" x=\"16\" y=\"3700\" width=\"358\" height=\"402\">"
+    },
+    {
+      "id": "2069:5128",
+      "sourceXml": "<text id=\"2069:5128\" name=\"h2.event-outcomes__title\" x=\"16\" y=\"16\" width=\"326\" height=\"64\" />"
+    },
+    {
+      "id": "2069:5129",
+      "sourceXml": "<text id=\"2069:5129\" name=\"p.event-extra__description\" x=\"16\" y=\"100\" width=\"326\" height=\"286\" />"
+    }
+  ],
+  "policy": "Deleted mobile-only school/college/additional sections must be absent in both excursion pages. Recheck source again before final verification.",
+  "finalRecheck": {
+    "date": "2026-12-02",
+    "method": "get_metadata section2023:3444 after implementation",
+    "deltaSinceRemovalCheck": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "deletedBlocksAbsentFromImplementation": true
+  }
+}

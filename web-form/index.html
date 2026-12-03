@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Заявка на консультацию об обучении и поступлении в САФУ" />
+    <title>САФУ — Заявка на консультацию</title>
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/web-form/assets/scss/web-form.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <div class="demo-menu-anchor">
+      <details class="demo-menu js-demo-menu">
+        <summary class="demo-menu__toggle">Тест состояний</summary>
+        <div class="demo-menu__body">
+          <div class="demo-menu__group" role="group" aria-label="Состояния формы">
+            <p class="demo-menu__title">Форма</p>
+            <button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="default"
+              aria-pressed="false"
+            >
+              Пустая</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="filled"
+              aria-pressed="false"
+            >
+              Заполненная</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="select"
+              aria-pressed="false"
+            >
+              Открытый список</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="invalid"
+              aria-pressed="false"
+            >
+              Ошибки полей</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="pending"
+              aria-pressed="false"
+            >
+              Отправка</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="success"
+              aria-pressed="false"
+            >
+              Успех</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="error"
+              aria-pressed="false"
+            >
+              Ошибка отправки</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="form"
+              data-state="retry"
+              aria-pressed="false"
+            >
+              Повтор
+            </button>
+          </div>
+          <div class="demo-menu__group" role="group" aria-label="Состояния прикрепления файлов">
+            <p class="demo-menu__title">Прикрепление файлов</p>
+            <button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="default"
+              aria-pressed="false"
+            >
+              Пустое поле</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="hover"
+              aria-pressed="false"
+            >
+              Наведение</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="dragover"
+              aria-pressed="false"
+            >
+              Перетаскивание</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="uploading"
+              aria-pressed="false"
+            >
+              Загрузка · 64%</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="attached"
+              aria-pressed="false"
+            >
+              Прикреплён</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="error"
+              aria-pressed="false"
+            >
+              Неверный формат</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="limit"
+              aria-pressed="false"
+            >
+              Больше 10 МБ</button
+            ><button
+              class="demo-menu__button js-demo-state"
+              type="button"
+              data-target="upload"
+              data-state="disabled"
+              aria-pressed="false"
+            >
+              Недоступно
+            </button>
+          </div>
+          <p class="demo-menu__note">
+            Демонстрация: данные и файлы не отправляются и не сохраняются.
+          </p>
+        </div>
+      </details>
+    </div>
+    <main id="main-content">
+      <section class="section section--web-form" aria-labelledby="form-title">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="/">Главная</a
+            ><span class="breadcrumbs__icon"
+              ><img src="./assets/img/form/breadcrumb.svg" width="24" height="24" alt="" /></span
+            ><span class="breadcrumbs__current" aria-current="page">Заявка на консультацию</span>
+          </nav>
+          <div class="contact-form js-contact-form">
+            <form class="contact-form__form js-question-form" novalidate>
+              <header class="contact-form__introduction">
+                <h1 class="contact-form__title" id="form-title">
+                  <span class="contact-form__title-text">ЗАЯВКА НА КОНСУЛЬТАЦИЮ</span>
+                </h1>
+                <p class="contact-form__description">
+                  Планируете поступать в САФУ? Заполните форму — мы ответим на ваши вопросы<br
+                    class="contact-form__desktop-break"
+                  />
+                  об обучении и поступлении иностранных граждан.
+                </p>
+                <p>* Обязательные поля</p>
+              </header>
+              <fieldset class="contact-form__fieldset contact-form__fieldset--personal">
+                <legend class="contact-form__legend">Личные данные</legend>
+                <div class="contact-form__fields">
+                  <div class="form-field js-field">
+                    <label class="form-field__label" for="name">Имя *</label>
+                    <div class="form-field__control">
+                      <input
+                        class="form-field__input js-field-input"
+                        id="name"
+                        name="name"
+                        type="text"
+                        placeholder="Как к вам обращаться"
+                        required
+                        autocomplete="given-name"
+                        aria-describedby="error-name"
+                      />
+                      <button
+                        class="form-field__clear js-field-clear"
+                        type="button"
+                        aria-label="Очистить поле «Имя»"
+                        hidden
+                      >
+                        <img src="./assets/img/form/clear.svg" width="32" height="32" alt="" />
+                      </button>
+                    </div>
+                    <p class="form-field__error" id="error-name"></p>
+                  </div>
+                  <div class="form-field js-field">
+                    <label class="form-field__label" for="surname">Фамилия *</label>
+                    <div class="form-field__control">
+                      <input
+                        class="form-field__input js-field-input"
+                        id="surname"
+                        name="surname"
+                        type="text"
+                        placeholder="Как указано в документе"
+                        required
+                        autocomplete="family-name"
+                        aria-describedby="error-surname"
+                      />
+                      <button
+                        class="form-field__clear js-field-clear"
+                        type="button"
+                        aria-label="Очистить поле «Фамилия»"
+                        hidden
+                      >
+                        <img src="./assets/img/form/clear.svg" width="32" height="32" alt="" />
+                      </button>
+                    </div>
+                    <p class="form-field__error" id="error-surname"></p>
+                  </div>
+                  <div class="form-field js-field">
+                    <label class="form-field__label" for="email">Электронная почта *</label>
+                    <div class="form-field__control">
+                      <input
+                        class="form-field__input js-field-input"
+                        id="email"
+                        name="email"
+                        type="email"
+                        placeholder="name@example.com"
+                        required
+                        autocomplete="email"
+                        aria-describedby="error-email"
+                      />
+                      <button
+                        class="form-field__clear js-field-clear"
+                        type="button"
+                        aria-label="Очистить поле «Электронная почта»"
+                        hidden
+                      >
+                        <img src="./assets/img/form/clear.svg" width="32" height="32" alt="" />
+                      </button>
+                    </div>
+                    <p class="form-field__error" id="error-email"></p>
+                  </div>
+                  <div class="form-field js-field">
+                    <label class="form-field__label" for="phone">Телефон</label>
+                    <div class="form-field__control">
+                      <input
+                        class="form-field__input js-field-input"
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        placeholder="+7 (999) 999-99-99"
+                        autocomplete="tel"
+                        aria-describedby="error-phone"
+                      />
+                      <button
+                        class="form-field__clear js-field-clear"
+                        type="button"
+                        aria-label="Очистить поле «Телефон»"
+                        hidden
+                      >
+                        <img src="./assets/img/form/clear.svg" width="32" height="32" alt="" />
+                      </button>
+                    </div>
+                    <p class="form-field__error" id="error-phone"></p>
+                  </div>
+                  <div class="form-field js-field">
+                    <label
+                      class="form-field__label"
+                      id="label-citizenship"
+                      for="citizenship-trigger"
+                      >Гражданство *</label
+                    >
+                    <div class="topic-select js-topic">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="citizenship"
+                        data-required="true"
+                        aria-describedby="error-citizenship"
+                      /><button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        id="citizenship-trigger"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="citizenship-list"
+                        aria-labelledby="label-citizenship value-citizenship"
+                        aria-describedby="error-citizenship"
+                        aria-required="true"
+                      >
+                        <span class="topic-select__value js-topic-value" id="value-citizenship"
+                          >Выберите страну</span
+                        ><img src="./assets/img/form/chevron.svg" width="16" height="16" alt="" />
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="citizenship-list"
+                        role="listbox"
+                        aria-labelledby="label-citizenship"
+                        hidden
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="citizenship-0"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Россия"
+                        >
+                          <span class="topic-select__option-text">Россия</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="citizenship-1"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Беларусь"
+                        >
+                          <span class="topic-select__option-text">Беларусь</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="citizenship-2"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Казахстан"
+                        >
+                          <span class="topic-select__option-text">Казахстан</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="citizenship-3"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Китай"
+                        >
+                          <span class="topic-select__option-text">Китай</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="citizenship-4"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Другая страна"
+                        >
+                          <span class="topic-select__option-text">Другая страна</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <p class="form-field__error" id="error-citizenship"></p>
+                  </div>
+                  <div class="form-field js-field">
+                    <label class="form-field__label" id="label-education" for="education-trigger"
+                      >Уровень образования *</label
+                    >
+                    <div class="topic-select js-topic">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="education"
+                        data-required="true"
+                        aria-describedby="error-education"
+                      /><button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        id="education-trigger"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="education-list"
+                        aria-labelledby="label-education value-education"
+                        aria-describedby="error-education"
+                        aria-required="true"
+                      >
+                        <span class="topic-select__value js-topic-value" id="value-education"
+                          >Выберите уровень</span
+                        ><img src="./assets/img/form/chevron.svg" width="16" height="16" alt="" />
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="education-list"
+                        role="listbox"
+                        aria-labelledby="label-education"
+                        hidden
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="education-0"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Среднее общее"
+                        >
+                          <span class="topic-select__option-text">Среднее общее</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="education-1"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Среднее профессиональное"
+                        >
+                          <span class="topic-select__option-text">Среднее профессиональное</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="education-2"
+                          role="option"
+                          aria-selected="false"
+                          data-value="Высшее"
+                        >
+                          <span class="topic-select__option-text">Высшее</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <p class="form-field__error" id="error-education"></p>
+                  </div>
+                  <fieldset class="contact-form__courses js-field">
+                    <legend class="contact-form__legend contact-form__legend--course">
+                      Номер курса *
+                    </legend>
+                    <div class="contact-form__course-options">
+                      <label class="contact-form__choice"
+                        ><input
+                          class="contact-form__radio"
+                          type="radio"
+                          name="course"
+                          value="1"
+                          required
+                          aria-describedby="error-course"
+                        /><span>1 курс</span></label
+                      ><label class="contact-form__choice"
+                        ><input
+                          class="contact-form__radio"
+                          type="radio"
+                          name="course"
+                          value="2"
+                          required
+                          aria-describedby="error-course"
+                        /><span>2 курс</span></label
+                      ><label class="contact-form__choice"
+                        ><input
+                          class="contact-form__radio"
+                          type="radio"
+                          name="course"
+                          value="3"
+                          required
+                          aria-describedby="error-course"
+                        /><span>3 курс</span></label
+                      ><label class="contact-form__choice"
+                        ><input
+                          class="contact-form__radio"
+                          type="radio"
+                          name="course"
+                          value="4"
+                          required
+                          aria-describedby="error-course"
+                        /><span>4 курс</span></label
+                      ><label class="contact-form__choice"
+                        ><input
+                          class="contact-form__radio"
+                          type="radio"
+                          name="course"
+                          value="5"
+                          required
+                          aria-describedby="error-course"
+                        /><span>5 курс</span></label
+                      >
+                    </div>
+                    <p class="form-field__error" id="error-course"></p>
+                  </fieldset>
+                </div>
+              </fieldset>
+              <fieldset class="contact-form__fieldset contact-form__fieldset--enquiry">
+                <legend class="sr-only">Ваш вопрос и дополнительные пожелания</legend>
+                <div class="form-field js-field">
+                  <label class="form-field__label" for="question">Ваш вопрос *</label>
+                  <div class="form-field__control">
+                    <textarea
+                      class="form-field__input form-field__input--question js-field-input"
+                      id="question"
+                      name="question"
+                      required
+                      placeholder="Расскажите, какая программа вас интересует и что вы хотели бы уточнить"
+                      aria-describedby="error-question"
+                    ></textarea
+                    ><button
+                      class="form-field__clear js-field-clear"
+                      type="button"
+                      aria-label="Очистить вопрос"
+                      hidden
+                    >
+                      <img src="./assets/img/form/clear.svg" width="32" height="32" alt="" />
+                    </button>
+                  </div>
+                  <p class="form-field__error" id="error-question"></p>
+                </div>
+                <label class="contact-form__choice"
+                  ><input class="contact-form__checkbox" type="checkbox" name="preparation" /><span
+                    >Меня интересует подготовительное отделение</span
+                  ></label
+                >
+                <label class="contact-form__choice"
+                  ><input class="contact-form__checkbox" type="checkbox" name="dormitory" /><span
+                    >Мне потребуется общежитие</span
+                  ></label
+                >
+              </fieldset>
+              <div class="file-upload js-file-upload" data-pending="false" data-invalid="false">
+                <p class="file-upload__label" id="upload-label">Прикрепить файлы (необязательно)</p>
+                <div class="file-upload__dropzone js-file-dropzone">
+                  <img
+                    class="file-upload__icon"
+                    src="./assets/img/form/upload.svg"
+                    width="24"
+                    height="24"
+                    alt=""
+                  />
+                  <div class="file-upload__instruction">
+                    <p class="file-upload__lead js-file-lead">Перетащите файлы сюда</p>
+                    <p class="file-upload__meta">или выберите на устройстве</p>
+                  </div>
+                  <button
+                    class="button button--upload js-file-choose"
+                    type="button"
+                    aria-describedby="upload-hint"
+                  >
+                    <span class="button__text button__text--upload js-file-choose-label"
+                      >Выбрать файлы</span
+                    ></button
+                  ><input
+                    class="sr-only js-file-input"
+                    type="file"
+                    accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"
+                    multiple
+                    tabindex="-1"
+                    aria-labelledby="upload-label"
+                    aria-describedby="upload-hint"
+                  />
+                </div>
+                <ul
+                  class="file-upload__list js-file-list"
+                  aria-label="Выбранные файлы"
+                  aria-live="polite"
+                ></ul>
+                <p class="file-upload__hint js-file-hint" id="upload-hint">
+                  До 5 файлов · PDF, JPG, PNG · До 10 МБ каждый
+                </p>
+                <template class="js-file-template"
+                  ><li class="file-upload__file">
+                    <div class="file-upload__row">
+                      <img
+                        class="file-upload__icon"
+                        src="./assets/img/form/file-text.svg"
+                        width="24"
+                        height="24"
+                        alt=""
+                      />
+                      <div class="file-upload__info">
+                        <p class="file-upload__name js-file-name"></p>
+                        <p class="file-upload__meta js-file-meta"></p>
+                      </div>
+                      <img
+                        class="file-upload__check js-file-check"
+                        src="./assets/img/form/file-attached.svg"
+                        width="24"
+                        height="24"
+                        alt="Прикреплён"
+                        hidden
+                      /><button class="file-upload__remove js-file-remove" type="button">
+                        <img
+                          src="./assets/img/form/file-remove.svg"
+                          width="24"
+                          height="24"
+                          alt=""
+                        />
+                      </button>
+                    </div>
+                    <div
+                      class="file-upload__progress js-file-progress"
+                      role="progressbar"
+                      aria-label="Демонстрационная загрузка"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                      hidden
+                    >
+                      <span class="file-upload__bar js-file-bar"></span>
+                    </div></li
+                ></template>
+              </div>
+              <fieldset class="contact-form__fieldset contact-form__fieldset--consent">
+                <legend class="sr-only">Согласие и проверочный код</legend>
+                <div class="js-field">
+                  <label class="contact-form__choice"
+                    ><input
+                      class="contact-form__checkbox js-field-input"
+                      type="checkbox"
+                      name="consent"
+                      required
+                      aria-describedby="error-consent"
+                    /><span
+                      >Я даю согласие на обработку и передачу моих персональных данных<br
+                        class="contact-form__desktop-break"
+                      />
+                      в соответствии с условиями согласия. *</span
+                    ></label
+                  >
+                  <p class="form-field__error" id="error-consent"></p>
+                </div>
+                <a class="document-link" href="#"
+                  ><span class="document-link__heading"
+                    ><img src="./assets/img/form/document.svg" width="18" height="18" alt="" /><span
+                      >Согласие на обработку и передачу персональных данных</span
+                    ></span
+                  ><span class="document-link__meta">PDF 424 Kb</span></a
+                >
+                <div class="contact-form__captcha js-field">
+                  <label class="form-field__label" for="captcha">Введите код с картинки *</label>
+                  <div class="contact-form__captcha-row">
+                    <div
+                      class="contact-form__challenge js-captcha-challenge"
+                      aria-label="Демонстрационный код: 7 K 4 M 2"
+                    >
+                      7 K 4 M 2
+                    </div>
+                    <button class="contact-form__refresh js-captcha-refresh" type="button">
+                      Обновить код
+                    </button>
+                    <div class="contact-form__captcha-input">
+                      <div class="form-field js-field">
+                        <div class="form-field__control">
+                          <input
+                            class="form-field__input form-field__input--captcha js-field-input"
+                            id="captcha"
+                            name="captcha"
+                            type="text"
+                            placeholder="Код с картинки"
+                            required
+                            aria-describedby="error-captcha"
+                          />
+                          <button
+                            class="form-field__clear js-field-clear"
+                            type="button"
+                            aria-label="Очистить поле «»"
+                            hidden
+                          >
+                            <img src="./assets/img/form/clear.svg" width="32" height="32" alt="" />
+                          </button>
+                        </div>
+                        <p class="form-field__error" id="error-captcha"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button class="button button--submit js-submit" type="submit">
+                  <span class="button__text button__text--submit js-submit-label"
+                    >Отправить заявку</span
+                  >
+                </button>
+                <p class="contact-form__status js-form-status" role="status" hidden></p>
+              </fieldset>
+            </form>
+            <div class="contact-form__result js-form-result" role="status" tabindex="-1" hidden>
+              <h2 class="contact-form__result-title js-result-title"></h2>
+              <p class="js-result-text"></p>
+              <p>Демонстрация: данные и файлы не отправлены.</p>
+              <button class="button button--submit js-form-again" type="button">
+                Заполнить ещё раз
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script src="/assets/js/header.js" defer></script>
+    <script src="/assets/js/footer.js" defer></script>
+    <script src="/web-form/assets/js/topic-select.js" defer></script>
+    <script src="/web-form/assets/js/file-upload.js" defer></script>
+    <script src="/web-form/assets/js/question-form.js" defer></script>
+    <script src="/web-form/assets/js/demo-menu.js" defer></script>
+  </body>
+</html>

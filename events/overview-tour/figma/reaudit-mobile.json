@@ -1,0 +1,939 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "retrievedAt": "2026-12-02",
+  "purpose": "Independent re-audit exact mobile appearance; desktop remains content source",
+  "nodes": [
+    {
+      "id": "2069:4152",
+      "name": "dl.event-conditions__list",
+      "parent": "2069:4150",
+      "box": [
+        16,
+        100,
+        326,
+        440
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1770,
+        "width": 326,
+        "height": 440
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4177",
+      "name": "div.event-detail--group-size",
+      "parent": "2069:4152",
+      "box": [
+        0,
+        0,
+        326,
+        56
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1770,
+        "width": 326,
+        "height": 56
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 4,
+      "paddingRight": 0,
+      "paddingBottom": 4,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4178",
+      "name": "dt.event-detail__label",
+      "parent": "2069:4177",
+      "box": [
+        0,
+        4,
+        326,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1774,
+        "width": 326,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Размер группы"
+    },
+    {
+      "id": "2069:4179",
+      "name": "dd.event-detail__value",
+      "parent": "2069:4177",
+      "box": [
+        0,
+        32,
+        326,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1802,
+        "width": 326,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "textStyleId": "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "От 10 до 30 человек"
+    },
+    {
+      "id": "2069:4153",
+      "name": "div.event-detail--period",
+      "parent": "2069:4152",
+      "box": [
+        0,
+        68,
+        326,
+        56
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1838,
+        "width": 326,
+        "height": 56
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 4,
+      "paddingRight": 0,
+      "paddingBottom": 4,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4154",
+      "name": "dt.event-detail__label",
+      "parent": "2069:4153",
+      "box": [
+        0,
+        4,
+        153,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1842,
+        "width": 153,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Период проведения"
+    },
+    {
+      "id": "2069:4155",
+      "name": "dd.event-detail__value",
+      "parent": "2069:4153",
+      "box": [
+        0,
+        32,
+        326,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1870,
+        "width": 326,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "textStyleId": "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "В период осенних и весенних каникул"
+    },
+    {
+      "id": "2069:4156",
+      "name": "div.event-detail--duration",
+      "parent": "2069:4152",
+      "box": [
+        0,
+        136,
+        326,
+        56
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1906,
+        "width": 326,
+        "height": 56
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 4,
+      "paddingRight": 0,
+      "paddingBottom": 4,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4157",
+      "name": "dt.event-detail__label",
+      "parent": "2069:4156",
+      "box": [
+        0,
+        4,
+        326,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1910,
+        "width": 326,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Продолжительность"
+    },
+    {
+      "id": "2069:4158",
+      "name": "dd.event-detail__value",
+      "parent": "2069:4156",
+      "box": [
+        0,
+        32,
+        326,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1938,
+        "width": 326,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "textStyleId": "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "До трёх часов"
+    },
+    {
+      "id": "2069:4159",
+      "name": "div.event-detail--profile",
+      "parent": "2069:4152",
+      "box": [
+        0,
+        204,
+        326,
+        236
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1974,
+        "width": 326,
+        "height": 236
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "paddingTop": 4,
+      "paddingRight": 0,
+      "paddingBottom": 4,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4160",
+      "name": "dt.event-detail__label",
+      "parent": "2069:4159",
+      "box": [
+        0,
+        4,
+        326,
+        20
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 1978,
+        "width": 326,
+        "height": 20
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "textStyleId": "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Профиль / направление"
+    },
+    {
+      "id": "2069:4161",
+      "name": "Frame 1",
+      "parent": "2069:4159",
+      "box": [
+        0,
+        36,
+        326,
+        196
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 2010,
+        "width": 326,
+        "height": 196
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 4,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4162",
+      "name": "div.event-detail__value-container",
+      "parent": "2069:4161",
+      "box": [
+        0,
+        0,
+        135,
+        36
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 2010,
+        "width": 135,
+        "height": 36
+      },
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 4,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4165",
+      "name": "div.event-detail__value-container",
+      "parent": "2069:4161",
+      "box": [
+        0,
+        40,
+        190,
+        36
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 2050,
+        "width": 190,
+        "height": 36
+      },
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 4,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4168",
+      "name": "div.event-detail__value-container",
+      "parent": "2069:4161",
+      "box": [
+        0,
+        80,
+        126,
+        36
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 2090,
+        "width": 126,
+        "height": 36
+      },
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 4,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4171",
+      "name": "div.event-detail__value-container",
+      "parent": "2069:4161",
+      "box": [
+        0,
+        120,
+        165,
+        36
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 2130,
+        "width": 165,
+        "height": 36
+      },
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 4,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4174",
+      "name": "div.event-detail__value-container",
+      "parent": "2069:4161",
+      "box": [
+        0,
+        160,
+        240,
+        36
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 2170,
+        "width": 240,
+        "height": 36
+      },
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 4,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4194",
+      "name": "p.event-outcome__description",
+      "parent": "2069:4193",
+      "box": [
+        0,
+        0,
+        294,
+        144
+      ],
+      "absoluteBoundingBox": {
+        "x": 21902,
+        "y": 2380,
+        "width": 294,
+        "height": 144
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:cf4642ad54eaa3362bc3c6374cdbb4d987da9207,2084:5",
+      "textStyleId": "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Подробнее познакомитесь с направлениями подготовки и специальностями, чтобы осознанно выбрать будущую профессиональную деятельность."
+    },
+    {
+      "id": "2069:4923",
+      "name": "p.event-outcome__description",
+      "parent": "2069:4922",
+      "box": [
+        0,
+        0,
+        294,
+        96
+      ],
+      "absoluteBoundingBox": {
+        "x": 21902,
+        "y": 2576,
+        "width": 294,
+        "height": 96
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:cf4642ad54eaa3362bc3c6374cdbb4d987da9207,2084:5",
+      "textStyleId": "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Получите информацию о высших школах, институтах и колледжах, направлениях подготовки и специальностях."
+    },
+    {
+      "id": "2069:4928",
+      "name": "p.event-outcome__description",
+      "parent": "2069:4927",
+      "box": [
+        0,
+        0,
+        294,
+        72
+      ],
+      "absoluteBoundingBox": {
+        "x": 21902,
+        "y": 2724,
+        "width": 294,
+        "height": 72
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ],
+      "fillStyleId": "S:cf4642ad54eaa3362bc3c6374cdbb4d987da9207,2084:5",
+      "textStyleId": "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      "boundVariables": {},
+      "fontName": {
+        "family": "Montserrat",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "characters": "Ознакомитесь с правилами приёма в университет на текущий год."
+    },
+    {
+      "id": "2069:4677",
+      "name": "TextContent",
+      "parent": "2069:4674",
+      "box": [
+        0,
+        0,
+        358,
+        782
+      ],
+      "absoluteBoundingBox": {
+        "x": 21870,
+        "y": 190,
+        "width": 358,
+        "height": 782
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 16,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 40,
+      "paddingLeft": 16,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    },
+    {
+      "id": "2069:4690",
+      "name": "Text",
+      "parent": "2069:4677",
+      "box": [
+        16,
+        108,
+        326,
+        344
+      ],
+      "absoluteBoundingBox": {
+        "x": 21886,
+        "y": 298,
+        "width": 326,
+        "height": 344
+      },
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 16,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "fills": [],
+      "fillStyleId": "",
+      "boundVariables": {}
+    }
+  ],
+  "mapping": {
+    "Main/Blue/Blue 70": {
+      "css": "--main-blue-blue-70",
+      "value": "#546c83",
+      "fillStyleId": "S:cf4642ad54eaa3362bc3c6374cdbb4d987da9207,2084:5"
+    }
+  },
+  "corrections": {
+    "conditionsRowPaddingBlock": 4,
+    "conditionsRowGap": 8,
+    "conditionsListGap": 12,
+    "profileLabelLineBox": 20,
+    "profileRowPaddingBlock": 4,
+    "profileRowGap": 12,
+    "profileBadgeStackGap": 4,
+    "profileBadgeStackDirection": "column",
+    "stepColor": "#546c83",
+    "heroMobileContentAndCopyGap": 16
+  }
+}

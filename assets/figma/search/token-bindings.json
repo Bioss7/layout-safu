@@ -1,0 +1,906 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-03",
+  "source": "Plugin API node properties, get_design_context and local paint styles",
+  "tokens": [
+    {
+      "figmaName": "Цвета Главной/Blue/BG",
+      "cssName": "--search-blue-bg",
+      "value": "#edf4fa",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 100",
+      "cssName": "--main-blue-blue-100",
+      "value": "#0b2d4e",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 70",
+      "cssName": "--main-blue-blue-70",
+      "value": "#546c83",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 60",
+      "cssName": "--main-blue-blue-60",
+      "value": "#6d8195",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 5",
+      "cssName": "--main-blue-blue-5",
+      "value": "#f3f5f6",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 10% opacity",
+      "cssName": "--main-blue-blue-100-opacity",
+      "value": "rgba(11,45,78,0.1)",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Blue 5% opacity",
+      "cssName": "--search-blue-5-opacity",
+      "value": "rgba(11,45,78,0.05)",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Accent 15% opacity",
+      "cssName": "--search-accent-15-opacity",
+      "value": "rgba(0,174,239,0.15)",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Accent/Accent 100",
+      "cssName": "--main-accent-accent-100",
+      "value": "#00aeef",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/Accent/Accent 5",
+      "cssName": "--main-accent-accent-5",
+      "value": "#f2fbfe",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/White/White 100",
+      "cssName": "--main-white-white-100",
+      "value": "#ffffff",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/White/White 70% Opacity",
+      "cssName": "--main-white-white-700-opacity",
+      "value": "rgba(255,255,255,0.7)",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    },
+    {
+      "figmaName": "Main/White/White 20% Opacity",
+      "cssName": "--main-white-white-200-opacity",
+      "value": "rgba(255,255,255,0.2)",
+      "nameSource": "Project mapping of Figma named paint style; no Web Code Syntax defined"
+    }
+  ],
+  "nodes": [
+    {
+      "nodeId": "2711:18450",
+      "fillStyleId": "S:75b10824450e1cefd66388536da1585060476ee5,2738:22",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18452",
+      "fillStyle": null,
+      "textStyleId": "S:5d44175cb5ad44c08d958879aa882561088c91b8,2084:42",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        }
+      }
+    },
+    {
+      "nodeId": "2711:18453",
+      "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 0.699999988079071,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18456",
+      "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:20844",
+      "fillStyleId": "S:75b10824450e1cefd66388536da1585060476ee5,2738:22",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:20846",
+      "fillStyle": null,
+      "textStyleId": "S:1f644c3591d494097256325021fa8d66b9d9b39d,",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        }
+      }
+    },
+    {
+      "nodeId": "2711:20847",
+      "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 0.699999988079071,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:20850",
+      "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18704",
+      "fillStyle": null,
+      "textStyleId": "S:5d44175cb5ad44c08d958879aa882561088c91b8,2084:42",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        }
+      }
+    },
+    {
+      "nodeId": "2711:18705",
+      "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 0.699999988079071,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18708",
+      "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18719",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18727",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18801",
+      "fillStyle": null,
+      "textStyleId": "S:5d44175cb5ad44c08d958879aa882561088c91b8,2084:42",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        }
+      }
+    },
+    {
+      "nodeId": "2711:18802",
+      "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 0.699999988079071,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18805",
+      "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18810",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2711:18811;2711:18719",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2711:18811;2711:18727",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:20500",
+      "fillStyleId": "S:af76c9a981aa719c60454d00986a77b329e13f1c,",
+      "fillStyle": "Main/White/White 70% Opacity",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 0.699999988079071,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:20502",
+      "fillStyleId": "S:79ab097bb86f0f5c7aeedd703f976596db0cc4a1,",
+      "fillStyle": "Main/Blue/Blue 10% opacity",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.10000000149011612,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2712:15574",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2712:15594",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2712:15615",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2712:15636",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2712:15657;2711:18719",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2712:15657;2711:18727",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2712:16515",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2712:16519",
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "fillStyle": "Main/Blue/Blue 100",
+      "textStyleId": "S:bef3ff312a58907500e94e16bacf83b00867e633,",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        }
+      }
+    },
+    {
+      "nodeId": "I2712:16281;2711:18719",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2712:16281;2711:18727",
+      "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "fillStyle": null,
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 0.05000000074505806,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "2711:18714",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2711:18714;2711:18885",
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "fillStyle": "Main/Blue/Blue 100",
+      "textStyleId": "S:4be3208da65f5e4ede3e85e2709b964f1bd2e89e,654:54",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        }
+      }
+    },
+    {
+      "nodeId": "2712:15574",
+      "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "fillStyle": "Main/White/White 100",
+      "textStyleId": null,
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "nodeId": "I2712:15574;2712:15474",
+      "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "fillStyle": "Main/Blue/Blue 100",
+      "textStyleId": "S:dfa6046e7763248b6e95c1fac5342c5f5c978a7a,",
+      "boundVariables": {},
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "typography": {
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Чтение основных компонентов и повторное чтение фонов через use_figma отклонено сервером Figma с требованием Full seat. Контекст и эталоны получены через get_design_context/get_screenshot. Состояния взаимодействия адаптированы из существующих компонентов проекта."
+  ],
+  "typographyMappings": [
+    {
+      "figmaName": "Main/Title/Title 5",
+      "nodeId": "2711:18704",
+      "cssSize": "--main---title---title-5",
+      "fontFamily": "--second-family",
+      "fontSize": 24,
+      "lineHeight": 32,
+      "fontWeight": 400,
+      "letterSpacing": 1.44
+    },
+    {
+      "figmaName": "Main/Text Body/M 16 Medium",
+      "nodeId": "I2711:18708;2011:2265",
+      "cssSize": "--main---text--body---m-16--medium",
+      "fontFamily": "--font-family",
+      "fontSize": 16,
+      "lineHeight": 24,
+      "fontWeight": 500,
+      "letterSpacing": 0.96
+    },
+    {
+      "figmaName": "Абитуриент/Montserrat/XXL 20 Semibold",
+      "nodeId": "I2711:18714;2711:18884",
+      "fontFamily": "--font-family",
+      "fontSize": 20,
+      "lineHeight": 28,
+      "fontWeight": 600,
+      "letterSpacing": 0
+    },
+    {
+      "figmaName": "Main/Text Body/S 14 Medium",
+      "nodeId": "2711:20503",
+      "cssSize": "--main---text--body---s-14--medium",
+      "fontFamily": "--font-family",
+      "fontSize": 14,
+      "lineHeight": 20,
+      "fontWeight": 500,
+      "letterSpacing": 0
+    }
+  ]
+}

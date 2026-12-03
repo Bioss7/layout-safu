@@ -1,0 +1,5470 @@
+{
+  "columns": [
+    "id",
+    "parent",
+    "name",
+    "box",
+    "layout",
+    "fillStyleId",
+    "textStyleId",
+    "boundVariables",
+    "typography",
+    "fills"
+  ],
+  "nodes": [
+    [
+      "2069:3988",
+      null,
+      "1920",
+      [
+        2571,
+        179,
+        1920,
+        2706
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        80,
+        0
+      ],
+      "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4535",
+      "2069:3988",
+      "Hero",
+      [
+        0,
+        0,
+        1920,
+        742
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "IMAGE",
+          null,
+          0.20000000298023224,
+          null,
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4866",
+      "2069:4535",
+      "MainCard",
+      [
+        100,
+        320,
+        1720,
+        422
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ],
+        [
+          "IMAGE",
+          null,
+          1,
+          null,
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4867",
+      "2069:4866",
+      "Blur",
+      [
+        0,
+        0,
+        1720,
+        502
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      "S:e4a41e5f1fbcbe08380875ea88310ecc943068ce,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          0.5,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4868",
+      "2069:4866",
+      "IMG",
+      [
+        1121,
+        -1,
+        599,
+        423
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ],
+        [
+          "SOLID",
+          {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          0.20000000298023224,
+          {},
+          null
+        ],
+        [
+          "IMAGE",
+          null,
+          0.699999988079071,
+          null,
+          null
+        ],
+        [
+          "IMAGE",
+          null,
+          1,
+          null,
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4871",
+      "2069:4866",
+      "TextContent",
+      [
+        60,
+        60,
+        1014,
+        302
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4872",
+      "2069:4871",
+      "TagsText",
+      [
+        0,
+        0,
+        1014,
+        144
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4873",
+      "2069:4872",
+      "Tags",
+      [
+        0,
+        0,
+        466,
+        32
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4874",
+      "2069:4873",
+      "Tag",
+      [
+        0,
+        0,
+        160,
+        32
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        8,
+        4
+      ],
+      "S:5e148466c39b724bfe9aeadd2313d7e50a5e0744,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.20000000298023224,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4875",
+      "2069:4874",
+      "sparkles",
+      [
+        12,
+        9,
+        14,
+        14
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4877",
+      "2069:4874",
+      "Профориентация",
+      [
+        34,
+        8,
+        114,
+        16
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "S:93d83f58705b5771af3e1fae5fe7367d025ca16c,",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        12,
+        {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4878",
+      "2069:4873",
+      "Tag",
+      [
+        172,
+        0,
+        120,
+        32
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        8,
+        4
+      ],
+      "S:5e148466c39b724bfe9aeadd2313d7e50a5e0744,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.20000000298023224,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4879",
+      "2069:4878",
+      "graduation-hat-02",
+      [
+        12,
+        8.5,
+        17,
+        15
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4881",
+      "2069:4878",
+      "9-11 классы",
+      [
+        37,
+        8,
+        71,
+        16
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "S:93d83f58705b5771af3e1fae5fe7367d025ca16c,",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        12,
+        {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2108",
+      "2069:4873",
+      "Tag",
+      [
+        304,
+        0,
+        162,
+        32
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        8,
+        4
+      ],
+      "S:5e148466c39b724bfe9aeadd2313d7e50a5e0744,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.20000000298023224,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2109",
+      "2086:2108",
+      "Icon / users-02",
+      [
+        12,
+        8,
+        16,
+        16
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2110",
+      "2086:2108",
+      "Групповая заявка",
+      [
+        36,
+        8,
+        114,
+        16
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "S:93d83f58705b5771af3e1fae5fe7367d025ca16c,",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        12,
+        {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4885",
+      "2069:4872",
+      "Title",
+      [
+        0,
+        48,
+        985,
+        56
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "S:2b3e068eef2b0a1ccdabc9d351bd2d52eaa4cf6e,",
+      {},
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        40,
+        {
+          "unit": "PIXELS",
+          "value": 56
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4886",
+      "2069:4872",
+      "Text",
+      [
+        0,
+        120,
+        1014,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "S:e7133f087b7dab8606e95b416488ff0b5f031d82,",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4887",
+      "2069:4871",
+      "InfoButton",
+      [
+        0,
+        168,
+        792,
+        134
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4888",
+      "2069:4887",
+      "dl.event-hero__metadata",
+      [
+        0,
+        0,
+        459,
+        60
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        4
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4889",
+      "2069:4888",
+      "div.event-detail--department",
+      [
+        0,
+        0,
+        459,
+        28
+      ],
+      [
+        "HORIZONTAL",
+        4,
+        0,
+        4,
+        0,
+        12,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4890",
+      "2069:4889",
+      "dt.event-detail__label",
+      [
+        0,
+        4,
+        119,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4891",
+      "2069:4889",
+      "dd.event-detail__value",
+      [
+        131,
+        4,
+        328,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4892",
+      "2069:4888",
+      "div.event-detail--date",
+      [
+        0,
+        32,
+        348,
+        28
+      ],
+      [
+        "HORIZONTAL",
+        4,
+        0,
+        4,
+        0,
+        12,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4893",
+      "2069:4892",
+      "dt.event-detail__label",
+      [
+        0,
+        4,
+        130,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4894",
+      "2069:4892",
+      "dd.event-detail__value",
+      [
+        142,
+        4,
+        206,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "S:1d7ce74186ea36b39d3b244882c47fe6e17d8eb6,1:28",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2114",
+      "2069:4887",
+      "Frame 3",
+      [
+        0,
+        84,
+        625,
+        50
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4895",
+      "2086:2114",
+      "Button",
+      [
+        0,
+        0,
+        260,
+        50
+      ],
+      [
+        "HORIZONTAL",
+        14,
+        16,
+        14,
+        16,
+        10,
+        4
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "I2069:4895;262:201",
+      "2069:4895",
+      "Button",
+      [
+        16,
+        14,
+        228,
+        22
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+      "S:5d6b79b18224645004576e8101a6e20ac994e470,",
+      {},
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2113",
+      "2086:2114",
+      "dt.event-detail__label",
+      [
+        276,
+        15,
+        349,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:d780663a15362660c45c5889da1bcc129740e792,",
+      "S:baac44530d287f52ae46e0b814841676ae9aad7d,1:29",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2101:2231",
+      "2069:4535",
+      "nav.breadcrumbs",
+      [
+        100,
+        224,
+        654,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "I2101:2231;130:19074",
+      "2101:2231",
+      "a.breadcrumbs__home",
+      [
+        0,
+        0,
+        73,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        0,
+        8,
+        0,
+        10,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "I2101:2231;130:19074;130:19068",
+      "I2101:2231;130:19074",
+      "span.breadcrumbs__label",
+      [
+        0,
+        8,
+        73,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "I2101:2231;130:19075",
+      "2101:2231",
+      "svg.breadcrumbs__chevron-right-icon",
+      [
+        81,
+        8,
+        24,
+        24
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "I2101:2231;130:19076",
+      "2101:2231",
+      "a.breadcrumbs__schoolchildren",
+      [
+        113,
+        0,
+        119,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        0,
+        8,
+        0,
+        10,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "I2101:2231;130:19076;130:19068",
+      "I2101:2231;130:19076",
+      "span.breadcrumbs__label",
+      [
+        0,
+        8,
+        119,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "I2101:2231;130:19077",
+      "2101:2231",
+      "svg.breadcrumbs__chevron-right-icon",
+      [
+        240,
+        8,
+        24,
+        24
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "I2101:2231;130:19078",
+      "2101:2231",
+      "a.breadcrumbs__career-guidance",
+      [
+        272,
+        0,
+        163,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        0,
+        8,
+        0,
+        10,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "I2101:2231;130:19078;130:19068",
+      "I2101:2231;130:19078",
+      "span.breadcrumbs__label",
+      [
+        0,
+        8,
+        163,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "I2101:2231;130:19079",
+      "2101:2231",
+      "svg.breadcrumbs__chevron-right-icon",
+      [
+        443,
+        8,
+        24,
+        24
+      ],
+      [
+        "NONE",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "I2101:2231;130:19080",
+      "2101:2231",
+      "span.breadcrumbs__current",
+      [
+        475,
+        0,
+        179,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        0,
+        8,
+        0,
+        10,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "I2101:2231;130:19080;130:19072",
+      "I2101:2231;130:19080",
+      "span.breadcrumbs__label",
+      [
+        0,
+        8,
+        179,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:c2d5899a1a27a3c7819ca6f727d8b0f08d8f65fc,2084:58",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4022",
+      "2069:3988",
+      "div.event-page__overview",
+      [
+        0,
+        822,
+        1920,
+        392
+      ],
+      [
+        "VERTICAL",
+        0,
+        100,
+        0,
+        100,
+        19,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4023",
+      "2069:4022",
+      "div.event-page__overview",
+      [
+        100,
+        0,
+        1720,
+        392
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4024",
+      "2069:4023",
+      "section.event-about",
+      [
+        0,
+        0,
+        850,
+        392
+      ],
+      [
+        "VERTICAL",
+        28,
+        28,
+        28,
+        28,
+        20,
+        4
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4025",
+      "2069:4024",
+      "div.event-about__heading",
+      [
+        28,
+        28,
+        428,
+        52
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4026",
+      "2069:4025",
+      "h2.event-about__title",
+      [
+        0,
+        0,
+        428,
+        52
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+      {},
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        32,
+        {
+          "unit": "PIXELS",
+          "value": 52
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4027",
+      "2069:4024",
+      "p.event-about__description",
+      [
+        28,
+        100,
+        750,
+        168
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:ca2557ac32f9e01d505ed3c232d65356d135206f,1:21",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        20,
+        {
+          "unit": "PIXELS",
+          "value": 28
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4028",
+      "2069:4023",
+      "section.event-conditions",
+      [
+        870,
+        0,
+        850,
+        392
+      ],
+      [
+        "VERTICAL",
+        28,
+        28,
+        28,
+        28,
+        20,
+        4
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4029",
+      "2069:4028",
+      "div.event-conditions__heading",
+      [
+        28,
+        28,
+        493,
+        52
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4030",
+      "2069:4029",
+      "h2.event-conditions__title",
+      [
+        0,
+        0,
+        493,
+        52
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+      {},
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        32,
+        {
+          "unit": "PIXELS",
+          "value": 52
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4031",
+      "2069:4028",
+      "dl.event-conditions__list",
+      [
+        28,
+        100,
+        794,
+        264
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        4
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4060",
+      "2069:4031",
+      "div.event-detail--group-size",
+      [
+        0,
+        0,
+        327,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4061",
+      "2069:4060",
+      "dt.event-detail__label",
+      [
+        0,
+        8,
+        130,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4062",
+      "2069:4060",
+      "div.event-detail__value-container",
+      [
+        134,
+        0,
+        193,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4063",
+      "2069:4062",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        193,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4064",
+      "2069:4063",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        169,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4032",
+      "2069:4031",
+      "div.event-detail--period",
+      [
+        0,
+        44,
+        336,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4033",
+      "2069:4032",
+      "dt.event-detail__label",
+      [
+        0,
+        8,
+        175,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4034",
+      "2069:4032",
+      "div.event-detail__value-container",
+      [
+        179,
+        0,
+        157,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4035",
+      "2069:4034",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        157,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4036",
+      "2069:4035",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        133,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4037",
+      "2069:4031",
+      "div.event-detail--duration",
+      [
+        0,
+        88,
+        309,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4038",
+      "2069:4037",
+      "dt.event-detail__label",
+      [
+        0,
+        8,
+        175,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4039",
+      "2069:4037",
+      "div.event-detail__value-container",
+      [
+        179,
+        0,
+        130,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4040",
+      "2069:4039",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        130,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4041",
+      "2069:4040",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        106,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1442",
+      "2069:4031",
+      "div.event-detail--profile",
+      [
+        0,
+        132,
+        794,
+        132
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2093:1443",
+      "2093:1442",
+      "dt.event-detail__label",
+      [
+        0,
+        0,
+        206,
+        40
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:e441f05c5c6ad42d31baa769c9e218f707b46e91,2084:4",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1444",
+      "2093:1442",
+      "Frame 1",
+      [
+        0,
+        44,
+        794,
+        88
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2093:1445",
+      "2093:1444",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        151,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        4
+      ],
+      "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1446",
+      "2093:1445",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        151,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1447",
+      "2093:1446",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        127,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1448",
+      "2093:1444",
+      "div.event-detail__value-container",
+      [
+        159,
+        0,
+        214,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        4
+      ],
+      "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1449",
+      "2093:1448",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        214,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1450",
+      "2093:1449",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        190,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1451",
+      "2093:1444",
+      "div.event-detail__value-container",
+      [
+        381,
+        0,
+        140,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        4
+      ],
+      "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1452",
+      "2093:1451",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        140,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1453",
+      "2093:1452",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        116,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1454",
+      "2093:1444",
+      "div.event-detail__value-container",
+      [
+        529,
+        0,
+        185,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        4
+      ],
+      "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1455",
+      "2093:1454",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        185,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1456",
+      "2093:1455",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        161,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1457",
+      "2093:1444",
+      "div.event-detail__value-container",
+      [
+        0,
+        48,
+        271,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        4
+      ],
+      "S:ffce04aaafeede8b6a929754229e11896a08fe23,",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1458",
+      "2093:1457",
+      "div.event-detail__value-container",
+      [
+        0,
+        0,
+        271,
+        40
+      ],
+      [
+        "HORIZONTAL",
+        8,
+        12,
+        8,
+        12,
+        10,
+        40
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.4000000059604645,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:1459",
+      "2093:1458",
+      "dd.event-detail__value",
+      [
+        12,
+        8,
+        247,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:a0585a8f41bbb39eaf6b5d2220e57c6c1051d627,1:25",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4065",
+      "2069:3988",
+      "div.event-page__overview",
+      [
+        0,
+        1294,
+        1920,
+        626
+      ],
+      [
+        "VERTICAL",
+        0,
+        100,
+        0,
+        100,
+        80,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4076",
+      "2069:4065",
+      "section.event-outcomes",
+      [
+        100,
+        0,
+        1720,
+        372
+      ],
+      [
+        "VERTICAL",
+        28,
+        28,
+        28,
+        28,
+        40,
+        4
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4077",
+      "2069:4076",
+      "div.event-outcomes__heading",
+      [
+        28,
+        28,
+        366,
+        52
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4078",
+      "2069:4077",
+      "h2.event-outcomes__title",
+      [
+        0,
+        0,
+        366,
+        52
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:809aa6744bd0b22f2ded04d9ad5afb64bc85b66f,2084:1",
+      "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+      {},
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        32,
+        {
+          "unit": "PIXELS",
+          "value": 52
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4906",
+      "2069:4076",
+      "Frame 2",
+      [
+        28,
+        120,
+        1664,
+        224
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4079",
+      "2069:4906",
+      "ol.event-outcomes__list",
+      [
+        0,
+        0,
+        1664,
+        64
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4080",
+      "2069:4079",
+      "li.event-outcome--student-life",
+      [
+        0,
+        0,
+        1664,
+        64
+      ],
+      [
+        "HORIZONTAL",
+        20,
+        20,
+        20,
+        20,
+        20,
+        4
+      ],
+      "S:4134570ae1dc5276f0a799f4f091027b64235a8e,2706:1",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          0.05000000074505806,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4081",
+      "2069:4080",
+      "div.event-outcome__body",
+      [
+        20,
+        20,
+        1624,
+        24
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4082",
+      "2069:4081",
+      "p.event-outcome__description",
+      [
+        0,
+        0,
+        1624,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4901",
+      "2069:4906",
+      "ol.event-outcomes__list",
+      [
+        0,
+        80,
+        1664,
+        64
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4902",
+      "2069:4901",
+      "li.event-outcome--student-life",
+      [
+        0,
+        0,
+        1664,
+        64
+      ],
+      [
+        "HORIZONTAL",
+        20,
+        20,
+        20,
+        20,
+        20,
+        4
+      ],
+      "S:4134570ae1dc5276f0a799f4f091027b64235a8e,2706:1",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          0.05000000074505806,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4903",
+      "2069:4902",
+      "div.event-outcome__body",
+      [
+        20,
+        20,
+        1624,
+        24
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4904",
+      "2069:4903",
+      "p.event-outcome__description",
+      [
+        0,
+        0,
+        1624,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4907",
+      "2069:4906",
+      "ol.event-outcomes__list",
+      [
+        0,
+        160,
+        1664,
+        64
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4908",
+      "2069:4907",
+      "li.event-outcome--student-life",
+      [
+        0,
+        0,
+        1664,
+        64
+      ],
+      [
+        "HORIZONTAL",
+        20,
+        20,
+        20,
+        20,
+        20,
+        4
+      ],
+      "S:4134570ae1dc5276f0a799f4f091027b64235a8e,2706:1",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          0.05000000074505806,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4909",
+      "2069:4908",
+      "div.event-outcome__body",
+      [
+        20,
+        20,
+        1624,
+        24
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4910",
+      "2069:4909",
+      "p.event-outcome__description",
+      [
+        0,
+        0,
+        1624,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:28b12071c5b0782008f1013dad63023e3e7293fc,",
+      "S:efa05282556af99ff9ef1411008d9ce45fef7955,1:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:2402",
+      "2069:4065",
+      "KIT::Marketing/CTA::Type=Light, Theme=Light, State=Default, Viewport=1280",
+      [
+        100,
+        452,
+        1720,
+        174
+      ],
+      [
+        "HORIZONTAL",
+        40,
+        40,
+        40,
+        40,
+        24,
+        4
+      ],
+      "",
+      null,
+      {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2436c0bdb996da77d847e40f2efed25e24bd39b2/8:38"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:124f8766ad8d07d0bbafaa6030935d2693d57792/8:26"
+        },
+        "counterAxisSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        }
+      },
+      null,
+      [
+        [
+          "IMAGE",
+          null,
+          1,
+          null,
+          null
+        ],
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:2403",
+      "2093:2402",
+      "Content",
+      [
+        40,
+        40,
+        1640,
+        94
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      "",
+      null,
+      {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "counterAxisSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        }
+      },
+      null,
+      []
+    ],
+    [
+      "2093:2404",
+      "2093:2403",
+      "Text",
+      [
+        0,
+        0,
+        1381,
+        94
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:1a1ec4487935b7b4464e13b94e1f4459bc94b609/8:32"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "counterAxisSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        }
+      },
+      null,
+      []
+    ],
+    [
+      "2093:2405",
+      "2093:2404",
+      "Title",
+      [
+        0,
+        0,
+        1381,
+        52
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "",
+      "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+      {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17"
+          }
+        ]
+      },
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        32,
+        {
+          "unit": "PIXELS",
+          "value": 52
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17"
+            }
+          },
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:2406",
+      "2093:2404",
+      "Description",
+      [
+        0,
+        68,
+        859,
+        26
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "",
+      "S:071375c716e04a2ff4afcaf9677f75008fc1bcd2,",
+      {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:a150c15d05e17934d0e0f88788ee64872846bdea/8:21"
+          }
+        ]
+      },
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        18,
+        {
+          "unit": "PIXELS",
+          "value": 26
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.9019607901573181,
+            "g": 0.9686274528503418,
+            "b": 0.9921568632125854
+          },
+          1,
+          {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:a150c15d05e17934d0e0f88788ee64872846bdea/8:21"
+            }
+          },
+          null
+        ]
+      ]
+    ],
+    [
+      "2093:2407",
+      "2093:2403",
+      "Actions",
+      [
+        1381,
+        17,
+        259,
+        60
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      "",
+      null,
+      {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:1a1ec4487935b7b4464e13b94e1f4459bc94b609/8:32"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        },
+        "counterAxisSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+        }
+      },
+      null,
+      []
+    ],
+    [
+      "2093:2408",
+      "2093:2407",
+      "CTA",
+      [
+        0,
+        0,
+        259,
+        60
+      ],
+      [
+        "HORIZONTAL",
+        18,
+        24,
+        18,
+        24,
+        10,
+        4
+      ],
+      "",
+      null,
+      {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:e5d26932d6a5f71c034cb235e84d37107702275b/8:6"
+          }
+        ]
+      },
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          1,
+          {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:e5d26932d6a5f71c034cb235e84d37107702275b/8:6"
+            }
+          },
+          null
+        ]
+      ]
+    ],
+    [
+      "I2093:2408;2011:876",
+      "2093:2408",
+      "Button",
+      [
+        24,
+        18,
+        211,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "",
+      "S:ef5ab226d420c45a79890f1b0b2afea1db24aa27,35:0",
+      {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17"
+          }
+        ]
+      },
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:c31db057f25234cca6c7037ba089b8f7c01bea79/8:17"
+            }
+          },
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4083",
+      "2069:3988",
+      "BottomBox",
+      [
+        0,
+        2000,
+        1920,
+        706
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4084",
+      "2069:4083",
+      "Footer",
+      [
+        0,
+        0,
+        1920,
+        706
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4085",
+      "2069:4084",
+      "section.event-contacts",
+      [
+        1920,
+        0,
+        1920,
+        290
+      ],
+      [
+        "VERTICAL",
+        40,
+        100,
+        40,
+        100,
+        0,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          1,
+          {},
+          null
+        ],
+        [
+          "IMAGE",
+          null,
+          0.6000000238418579,
+          null,
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4086",
+      "2069:4085",
+      "div.event-contacts__background",
+      [
+        1926,
+        -201,
+        1932,
+        692
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      "S:664f1111bf4cae3d573e7c8e0f4418bc9e56282a,2084:38",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          0.5,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4088",
+      "2069:4085",
+      "div.event-contacts__container",
+      [
+        1820,
+        40,
+        1720,
+        210
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        40,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4089",
+      "2069:4088",
+      "div.event-contacts__heading",
+      [
+        0,
+        0,
+        700,
+        52
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4090",
+      "2069:4089",
+      "h2.event-contacts__title",
+      [
+        0,
+        0,
+        271,
+        52
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "S:e4422d578d3e9a2a3e3ade4f331730b401e2f51b,",
+      {},
+      [
+        {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        32,
+        {
+          "unit": "PIXELS",
+          "value": 52
+        },
+        {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4091",
+      "2069:4088",
+      "div.event-contacts__grid",
+      [
+        0,
+        92,
+        1720,
+        118
+      ],
+      [
+        "HORIZONTAL",
+        0,
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4092",
+      "2069:4091",
+      "div.event-contacts__phone",
+      [
+        0,
+        0,
+        557.3333129882812,
+        118
+      ],
+      [
+        "VERTICAL",
+        12,
+        12,
+        12,
+        12,
+        16,
+        4
+      ],
+      "S:a7d2060b391f0cc6f90ecfa0f67178c938a34c07,2084:31",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.05000000074505806,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4093",
+      "2069:4092",
+      "h3.event-contacts__phone-title",
+      [
+        14,
+        12,
+        73,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:2f0ef5c726974835cd59399f3cd0015794cce13c,2:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4094",
+      "2069:4092",
+      "div.event-contacts__phone-details",
+      [
+        14,
+        52,
+        531.3333129882812,
+        54
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4095",
+      "2069:4094",
+      "a.event-contacts__phone-link",
+      [
+        0,
+        0,
+        531.3333129882812,
+        26
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "S:b7f6d8b65bd491d3aa31e3c7e2ca1b0040b2e0d8,2:22",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        18,
+        {
+          "unit": "PIXELS",
+          "value": 26
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4096",
+      "2069:4094",
+      "p.event-contacts__phone-note",
+      [
+        0,
+        34,
+        531.3333129882812,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:70ed6029d42f7cb495a73fc52f2c9b76d19b8e3a,2:29",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4097",
+      "2069:4091",
+      "div.event-contacts__phone",
+      [
+        581.3333129882812,
+        0,
+        557.3333740234375,
+        118
+      ],
+      [
+        "VERTICAL",
+        12,
+        12,
+        12,
+        12,
+        16,
+        4
+      ],
+      "S:a7d2060b391f0cc6f90ecfa0f67178c938a34c07,2084:31",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.05000000074505806,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4098",
+      "2069:4097",
+      "h3.event-contacts__phone-title",
+      [
+        14,
+        12,
+        51,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:2f0ef5c726974835cd59399f3cd0015794cce13c,2:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4099",
+      "2069:4097",
+      "div.event-contacts__phone-details",
+      [
+        14,
+        52,
+        531.3333740234375,
+        54
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2069:4100",
+      "2069:4099",
+      "a.event-contacts__phone-link",
+      [
+        0,
+        0,
+        531.3333740234375,
+        26
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "S:b7f6d8b65bd491d3aa31e3c7e2ca1b0040b2e0d8,2:22",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        18,
+        {
+          "unit": "PIXELS",
+          "value": 26
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4101",
+      "2069:4099",
+      "p.event-contacts__phone-note",
+      [
+        0,
+        34,
+        531.3333740234375,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:70ed6029d42f7cb495a73fc52f2c9b76d19b8e3a,2:29",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4102",
+      "2069:4091",
+      "div.event-contacts__email",
+      [
+        1162.666748046875,
+        0,
+        557.3333740234375,
+        118
+      ],
+      [
+        "VERTICAL",
+        12,
+        12,
+        12,
+        12,
+        16,
+        4
+      ],
+      "S:a7d2060b391f0cc6f90ecfa0f67178c938a34c07,2084:31",
+      null,
+      {},
+      null,
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.05000000074505806,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2069:4103",
+      "2069:4102",
+      "h3.event-contacts__email-title",
+      [
+        14,
+        12,
+        161,
+        24
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:2f0ef5c726974835cd59399f3cd0015794cce13c,2:26",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        16,
+        {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2120",
+      "2069:4102",
+      "div.event-contacts__phone-details",
+      [
+        14,
+        52,
+        531.3333740234375,
+        54
+      ],
+      [
+        "VERTICAL",
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "",
+      null,
+      {},
+      null,
+      []
+    ],
+    [
+      "2086:2121",
+      "2086:2120",
+      "a.event-contacts__phone-link",
+      [
+        0,
+        0,
+        531.3333740234375,
+        26
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:2ac873c4d66ba4812d383ac6977aef1d35737fe0,2084:23",
+      "S:b7f6d8b65bd491d3aa31e3c7e2ca1b0040b2e0d8,2:22",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        18,
+        {
+          "unit": "PIXELS",
+          "value": 26
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          1,
+          {},
+          null
+        ]
+      ]
+    ],
+    [
+      "2086:2122",
+      "2086:2120",
+      "p.event-contacts__phone-note",
+      [
+        0,
+        34,
+        531.3333740234375,
+        20
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "S:9df9d87b91fb857802209d110805c3904e1e64f7,2084:24",
+      "S:70ed6029d42f7cb495a73fc52f2c9b76d19b8e3a,2:29",
+      {},
+      [
+        {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        14,
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "ORIGINAL"
+      ],
+      [
+        [
+          "SOLID",
+          {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          0.699999988079071,
+          {},
+          null
+        ]
+      ]
+    ]
+  ]
+}

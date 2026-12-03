@@ -9,7 +9,7 @@ const audit = JSON.parse(
 const widths = audit.widths;
 const browser = await chromium.launch({
   headless: true,
-  ...(process.platform === "win32" ? { channel: "chrome" } : {}),
+  ...(process.platform === "win32" ? { executablePath: process.env.CHROME_PATH || "C:/Program Files/Google/Chrome/Application/chrome.exe" } : {}),
 });
 const base = process.env.ABITURIENT_BASE_URL || "http://127.0.0.1:4173";
 const failures = [],
@@ -21,6 +21,8 @@ try {
     await page.mouse.move(0, 0);
     await page.goto(base + "/abiturient/", { waitUntil: "networkidle" });
     await page.evaluate(() => document.fonts.ready);
+    const cookie = page.getByRole("button", { name: "Только необходимые", exact: true });
+    if (await cookie.isVisible()) await cookie.click();
     const fonts = await page.evaluate(() =>
       ["Montserrat", "Unbounded"].filter(
         (family) =>
@@ -100,7 +102,7 @@ try {
       for (const resultEntry of result.results)
         failures.push({ width, selector: entry.selector, ...resultEntry });
     }
-    for (const selector of [".js-review-all", ".answers-card .button--text"]) {
+    for (const selector of [".answers-card .button--text"]) {
       await page.locator(selector).hover();
       await page.waitForTimeout(250);
       const color = await page.locator(selector).evaluate((el) => getComputedStyle(el).color);

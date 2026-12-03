@@ -12,7 +12,7 @@
   justify-content: space-between;
   gap: 32px;
   padding: 32px;
-  min-height: 142px;
+  min-height: 150px;
   border: 2px solid var(--main-white-white-100);
   box-shadow: 6px 6px var(--main-black);
   color: var(--main-white-white-100);
@@ -33,12 +33,13 @@
   font-stretch: normal;
   font-family: var(--main-font-display);
   font-style: normal;
-  font-weight: 800;
-  font-size: 32px;
-  line-height: 40px;
-  letter-spacing: 0.04em;
+  font-weight: var(--abit-display-mobile-weight);
+  font-size: var(--abit-display-mobile-size);
+  line-height: var(--abit-display-mobile-line);
+  letter-spacing: 0;
   text-shadow: 2px 3px 0px var(--main-black);
   color: var(--main-white-white-100);
+  text-transform: uppercase;
 }
 
 .apply-banner__text {
@@ -47,9 +48,9 @@
   font-stretch: normal;
   font-family: var(--font-family);
   font-style: normal;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 24px;
+  font-weight: var(--abit-body-semibold-weight);
+  font-size: var(--abit-body-semibold-size);
+  line-height: var(--abit-body-semibold-line);
   letter-spacing: 0em;
   color: var(--main-white-white-100);
 }
@@ -281,5 +282,43 @@
   }
   .apply-banner__copy {
     flex: 0 1 auto;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .apply-banner {
+    padding: 16px;
+    gap: 40px;
+    min-height: 232px;
+  }
+  .apply-banner__title {
+    font-size: var(--abit-title-2-mobile-size);
+    line-height: var(--abit-title-2-mobile-line);
+    font-weight: var(--abit-title-2-mobile-weight);
+    letter-spacing: 0;
+    margin-bottom: 16px;
+    text-transform: none;
+  }
+  .apply-banner__text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--abit-white-80-opacity);
+  }
+  .apply-banner__button {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 16px;
+    font-size: var(--abit-button-default-size);
+    font-weight: var(--abit-button-default-weight);
+    line-height: var(--abit-button-default-line);
+  }
+}
+
+@include breakpoint($bp-576) {
+  .apply-banner__title {
+    text-transform: none;
+  }
+  .apply-banner__button {
+    padding: 12px 16px;
   }
 }

@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+}
+
+.publications-page {
+  // В common.scss семантические имена объявлены в области общей оболочки.
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "HS_LunaObscura", sans-serif;
+  --main-accent-accent-100: #00aeef;
+  --main-accent-accent-60: #66cef5;
+  --main-accent-accent-10: #e6f7fd;
+  --main-blue-blue-100: #0b2d4e;
+  --main-blue-blue-90: #234260;
+  --main-blue-blue-70: #546c83;
+  --main-blue-blue-60: #6d8195;
+  --main-blue-blue-40: #c2d7e8;
+  --main-blue-blue-30: #b6c0ca;
+  --main-blue-blue-10: #e7eaed;
+  --main-blue-blue-5: #f3f5f6;
+  --brand-navy: var(--main-blue-blue-100);
+  --publications-white-50-opacity: rgba(255, 255, 255, 0.5);
+  --publications-white-93-opacity: rgba(255, 255, 255, 0.9333333373);
+  --main-blue-bg: #edf4fa;
+  --publications-field-open: var(--main-blue-bg);
+  --main-blue-blue-500-opacity: rgba(11, 45, 78, 0.5);
+  --main-blue-blue-100-opacity: rgba(11, 45, 78, 0.1);
+  --main-white-white-100: #ffffff;
+  --main-white-white-700-opacity: rgba(255, 255, 255, 0.7);
+  --main-white-white-200-opacity: rgba(255, 255, 255, 0.2);
+
+  // Имена Figma и соответствия общим стилям сохранены в instructions/publications-figma-colors.json.
+  --color-surface-white: var(--main-white-white-100);
+  --color-surface-accent-tint: var(--main-accent-accent-10);
+  --spacing-4: 4px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-40: 40px;
+  --spacing-60: 60px;
+  --publications-blue-5-opacity: rgba(11, 45, 78, 0.05);
+  --publications-blue-70-opacity: rgba(11, 45, 78, 0.7);
+  --publications-accent-10-opacity: rgba(0, 174, 239, 0.1);
+  --publications-accent-15-opacity: rgba(0, 174, 239, 0.15);
+  --publications-accent-20-opacity: rgba(0, 174, 239, 0.2);
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-blue-bg);
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.publications-page,
+.publications-page + .footer {
+  --publications-linear-bord: linear-gradient(
+    90deg,
+    var(--main-white-white-200-opacity) 0%,
+    rgba(255, 255, 255, 0.8) 76%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+}
+
+.publications-page,
+.publications-page *,
+.publications-page *::before,
+.publications-page *::after {
+  box-sizing: border-box;
+}
+
+.publications-page :where(h1, h2, h3, p, ul) {
+  margin: 0;
+}
+
+.publications-page :where(ul) {
+  padding: 0;
+  list-style: none;
+}
+
+.publications-page :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.publications-page :where(button, input) {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.publications-page button {
+  cursor: pointer;
+}
+
+.publications-page img {
+  display: block;
+}
+
+.publications-page [hidden] {
+  display: none;
+}
+
+.publications-page :focus-visible {
+  outline: 2px solid var(--main-accent-accent-100);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .publications-page :where(a, button, img) {
+    transition: none;
+  }
+}

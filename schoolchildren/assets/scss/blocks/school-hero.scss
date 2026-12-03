@@ -6,7 +6,7 @@
   background-color: #eaf5fc;
   background-image:
     linear-gradient(90.793deg, #cee5ff 35.068%, rgba(206, 229, 255, 0) 97.8478%),
-    url("../../img/figma/desktop-hero-current.png");
+    url("../../img/desktop-hero-current.png");
   background-repeat: no-repeat;
   background-position:
     left center,
@@ -22,7 +22,7 @@
   left: 0;
   width: 100%;
   height: 77px;
-  background-image: url("../../img/figma/desktop-transition-current.svg");
+  background-image: url("../../img/desktop-transition-current.svg");
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
@@ -123,15 +123,14 @@
 @include breakpoint($bp-576) {
   .school-hero {
     min-height: 1157px;
-    background-image: url("../../img/figma/mobile-hero.png");
+    background-image: url("../../img/mobile-hero.png");
     background-size: cover;
     background-position: right bottom;
   }
   .school-hero::after {
     bottom: 0;
     height: 58px;
-    background-image:
-      url("../../img/figma/mobile-perehod1.svg"), url("../../img/figma/mobile-perehod.svg");
+    background-image: url("../../img/mobile-perehod1.svg"), url("../../img/mobile-perehod.svg");
     transform: scaleX(-1);
   }
   .school-hero__breadcrumbs {

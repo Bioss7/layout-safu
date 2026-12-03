@@ -1,4 +1,4 @@
-// modal
+// Подключает открытие и закрытие модальных окон после загрузки разметки.
 document.addEventListener("DOMContentLoaded", function () {
   const modalBtn = document.querySelectorAll("[data-modal]");
   const body = document.body;
@@ -13,12 +13,14 @@ document.addEventListener("DOMContentLoaded", function () {
   let isScrollingContent = false;
 
   modalBtn.forEach((item) => {
+    // Открывает выбранное модальное окно и запускает анимацию появления.
     item.addEventListener("click", (event) => {
       let $this = event.currentTarget;
       let modalId = $this.getAttribute("data-modal");
       let modalElement = document.getElementById(modalId);
       let modalContent = modalElement.querySelector(".modal__content");
 
+      // Останавливает всплытие нажатия внутри содержимого модального окна.
       modalContent.addEventListener("click", (event) => {
         event.stopPropagation();
       });
@@ -38,15 +40,19 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   modalClose.forEach((item) => {
+    // Закрывает модальное окно по внутренней кнопке.
     item.addEventListener("click", (event) => {
       let currentModal = event.currentTarget.closest(".modal");
+
       closeModal(currentModal, true);
     });
   });
 
   modal.forEach((item) => {
+    // Закрывает модальное окно при нажатии на его фон.
     item.addEventListener("click", (event) => {
       let currentModal = event.currentTarget;
+
       closeModal(currentModal, false);
     });
   });
@@ -54,9 +60,11 @@ document.addEventListener("DOMContentLoaded", function () {
   // ---- Обработчики свайпа вниз ----
   function handleTouchStart(event) {
     const modalElement = event.currentTarget;
+
     if (!modalElement.classList.contains("show")) return;
 
     const touch = event.touches[0];
+
     touchStartY = touch.clientY;
     touchCurrentY = touchStartY;
     isSwiping = true;
@@ -64,11 +72,14 @@ document.addEventListener("DOMContentLoaded", function () {
     isScrollingContent = false;
   }
 
+  // Смещает модальное окно вслед за вертикальным жестом.
   function handleTouchMove(event) {
     if (!isSwiping || !currentModalElement) return;
 
     const touch = event.touches[0];
+
     touchCurrentY = touch.clientY;
+
     const deltaY = touchCurrentY - touchStartY;
 
     // Проверяем, находится ли скролл в контенте
@@ -100,6 +111,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Если это свайп вниз для закрытия
     if (deltaY > 0 && !isScrollingContent) {
       const opacity = Math.max(0, 1 - deltaY / 400);
+
       modalContent.style.transform = `translateY(${deltaY}px)`;
       modalContent.style.opacity = opacity;
       modalContent.style.transition = "none";
@@ -107,6 +119,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
+  // Завершает жест и закрывает окно либо возвращает его на место.
   function handleTouchEnd(event) {
     if (!isSwiping || !currentModalElement) return;
 
@@ -135,10 +148,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   modal.forEach((modalElement) => {
     modalElement.addEventListener("touchstart", handleTouchStart, { passive: true });
+
     modalElement.addEventListener("touchmove", handleTouchMove, { passive: false });
+
     modalElement.addEventListener("touchend", handleTouchEnd, { passive: true });
   });
 
+  // Закрывает модальное окно с учётом анимации и источника закрытия.
   function closeModal(currentModal, isCloseButton = false) {
     if (!currentModal) return;
 
@@ -164,6 +180,7 @@ document.addEventListener("DOMContentLoaded", function () {
       // Прокрутка к секции #top при закрытии модалки ТОЛЬКО если это НЕ крестик
       if (!isCloseButton) {
         const topSection = document.getElementById("top");
+
         if (topSection) {
           topSection.scrollIntoView({
             behavior: "smooth",
@@ -183,6 +200,7 @@ document.addEventListener("DOMContentLoaded", function () {
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" || event.keyCode === 27) {
       const openModal = document.querySelector(".modal.show");
+
       if (openModal) {
         closeModal(openModal, true);
       }

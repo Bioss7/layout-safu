@@ -1,0 +1,160 @@
+@use "../vars" as *;
+@use "../../../../assets/scss/mixins" as *;
+
+.error-hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 595px) minmax(0, 1fr);
+  align-items: center;
+  gap: 70px;
+}
+
+.error-hero__picture,
+.error-hero__image {
+  display: block;
+  width: 100%;
+}
+
+.error-hero__image {
+  height: auto;
+}
+
+.error-hero__copy {
+  display: grid;
+  gap: 24px;
+}
+
+.error-hero__label,
+.error-hero__title {
+  font-family: $second-family;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.error-hero__label {
+  color: var(--main-accent-accent-100);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.error-hero__title {
+  position: relative;
+  top: 6px;
+  font-size: 40px;
+  line-height: 56px;
+}
+
+.error-hero__description {
+  color: var(--main-blue-blue-80);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.error-hero__tablet-break {
+  display: none;
+}
+
+@include breakpoint($bp-1440) {
+  .error-hero__inner {
+    grid-template-columns: minmax(0, 39.0625%) minmax(0, 1fr);
+    gap: clamp(32px, 5.5556vw, 80px);
+  }
+
+  .error-hero__label {
+    font-family: $font-family;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+
+  .error-hero__title {
+    letter-spacing: normal;
+  }
+
+  .error-hero__title {
+    font-size: 32px;
+    line-height: 52px;
+  }
+
+  .error-hero__description {
+    line-height: 30px;
+  }
+}
+
+@include breakpoint($bp-1200) {
+  .error-hero__inner {
+    grid-template-columns: minmax(0, 486px) minmax(0, 1fr);
+    gap: 117px;
+  }
+
+  .error-hero__description-break {
+    display: none;
+  }
+}
+
+// На 1200 px первый экран ещё двухколоночный.
+@media (width < $bp-1200) {
+  .error-hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 64px;
+  }
+
+  .error-hero__picture {
+    max-width: 595px;
+    justify-self: center;
+  }
+
+  .error-hero__title {
+    top: 5px;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: 0.06em;
+  }
+
+  .error-hero__tablet-break,
+  .error-hero__description-break {
+    display: initial;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .error-hero__inner {
+    gap: 24px;
+  }
+
+  .error-hero__title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .error-hero__description {
+    line-height: 28px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .error-hero__copy {
+    gap: 12px;
+  }
+
+  .error-hero__label {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .error-hero__title {
+    top: 4px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .error-hero__description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .error-hero__tablet-break,
+  .error-hero__description-break {
+    display: none;
+  }
+}

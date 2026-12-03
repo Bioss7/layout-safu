@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-02",
+  "figmaFile": "7tWlGFLHGXy5wFFbQIyTMQ",
+  "frames": {
+    "390": "154:3661",
+    "768": "154:3808",
+    "1920": "154:3414"
+  },
+  "widths": [
+    320, 360, 390, 480, 575, 576, 577, 672, 767, 768, 769, 880, 991, 992, 993, 1100, 1199, 1200,
+    1201, 1300, 1399, 1400, 1401, 1600, 1920, 2560
+  ],
+  "tests": [
+    "pnpm build",
+    "node tools/check-pro-safu.mjs",
+    "node --test tools/project-data.test.mjs tools/assets.test.mjs",
+    "Prettier check for page sources"
+  ],
+  "geometryTolerancePx": 1,
+  "comparisons": [
+    {
+      "width": 1920,
+      "path": "screenshots/pro-safu/compare-1920.png",
+      "order": ["Figma", "Browser"],
+      "reference": 5058,
+      "browser": 5063
+    },
+    {
+      "width": 768,
+      "path": "screenshots/pro-safu/compare-768.png",
+      "order": ["Figma", "Browser"],
+      "reference": 6437,
+      "browser": 6458
+    },
+    {
+      "width": 390,
+      "path": "screenshots/pro-safu/compare-390.png",
+      "order": ["Figma", "Browser"],
+      "reference": 7271,
+      "browser": 7272
+    }
+  ],
+  "errors": [],
+  "agreements": [
+    "Карта исключена",
+    "Реальная локальная пагинация 15 демозаписей",
+    "Общая оболочка не редактируется"
+  ],
+  "limitations": [
+    "Общая шапка и подвал отличаются от кадров этого файла",
+    "Figma Glass воспроизведён через исходную заливку и blur без полного преломления"
+  ],
+  "geometry": [
+    {
+      "width": 390,
+      "overflow": false,
+      "images": [],
+      "geometry": {
+        ".hero__card": {
+          "x": 16,
+          "y": 240,
+          "width": 358,
+          "height": 793,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(11, 45, 78)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".hero__title": {
+          "x": 32,
+          "y": 349,
+          "width": 326,
+          "height": 40,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "28px",
+          "lineHeight": "40px"
+        },
+        ".hero__picture": {
+          "x": 16,
+          "y": 790,
+          "width": 358,
+          "height": 243,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-about__inner": {
+          "x": 16,
+          "y": 1093,
+          "width": 358,
+          "height": 1087,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-panel--outcomes": {
+          "x": 16,
+          "y": 2240,
+          "width": 358,
+          "height": 604,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".admission-step__list": {
+          "x": 16,
+          "y": 2988,
+          "width": 358,
+          "height": 700,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".catalog": {
+          "x": 16,
+          "y": 3868,
+          "width": 358,
+          "height": 1712,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-card": {
+          "x": 16,
+          "y": 4352,
+          "width": 358,
+          "height": 574,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".contacts": {
+          "x": 0,
+          "y": 5640,
+          "width": 390,
+          "height": 534,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(11, 45, 78)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        }
+      },
+      "filters": [
+        {
+          "selector": ".filters__search",
+          "left": 16,
+          "right": 16,
+          "width": 326
+        },
+        {
+          "selector": ".filters__heading",
+          "left": 16,
+          "right": 16,
+          "width": 326
+        },
+        {
+          "selector": ".filters__fields",
+          "left": 16,
+          "right": 16,
+          "width": 326
+        },
+        {
+          "selector": ".button--reset",
+          "left": 16,
+          "right": 16,
+          "width": 326
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "images": [],
+      "geometry": {
+        ".hero__card": {
+          "x": 16,
+          "y": 200,
+          "width": 736,
+          "height": 902,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(11, 45, 78)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".hero__title": {
+          "x": 36,
+          "y": 282,
+          "width": 696,
+          "height": 48,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "40px",
+          "lineHeight": "48px"
+        },
+        ".hero__picture": {
+          "x": 16,
+          "y": 626,
+          "width": 736,
+          "height": 476,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-about__inner": {
+          "x": 32,
+          "y": 1162,
+          "width": 704,
+          "height": 814,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-panel--outcomes": {
+          "x": 32,
+          "y": 2036,
+          "width": 704,
+          "height": 404,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".admission-step__list": {
+          "x": 32,
+          "y": 2560,
+          "width": 704,
+          "height": 700,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".catalog": {
+          "x": 32,
+          "y": 3424,
+          "width": 704,
+          "height": 1694,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-card": {
+          "x": 32,
+          "y": 3908,
+          "width": 344,
+          "height": 565,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".contacts": {
+          "x": 0,
+          "y": 5178,
+          "width": 768,
+          "height": 494,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(11, 45, 78)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "images": [],
+      "geometry": {
+        ".hero__card": {
+          "x": 100,
+          "y": 314,
+          "width": 1720,
+          "height": 468,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(11, 45, 78)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".hero__title": {
+          "x": 160,
+          "y": 429,
+          "width": 1000.984375,
+          "height": 68,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "56px",
+          "lineHeight": "68px"
+        },
+        ".hero__picture": {
+          "x": 1221,
+          "y": 314,
+          "width": 599,
+          "height": 468,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-about__inner": {
+          "x": 100,
+          "y": 862,
+          "width": 1720,
+          "height": 416,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-panel--outcomes": {
+          "x": 100,
+          "y": 1358,
+          "width": 1720,
+          "height": 400,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".admission-step__list": {
+          "x": 100,
+          "y": 1926,
+          "width": 1720,
+          "height": 160,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".catalog": {
+          "x": 100,
+          "y": 2274,
+          "width": 1720,
+          "height": 2001.953125,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".event-card": {
+          "x": 535,
+          "y": 2380,
+          "width": 414.984375,
+          "height": 595.984375,
+          "color": "rgb(11, 45, 78)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        },
+        ".contacts": {
+          "x": 0,
+          "y": 4355.953125,
+          "width": 1920,
+          "height": 290,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(11, 45, 78)",
+          "fontSize": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    }
+  ],
+  "filterRecheck": {
+    "date": "2026-12-02",
+    "nodeId": "161:5657",
+    "width": 390,
+    "padding": [16, 16, 16, 16],
+    "controlsWidth": 326,
+    "tests": [
+      "Mobile multiple selection",
+      "Combined filters and empty results",
+      "Reset values",
+      "Dropdown bounds and Escape",
+      "Collapse and expand"
+    ],
+    "comparison": "screenshots/pro-safu/filters-compare-390.png",
+    "typography": "figma/filters-390-text.json",
+    "headingColor": "#0b2d4e",
+    "searchWeight": 500
+  }
+}

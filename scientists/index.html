@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ученые САФУ: научные направления, подразделения и ученые степени."
+    />
+    <title>Ученые САФУ | Каталог ученых</title>
+    <link rel="icon" type="image/png" href="/assets/img/footer/logo.png" />
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/scientists/assets/scss/scientists.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <main id="main" class="scientists-page">
+      <div class="demo-menu-anchor">
+        <details class="demo-menu js-demo-menu">
+          <summary class="demo-menu__toggle">Тест состояний</summary>
+          <div class="demo-menu__body">
+            <div class="demo-menu__group" role="group" aria-label="Состояния каталога">
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="default"
+                aria-pressed="false"
+              >
+                Пустое поле
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="filled"
+                aria-pressed="false"
+              >
+                Заполненное поле
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="select"
+                aria-pressed="false"
+              >
+                Открытый список
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="results"
+                aria-pressed="false"
+              >
+                Результаты
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="empty"
+                aria-pressed="false"
+              >
+                Пустая выдача
+              </button>
+            </div>
+            <p class="demo-menu__note">Каталог использует демонстрационные данные.</p>
+          </div>
+        </details>
+      </div>
+      <section class="section section--hero hero" aria-labelledby="scientists-title">
+        <div class="container container--scientists hero__inner">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="/">Главная</a
+            ><img
+              src="/scientists/assets/img/icons/breadcrumb-chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            /><a class="breadcrumbs__link" href="/science/">Наука</a
+            ><img
+              src="/scientists/assets/img/icons/breadcrumb-chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            /><span class="breadcrumbs__current" aria-current="page">Ученые САФУ</span>
+          </nav>
+          <div class="hero__text">
+            <h1 class="hero__title" id="scientists-title">Ученые САФУ</h1>
+            <p class="hero__description">
+              Найдите ученого по имени или научным интересам. Выберите направление исследований,
+              подразделение или ученую степень, чтобы уточнить поиск.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section section--catalog" aria-label="Каталог ученых">
+        <div class="container container--scientists catalog js-catalog">
+          <form class="catalog__search js-search-form" role="search" aria-label="Поиск по каталогу">
+            <div class="catalog__search-field">
+              <img
+                class="catalog__search-icon"
+                src="/scientists/assets/img/icons/search.svg"
+                alt=""
+                width="24"
+                height="24"
+              /><label class="sr-only" for="scientist-search"
+                >ФИО или ключевые слова научных интересов</label
+              >
+              <input
+                class="catalog__input js-search"
+                id="scientist-search"
+                type="search"
+                name="q"
+                placeholder="ФИО или ключевые слова научных интересов"
+                maxlength="200"
+              /><button
+                class="catalog__clear js-search-clear"
+                type="button"
+                aria-label="Очистить поиск"
+                hidden
+              >
+                <img src="/scientists/assets/img/icons/close.svg" alt="" width="16" height="16" />
+              </button>
+            </div>
+            <button class="button button--primary catalog__submit" type="submit">
+              <span class="button__text">Найти</span>
+            </button>
+          </form>
+          <div class="catalog__layout">
+            <aside class="filters" aria-labelledby="scientists-filters">
+              <form class="filters__form js-filters">
+                <h2 class="filters__heading">
+                  <button
+                    class="filters__toggle js-filters-toggle"
+                    type="button"
+                    aria-label="Свернуть фильтры"
+                    aria-expanded="true"
+                    aria-controls="scientists-filter-fields"
+                  >
+                    <span class="filters__title" id="scientists-filters">Фильтры</span>
+                    <span class="filters__chevron" aria-hidden="true"></span>
+                  </button>
+                </h2>
+                <div class="filters__fields" id="scientists-filter-fields">
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="direction" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="scientist-direction-list"
+                      aria-label="Научное направление"
+                    >
+                      <span class="topic-select__value js-topic-value">Научное направление</span
+                      ><span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="scientist-direction-list"
+                      role="listbox"
+                      aria-label="Научное направление"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-direction-technology"
+                        role="option"
+                        aria-selected="false"
+                        data-value="technology"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Технические науки</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-direction-environment"
+                        role="option"
+                        aria-selected="false"
+                        data-value="environment"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Экология</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-direction-humanities"
+                        role="option"
+                        aria-selected="false"
+                        data-value="humanities"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Гуманитарные науки</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="department" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="scientist-department-list"
+                      aria-label="Подразделение"
+                    >
+                      <span class="topic-select__value js-topic-value">Подразделение</span
+                      ><span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="scientist-department-list"
+                      role="listbox"
+                      aria-label="Подразделение"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-department-natural"
+                        role="option"
+                        aria-selected="false"
+                        data-value="natural"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text"
+                          >Высшая школа естественных наук и технологий</span
+                        >
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-department-engineering"
+                        role="option"
+                        aria-selected="false"
+                        data-value="engineering"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Высшая инженерная школа</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-department-humanities"
+                        role="option"
+                        aria-selected="false"
+                        data-value="humanities"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text"
+                          >Высшая школа социально-гуманитарных наук</span
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="degree" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="scientist-degree-list"
+                      aria-label="Ученая степень"
+                    >
+                      <span class="topic-select__value js-topic-value">Ученая степень</span
+                      ><span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="scientist-degree-list"
+                      role="listbox"
+                      aria-label="Ученая степень"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-degree-candidate"
+                        role="option"
+                        aria-selected="false"
+                        data-value="candidate"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Кандидат технических наук</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-degree-doctor"
+                        role="option"
+                        aria-selected="false"
+                        data-value="doctor"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Доктор наук</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-degree-none"
+                        role="option"
+                        aria-selected="false"
+                        data-value="none"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Без ученой степени</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                    <input class="js-field-input" type="hidden" name="supervisor" />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="scientist-supervisor-list"
+                      aria-label="Научный руководитель аспирантов"
+                    >
+                      <span class="topic-select__value js-topic-value"
+                        >Научный руководитель аспирантов</span
+                      ><span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="scientist-supervisor-list"
+                      role="listbox"
+                      aria-label="Научный руководитель аспирантов"
+                      aria-multiselectable="true"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-supervisor-yes"
+                        role="option"
+                        aria-selected="false"
+                        data-value="yes"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Да</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="scientist-supervisor-no"
+                        role="option"
+                        aria-selected="false"
+                        data-value="no"
+                      >
+                        <span class="topic-select__check" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">Нет</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <button class="button button--reset" type="reset">
+                  <span class="button__text">Сбросить</span>
+                </button>
+              </form>
+            </aside>
+            <section class="catalog__results" aria-label="Результаты поиска">
+              <div class="catalog__toolbar">
+                <p class="catalog__count js-catalog-count" role="status" tabindex="-1">
+                  Найдено: 36 ученых
+                </p>
+                <div class="topic-select topic-select--sort js-topic">
+                  <input class="js-field-input" type="hidden" name="sort" />
+                  <button
+                    class="topic-select__trigger js-topic-trigger"
+                    type="button"
+                    role="combobox"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    aria-controls="scientist-sort-list"
+                    aria-label="Сортировка"
+                  >
+                    <span class="topic-select__value js-topic-value">Сортировка</span
+                    ><span class="topic-select__chevron" aria-hidden="true"></span>
+                  </button>
+                  <ul
+                    class="topic-select__list js-topic-list"
+                    id="scientist-sort-list"
+                    role="listbox"
+                    aria-label="Сортировка"
+                    hidden
+                  >
+                    <li
+                      class="topic-select__option js-topic-option"
+                      id="scientist-sort-name-asc"
+                      role="option"
+                      aria-selected="false"
+                      data-value="name-asc"
+                    >
+                      <span class="topic-select__mark" aria-hidden="true"></span
+                      ><span class="topic-select__option-text">ФИО: А–Я</span>
+                    </li>
+                    <li
+                      class="topic-select__option js-topic-option"
+                      id="scientist-sort-name-desc"
+                      role="option"
+                      aria-selected="false"
+                      data-value="name-desc"
+                    >
+                      <span class="topic-select__mark" aria-hidden="true"></span
+                      ><span class="topic-select__option-text">ФИО: Я–А</span>
+                    </li>
+                    <li
+                      class="topic-select__option topic-select__option--reset js-topic-option"
+                      id="scientist-sort-reset"
+                      role="option"
+                      aria-selected="false"
+                      data-reset
+                    >
+                      Сбросить
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <ul class="catalog__cards js-catalog-cards">
+                <li class="catalog__item">
+                  <article class="person-card person-card--catalog js-person-card">
+                    <div class="person-card__media">
+                      <img
+                        class="person-card__photo"
+                        src="/scientists/assets/img/catalog/01.png"
+                        alt="Панкратов Евгений Владимирович"
+                        width="120"
+                        height="120"
+                      />
+                    </div>
+                    <div class="person-card__content">
+                      <div class="person-card__heading">
+                        <p class="person-card__tag js-person-tag">
+                          <img
+                            src="/scientists/assets/img/icons/supervisor-check.svg"
+                            alt=""
+                            width="14"
+                            height="14"
+                          />Научный руководитель аспирантов
+                        </p>
+                        <h3 class="person-card__name js-person-name">
+                          Панкратов Евгений Владимирович
+                        </h3>
+                      </div>
+                      <dl class="person-card__meta">
+                        <div class="person-card__row">
+                          <dt>Должность</dt>
+                          <dd class="js-person-position">Доцент</dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Подразделение</dt>
+                          <dd class="js-person-department">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Ученая степень</dt>
+                          <dd class="js-person-degree">Кандидат технических наук</dd>
+                        </div>
+                      </dl>
+                    </div>
+                    <a
+                      class="person-card__link"
+                      href="#"
+                      aria-label="Профиль: Панкратов Евгений Владимирович"
+                      ><span>Профиль</span
+                      ><img
+                        src="/scientists/assets/img/icons/profile-arrow.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                    /></a>
+                  </article>
+                </li>
+                <li class="catalog__item">
+                  <article class="person-card person-card--catalog js-person-card">
+                    <div class="person-card__media">
+                      <img
+                        class="person-card__photo"
+                        src="/scientists/assets/img/catalog/01.png"
+                        alt="Панкратов Евгений Владимирович"
+                        width="120"
+                        height="120"
+                      />
+                    </div>
+                    <div class="person-card__content">
+                      <div class="person-card__heading">
+                        <p class="person-card__tag js-person-tag">
+                          <img
+                            src="/scientists/assets/img/icons/supervisor-check.svg"
+                            alt=""
+                            width="14"
+                            height="14"
+                          />Научный руководитель аспирантов
+                        </p>
+                        <h3 class="person-card__name js-person-name">
+                          Панкратов Евгений Владимирович
+                        </h3>
+                      </div>
+                      <dl class="person-card__meta">
+                        <div class="person-card__row">
+                          <dt>Должность</dt>
+                          <dd class="js-person-position">Доцент</dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Подразделение</dt>
+                          <dd class="js-person-department">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Ученая степень</dt>
+                          <dd class="js-person-degree">Кандидат технических наук</dd>
+                        </div>
+                      </dl>
+                    </div>
+                    <a
+                      class="person-card__link"
+                      href="#"
+                      aria-label="Профиль: Панкратов Евгений Владимирович"
+                      ><span>Профиль</span
+                      ><img
+                        src="/scientists/assets/img/icons/profile-arrow.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                    /></a>
+                  </article>
+                </li>
+                <li class="catalog__item">
+                  <article class="person-card person-card--catalog js-person-card">
+                    <div class="person-card__media">
+                      <img
+                        class="person-card__photo"
+                        src="/scientists/assets/img/catalog/01.png"
+                        alt="Панкратов Евгений Владимирович"
+                        width="120"
+                        height="120"
+                      />
+                    </div>
+                    <div class="person-card__content">
+                      <div class="person-card__heading">
+                        <p class="person-card__tag js-person-tag">
+                          <img
+                            src="/scientists/assets/img/icons/supervisor-check.svg"
+                            alt=""
+                            width="14"
+                            height="14"
+                          />Научный руководитель аспирантов
+                        </p>
+                        <h3 class="person-card__name js-person-name">
+                          Панкратов Евгений Владимирович
+                        </h3>
+                      </div>
+                      <dl class="person-card__meta">
+                        <div class="person-card__row">
+                          <dt>Должность</dt>
+                          <dd class="js-person-position">Доцент</dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Подразделение</dt>
+                          <dd class="js-person-department">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Ученая степень</dt>
+                          <dd class="js-person-degree">Кандидат технических наук</dd>
+                        </div>
+                      </dl>
+                    </div>
+                    <a
+                      class="person-card__link"
+                      href="#"
+                      aria-label="Профиль: Панкратов Евгений Владимирович"
+                      ><span>Профиль</span
+                      ><img
+                        src="/scientists/assets/img/icons/profile-arrow.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                    /></a>
+                  </article>
+                </li>
+                <li class="catalog__item">
+                  <article class="person-card person-card--catalog js-person-card">
+                    <div class="person-card__media">
+                      <img
+                        class="person-card__photo"
+                        src="/scientists/assets/img/catalog/01.png"
+                        alt="Панкратов Евгений Владимирович"
+                        width="120"
+                        height="120"
+                      />
+                    </div>
+                    <div class="person-card__content">
+                      <div class="person-card__heading">
+                        <p class="person-card__tag js-person-tag">
+                          <img
+                            src="/scientists/assets/img/icons/supervisor-check.svg"
+                            alt=""
+                            width="14"
+                            height="14"
+                          />Научный руководитель аспирантов
+                        </p>
+                        <h3 class="person-card__name js-person-name">
+                          Панкратов Евгений Владимирович
+                        </h3>
+                      </div>
+                      <dl class="person-card__meta">
+                        <div class="person-card__row">
+                          <dt>Должность</dt>
+                          <dd class="js-person-position">Доцент</dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Подразделение</dt>
+                          <dd class="js-person-department">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Ученая степень</dt>
+                          <dd class="js-person-degree">Кандидат технических наук</dd>
+                        </div>
+                      </dl>
+                    </div>
+                    <a
+                      class="person-card__link"
+                      href="#"
+                      aria-label="Профиль: Панкратов Евгений Владимирович"
+                      ><span>Профиль</span
+                      ><img
+                        src="/scientists/assets/img/icons/profile-arrow.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                    /></a>
+                  </article>
+                </li>
+                <li class="catalog__item">
+                  <article class="person-card person-card--catalog js-person-card">
+                    <div class="person-card__media">
+                      <img
+                        class="person-card__photo"
+                        src="/scientists/assets/img/catalog/01.png"
+                        alt="Панкратов Евгений Владимирович"
+                        width="120"
+                        height="120"
+                      />
+                    </div>
+                    <div class="person-card__content">
+                      <div class="person-card__heading">
+                        <p class="person-card__tag js-person-tag">
+                          <img
+                            src="/scientists/assets/img/icons/supervisor-check.svg"
+                            alt=""
+                            width="14"
+                            height="14"
+                          />Научный руководитель аспирантов
+                        </p>
+                        <h3 class="person-card__name js-person-name">
+                          Панкратов Евгений Владимирович
+                        </h3>
+                      </div>
+                      <dl class="person-card__meta">
+                        <div class="person-card__row">
+                          <dt>Должность</dt>
+                          <dd class="js-person-position">Доцент</dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Подразделение</dt>
+                          <dd class="js-person-department">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Ученая степень</dt>
+                          <dd class="js-person-degree">Кандидат технических наук</dd>
+                        </div>
+                      </dl>
+                    </div>
+                    <a
+                      class="person-card__link"
+                      href="#"
+                      aria-label="Профиль: Панкратов Евгений Владимирович"
+                      ><span>Профиль</span
+                      ><img
+                        src="/scientists/assets/img/icons/profile-arrow.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                    /></a>
+                  </article>
+                </li>
+                <li class="catalog__item">
+                  <article class="person-card person-card--catalog js-person-card">
+                    <div class="person-card__media">
+                      <img
+                        class="person-card__photo"
+                        src="/scientists/assets/img/catalog/01.png"
+                        alt="Панкратов Евгений Владимирович"
+                        width="120"
+                        height="120"
+                      />
+                    </div>
+                    <div class="person-card__content">
+                      <div class="person-card__heading">
+                        <p class="person-card__tag js-person-tag">
+                          <img
+                            src="/scientists/assets/img/icons/supervisor-check.svg"
+                            alt=""
+                            width="14"
+                            height="14"
+                          />Научный руководитель аспирантов
+                        </p>
+                        <h3 class="person-card__name js-person-name">
+                          Панкратов Евгений Владимирович
+                        </h3>
+                      </div>
+                      <dl class="person-card__meta">
+                        <div class="person-card__row">
+                          <dt>Должность</dt>
+                          <dd class="js-person-position">Доцент</dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Подразделение</dt>
+                          <dd class="js-person-department">
+                            Высшая школа естественных наук и технологий
+                          </dd>
+                        </div>
+                        <div class="person-card__row">
+                          <dt>Ученая степень</dt>
+                          <dd class="js-person-degree">Кандидат технических наук</dd>
+                        </div>
+                      </dl>
+                    </div>
+                    <a
+                      class="person-card__link"
+                      href="#"
+                      aria-label="Профиль: Панкратов Евгений Владимирович"
+                      ><span>Профиль</span
+                      ><img
+                        src="/scientists/assets/img/icons/profile-arrow.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                    /></a>
+                  </article>
+                </li>
+              </ul>
+              <div class="catalog__empty js-catalog-empty" hidden>
+                <p>По вашему запросу ничего не найдено. Измените запрос или сбросьте фильтры.</p>
+                <button class="button button--reset js-catalog-reset" type="button">
+                  Сбросить поиск и фильтры
+                </button>
+              </div>
+              <nav class="pagination js-pagination" aria-label="Страницы каталога">
+                <button
+                  class="pagination__arrow pagination__arrow--prev js-page-prev"
+                  type="button"
+                  aria-label="Предыдущая страница"
+                  disabled
+                >
+                  <img
+                    src="/scientists/assets/img/icons/page-chevron.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </button>
+                <div class="pagination__pages js-page-list"></div>
+                <button
+                  class="pagination__arrow js-page-next"
+                  type="button"
+                  aria-label="Следующая страница"
+                >
+                  <img
+                    src="/scientists/assets/img/icons/page-chevron.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </button>
+              </nav>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script defer src="/assets/js/header.js"></script>
+    <script defer src="/assets/js/footer.js"></script>
+    <script defer src="/scientists/assets/js/topic-select.js"></script>
+    <script defer src="/scientists/assets/js/catalog.js"></script>
+    <script defer src="/scientists/assets/js/pagination.js"></script>
+    <script defer src="/scientists/assets/js/filters.js"></script>
+    <script defer src="/scientists/assets/js/demo-menu.js"></script>
+  </body>
+</html>

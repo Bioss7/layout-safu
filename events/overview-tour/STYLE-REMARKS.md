@@ -1,0 +1,7 @@
+# Открытые замечания к состояниям
+
+Сгенерировано из `ui/data/remarks.json` командой `pnpm remarks:md`. Этот Markdown не редактируется вручную. Номера строк вычисляются по селекторам в исходниках.
+
+- Замечание — блок «Первый экран», элемент .hero__card::before: Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/overview-tour/figma/.; Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.. [events/overview-tour/assets/scss/blocks/hero.scss:37](assets/scss/blocks/hero.scss#L37)
+- Замечание — блок «Контакты», элемент .contacts::before: Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/overview-tour/figma/.; Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.. [events/overview-tour/assets/scss/blocks/contacts.scss:22](assets/scss/blocks/contacts.scss#L22)
+- Замечание — блок «Общая оболочка», элемент .footer: Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-overview-tour/compare-1920.png и compare-390.png.; Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.. [assets/scss/blocks/footer.scss:4](../../assets/scss/blocks/footer.scss#L4)

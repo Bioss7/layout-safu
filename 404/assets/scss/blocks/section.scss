@@ -1,0 +1,41 @@
+@use "../vars" as *;
+@use "../../../../assets/scss/mixins" as *;
+
+.not-found-page {
+  margin: 0;
+}
+
+.not-found {
+  padding-block: 40px;
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-blue-bg);
+  font-family: $font-family;
+}
+
+.not-found :is(h1, h2, p, ul) {
+  margin: 0;
+}
+
+.section--error-navigation {
+  margin-top: 87px;
+}
+
+@include breakpoint($bp-768) {
+  .not-found {
+    padding-block: 24px;
+  }
+
+  .section--error-navigation {
+    margin-top: 40px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .not-found {
+    padding-block: 16px;
+  }
+
+  .section--error-navigation {
+    margin-top: 32px;
+  }
+}

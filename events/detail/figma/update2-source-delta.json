@@ -1,0 +1,56 @@
+{
+  "fileKey": "RmpdAzpdydrCq3TrKyzoTD",
+  "retrievedAt": "2026-12-02",
+  "phase": "update2 after user reported Figma corrections",
+  "method": "Fresh direct PluginAPI properties for every previously cached node; all TEXT.characters compared to previous direct audit or high-fidelity context; fresh full-frame PNG pixel diff; changed-area browser visual/geometry audit. No PluginAPI writes.",
+  "sourceFrames": {
+    "1920": "27:1920",
+    "390": "70:491"
+  },
+  "frames": {
+    "1920": {
+      "cachedNodesRead": 131,
+      "propertyChanges": [],
+      "existingTEXTcompared": 49,
+      "existingTEXTchanges": [],
+      "textBaselineMissing": [],
+      "pixelDelta": {
+        "slug": "detail",
+        "width": 1920,
+        "changedPixels": 0,
+        "sourceChangedBox": null
+      }
+    },
+    "390": {
+      "cachedNodesRead": 122,
+      "propertyChanges": [],
+      "existingTEXTcompared": 51,
+      "existingTEXTchanges": [],
+      "textBaselineMissing": [],
+      "pixelDelta": {
+        "slug": "detail",
+        "width": 390,
+        "changedPixels": 0,
+        "sourceChangedBox": null
+      }
+    }
+  },
+  "priorCanonicalCachesPreserved": true,
+  "latestOverlay": "This additive record supersedes deleted/replaced source IDs; unchanged canonical nodes remain valid.",
+  "references": [
+    "update2-2026-12-02-1920.png",
+    "update2-2026-12-02-390.png"
+  ],
+  "implementationChanges": {
+    "HTML": false,
+    "SCSS": false,
+    "assets": false
+  },
+  "sourceDeltaPolicy": "Desktop content and mobile styling unchanged; old mobile/desktop wording discrepancies remain governed by accepted policy.",
+  "browserAudit": {
+    "changedArea": "none",
+    "sourceFramesPixelIdentical": true,
+    "newRenderMismatch": false,
+    "previousVerifiedAreasNotRepeated": true
+  }
+}

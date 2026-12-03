@@ -1,0 +1,104 @@
+{
+  "fileKey": "XLteOfi9zisT98tooDoQol",
+  "date": "2026-12-03",
+  "nodes": [
+    "16:1950",
+    "16:1951",
+    "I16:1951;4:3689"
+  ],
+  "reference": "button-16-1951-reference.png",
+  "context": "review-context-16-1951.json",
+  "layout": {
+    "sourceWidths": [
+      192,
+      279,
+      385,
+      385,
+      289,
+      151
+    ],
+    "sourceInnerWidth": 1720,
+    "sourceGapCalculation": "(1720 - (192+279+385+385+289+151)) / 5",
+    "sourceGap": 7.8,
+    "beforeGap": 105.53125,
+    "afterGap": 7.796875,
+    "decision": "Пять согласованных пунктов; flex-start сохраняет компактный интервал после удаления повтора. На адаптивах интервал16px сохраняется."
+  },
+  "glyphs": {
+    "method": "Pixels RGB>160, ROI x10..width-10/y5..height-5; same192x48screenshots",
+    "source": {
+      "left": 17,
+      "top": 20,
+      "right": 174,
+      "bottom": 30
+    },
+    "before": {
+      "left": 17,
+      "top": 18,
+      "right": 174,
+      "bottom": 28
+    },
+    "after": {
+      "left": 17,
+      "top": 20,
+      "right": 174,
+      "bottom": 30
+    },
+    "calculation": "20 - 18 = 2 px",
+    "css": ".program-nav__label transform:translateY(2px); <=992none",
+    "reason": "Измеренное различие позиции глифов HS_LunaObscura междуFigmaиChrome; padding14/16 и48pxheight не изменены"
+  },
+  "runtime": {
+    "widths": [
+      320,
+      390,
+      480,
+      575,
+      576,
+      577,
+      640,
+      767,
+      768,
+      769,
+      880,
+      991,
+      992,
+      993,
+      1100,
+      1199,
+      1200,
+      1201,
+      1300,
+      1399,
+      1400,
+      1401,
+      1439,
+      1440,
+      1441,
+      1600,
+      1920,
+      2560
+    ],
+    "button": {
+      "x": 100,
+      "y": 1398,
+      "width": 191.984375,
+      "height": 48,
+      "font": "HS_LunaObscura, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "line": "20px",
+      "color": "rgb(255, 255, 255)",
+      "padding": "14px 16px",
+      "gap": "normal",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxSizing": "border-box",
+      "letterSpacing": "0.84px",
+      "radius": "4px",
+      "shadow": "none",
+      "display": "flex"
+    },
+    "screenshots": "screenshots/programs-detail/button-after.png; navigation-after.png; button-comparison.png"
+  },
+  "status": "Layout decision superseded by navigation-full-review.json; glyph measurements remain current"
+}

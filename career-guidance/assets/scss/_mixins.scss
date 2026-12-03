@@ -1,0 +1,8 @@
+@forward "../../../assets/scss/mixins";
+@mixin text-style($name, $family: body) {
+  font-family: var(--career-#{$family}-font);
+  font-size: var(--#{$name}-font-size);
+  font-weight: var(--#{$name}-font-weight);
+  line-height: var(--#{$name}-line-height);
+  letter-spacing: var(--#{$name}-letter-spacing);
+}

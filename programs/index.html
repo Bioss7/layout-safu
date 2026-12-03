@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/header/header-mark-mobile.svg" />
     <meta name="description" content="САФУ — каталог программ обучения." />
 
     <link rel="stylesheet" href="/assets/scss/common.scss" />
@@ -11,26 +12,146 @@
     <title>САФУ — Каталог программ обучения</title>
   </head>
 
-  <body>
+  <body class="programs-catalog-page">
     <!-- safu:header -->
+    <div class="demo-menu-anchor">
+      <details class="demo-menu js-demo-menu">
+        <summary class="demo-menu__toggle">Тест состояний</summary>
+        <div class="demo-menu__body">
+          <div class="demo-menu__group" role="group" aria-label="Состояния формы">
+            <p class="demo-menu__title">Форма</p>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="empty"
+              aria-pressed="false"
+            >
+              Пустая
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="filled"
+              aria-pressed="false"
+            >
+              Заполненная
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="open"
+              aria-pressed="false"
+            >
+              Открытый список
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="invalid"
+              aria-pressed="false"
+            >
+              Ошибки полей
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="sending"
+              aria-pressed="false"
+            >
+              Отправка
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="success"
+              aria-pressed="false"
+            >
+              Успех
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="error"
+              aria-pressed="false"
+            >
+              Ошибка отправки
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="form"
+              data-state="retry"
+              aria-pressed="false"
+            >
+              Повтор
+            </button>
+          </div>
+          <div class="demo-menu__group" role="group" aria-label="Состояния каталога">
+            <p class="demo-menu__title">Каталог</p>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="catalog"
+              data-state="default"
+              aria-pressed="false"
+            >
+              Обычная выдача
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="catalog"
+              data-state="empty"
+              aria-pressed="false"
+            >
+              Ничего не найдено
+            </button>
+            <button
+              type="button"
+              class="demo-menu__button js-demo-state"
+              data-target="catalog"
+              data-state="error"
+              aria-pressed="false"
+            >
+              Ошибка загрузки
+            </button>
+          </div>
+          <p class="demo-menu__note">
+            Демонстрация состояний. Данные не отправляются и не сохраняются.
+          </p>
+        </div>
+      </details>
+    </div>
     <main id="main">
-      <section class="hero" aria-labelledby="catalog-title">
+      <section class="section section--hero hero" aria-labelledby="catalog-title">
         <picture class="hero__background" aria-hidden="true">
           <source
-            media="(max-width:460px)"
-            type="image/webp"
-            srcset="/programs/assets/img/244-7939/imgBg.webp"
+            media="(max-width: 992px)"
+            srcset="/programs/assets/img/catalog/building-mobile.png"
           />
-          <source
-            type="image/webp"
-            srcset="
-              /programs/assets/img/220-2665/img-1920.webp 1920w,
-              /programs/assets/img/220-2665/img.webp      4092w
-            "
-            sizes="(min-width:1920px) 1920px, 100vw"
+          <img
+            src="/programs/assets/img/catalog/hero-1920.jpeg"
+            width="1920"
+            height="553"
+            alt=""
+            fetchpriority="high"
           />
-          <img src="/programs/assets/img/220-2665/img.png" alt="" />
         </picture>
+        <div class="hero__figure" aria-hidden="true">
+          <img
+            src="/programs/assets/img/catalog/student-original.png"
+            width="1536"
+            height="1024"
+            alt=""
+          />
+        </div>
         <div class="hero__inner container">
           <nav class="hero__breadcrumbs" aria-label="Хлебные крошки">
             <a href="/">Главная</a
@@ -44,60 +165,55 @@
           </nav>
           <h1 id="catalog-title" class="hero__title">Каталог<span>программ обучения</span></h1>
           <p class="hero__description">
-            Перечень образовательных программ по различным направлениям подготовки
+            Перечень образовательных программ<br class="hero__description-break" />
+            по различным направлениям подготовки
           </p>
-          <picture class="hero__figure">
-            <source
-              media="(max-width:460px)"
-              type="image/webp"
-              srcset="/programs/assets/img/244-7939/imgChatGptImage1020261437551.webp"
-            />
-            <source
-              type="image/webp"
-              srcset="
-                /programs/assets/img/220-2665/imgImg-780.webp   780w,
-                /programs/assets/img/220-2665/imgImg-1060.webp 1060w
-              "
-              sizes="(min-width:1251px) 530px, (min-width:751px) 38vw, 300px"
-            />
-            <img src="/programs/assets/img/220-2665/imgImg.png" alt="" fetchpriority="high" />
-          </picture>
         </div>
       </section>
 
-      <section class="catalog container" data-catalog aria-labelledby="results-title">
-        <form class="filters" id="program-filters" aria-label="Поиск и фильтры программ">
+      <section
+        class="section section--catalog catalog container js-catalog"
+        data-catalog
+        aria-labelledby="results-title"
+      >
+        <form class="filters js-filters" id="program-filters" aria-label="Поиск и фильтры программ">
           <div class="filters__search">
-            <img src="/programs/assets/img/241-2462/imgIconSearch.svg" alt="" /><label
-              class="sr-only"
-              for="program-search"
-              >Поиск программ</label
+            <span class="filters__search-icon" aria-hidden="true"></span
+            ><label class="sr-only" for="program-search">Поиск программ</label
             ><input
               id="program-search"
+              class="js-filter-search"
               name="q"
               type="search"
-              placeholder="Поиск"
+              placeholder="Поиск программ..."
               autocomplete="off"
-            /><button type="button" aria-label="Очистить поиск" data-clear-search hidden>
+            /><button
+              type="button"
+              aria-label="Очистить поиск"
+              class="js-filter-clear"
+              data-clear-search
+              hidden
+            >
               <img src="/programs/assets/img/241-2462/imgX.svg" alt="" />
             </button>
           </div>
           <div class="filters__heading">
             <h2>Фильтры</h2>
-            <button class="filters__reset" type="reset" disabled>Сбросить</button>
+            <button class="filters__reset js-filter-reset" type="reset" disabled>Сбросить</button>
           </div>
           <div class="filters__groups">
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-level"
                 data-filter-toggle
               >
-                <span
-                  >Уровень образования <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Уровень образования
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-level" hidden>
                 <legend class="sr-only">Уровень образования</legend>
@@ -116,18 +232,46 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-area"
                 data-filter-toggle
               >
-                <span>Область знаний <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Область знаний
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-area" hidden>
+                <label class="filters__option"
+                  ><input
+                    type="checkbox"
+                    name="area[]"
+                    value="Сельское хозяйство и сельскохозяйственные науки"
+                  /><span>Сельское хозяйство и сельскохозяйственные науки</span></label
+                >
+                <label class="filters__option"
+                  ><input type="checkbox" name="area[]" value="Науки об обществе" /><span
+                    >Науки об обществе</span
+                  ></label
+                >
+                <label class="filters__option"
+                  ><input
+                    type="checkbox"
+                    name="area[]"
+                    value="Математические науки и естественные науки"
+                  /><span>Математические науки и естественные науки</span></label
+                >
+                <label class="filters__option"
+                  ><input
+                    type="checkbox"
+                    name="area[]"
+                    value="Здравоохранение и медицинские науки"
+                  /><span>Здравоохранение и медицинские науки</span></label
+                >
                 <legend class="sr-only">Область знаний</legend>
                 <label class="filters__option"
                   ><input type="checkbox" name="area[]" value="Гуманитарные науки" /><span
@@ -142,16 +286,18 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-institute"
                 data-filter-toggle
               >
-                <span>Институт <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Высшая школа / Институт
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-institute" hidden>
                 <legend class="sr-only">Институт</legend>
@@ -168,18 +314,18 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-direction"
                 data-filter-toggle
               >
-                <span
+                <span class="filters__label"
                   >Направление подготовки
-                  <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-direction" hidden>
                 <legend class="sr-only">Направление подготовки</legend>
@@ -192,16 +338,18 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-exam"
                 data-filter-toggle
               >
-                <span>Предметы ЕГЭ <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Предметы ЕГЭ
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-exam" hidden>
                 <legend class="sr-only">Предметы ЕГЭ</legend>
@@ -224,19 +372,21 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
-                aria-expanded="false"
+                class="filters__toggle js-filter-toggle"
+                aria-expanded="true"
                 aria-controls="filter-format"
                 data-filter-toggle
               >
-                <span>Форма обучения <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Область знаний
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
-              <fieldset class="filters__options" id="filter-format" hidden>
-                <legend class="sr-only">Форма обучения</legend>
+              <fieldset class="filters__options" id="filter-format">
+                <legend class="sr-only">Область знаний</legend>
                 <label class="filters__option"
                   ><input type="checkbox" name="format[]" value="Очно" /><span>Очно</span></label
                 ><label class="filters__option"
@@ -250,16 +400,18 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-spo"
                 data-filter-toggle
               >
-                <span>На базе СПО <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Соответствие профиля СПО
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-spo" hidden>
                 <legend class="sr-only">На базе СПО</legend>
@@ -270,17 +422,18 @@
                 >
               </fieldset>
             </div>
-            <div class="filters__group">
+            <div class="filters__group js-filter-group">
               <button
                 type="button"
-                class="filters__toggle"
+                class="filters__toggle js-filter-toggle"
                 aria-expanded="false"
                 aria-controls="filter-price"
                 data-filter-toggle
               >
-                <span
-                  >Стоимость обучения <span class="filters__count" data-filter-count></span></span
-                ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
+                <span class="filters__label"
+                  >Стоимость обучения
+                  <span class="filters__count js-filter-count" data-filter-count></span></span
+                ><span class="filters__chevron" aria-hidden="true"></span>
               </button>
               <fieldset class="filters__options" id="filter-price" hidden>
                 <legend class="sr-only">Стоимость обучения</legend>
@@ -301,48 +454,106 @@
             </div>
           </div>
         </form>
-        <div class="catalog__results">
-          <div class="catalog__toolbar">
+        <div class="catalog__results js-catalog-results" tabindex="-1">
+          <div class="catalog__toolbar js-catalog-toolbar">
             <div>
               <h2 class="sr-only" id="results-title">Программы обучения</h2>
-              <p class="catalog__count" aria-live="polite" data-results-count>
+              <p class="catalog__count js-catalog-count" aria-live="polite" data-results-count>
                 Найдено: 15 программ
               </p>
             </div>
-            <label
-              ><span class="sr-only">Сортировка программ</span
-              ><select class="catalog__sort" data-sort>
+            <div class="catalog__sort-wrap js-catalog-sort-wrap">
+              <label class="sr-only" for="catalog-sort">Сортировка программ</label>
+              <select id="catalog-sort" class="catalog__sort js-catalog-sort" data-sort hidden>
                 <option value="default">Сортировка</option>
                 <option value="name">По названию</option>
                 <option value="price">По стоимости</option>
-                <option value="saved">Избранное</option>
-              </select></label
-            >
+              </select>
+              <button
+                type="button"
+                class="catalog__sort-trigger js-catalog-sort-trigger"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="catalog-sort-list"
+              >
+                <span class="js-catalog-sort-label">Сортировка</span
+                ><img
+                  src="/programs/assets/img/241-2462/imgIconChevronDown.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+              </button>
+              <ul
+                id="catalog-sort-list"
+                class="catalog__sort-list js-catalog-sort-list"
+                role="listbox"
+                aria-label="Сортировка программ"
+                hidden
+              >
+                <li role="presentation">
+                  <button
+                    type="button"
+                    class="catalog__sort-option js-catalog-sort-option"
+                    role="option"
+                    data-value="default"
+                    aria-selected="true"
+                    tabindex="-1"
+                  >
+                    По умолчанию
+                  </button>
+                </li>
+                <li role="presentation">
+                  <button
+                    type="button"
+                    class="catalog__sort-option js-catalog-sort-option"
+                    role="option"
+                    data-value="name"
+                    aria-selected="false"
+                    tabindex="-1"
+                  >
+                    По названию
+                  </button>
+                </li>
+                <li role="presentation">
+                  <button
+                    type="button"
+                    class="catalog__sort-option js-catalog-sort-option"
+                    role="option"
+                    data-value="price"
+                    aria-selected="false"
+                    tabindex="-1"
+                  >
+                    По стоимости
+                  </button>
+                </li>
+              </ul>
+            </div>
           </div>
-          <div class="catalog__cards">
-            <article class="program-card" data-program="1" aria-labelledby="program-title-1">
+          <div class="catalog__cards js-catalog-cards">
+            <article
+              class="program-card js-program-card"
+              data-program="1"
+              aria-labelledby="program-title-1"
+            >
               <div class="program-card__top">
                 <span class="program-card__category program-card__category--humanities"
                   >Гуманитарные науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="1"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-1">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="/programs/detail/">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -373,7 +584,7 @@
                   <div class="program-card__fact">
                     Срок обучения <span class="program-card__value">5 лет</span>
                   </div>
-                  <details class="program-card__quotas" open>
+                  <details class="program-card__quotas">
                     <summary class="program-card__quota-toggle">
                       Бюджетные места <span class="program-card__value">30</span
                       ><img
@@ -393,34 +604,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">1 170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="2" aria-labelledby="program-title-2">
+            <article
+              class="program-card js-program-card"
+              data-program="2"
+              aria-labelledby="program-title-2"
+            >
               <div class="program-card__top">
-                <span class="program-card__category"
-                  >Инженерное дело, технологии и технические науки</span
+                <span class="program-card__category program-card__category--agriculture"
+                  >Сельское хозяйство и сельскохозяйственные науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="2"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-2">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -446,7 +658,7 @@
                 </div>
                 <div class="program-card__facts">
                   <div class="program-card__fact">
-                    Форма обучения <span class="program-card__value">Заочно</span>
+                    Форма обучения <span class="program-card__value">Очно-заочно</span>
                   </div>
                   <div class="program-card__fact">
                     Срок обучения <span class="program-card__value">5 лет</span>
@@ -471,34 +683,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">1 170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="3" aria-labelledby="program-title-3">
+            <article
+              class="program-card js-program-card"
+              data-program="3"
+              aria-labelledby="program-title-3"
+            >
               <div class="program-card__top">
-                <span class="program-card__category"
-                  >Инженерное дело, технологии и технические науки</span
+                <span class="program-card__category program-card__category--society"
+                  >Науки об обществе</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="3"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-3">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -549,34 +762,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">1 170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="4" aria-labelledby="program-title-4">
+            <article
+              class="program-card js-program-card"
+              data-program="4"
+              aria-labelledby="program-title-4"
+            >
               <div class="program-card__top">
-                <span class="program-card__category"
-                  >Инженерное дело, технологии и технические науки</span
+                <span class="program-card__category program-card__category--math"
+                  >Математические науки и естественные науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="4"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-4">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -602,7 +816,7 @@
                 </div>
                 <div class="program-card__facts">
                   <div class="program-card__fact">
-                    Форма обучения <span class="program-card__value">Очно</span>
+                    Форма обучения <span class="program-card__value">Очно-заочно</span>
                   </div>
                   <div class="program-card__fact">
                     Срок обучения <span class="program-card__value">5 лет</span>
@@ -627,34 +841,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">1 170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="5" aria-labelledby="program-title-5">
+            <article
+              class="program-card js-program-card"
+              data-program="5"
+              aria-labelledby="program-title-5"
+            >
               <div class="program-card__top">
-                <span class="program-card__category"
-                  >Инженерное дело, технологии и технические науки</span
+                <span class="program-card__category program-card__category--health"
+                  >Здравоохранение и медицинские науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="5"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-5">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -680,7 +895,7 @@
                 </div>
                 <div class="program-card__facts">
                   <div class="program-card__fact">
-                    Форма обучения <span class="program-card__value">Заочно</span>
+                    Форма обучения <span class="program-card__value">Очно-заочно</span>
                   </div>
                   <div class="program-card__fact">
                     Срок обучения <span class="program-card__value">5 лет</span>
@@ -705,34 +920,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">1 170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="6" aria-labelledby="program-title-6">
+            <article
+              class="program-card js-program-card"
+              data-program="6"
+              aria-labelledby="program-title-6"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="6"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-6">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -783,34 +999,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="7" aria-labelledby="program-title-7">
+            <article
+              class="program-card js-program-card"
+              data-program="7"
+              aria-labelledby="program-title-7"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="7"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-7">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -861,34 +1078,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="8" aria-labelledby="program-title-8">
+            <article
+              class="program-card js-program-card"
+              data-program="8"
+              aria-labelledby="program-title-8"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="8"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-8">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -939,34 +1157,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="9" aria-labelledby="program-title-9">
+            <article
+              class="program-card js-program-card"
+              data-program="9"
+              aria-labelledby="program-title-9"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="9"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-9">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1017,34 +1236,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="10" aria-labelledby="program-title-10">
+            <article
+              class="program-card js-program-card"
+              data-program="10"
+              aria-labelledby="program-title-10"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="10"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-10">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1095,34 +1315,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="11" aria-labelledby="program-title-11">
+            <article
+              class="program-card js-program-card"
+              data-program="11"
+              aria-labelledby="program-title-11"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="11"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-11">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1173,34 +1394,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="12" aria-labelledby="program-title-12">
+            <article
+              class="program-card js-program-card"
+              data-program="12"
+              aria-labelledby="program-title-12"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="12"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-12">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1251,34 +1473,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="13" aria-labelledby="program-title-13">
+            <article
+              class="program-card js-program-card"
+              data-program="13"
+              aria-labelledby="program-title-13"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="13"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-13">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1329,34 +1552,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="14" aria-labelledby="program-title-14">
+            <article
+              class="program-card js-program-card"
+              data-program="14"
+              aria-labelledby="program-title-14"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="14"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-14">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1407,34 +1631,35 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
-            <article class="program-card" data-program="15" aria-labelledby="program-title-15">
+            <article
+              class="program-card js-program-card"
+              data-program="15"
+              aria-labelledby="program-title-15"
+            >
               <div class="program-card__top">
                 <span class="program-card__category"
                   >Инженерное дело, технологии и технические науки</span
                 ><span class="program-card__accreditation"
-                  ><img src="/programs/assets/img/233-7474/imgIcon.svg" alt="" />Без государственной
-                  аккредитации</span
-                ><button
-                  class="icon-button program-card__save"
-                  type="button"
-                  aria-label="Добавить программу в избранное"
-                  aria-pressed="false"
-                  data-save="15"
+                  ><span class="program-card__accreditation-icon" aria-hidden="true"
+                    ><img src="/programs/assets/img/catalog/accreditation.svg" alt="" /></span
+                  >Без государственной аккредитации</span
                 >
-                  <img src="/programs/assets/img/233-7474/imgAddIcon.svg" alt="" />
-                </button>
               </div>
               <div class="program-card__body">
                 <div class="program-card__content">
                   <p class="program-card__direction">5.7.7. Социальная и политическая философия</p>
                   <h3 class="program-card__title" id="program-title-15">
-                    Проектирование, изготовление и ремонт энергетических установок и систем
-                    автоматизации кораблей и судов
+                    <a href="#">
+                      Проектирование, изготовление и ремонт энергетических установок<br
+                        class="program-card__title-break"
+                      />и систем автоматизации кораблей и судов
+                    </a>
                   </h3>
                   <div class="program-card__profile">
                     <h4 class="program-card__profile-title">Профиль:</h4>
@@ -1485,29 +1710,46 @@
                     Места по договору <span class="program-card__value">75</span>
                   </div>
                   <div class="program-card__fact">
-                    Стоимость обучения в год <span class="program-card__value">170 000 ₽</span>
+                    <span class="program-card__fact-label">Стоимость обучения в год</span>
+                    <span class="program-card__value">170 000 ₽</span>
                   </div>
                 </div>
               </div>
             </article>
           </div>
-          <div class="catalog__empty" hidden>
-            <h3>Программы не найдены</h3>
-            <p>Попробуйте изменить запрос или сбросить фильтры.</p>
+          <div class="catalog__state catalog__empty js-catalog-empty" role="status" hidden>
+            <h3 class="catalog__state-title">Ничего не найдено</h3>
+            <p class="catalog__state-text">Попробуйте изменить запрос или сбросить фильтры.</p>
+            <button type="reset" form="program-filters" class="button catalog__state-button">
+              Сбросить
+            </button>
           </div>
-          <nav class="pagination" aria-label="Страницы каталога" hidden>
+          <div class="catalog__state catalog__error js-catalog-error" role="alert" hidden>
+            <h3 class="catalog__state-title">Не удалось загрузить каталог</h3>
+            <p class="catalog__state-text">
+              Проверьте подключение к интернету и повторите попытку.
+            </p>
             <button
               type="button"
-              class="pagination__button pagination__button--previous"
+              class="button catalog__state-button js-catalog-retry"
+              data-catalog-retry
+            >
+              Повторить
+            </button>
+          </div>
+          <nav class="pagination js-pagination" aria-label="Страницы каталога" hidden>
+            <button
+              type="button"
+              class="pagination__button pagination__button--previous js-pagination-previous"
               aria-label="Предыдущая страница"
               data-page-previous
             >
               <img src="/programs/assets/img/244-3278/imgIconChevronRight.svg" alt="" />
             </button>
-            <div class="pagination__pages" data-pages></div>
+            <div class="pagination__pages js-pagination-pages" data-pages></div>
             <button
               type="button"
-              class="pagination__button pagination__button--next"
+              class="pagination__button pagination__button--next js-pagination-next"
               aria-label="Следующая страница"
               data-page-next
             >
@@ -1530,8 +1772,8 @@
             "exam": ["Русский язык", "Физика", "Математика (профиль)", "Информатика", "Химия"],
             "format": "Очно-заочно",
             "spo": "Да",
-            "price": "150 000–200 000 ₽",
-            "cost": 170000,
+            "price": "Более 200 000 ₽",
+            "cost": 1170000,
             "duration": "5 лет",
             "budget": 30,
             "contract": 75
@@ -1542,13 +1784,13 @@
             "direction": "5.7.7. Социальная и политическая философия",
             "profile": "Nibh nullam vitae semper pharetra sit enim id. Ut eu non massa nec. Proin eget semper orci suspendisse in ornare adipiscing phasellus mauris. Velit faucibus at habitasse tempor sit odio ac commodo dui.",
             "level": "Специалитет",
-            "area": "Инженерное дело, технологии и технические науки",
+            "area": "Сельское хозяйство и сельскохозяйственные науки",
             "institute": "Высшая инженерная школа",
             "exam": ["Русский язык", "Физика", "Математика (профиль)", "Информатика", "Химия"],
-            "format": "Заочно",
+            "format": "Очно-заочно",
             "spo": "Нет",
-            "price": "150 000–200 000 ₽",
-            "cost": 170000,
+            "price": "Более 200 000 ₽",
+            "cost": 1170000,
             "duration": "5 лет",
             "budget": 30,
             "contract": 75
@@ -1559,13 +1801,13 @@
             "direction": "5.7.7. Социальная и политическая философия",
             "profile": "Nibh nullam vitae semper pharetra sit enim id. Ut eu non massa nec. Proin eget semper orci suspendisse in ornare adipiscing phasellus mauris. Velit faucibus at habitasse tempor sit odio ac commodo dui.",
             "level": "Магистратура",
-            "area": "Инженерное дело, технологии и технические науки",
+            "area": "Науки об обществе",
             "institute": "Высшая инженерная школа",
             "exam": ["Русский язык", "Физика", "Математика (профиль)", "Информатика", "Химия"],
             "format": "Очно-заочно",
             "spo": "Да",
-            "price": "150 000–200 000 ₽",
-            "cost": 170000,
+            "price": "Более 200 000 ₽",
+            "cost": 1170000,
             "duration": "5 лет",
             "budget": 30,
             "contract": 75
@@ -1576,13 +1818,13 @@
             "direction": "5.7.7. Социальная и политическая философия",
             "profile": "Nibh nullam vitae semper pharetra sit enim id. Ut eu non massa nec. Proin eget semper orci suspendisse in ornare adipiscing phasellus mauris. Velit faucibus at habitasse tempor sit odio ac commodo dui.",
             "level": "Бакалавриат",
-            "area": "Инженерное дело, технологии и технические науки",
+            "area": "Математические науки и естественные науки",
             "institute": "Высшая инженерная школа",
             "exam": ["Русский язык", "Физика", "Математика (профиль)", "Информатика", "Химия"],
-            "format": "Очно",
+            "format": "Очно-заочно",
             "spo": "Нет",
-            "price": "150 000–200 000 ₽",
-            "cost": 170000,
+            "price": "Более 200 000 ₽",
+            "cost": 1170000,
             "duration": "5 лет",
             "budget": 30,
             "contract": 75
@@ -1593,13 +1835,13 @@
             "direction": "5.7.7. Социальная и политическая философия",
             "profile": "Nibh nullam vitae semper pharetra sit enim id. Ut eu non massa nec. Proin eget semper orci suspendisse in ornare adipiscing phasellus mauris. Velit faucibus at habitasse tempor sit odio ac commodo dui.",
             "level": "Специалитет",
-            "area": "Инженерное дело, технологии и технические науки",
+            "area": "Здравоохранение и медицинские науки",
             "institute": "Высшая инженерная школа",
             "exam": ["Русский язык", "Физика", "Математика (профиль)", "Информатика", "Химия"],
-            "format": "Заочно",
+            "format": "Очно-заочно",
             "spo": "Да",
-            "price": "150 000–200 000 ₽",
-            "cost": 170000,
+            "price": "Более 200 000 ₽",
+            "cost": 1170000,
             "duration": "5 лет",
             "budget": 30,
             "contract": 75
@@ -1777,16 +2019,18 @@
         ]
       </script>
 
-      <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <section
+        class="section section--contacts contacts contacts--catalog"
+        id="contacts"
+        aria-labelledby="contacts-title"
+      >
         <picture class="contacts__background" aria-hidden="true"
-          ><source
-            type="image/webp"
-            srcset="
-              /programs/assets/img/220-2851/imgCta-780.webp  780w,
-              /programs/assets/img/220-2851/imgCta.webp     1905w
-            "
-            sizes="(min-width:1920px) 1920px, 100vw" />
-          <img src="/programs/assets/img/220-2851/imgCta.png" alt="" loading="lazy"
+          ><img
+            src="/programs/assets/img/catalog/aurora-background.png"
+            width="1672"
+            height="941"
+            alt=""
+            loading="lazy"
         /></picture>
         <div class="contacts__glow contacts__glow--left" aria-hidden="true">
           <img src="/programs/assets/img/220-2851/imgAuroraGlowLeft.svg" alt="" loading="lazy" />
@@ -1795,47 +2039,52 @@
           <img src="/programs/assets/img/220-2851/imgAuroraGlowLeft1.svg" alt="" loading="lazy" />
         </div>
         <div class="contacts__inner container">
-          <div>
+          <div class="contacts__content">
             <h2 class="contacts__title" id="contacts-title">Контакты приемной комиссии</h2>
             <p class="contacts__intro">
-              Отвечаем в течение одного рабочего дня и публикуем ответ, если вопрос пригодится
-              другим.
+              Отвечаем в течение одного рабочего дня и публикуем ответ,<br
+                class="contacts__intro-break"
+              />
+              если вопрос пригодится другим.
             </p>
             <div class="contacts__details">
               <div class="contacts__info">
-                <p><span class="contacts__label">ДИРЕКТОР</span>Шанина Ольга Николаевна</p>
+                <p><span class="contacts__label">Директор</span>Шанина Ольга Николаевна</p>
                 <p>
-                  <span class="contacts__label">ТЕЛЕФОН</span
+                  <span class="contacts__label">Телефон</span
                   ><a href="tel:+7882412886">+7-882-41-28-86</a>
                 </p>
                 <p>
-                  <span class="contacts__label">ПОЧТА</span
+                  <span class="contacts__label">Почта</span
                   ><a href="mailto:fdp@narfu.ru">fdp@narfu.ru</a>
                 </p>
               </div>
-              <div>
-                <p class="contacts__label">СОЦИАЛЬНЫЕ СЕТИ</p>
+              <div class="contacts__networks">
+                <p class="contacts__label">Социальные сети</p>
                 <div class="contacts__socials">
-                  <span class="contacts__social"
-                    ><img src="/programs/assets/img/220-2851/imgVk.svg" alt="" />Группа в
-                    Контакте</span
-                  ><span class="contacts__social"
-                    ><img src="/programs/assets/img/220-2851/imgMax.svg" alt="" />Канал «Поступай в
-                    САФУ»</span
-                  ><span class="contacts__social"
-                    ><img src="/programs/assets/img/220-2851/imgTelegram.svg" alt="" />Чат-бот
-                    «Поступай в САФУ»</span
+                  <a class="contacts__social" href="#"
+                    ><img src="/programs/assets/img/catalog/vk.svg" alt="" />Группа в Контакте</a
+                  ><a class="contacts__social" href="#"
+                    ><img src="/programs/assets/img/catalog/max.svg" alt="" />Канал «Поступай в
+                    САФУ»</a
+                  ><a class="contacts__social" href="#"
+                    ><img src="/programs/assets/img/catalog/telegram.svg" alt="" />Чат-бот «Поступай
+                    в САФУ»</a
                   >
                 </div>
               </div>
             </div>
           </div>
-          <form class="contact-form" novalidate data-contact-form>
+          <form
+            class="contact-form contact-form--catalog js-contact-form"
+            novalidate
+            data-contact-form
+          >
             <div class="contact-form__fields">
-              <div class="contact-form__field contact-form__topic" data-topic>
+              <div class="contact-form__field contact-form__topic js-contact-form-topic" data-topic>
                 <span class="sr-only" id="topic-label">Тема вопроса</span
                 ><input type="hidden" name="topic" value="" data-required /><button
-                  class="contact-form__input contact-form__topic-trigger"
+                  class="contact-form__input contact-form__topic-trigger js-contact-form-topic-trigger"
                   type="button"
                   role="combobox"
                   aria-labelledby="topic-label"
@@ -1845,11 +2094,12 @@
                   aria-controls="topic-options"
                   aria-describedby="error-topic"
                 >
-                  <span data-topic-label>Выберите тему вопроса</span
-                  ><img src="/programs/assets/img/220-2851/imgIconChevronDown.svg" alt="" />
+                  <span class="js-contact-form-topic-label" data-topic-label
+                    >Выберите тему вопроса</span
+                  ><img src="/programs/assets/img/241-2462/imgIconChevronDown.svg" alt="" />
                 </button>
                 <div
-                  class="contact-form__topic-options"
+                  class="contact-form__topic-options js-contact-form-topic-list"
                   id="topic-options"
                   role="listbox"
                   aria-labelledby="topic-label"
@@ -1894,90 +2144,92 @@
                 </div>
                 <span class="contact-form__error" id="error-topic"></span>
               </div>
-              <div class="contact-form__row contact-form__row--name">
+              <div class="contact-form__inputs">
+                <div class="contact-form__row contact-form__row--name">
+                  <label class="contact-form__field"
+                    ><span class="sr-only">Фамилия</span
+                    ><input
+                      class="contact-form__input"
+                      name="surname"
+                      placeholder="Фамилия"
+                      autocomplete="family-name"
+                      maxlength="100"
+                      required
+                      aria-describedby="error-surname" /><span
+                      class="contact-form__error"
+                      id="error-surname"
+                    ></span></label
+                  ><label class="contact-form__field"
+                    ><span class="sr-only">Имя</span
+                    ><input
+                      class="contact-form__input"
+                      name="name"
+                      placeholder="Имя"
+                      autocomplete="given-name"
+                      maxlength="100"
+                      required
+                      aria-describedby="error-name" /><span
+                      class="contact-form__error"
+                      id="error-name"
+                    ></span></label
+                  ><label class="contact-form__field"
+                    ><span class="sr-only">Отчество</span
+                    ><input
+                      class="contact-form__input"
+                      name="patronymic"
+                      placeholder="Отчество"
+                      autocomplete="additional-name"
+                      maxlength="100"
+                      aria-describedby="error-patronymic" /><span
+                      class="contact-form__error"
+                      id="error-patronymic"
+                    ></span
+                  ></label>
+                </div>
+                <div class="contact-form__row">
+                  <label class="contact-form__field"
+                    ><span class="sr-only">Телефон</span
+                    ><input
+                      class="contact-form__input"
+                      name="phone"
+                      type="tel"
+                      placeholder="Телефон"
+                      autocomplete="tel"
+                      maxlength="30"
+                      required
+                      aria-describedby="error-phone" /><span
+                      class="contact-form__error"
+                      id="error-phone"
+                    ></span></label
+                  ><label class="contact-form__field"
+                    ><span class="sr-only">Эл. почта</span
+                    ><input
+                      class="contact-form__input"
+                      type="email"
+                      name="email"
+                      placeholder="Эл.почта"
+                      autocomplete="email"
+                      maxlength="254"
+                      required
+                      aria-describedby="error-email" /><span
+                      class="contact-form__error"
+                      id="error-email"
+                    ></span
+                  ></label>
+                </div>
                 <label class="contact-form__field"
-                  ><span class="sr-only">Фамилия</span
-                  ><input
-                    class="contact-form__input"
-                    name="surname"
-                    placeholder="Фамилия"
-                    autocomplete="family-name"
-                    maxlength="100"
+                  ><span class="sr-only">Ваш вопрос</span
+                  ><textarea
+                    class="contact-form__input contact-form__input--textarea"
+                    name="message"
                     required
-                    aria-describedby="error-surname" /><span
-                    class="contact-form__error"
-                    id="error-surname"
-                  ></span></label
-                ><label class="contact-form__field"
-                  ><span class="sr-only">Имя</span
-                  ><input
-                    class="contact-form__input"
-                    name="name"
-                    placeholder="Имя"
-                    autocomplete="given-name"
-                    maxlength="100"
-                    required
-                    aria-describedby="error-name" /><span
-                    class="contact-form__error"
-                    id="error-name"
-                  ></span></label
-                ><label class="contact-form__field"
-                  ><span class="sr-only">Отчество</span
-                  ><input
-                    class="contact-form__input"
-                    name="patronymic"
-                    placeholder="Отчество"
-                    autocomplete="additional-name"
-                    maxlength="100"
-                    aria-describedby="error-patronymic" /><span
-                    class="contact-form__error"
-                    id="error-patronymic"
-                  ></span
+                    maxlength="5000"
+                    placeholder="Ваш вопрос, например: учитывается ли волонтёрская книжка, если я подаю документы на инженерное направление?"
+                    aria-describedby="error-message"
+                  ></textarea
+                  ><span class="contact-form__error" id="error-message"></span
                 ></label>
               </div>
-              <div class="contact-form__row">
-                <label class="contact-form__field"
-                  ><span class="sr-only">Телефон</span
-                  ><input
-                    class="contact-form__input"
-                    name="phone"
-                    type="tel"
-                    placeholder="Телефон"
-                    autocomplete="tel"
-                    maxlength="30"
-                    required
-                    aria-describedby="error-phone" /><span
-                    class="contact-form__error"
-                    id="error-phone"
-                  ></span></label
-                ><label class="contact-form__field"
-                  ><span class="sr-only">Эл. почта</span
-                  ><input
-                    class="contact-form__input"
-                    type="email"
-                    name="email"
-                    placeholder="Эл.почта"
-                    autocomplete="email"
-                    maxlength="254"
-                    required
-                    aria-describedby="error-email" /><span
-                    class="contact-form__error"
-                    id="error-email"
-                  ></span
-                ></label>
-              </div>
-              <label class="contact-form__field"
-                ><span class="sr-only">Ваш вопрос</span
-                ><textarea
-                  class="contact-form__input contact-form__input--textarea"
-                  name="message"
-                  required
-                  maxlength="5000"
-                  placeholder="Ваш вопрос, например: учитывается ли волонтёрская книжка, если я подаю документы на инженерное направление?"
-                  aria-describedby="error-message"
-                ></textarea
-                ><span class="contact-form__error" id="error-message"></span
-              ></label>
             </div>
             <div class="contact-form__actions">
               <label class="contact-form__consent"
@@ -1988,22 +2240,24 @@
                   aria-describedby="error-consent"
                 /><span
                   >Нажимая кнопку «Отправить», вы соглашаетесь с
-                  <span class="contact-form__consent-accent">политикой конфиденциальности</span> и
-                  даёте
-                  <span class="contact-form__consent-accent"
-                    >согласие на обработку ваших персональных данных</span
+                  <a class="contact-form__consent-accent" href="#">политикой конфиденциальности</a>
+                  и даёте
+                  <a class="contact-form__consent-accent" href="#"
+                    >согласие на обработку ваших персональных данных</a
                   ></span
                 ></label
               ><span class="contact-form__error" id="error-consent"></span
-              ><button class="button button--light contact-form__submit" type="submit">
-                Отправить заявку
-              </button>
+              ><button class="button contact-form__submit" type="submit">Отправить заявку</button>
               <p class="contact-form__promise">
-                <img src="/programs/assets/img/220-2851/imgIcon.svg" alt="" />Гарантируем обратную
-                связь в течение 24 часов
+                <span class="contact-form__promise-icon" aria-hidden="true"
+                  ><img src="/programs/assets/img/catalog/promise.svg" alt="" /></span
+                >Гарантируем обратную связь в течение 24 часов
               </p>
             </div>
             <p class="contact-form__status" role="status" hidden></p>
+            <button type="button" class="contact-form__retry js-contact-form-retry" hidden>
+              Вернуться к форме
+            </button>
             <noscript
               ><p>
                 Для обращения напишите на <a href="mailto:fdp@narfu.ru">fdp@narfu.ru</a>.
@@ -2016,10 +2270,13 @@
 
     <!-- safu:footer -->
 
+    <script defer src="/programs/assets/js/filters.js"></script>
+    <script defer src="/programs/assets/js/pagination.js"></script>
+    <script defer src="/programs/assets/js/sort.js"></script>
     <script defer src="/programs/assets/js/catalog.js"></script>
     <script defer src="/programs/assets/js/contact-form.js"></script>
     <script defer src="/assets/js/header.js"></script>
     <script defer src="/assets/js/footer.js"></script>
-    <script defer src="/programs/assets/js/disclosures.js"></script>
+    <script defer src="/programs/assets/js/demo-menu.js"></script>
   </body>
 </html>

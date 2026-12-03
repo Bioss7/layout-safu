@@ -1,0 +1,121 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-03",
+  "context": "context.json",
+  "colors": "../../../instructions/header-figma-colors.json",
+  "references": [
+    {
+      "nodeId": "2015:2522",
+      "viewport": 1920,
+      "state": "closed",
+      "purpose": "Shared desktop header",
+      "file": "desktop-1920.png",
+      "width": 1920,
+      "height": 190,
+      "nodeWidth": 1918,
+      "nodeHeight": 168
+    }
+  ],
+  "measurements": {
+    "source": "get_metadata for node geometry; get_design_context for layout and styling",
+    "coordinateSystem": "Figma node-local coordinates. Root x=1 relative to parent; project container remains 1720px at viewport 1920.",
+    "root": {
+      "x": 1,
+      "y": 0,
+      "width": 1918,
+      "height": 168,
+      "paddingX": 100,
+      "paddingY": 24,
+      "gap": 16
+    },
+    "top": {
+      "x": 1219,
+      "y": 24,
+      "width": 599,
+      "height": 46,
+      "gap": 24
+    },
+    "bottom": {
+      "x": 100,
+      "y": 86,
+      "width": 1718,
+      "height": 58,
+      "paddingTop": 8
+    },
+    "logo": {
+      "x": 0,
+      "y": 8,
+      "width": 319,
+      "height": 50,
+      "gap": 16,
+      "textWidth": 209
+    },
+    "navigation": {
+      "x": 944,
+      "y": 12,
+      "width": 774,
+      "height": 46,
+      "gap": 40,
+      "itemWidths": [
+        139,
+        125,
+        105,
+        111,
+        134
+      ]
+    },
+    "separatorHeight": 23,
+    "menuWidth": 105,
+    "languageWidth": 79
+  },
+  "assumptions": [
+    "Preserve existing container: viewport coordinates may differ by 1px from 1918px Figma node.",
+    "Preserve existing layouts at <=1200px and open menu/search styling.",
+    "Export bounds include effects; CSS height comes from layout, not screenshot height."
+  ],
+  "limitations": [
+    "Direct property/variable binding inspection via use_figma unavailable: Full seat required. Geometry and text styles verified via metadata, design context and variable definitions."
+  ],
+  "assetVerification": {
+    "method": "Compare SVG command sequences and numeric coordinates against existing local assets; no asset substitution.",
+    "maximumCoordinateDeviationPx": 0.0003000000000010772,
+    "logo": "assets/img/header/header-mark.svg",
+    "icons": "Existing inline SVGs in assets/html/header.html",
+    "divider": {
+      "source": "imgLine.svg",
+      "lineLength": 23,
+      "strokeWidth": 2,
+      "linecap": "round",
+      "color": "#B6C0CA"
+    }
+  },
+  "verification": {
+    "date": "2026-12-03",
+    "screenshots": "../../../screenshots/header/",
+    "comparison": "../../../screenshots/header/comparison-1920.png",
+    "measurements": "../../../screenshots/header/after-measurements.json",
+    "widths": [
+      320,
+      390,
+      576,
+      767,
+      768,
+      769,
+      991,
+      992,
+      993,
+      1199,
+      1200,
+      1201,
+      1439,
+      1440,
+      1441,
+      1600,
+      1920,
+      2200
+    ],
+    "result": "Build, closed-header geometry/color/routes, open/mobile baseline comparison, menu and search regression passed.",
+    "font": "CDP confirms custom Montserrat-Medium. Browser text metrics produce a navigation width of 771.140625px versus Figma integer text bounds of 774px; natural text sizing retained.",
+    "background": "White fill 70% confirmed from design context. Hero imagery remains unchanged; source screenshot differs in underlying image detail. No backdrop blur value is exposed in design context, and Plugin API effects are unavailable."
+  }
+}

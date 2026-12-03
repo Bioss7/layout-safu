@@ -1,3 +1,4 @@
+// Инициализирует вкладки раздела о жизни университета после загрузки разметки.
 document.addEventListener("DOMContentLoaded", () => {
   const tabsBlock = document.querySelector(".life-tabs");
 
@@ -12,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!tabs.length || !panels.length) return;
 
+  // Переключает активную вкладку и связанное содержимое.
   function activate(key, { focus = false } = {}) {
     if (!key) return;
 
@@ -47,6 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
   tabs.forEach((tab, index) => {
     tab.addEventListener("click", () => activate(tab.dataset.lifeTab));
 
+    // Обрабатывает клавиатурную навигацию и управляющие клавиши.
     tab.addEventListener("keydown", (event) => {
       let nextIndex = null;
 
@@ -59,7 +62,9 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       if (event.key === "Home") nextIndex = 0;
+
       if (event.key === "End") nextIndex = tabs.length - 1;
+
       if (nextIndex === null) return;
 
       event.preventDefault();

@@ -1,0 +1,97 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--main-white-white-100);
+  background-color: var(--brand-navy);
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-image: url("../../img/catalog/hero.png");
+    background-size: 100% 640px;
+    background-position: center -89.4px;
+    background-repeat: no-repeat;
+    mix-blend-mode: hard-light;
+    opacity: 0.1;
+    content: "";
+  }
+}
+
+.hero__inner,
+.hero__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero__inner {
+  gap: 45px;
+}
+
+.hero__text {
+  gap: 32px;
+  max-width: 683px;
+}
+
+.hero__title {
+  @include display-type(48px, 56px);
+  position: relative;
+  top: 6px;
+}
+
+.hero__description {
+  color: var(--main-white-white-700-opacity);
+  font-size: 20px;
+  line-height: 28px;
+}
+
+@include breakpoint($bp-768) {
+  .hero::before {
+    background-size: 158.59% 406px;
+    background-position: left 69% top -55.6px;
+  }
+
+  .hero__inner {
+    gap: 24px;
+  }
+
+  .hero__text {
+    gap: 24px;
+    max-width: 704px;
+  }
+
+  .hero__title {
+    @include display-type(40px, 56px);
+    top: 6px;
+  }
+
+  .hero__description {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .hero::before {
+    background-size: 307.69% 400px;
+    background-position: left 74.92% top -67.04px;
+  }
+
+  .hero__text {
+    gap: 16px;
+  }
+
+  .hero__title {
+    @include display-type(28px, 40px);
+    top: 5px;
+  }
+
+  .hero__description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}

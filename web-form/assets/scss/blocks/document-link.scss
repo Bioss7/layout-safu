@@ -1,0 +1,28 @@
+// Адаптация document-link: новая компактная компоновка по узлу 1:1895.
+.document-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  border-radius: var(--spacing-4);
+  color: var(--color-brand-navy);
+}
+.document-link__heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: 0.96px;
+}
+.document-link__heading img {
+  flex: 0 0 18px;
+  margin-top: 3px;
+}
+.document-link__meta {
+  padding-left: 26px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-text-muted);
+}

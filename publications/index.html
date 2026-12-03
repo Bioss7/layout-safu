@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Публикации и патенты САФУ: поиск научных публикаций и результатов интеллектуальной деятельности."
+    />
+    <title>Публикации и патенты | САФУ</title>
+    <link rel="icon" type="image/png" href="/assets/img/footer/logo.png" />
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/publications/assets/scss/publications.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <main id="main" class="publications-page">
+      <div class="demo-menu-anchor">
+        <details class="demo-menu js-demo-menu">
+          <summary class="demo-menu__toggle">Тест состояний</summary>
+          <div class="demo-menu__body">
+            <div class="demo-menu__group" role="group" aria-label="Состояния каталога">
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="default"
+                aria-pressed="false"
+              >
+                Исходный каталог
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="filled"
+                aria-pressed="false"
+              >
+                Заполненное поле
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="select"
+                aria-pressed="false"
+              >
+                Открытый список
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="results"
+                aria-pressed="false"
+              >
+                Поиск применён
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="empty"
+                aria-pressed="false"
+              >
+                Пустая выдача
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="error"
+                aria-pressed="false"
+              >
+                Ошибка поиска
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="filters-collapsed"
+                aria-pressed="false"
+              >
+                Фильтры свёрнуты
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="calendar-day"
+                aria-pressed="false"
+              >
+                Календарь
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="calendar-range"
+                aria-pressed="false"
+              >
+                Календарь: выбранный диапазон
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="counts-one"
+                aria-pressed="false"
+              >
+                Счётчики: 1 / 1
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="calendar-month"
+                aria-pressed="false"
+              >
+                Календарь: месяцы
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="calendar-year"
+                aria-pressed="false"
+              >
+                Календарь: годы
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="calendar-invalid"
+                aria-pressed="false"
+              >
+                Ошибка даты
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="sort"
+                aria-pressed="false"
+              >
+                Сортировка раскрыта
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="loading"
+                aria-pressed="false"
+              >
+                Загрузка
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="counts-mixed"
+                aria-pressed="false"
+              >
+                Счётчики: 1 000 / 15
+              </button>
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="counts-large"
+                aria-pressed="false"
+              >
+                Счётчики: 1 000 / 1 000
+              </button>
+            </div>
+            <p class="demo-menu__note">
+              Каталог использует демонстрационные данные. Отправка и сохранение данных не
+              выполняются.
+            </p>
+          </div>
+        </details>
+      </div>
+      <section class="section section--hero hero" aria-labelledby="publications-title">
+        <div class="container hero__inner">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="/">Главная</a
+            ><img
+              src="/publications/assets/img/icons/breadcrumb-chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            /><a class="breadcrumbs__link" href="/science/">Наука</a
+            ><img
+              src="/publications/assets/img/icons/breadcrumb-chevron.svg"
+              alt=""
+              width="24"
+              height="24"
+            /><span class="breadcrumbs__current" aria-current="page">Публикации и патенты</span>
+          </nav>
+          <h1 class="hero__title" id="publications-title">Публикации<br />и патенты</h1>
+        </div>
+      </section>
+      <section class="section section--catalog" aria-label="Каталог публикаций и патентов">
+        <div class="container catalog js-catalog">
+          <div class="catalog__top">
+            <div class="catalog__tabs" role="tablist" aria-label="Тип каталога">
+              <button
+                class="catalog__tab catalog__tab--publications js-catalog-tab"
+                id="publications-tab"
+                type="button"
+                role="tab"
+                data-tab="publications"
+                aria-selected="true"
+                aria-controls="catalog-panel"
+              >
+                <span>Публикации</span><span aria-hidden="true">·</span
+                ><span class="js-catalog-tab-count">86</span>
+              </button>
+              <button
+                class="catalog__tab catalog__tab--patents js-catalog-tab"
+                id="patents-tab"
+                type="button"
+                role="tab"
+                data-tab="patents"
+                aria-selected="false"
+                aria-controls="catalog-panel"
+                tabindex="-1"
+              >
+                <span>Патенты</span><span aria-hidden="true">·</span
+                ><span class="js-catalog-tab-count">15</span>
+              </button>
+            </div>
+            <div class="catalog__search-group">
+              <form
+                class="catalog__search js-catalog-form"
+                role="search"
+                aria-label="Поиск по каталогу"
+              >
+                <div class="catalog__search-field">
+                  <img
+                    class="catalog__search-icon"
+                    src="/publications/assets/img/icons/search.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  /><label class="sr-only" for="catalog-query"
+                    >ФИО или ключевые слова научных интересов</label
+                  >
+                  <input
+                    class="catalog__input js-catalog-query"
+                    id="catalog-query"
+                    type="search"
+                    name="q"
+                    placeholder="ФИО или ключевые слова научных интересов"
+                    maxlength="200"
+                  />
+                  <button
+                    class="catalog__clear js-search-clear"
+                    type="button"
+                    aria-label="Очистить поиск"
+                    hidden=""
+                  >
+                    <img
+                      src="/publications/assets/img/icons/close.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
+                  </button>
+                </div>
+                <button
+                  class="button button--primary catalog__submit js-catalog-submit"
+                  type="submit"
+                >
+                  <span class="button__text">Найти</span>
+                </button>
+              </form>
+              <div class="catalog__active-block">
+                <div
+                  class="catalog__active js-catalog-active"
+                  aria-label="Активные параметры"
+                  hidden=""
+                ></div>
+                <button class="catalog__active-reset js-catalog-reset" type="button">
+                  Сбросить
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="catalog__layout"
+            id="catalog-panel"
+            role="tabpanel"
+            aria-labelledby="publications-tab"
+          >
+            <aside class="filters js-catalog-sidebar" aria-label="Фильтры каталога">
+              <form
+                class="filters__form js-filters js-catalog-filters"
+                data-tab-panel="publications"
+              >
+                <h2 class="filters__heading">
+                  <button
+                    class="filters__toggle js-filters-toggle"
+                    type="button"
+                    aria-expanded="true"
+                    aria-controls="publications-filter-fields"
+                    aria-label="Свернуть фильтры"
+                  >
+                    <span class="filters__title">Фильтры</span
+                    ><span class="filters__chevron" aria-hidden="true"></span>
+                  </button>
+                </h2>
+                <div class="filters__body" id="publications-filter-fields">
+                  <div class="filters__fields">
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="false">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="type"
+                        data-filter="type"
+                        value=""
+                      />
+                      <button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="publication-type-list"
+                        aria-label="Тип публикации"
+                      >
+                        <span class="topic-select__value js-topic-value">Тип публикации</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="publication-type-list"
+                        role="listbox"
+                        aria-label="Тип публикации"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-type-article"
+                          role="option"
+                          aria-selected="false"
+                          data-value="article"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Статья</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-type-monograph"
+                          role="option"
+                          aria-selected="false"
+                          data-value="monograph"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Монография</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-type-report"
+                          role="option"
+                          aria-selected="false"
+                          data-value="report"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Доклад</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="false">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="journal"
+                        data-filter="journal"
+                        value=""
+                      />
+                      <button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="publication-journal-list"
+                        aria-label="Научный журнал / Сборник"
+                      >
+                        <span class="topic-select__value js-topic-value"
+                          >Научный журнал / Сборник</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="publication-journal-list"
+                        role="listbox"
+                        aria-label="Научный журнал / Сборник"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-journal-scopus"
+                          role="option"
+                          aria-selected="false"
+                          data-value="scopus"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Scopus</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-journal-vak"
+                          role="option"
+                          aria-selected="false"
+                          data-value="vak"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">ВАК</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-journal-rinc"
+                          role="option"
+                          aria-selected="false"
+                          data-value="rinc"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">РИНЦ</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div
+                      class="topic-select topic-select--filter calendar js-calendar"
+                      data-calendar-kind="publication"
+                      data-calendar-label="Период публикации"
+                    >
+                      <button
+                        class="topic-select__trigger js-calendar-toggle"
+                        type="button"
+                        aria-expanded="false"
+                        aria-haspopup="dialog"
+                      >
+                        <span class="topic-select__value js-calendar-value">Год публикации</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <p
+                        class="calendar__error js-calendar-error"
+                        id="publication-date-error"
+                        hidden=""
+                      ></p>
+                    </div>
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="false">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="author"
+                        data-filter="author"
+                        value=""
+                      />
+                      <button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="publication-author-list"
+                        aria-label="Автор"
+                      >
+                        <span class="topic-select__value js-topic-value">Автор</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="publication-author-list"
+                        role="listbox"
+                        aria-label="Автор"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-author-ivanov"
+                          role="option"
+                          aria-selected="false"
+                          data-value="ivanov"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Иванов И.И.</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-author-petrov"
+                          role="option"
+                          aria-selected="false"
+                          data-value="petrov"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Петров П.П.</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="publication-author-smirnova"
+                          role="option"
+                          aria-selected="false"
+                          data-value="smirnova"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Смирнова А.В.</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="filters__topics" role="group" aria-label="Темы исследований">
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="science"
+                        aria-pressed="false"
+                      >
+                        Научное исследование
+                      </button>
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="experiments"
+                        aria-pressed="false"
+                      >
+                        Опыты
+                      </button>
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="social"
+                        aria-pressed="false"
+                      >
+                        Социальное исследование
+                      </button>
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="electro"
+                        aria-pressed="false"
+                      >
+                        Электро
+                      </button>
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="development"
+                        aria-pressed="false"
+                      >
+                        Разработка
+                      </button>
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="neuro"
+                        aria-pressed="false"
+                      >
+                        Нейро
+                      </button>
+                      <button
+                        class="filters__topic js-catalog-topic"
+                        type="button"
+                        data-value="chemistry"
+                        aria-pressed="false"
+                      >
+                        Химическая деятельность
+                      </button>
+                    </div>
+                  </div>
+                  <button class="button button--reset js-catalog-reset" type="reset">
+                    <span class="button__text">Сбросить</span>
+                  </button>
+                </div>
+              </form>
+              <form
+                class="filters__form js-filters js-catalog-filters"
+                data-tab-panel="patents"
+                hidden=""
+              >
+                <h2 class="filters__heading">
+                  <button
+                    class="filters__toggle js-filters-toggle"
+                    type="button"
+                    aria-expanded="true"
+                    aria-controls="patents-filter-fields"
+                    aria-label="Свернуть фильтры"
+                  >
+                    <span class="filters__title">Фильтры</span
+                    ><span class="filters__chevron" aria-hidden="true"></span>
+                  </button>
+                </h2>
+                <div class="filters__body" id="patents-filter-fields">
+                  <div class="filters__fields">
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="false">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="scope"
+                        data-filter="scope"
+                        value=""
+                      />
+                      <button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="patent-scope-list"
+                        aria-label="Область применения"
+                      >
+                        <span class="topic-select__value js-topic-value">Область применения</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="patent-scope-list"
+                        role="listbox"
+                        aria-label="Область применения"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-scope-chemistry"
+                          role="option"
+                          aria-selected="false"
+                          data-value="chemistry"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Химия</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-scope-it"
+                          role="option"
+                          aria-selected="false"
+                          data-value="it"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Информационные технологии</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-scope-engineering"
+                          role="option"
+                          aria-selected="false"
+                          data-value="engineering"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Инженерия</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="false">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="author"
+                        data-filter="author"
+                        value=""
+                      />
+                      <button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="patent-author-list"
+                        aria-label="Автор"
+                      >
+                        <span class="topic-select__value js-topic-value">Автор</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="patent-author-list"
+                        role="listbox"
+                        aria-label="Автор"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-author-ivanov"
+                          role="option"
+                          aria-selected="false"
+                          data-value="ivanov"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Иванов И.И.</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-author-petrov"
+                          role="option"
+                          aria-selected="false"
+                          data-value="petrov"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Петров П.П.</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-author-smirnova"
+                          role="option"
+                          aria-selected="false"
+                          data-value="smirnova"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Смирнова А.В.</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="false">
+                      <input
+                        class="js-field-input"
+                        type="hidden"
+                        name="type"
+                        data-filter="type"
+                        value=""
+                      />
+                      <button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="patent-type-list"
+                        aria-label="Тип патента"
+                      >
+                        <span class="topic-select__value js-topic-value">Тип патента</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="patent-type-list"
+                        role="listbox"
+                        aria-label="Тип патента"
+                        hidden=""
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-type-software"
+                          role="option"
+                          aria-selected="false"
+                          data-value="software"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text"
+                            >Свидетельство о регистрации программы для ЭВМ</span
+                          >
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-type-invention"
+                          role="option"
+                          aria-selected="false"
+                          data-value="invention"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Изобретение</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="patent-type-model"
+                          role="option"
+                          aria-selected="false"
+                          data-value="model"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Полезная модель</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div
+                    class="calendar js-calendar"
+                    data-calendar-kind="patent"
+                    data-calendar-label="Дата приоритета"
+                  >
+                    <p class="calendar__label">Дата приоритета</p>
+                    <div class="calendar__fields">
+                      <label class="calendar__field"
+                        ><span class="calendar__field-label">От</span
+                        ><span class="calendar__input-wrap"
+                          ><input
+                            class="calendar__input js-calendar-from"
+                            type="text"
+                            inputmode="numeric"
+                            name="date-from"
+                            placeholder="ДД.ММ.ГГГГ"
+                            aria-describedby="patent-date-error"
+                            maxlength="10" /><button
+                            class="calendar__toggle js-calendar-toggle"
+                            type="button"
+                            data-calendar-focus="from"
+                            aria-label="Выбрать дату начала"
+                            aria-expanded="false"
+                            aria-haspopup="dialog"
+                          >
+                            <img
+                              src="/publications/assets/img/icons/calendar.svg"
+                              alt=""
+                              width="18"
+                              height="18"
+                            /></button></span></label
+                      ><label class="calendar__field"
+                        ><span class="calendar__field-label">До</span
+                        ><span class="calendar__input-wrap"
+                          ><input
+                            class="calendar__input js-calendar-to"
+                            type="text"
+                            inputmode="numeric"
+                            name="date-to"
+                            placeholder="ДД.ММ.ГГГГ"
+                            aria-describedby="patent-date-error"
+                            maxlength="10" /><button
+                            class="calendar__toggle js-calendar-toggle"
+                            type="button"
+                            data-calendar-focus="to"
+                            aria-label="Выбрать дату окончания"
+                            aria-expanded="false"
+                            aria-haspopup="dialog"
+                          >
+                            <img
+                              src="/publications/assets/img/icons/calendar.svg"
+                              alt=""
+                              width="18"
+                              height="18"
+                            /></button></span
+                      ></label>
+                    </div>
+                    <p
+                      class="calendar__error js-calendar-error"
+                      id="patent-date-error"
+                      hidden=""
+                    ></p>
+                  </div>
+                  <button class="button button--reset js-catalog-reset" type="reset">
+                    <span class="button__text">Сбросить</span>
+                  </button>
+                </div>
+              </form>
+            </aside>
+            <div class="catalog__main">
+              <div class="catalog__results">
+                <div class="catalog__toolbar">
+                  <p class="catalog__count js-catalog-count" tabindex="-1" aria-live="polite">
+                    Найдено: 86
+                  </p>
+                  <div class="topic-select topic-select--sort js-topic" data-multiple="false">
+                    <input
+                      class="js-field-input js-catalog-sort"
+                      type="hidden"
+                      name="sort"
+                      data-filter="sort"
+                      value="default"
+                    />
+                    <button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="catalog-sort-list"
+                      aria-label="Сортировка"
+                    >
+                      <span class="topic-select__value js-topic-value">Сортировка</span
+                      ><span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="catalog-sort-list"
+                      role="listbox"
+                      aria-label="Сортировка"
+                      hidden=""
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="catalog-sort-default"
+                        role="option"
+                        aria-selected="true"
+                        data-value="default"
+                      >
+                        <span class="topic-select__mark" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">По умолчанию</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="catalog-sort-title-asc"
+                        role="option"
+                        aria-selected="false"
+                        data-value="title-asc"
+                      >
+                        <span class="topic-select__mark" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">По названию: А–Я</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="catalog-sort-title-desc"
+                        role="option"
+                        aria-selected="false"
+                        data-value="title-desc"
+                      >
+                        <span class="topic-select__mark" aria-hidden="true"></span
+                        ><span class="topic-select__option-text">По названию: Я–А</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <ul class="catalog__cards js-catalog-results" aria-label="Результаты поиска">
+                  <li class="catalog__item">
+                    <article class="publication-card">
+                      <div class="publication-card__content">
+                        <h3 class="publication-card__title js-card-title">
+                          Journal of Arctic Research Journal of Arctic Research Journal of Arcticnal
+                          of Arctic Research
+                        </h3>
+                        <div class="publication-card__metadata">
+                          <div class="publication-card__datum publication-card__datum--journal">
+                            <p class="publication-card__label">Журнал</p>
+                            <p class="publication-card__value js-card-journal">Scopus</p>
+                          </div>
+
+                          <div class="publication-card__authors">
+                            <div class="publication-card__datum publication-card__datum--author">
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <a class="button button--primary publication-card__details" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li class="catalog__item">
+                    <article class="publication-card">
+                      <div class="publication-card__content">
+                        <h3 class="publication-card__title js-card-title">
+                          Journal of Arctic Research Journal of Arctic Research Journal of Arcticnal
+                          of Arctic Research
+                        </h3>
+                        <div class="publication-card__metadata">
+                          <div class="publication-card__datum publication-card__datum--journal">
+                            <p class="publication-card__label">Журнал</p>
+                            <p class="publication-card__value js-card-journal">Scopus</p>
+                          </div>
+
+                          <div class="publication-card__authors">
+                            <div class="publication-card__datum publication-card__datum--author">
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <a class="button button--primary publication-card__details" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li class="catalog__item">
+                    <article class="publication-card">
+                      <div class="publication-card__content">
+                        <h3 class="publication-card__title js-card-title">
+                          Journal of Arctic Research Journal of Arctic Research Journal of Arcticnal
+                          of Arctic Research
+                        </h3>
+                        <div class="publication-card__metadata">
+                          <div class="publication-card__datum publication-card__datum--journal">
+                            <p class="publication-card__label">Журнал</p>
+                            <p class="publication-card__value js-card-journal">Scopus</p>
+                          </div>
+
+                          <div class="publication-card__authors">
+                            <div class="publication-card__datum publication-card__datum--author">
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <a class="button button--primary publication-card__details" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li class="catalog__item">
+                    <article class="publication-card">
+                      <div class="publication-card__content">
+                        <h3 class="publication-card__title js-card-title">
+                          Journal of Arctic Research Journal of Arctic Research Journal of Arcticnal
+                          of Arctic Research
+                        </h3>
+                        <div class="publication-card__metadata">
+                          <div class="publication-card__datum publication-card__datum--journal">
+                            <p class="publication-card__label">Журнал</p>
+                            <p class="publication-card__value js-card-journal">Scopus</p>
+                          </div>
+
+                          <div class="publication-card__authors">
+                            <div class="publication-card__datum publication-card__datum--author">
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <a class="button button--primary publication-card__details" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li class="catalog__item">
+                    <article class="publication-card">
+                      <div class="publication-card__content">
+                        <h3 class="publication-card__title js-card-title">
+                          Journal of Arctic Research Journal of Arctic Research Journal of Arcticnal
+                          of Arctic Research
+                        </h3>
+                        <div class="publication-card__metadata">
+                          <div class="publication-card__datum publication-card__datum--journal">
+                            <p class="publication-card__label">Журнал</p>
+                            <p class="publication-card__value js-card-journal">Scopus</p>
+                          </div>
+
+                          <div class="publication-card__authors">
+                            <div class="publication-card__datum publication-card__datum--author">
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                            <div
+                              class="publication-card__datum publication-card__datum--author"
+                              hidden=""
+                            >
+                              <p class="publication-card__label">Автор</p>
+                              <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <a class="button button--primary publication-card__details" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                </ul>
+                <div class="catalog__empty js-catalog-empty" hidden="">
+                  <h2 class="catalog__state-title">Ничего не найдено</h2>
+                  <p class="catalog__state-description">
+                    Попробуйте изменить запрос или сбросить фильтры.
+                  </p>
+                  <button
+                    class="button button--primary catalog__state-action js-catalog-reset"
+                    type="button"
+                  >
+                    <span class="button__text button__text--single-line">Сбросить</span>
+                  </button>
+                </div>
+                <div class="catalog__error js-catalog-error" role="alert" hidden="">
+                  <h2 class="catalog__state-title">Не удалось загрузить каталог</h2>
+                  <p class="catalog__state-description">
+                    Проверьте подключение к интернету и попробуйте ещё раз.
+                  </p>
+                  <button
+                    class="button button--primary catalog__state-action catalog__state-action--retry js-catalog-retry"
+                    type="button"
+                  >
+                    <span class="button__text button__text--single-line">Попробовать снова</span>
+                  </button>
+                </div>
+                <nav class="pagination js-pagination" aria-label="Страницы каталога">
+                  <button
+                    class="pagination__arrow pagination__arrow--prev js-page-prev"
+                    type="button"
+                    aria-label="Предыдущая страница"
+                  >
+                    <img
+                      src="/publications/assets/img/icons/page-chevron.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
+                  </button>
+                  <div class="pagination__pages js-page-list"></div>
+                  <button
+                    class="pagination__arrow js-page-next"
+                    type="button"
+                    aria-label="Следующая страница"
+                  >
+                    <img
+                      src="/publications/assets/img/icons/page-chevron.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
+                  </button>
+                </nav>
+              </div>
+              <aside class="catalog-banner" aria-labelledby="catalog-banner-title">
+                <img
+                  class="catalog-banner__image js-catalog-banner-image"
+                  src="/publications/assets/img/catalog/publications-banner.png"
+                  alt=""
+                  width="2172"
+                  height="724"
+                />
+                <div class="catalog-banner__text">
+                  <h2
+                    class="catalog-banner__title js-catalog-banner-title"
+                    id="catalog-banner-title"
+                  >
+                    Отдел научных изданий
+                  </h2>
+                  <p
+                    class="catalog-banner__description js-catalog-banner-description"
+                    data-publications="Поддерживаем выпуск научных изданий, работаем с авторами и помогаем публиковать результаты исследований"
+                    data-patents="Помогаем защитить результаты исследований, оформить права на разработки и интеллектуальную собственность"
+                  >
+                    Поддерживаем выпуск научных изданий, работаем с авторами и помогаем публиковать
+                    результаты исследований
+                  </p>
+                </div>
+                <a class="button button--accent catalog-banner__button" href="#"
+                  ><span class="button__text">Подробнее</span></a
+                >
+              </aside>
+            </div>
+          </div>
+          <template class="js-publication-template"
+            ><li class="catalog__item">
+              <article class="publication-card">
+                <div class="publication-card__content">
+                  <h3 class="publication-card__title js-card-title">
+                    Journal of Arctic Research Journal of Arctic Research Journal of Arcticnal of
+                    Arctic Research
+                  </h3>
+                  <div class="publication-card__metadata">
+                    <div class="publication-card__datum publication-card__datum--journal">
+                      <p class="publication-card__label">Журнал</p>
+                      <p class="publication-card__value js-card-journal">Scopus</p>
+                    </div>
+
+                    <div class="publication-card__authors">
+                      <div class="publication-card__datum publication-card__datum--author">
+                        <p class="publication-card__label">Автор</p>
+                        <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                      </div>
+                      <div
+                        class="publication-card__datum publication-card__datum--author"
+                        hidden=""
+                      >
+                        <p class="publication-card__label">Автор</p>
+                        <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                      </div>
+                      <div
+                        class="publication-card__datum publication-card__datum--author"
+                        hidden=""
+                      >
+                        <p class="publication-card__label">Автор</p>
+                        <p class="publication-card__value js-card-author">Иванов И.И.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <a class="button button--primary publication-card__details" href="#"
+                  ><span class="button__text">Подробнее</span
+                  ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span
+                ></a>
+              </article></li></template
+          ><template class="js-patent-template"
+            ><li class="catalog__item">
+              <article class="patent-card">
+                <div class="patent-card__content">
+                  <h3 class="patent-card__title js-card-title">
+                    Способ получения 1-нитронафталина
+                  </h3>
+                  <div class="patent-card__metadata">
+                    <div class="patent-card__datum patent-card__datum--type">
+                      <p class="patent-card__label">Тип патента</p>
+                      <p class="patent-card__value js-card-type">
+                        Свидетельство о регистрации программы для ЭВМ
+                      </p>
+                    </div>
+                    <div class="patent-card__datum patent-card__datum--author">
+                      <p class="patent-card__label">Автор</p>
+                      <p class="patent-card__value js-card-author">Иванов И.И.</p>
+                    </div>
+                    <div class="patent-card__datum patent-card__datum--author">
+                      <p class="patent-card__label">Автор</p>
+                      <p class="patent-card__value js-card-author">Иванов И.И.</p>
+                    </div>
+                    <div class="patent-card__datum patent-card__datum--author">
+                      <p class="patent-card__label">Автор</p>
+                      <p class="patent-card__value js-card-author">Иванов И.И.</p>
+                    </div>
+                  </div>
+                </div>
+                <a class="button button--primary patent-card__details" href="#"
+                  ><span class="button__text">Подробнее</span
+                  ><span class="button__icon button__icon--arrow-right" aria-hidden="true"></span
+                ></a>
+              </article></li
+          ></template>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script defer="" src="/assets/js/header.js"></script>
+    <script defer="" src="/assets/js/footer.js"></script>
+    <script defer="" src="/assets/vendor/air-datepicker/air-datepicker.js"></script>
+    <script defer="" src="/publications/assets/js/topic-select.js"></script>
+    <script defer="" src="/publications/assets/js/filters.js"></script>
+    <script defer="" src="/publications/assets/js/calendar.js"></script>
+    <script defer="" src="/publications/assets/js/catalog.js"></script>
+    <script defer="" src="/publications/assets/js/pagination.js"></script>
+
+    <script defer="" src="/publications/assets/js/demo-menu.js"></script>
+  </body>
+</html>

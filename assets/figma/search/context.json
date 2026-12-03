@@ -1,0 +1,2588 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-03",
+  "source": "figma Plugin API (read only)",
+  "groups": [
+    {
+      "nodes": [
+        {
+          "id": "2711:18450",
+          "name": "Frame 2131329577",
+          "type": "FRAME",
+          "size": [
+            1919,
+            234
+          ],
+          "xy": [
+            0,
+            168
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 32,
+          "paddingTop": 56,
+          "paddingRight": 100,
+          "paddingBottom": 56,
+          "paddingLeft": 100,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:75b10824450e1cefd66388536da1585060476ee5,2738:22",
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "effects": [
+            {
+              "type": "GLASS",
+              "visible": true,
+              "radius": 10,
+              "boundVariables": {},
+              "refraction": 0.800000011920929,
+              "depth": 20,
+              "lightAngle": -45,
+              "lightIntensity": 0.800000011920929,
+              "dispersion": 0.5,
+              "splay": 0
+            },
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "radius": 20,
+              "boundVariables": {},
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987,
+                "a": 0.20000000298023224
+              },
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": false
+            }
+          ]
+        },
+        {
+          "id": "2711:18451",
+          "name": "Search Bar Container",
+          "type": "FRAME",
+          "size": [
+            1719,
+            40
+          ],
+          "xy": [
+            100,
+            56
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 40,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18452",
+          "name": "Search Bar Text",
+          "type": "TEXT",
+          "size": [
+            128,
+            32
+          ],
+          "xy": [
+            0,
+            4
+          ],
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:5d44175cb5ad44c08d958879aa882561088c91b8,2084:42",
+          "textTruncation": "DISABLED",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "Поиск"
+        },
+        {
+          "id": "2711:18453",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            1679,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "paddingTop": 10,
+          "paddingRight": 10,
+          "paddingBottom": 10,
+          "paddingLeft": 10,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 0.699999988079071,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18454",
+          "name": "Frame 2131329578",
+          "type": "FRAME",
+          "size": [
+            1719,
+            50
+          ],
+          "xy": [
+            100,
+            128
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 32,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18455",
+          "name": "Input",
+          "type": "INSTANCE",
+          "size": [
+            1602,
+            50
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18456",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            85,
+            46
+          ],
+          "xy": [
+            1634,
+            2
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 14,
+          "paddingBottom": 11,
+          "paddingLeft": 14,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:20844",
+          "name": "поиск",
+          "type": "FRAME",
+          "size": [
+            390,
+            217
+          ],
+          "xy": [
+            0,
+            112
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 24,
+          "paddingTop": 24,
+          "paddingRight": 16,
+          "paddingBottom": 24,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:75b10824450e1cefd66388536da1585060476ee5,2738:22",
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "effects": [
+            {
+              "type": "GLASS",
+              "visible": true,
+              "radius": 10,
+              "boundVariables": {},
+              "refraction": 0.800000011920929,
+              "depth": 20,
+              "lightAngle": -45,
+              "lightIntensity": 0.800000011920929,
+              "dispersion": 0.5,
+              "splay": 0
+            },
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "radius": 20,
+              "boundVariables": {},
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987,
+                "a": 0.20000000298023224
+              },
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": false
+            }
+          ]
+        },
+        {
+          "id": "2711:20845",
+          "name": "Search Bar Container",
+          "type": "FRAME",
+          "size": [
+            358,
+            40
+          ],
+          "xy": [
+            16,
+            24
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 40,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:20846",
+          "name": "Search Bar Text",
+          "type": "TEXT",
+          "size": [
+            85,
+            24
+          ],
+          "xy": [
+            0,
+            8
+          ],
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:1f644c3591d494097256325021fa8d66b9d9b39d,",
+          "textTruncation": "DISABLED",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "Поиск"
+        },
+        {
+          "id": "2711:20847",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            318,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "paddingTop": 10,
+          "paddingRight": 10,
+          "paddingBottom": 10,
+          "paddingLeft": 10,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 0.699999988079071,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:20848",
+          "name": "Frame 2131329578",
+          "type": "FRAME",
+          "size": [
+            358,
+            105
+          ],
+          "xy": [
+            16,
+            88
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:20889",
+          "name": "Input Search",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            43
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:20850",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            46
+          ],
+          "xy": [
+            0,
+            59
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 14,
+          "paddingBottom": 11,
+          "paddingLeft": 14,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18702",
+          "name": "Search Container",
+          "type": "FRAME",
+          "size": [
+            1720,
+            1252
+          ],
+          "xy": [
+            100,
+            142
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 32,
+          "paddingTop": 56,
+          "paddingRight": 0,
+          "paddingBottom": 56,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18703",
+          "name": "Search Bar Container",
+          "type": "FRAME",
+          "size": [
+            1720,
+            40
+          ],
+          "xy": [
+            0,
+            56
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 40,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18704",
+          "name": "Search Bar Text",
+          "type": "TEXT",
+          "size": [
+            331,
+            32
+          ],
+          "xy": [
+            0,
+            4
+          ],
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:5d44175cb5ad44c08d958879aa882561088c91b8,2084:42",
+          "textTruncation": "DISABLED",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "Поиск по сайту"
+        },
+        {
+          "id": "2711:18705",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            1680,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "paddingTop": 10,
+          "paddingRight": 10,
+          "paddingBottom": 10,
+          "paddingLeft": 10,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 0.699999988079071,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18706",
+          "name": "Frame 2131329578",
+          "type": "FRAME",
+          "size": [
+            1720,
+            50
+          ],
+          "xy": [
+            0,
+            128
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 32,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18707",
+          "name": "Input",
+          "type": "INSTANCE",
+          "size": [
+            1603,
+            50
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18708",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            85,
+            46
+          ],
+          "xy": [
+            1635,
+            2
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 14,
+          "paddingBottom": 11,
+          "paddingLeft": 14,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18709",
+          "name": "Поиск",
+          "type": "FRAME",
+          "size": [
+            1720,
+            914
+          ],
+          "xy": [
+            0,
+            210
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18710",
+          "name": "Frame 2131329583",
+          "type": "FRAME",
+          "size": [
+            1720,
+            46
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18713",
+          "name": "Результаты поиска",
+          "type": "FRAME",
+          "size": [
+            1720,
+            852
+          ],
+          "xy": [
+            0,
+            62
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18718",
+          "name": "Pagination",
+          "type": "COMPONENT",
+          "size": [
+            364,
+            40
+          ],
+          "xy": [
+            678,
+            1156
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18719",
+          "name": "LeftButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            40,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18720",
+          "name": "Dots",
+          "type": "FRAME",
+          "size": [
+            260,
+            40
+          ],
+          "xy": [
+            52,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18727",
+          "name": "RightButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            324,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodes": [
+        {
+          "id": "2711:18799",
+          "name": "Search Container",
+          "type": "FRAME",
+          "size": [
+            1720,
+            798
+          ],
+          "xy": [
+            100,
+            198
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 32,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18800",
+          "name": "Search Bar Container",
+          "type": "FRAME",
+          "size": [
+            1720,
+            40
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 40,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18801",
+          "name": "Search Bar Text",
+          "type": "TEXT",
+          "size": [
+            331,
+            32
+          ],
+          "xy": [
+            0,
+            4
+          ],
+          "fontName": {
+            "family": "HS_LunaObscura",
+            "style": "Regular"
+          },
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 32
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 6
+          },
+          "textStyleId": "S:5d44175cb5ad44c08d958879aa882561088c91b8,2084:42",
+          "textTruncation": "DISABLED",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "Поиск по сайту"
+        },
+        {
+          "id": "2711:18802",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            1680,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "paddingTop": 10,
+          "paddingRight": 10,
+          "paddingBottom": 10,
+          "paddingLeft": 10,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:724f36e4bd45630a271bee139522346f3fef39c7,2084:24",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 0.699999988079071,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18803",
+          "name": "Frame 2131329578",
+          "type": "FRAME",
+          "size": [
+            1720,
+            50
+          ],
+          "xy": [
+            0,
+            72
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 32,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18804",
+          "name": "Input",
+          "type": "INSTANCE",
+          "size": [
+            1603,
+            50
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18805",
+          "name": "Button Basic",
+          "type": "INSTANCE",
+          "size": [
+            85,
+            46
+          ],
+          "xy": [
+            1635,
+            2
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 14,
+          "paddingBottom": 11,
+          "paddingLeft": 14,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18806",
+          "name": "Поиск",
+          "type": "FRAME",
+          "size": [
+            1720,
+            572
+          ],
+          "xy": [
+            0,
+            154
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18807",
+          "name": "Frame 2131329583",
+          "type": "FRAME",
+          "size": [
+            1720,
+            46
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:18810",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            1720,
+            510
+          ],
+          "xy": [
+            0,
+            62
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 52,
+          "paddingRight": 16,
+          "paddingBottom": 52,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:18811",
+          "name": "Pagination",
+          "type": "INSTANCE",
+          "size": [
+            144,
+            40
+          ],
+          "xy": [
+            788,
+            758
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2711:18811;2711:18719",
+          "name": "LeftButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            40,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2711:18811;2711:18720",
+          "name": "Dots",
+          "type": "FRAME",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            52,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2711:18811;2711:18727",
+          "name": "RightButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            104,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:20500",
+          "name": "Panel",
+          "type": "FRAME",
+          "size": [
+            390,
+            75
+          ],
+          "xy": [
+            0,
+            128
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "MAX",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:af76c9a981aa719c60454d00986a77b329e13f1c,",
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 0.699999988079071,
+              "visible": true
+            }
+          ],
+          "effects": [
+            {
+              "type": "GLASS",
+              "visible": true,
+              "radius": 10,
+              "boundVariables": {},
+              "refraction": 0.800000011920929,
+              "depth": 20,
+              "lightAngle": -45,
+              "lightIntensity": 0.800000011920929,
+              "dispersion": 0.5,
+              "splay": 0
+            },
+            {
+              "type": "DROP_SHADOW",
+              "visible": false,
+              "radius": 20,
+              "boundVariables": {},
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987,
+                "a": 0.20000000298023224
+              },
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": false
+            }
+          ]
+        },
+        {
+          "id": "2711:20501",
+          "name": "Menu",
+          "type": "FRAME",
+          "size": [
+            358,
+            43
+          ],
+          "xy": [
+            16,
+            16
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:20502",
+          "name": "Input Field Panel",
+          "type": "FRAME",
+          "size": [
+            358,
+            43
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 13,
+          "paddingRight": 10,
+          "paddingBottom": 13,
+          "paddingLeft": 14,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:79ab097bb86f0f5c7aeedd703f976596db0cc4a1,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.10000000149011612,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2711:20505",
+          "name": "Поиск",
+          "type": "FRAME",
+          "size": [
+            358,
+            1506
+          ],
+          "xy": [
+            16,
+            219
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15519",
+          "name": "TopLine",
+          "type": "FRAME",
+          "size": [
+            358,
+            42
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 4
+        },
+        {
+          "id": "2712:15520",
+          "name": "TextBox",
+          "type": "FRAME",
+          "size": [
+            80,
+            20
+          ],
+          "xy": [
+            0,
+            11
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15523",
+          "name": "Сортировка",
+          "type": "INSTANCE",
+          "size": [
+            115,
+            42
+          ],
+          "xy": [
+            243,
+            0
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2711:20507",
+          "name": "Результаты поиска",
+          "type": "FRAME",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            58
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15574",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2712:15594",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            410
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2712:15594;2712:15471",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            326,
+            200
+          ],
+          "xy": [
+            16,
+            16
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15594;2712:15475",
+          "name": "Frame 2131329582",
+          "type": "FRAME",
+          "size": [
+            326,
+            88
+          ],
+          "xy": [
+            16,
+            232
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15615",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            762
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2712:15615;2712:15471",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            326,
+            200
+          ],
+          "xy": [
+            16,
+            16
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15615;2712:15475",
+          "name": "Frame 2131329582",
+          "type": "FRAME",
+          "size": [
+            326,
+            88
+          ],
+          "xy": [
+            16,
+            232
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15636",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            1114
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2712:15636;2712:15471",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            326,
+            200
+          ],
+          "xy": [
+            16,
+            16
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15636;2712:15475",
+          "name": "Frame 2131329582",
+          "type": "FRAME",
+          "size": [
+            326,
+            88
+          ],
+          "xy": [
+            16,
+            232
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15657",
+          "name": "Pagination",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            40
+          ],
+          "xy": [
+            0,
+            1466
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15657;2711:18719",
+          "name": "LeftButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            40,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2712:15657;2711:18720",
+          "name": "Dots",
+          "type": "FRAME",
+          "size": [
+            260,
+            40
+          ],
+          "xy": [
+            49,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15657;2711:18727",
+          "name": "RightButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            318,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2712:16270",
+          "name": "Поиск",
+          "type": "FRAME",
+          "size": [
+            358,
+            450
+          ],
+          "xy": [
+            16,
+            219
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:16271",
+          "name": "TopLine",
+          "type": "FRAME",
+          "size": [
+            358,
+            42
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 4
+        },
+        {
+          "id": "2712:16272",
+          "name": "TextBox",
+          "type": "FRAME",
+          "size": [
+            80,
+            20
+          ],
+          "xy": [
+            0,
+            11
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:16275",
+          "name": "Сортировка",
+          "type": "INSTANCE",
+          "size": [
+            115,
+            42
+          ],
+          "xy": [
+            243,
+            0
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:16515",
+          "name": "Link",
+          "type": "FRAME",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            58
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 52,
+          "paddingRight": 16,
+          "paddingBottom": 52,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "2712:16516",
+          "name": "TopLine",
+          "type": "FRAME",
+          "size": [
+            326,
+            60
+          ],
+          "xy": [
+            16,
+            122
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:16519",
+          "name": "Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!",
+          "type": "TEXT",
+          "size": [
+            326,
+            24
+          ],
+          "xy": [
+            16,
+            190
+          ],
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:bef3ff312a58907500e94e16bacf83b00867e633,",
+          "textTruncation": "DISABLED",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "Попробуйте изменить запрос"
+        },
+        {
+          "id": "2712:16281",
+          "name": "Pagination",
+          "type": "INSTANCE",
+          "size": [
+            144,
+            40
+          ],
+          "xy": [
+            107,
+            410
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:16281;2711:18719",
+          "name": "LeftButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            40,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2712:16281;2711:18720",
+          "name": "Dots",
+          "type": "FRAME",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            52,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:16281;2711:18727",
+          "name": "RightButton",
+          "type": "INSTANCE",
+          "size": [
+            40,
+            40
+          ],
+          "xy": [
+            104,
+            0
+          ],
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 0.05000000074505806,
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodes": [
+        {
+          "id": "2711:18714",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            1720,
+            204
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2711:18714;2711:18882",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            1688,
+            108
+          ],
+          "xy": [
+            16,
+            16
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2711:18714;2711:18883",
+          "name": "TopLine",
+          "type": "FRAME",
+          "size": [
+            879,
+            28
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2711:18714;2711:18885",
+          "name": "Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!",
+          "type": "TEXT",
+          "size": [
+            900,
+            72
+          ],
+          "xy": [
+            0,
+            36
+          ],
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 24
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:4be3208da65f5e4ede3e85e2709b964f1bd2e89e,654:54",
+          "maxLines": 3,
+          "textTruncation": "ENDING",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "С 26 ноября по 1 декабря 2026 года в высшей школе педагогики, психологии и физической культуры прохо"
+        },
+        {
+          "id": "I2711:18714;2711:18886",
+          "name": "Frame 2131329582",
+          "type": "FRAME",
+          "size": [
+            1034,
+            48
+          ],
+          "xy": [
+            16,
+            140
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2711:18714;2711:18887",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            143,
+            20
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2711:18714;2711:18891",
+          "name": "Frame 2131329580",
+          "type": "FRAME",
+          "size": [
+            1034,
+            20
+          ],
+          "xy": [
+            0,
+            28
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "2712:15574",
+          "name": "Link",
+          "type": "INSTANCE",
+          "size": [
+            358,
+            336
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "MIN",
+          "fillStyleId": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+          "cornerRadius": 4,
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "id": "I2712:15574;2712:15471",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            326,
+            200
+          ],
+          "xy": [
+            16,
+            16
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15574;2712:15472",
+          "name": "TopLine",
+          "type": "FRAME",
+          "size": [
+            326,
+            72
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15574;2712:15474",
+          "name": "С 26 ноября по 1 декабря 2026 года в высшей школе педагогики, психологии и физической культуры проходил конкурс рисунков на тему «Спорт — ДА! Наркотики — НЕТ!». С 26 ноября по 1 декабря 2026 года в высшей школе педагогики, психологии и физической культуры проходил конкурс рисунков на тему «Спорт ...",
+          "type": "TEXT",
+          "size": [
+            326,
+            120
+          ],
+          "xy": [
+            0,
+            80
+          ],
+          "fillStyleId": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+          "fontName": {
+            "family": "Montserrat",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "textStyleId": "S:dfa6046e7763248b6e95c1fac5342c5f5c978a7a,",
+          "maxLines": 6,
+          "textTruncation": "ENDING",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.1764705926179886,
+                "b": 0.30588236451148987
+              },
+              "opacity": 1,
+              "visible": true
+            }
+          ],
+          "text": "С 26 ноября по 1 декабря 2026 года в высшей школе педагогики, психологии и физической культуры прохо"
+        },
+        {
+          "id": "I2712:15574;2712:15475",
+          "name": "Frame 2131329582",
+          "type": "FRAME",
+          "size": [
+            326,
+            88
+          ],
+          "xy": [
+            16,
+            232
+          ],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15574;2712:15476",
+          "name": "Frame 2131329581",
+          "type": "FRAME",
+          "size": [
+            124,
+            16
+          ],
+          "xy": [
+            0,
+            0
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        },
+        {
+          "id": "I2712:15574;2712:15480",
+          "name": "Frame 2131329580",
+          "type": "FRAME",
+          "size": [
+            326,
+            64
+          ],
+          "xy": [
+            0,
+            24
+          ],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "cornerRadius": 0
+        }
+      ]
+    }
+  ],
+  "coordinateSystem": "xy: relative to immediate parent; size: Figma CSS pixels; values are unrounded."
+}

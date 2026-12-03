@@ -1,0 +1,1010 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-03",
+  "source": "Existing same-file color inventory, verified for header by get_variable_defs",
+  "collections": [
+    {
+      "id": "VariableCollectionId:2011:1298",
+      "name": "Variable collection",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "2011:0"
+        }
+      ],
+      "defaultModeId": "2011:0"
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:2079:6448",
+      "name": "Color",
+      "variableCollectionId": "VariableCollectionId:2011:1298",
+      "valuesByMode": {
+        "2011:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "codeSyntax": {}
+    }
+  ],
+  "paintStyles": [
+    {
+      "id": "S:393bc3ef0e1525d48625c65c1ea9e851f7bbe585,",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:a470670a54c5064462111fd208730d9b117fa547,",
+      "name": "Main/Blue/BG",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.929411768913269,
+            "g": 0.95686274766922,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:dc7029425ef8f0ca1088a55eb9671c8ef228469d,",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1941dcbc33d2006feedeb6a3572cc34574f9cc64,",
+      "name": "Main/Blue/Blue 90",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:fb8da7fc35c8662bd11be9c6456fb2449f7e2b52,",
+      "name": "Main/Blue/Blue 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:14f2338dccfe6eef546e13a0d3f048d772fd2bb8,",
+      "name": "Main/Blue/Blue 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:39462b12f6660d5a01cc820a536514b3976f8bc8,",
+      "name": "Main/Blue/Blue 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4274509847164154,
+            "g": 0.5058823823928833,
+            "b": 0.5843137502670288
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e4370960b7147076acc1532fb08a0ad78dce3223,",
+      "name": "Main/Blue/Blue 50",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.5215686559677124,
+            "g": 0.5882353186607361,
+            "b": 0.6509804129600525
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b309ef2eeeee6006248729c89257fa1252a7c167,",
+      "name": "Main/Blue/Blue 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2dfb0a34fb24beda24aefe6f543d77de570b71d5,",
+      "name": "Main/Blue/Blue 40",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:80c1a5cef575c1dd2e533fcd311b2c68c402baed,",
+      "name": "Main/Blue/Blue 30",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7137255072593689,
+            "g": 0.7529411911964417,
+            "b": 0.7921568751335144
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:7dbd925961d1a4af6279ee1b984d1e091bb57023,",
+      "name": "Main/Blue/Blue 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8078431487083435,
+            "g": 0.8352941274642944,
+            "b": 0.8627451062202454
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e038d9dffbb98afa663698596ed0a4388d54ce6e,",
+      "name": "Main/Blue/Blue 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f4c1efea65eef0fbc66809609f9eeb2f62e28c2c,",
+      "name": "Main/Blue/Blue 10",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9058823585510254,
+            "g": 0.9176470637321472,
+            "b": 0.929411768913269
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:79ab097bb86f0f5c7aeedd703f976596db0cc4a1,",
+      "name": "Main/Blue/Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:72ee3db8bac9fc6e58ff9df2f0a2b7fc270446d5,",
+      "name": "Main/Blue/Blue 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:bde5ba83177dea2b5eff027ef2ebe8cbf7d1a514,",
+      "name": "Main/Accent/Accent 90",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.10196078568696976,
+            "g": 0.7137255072593689,
+            "b": 0.9450980424880981
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:97f63d501427b8b15cb20a47ef177137a59931d7,",
+      "name": "Main/Accent/Accent 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.20000000298023224,
+            "g": 0.7450980544090271,
+            "b": 0.9490196108818054
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:5dfb6f81105d2312c90dfabff5c61b7846d3f1cc,",
+      "name": "Main/Accent/Accent 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3019607961177826,
+            "g": 0.7764706015586853,
+            "b": 0.95686274766922
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c7c47c736f14739ff92eabd6591dbd5f4a07f502,",
+      "name": "Main/Accent/Accent 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4000000059604645,
+            "g": 0.8078431487083435,
+            "b": 0.9607843160629272
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b2a26cb7316ced0dad8a4cff3c4aaef67b8ad861,",
+      "name": "Main/Accent/Accent 50",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.501960813999176,
+            "g": 0.8392156958580017,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:d6d4bf1b7c7e7ba514f13bdf118f8572f5ff744f,",
+      "name": "Main/Accent/Accent 40",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.6000000238418579,
+            "g": 0.8745098114013672,
+            "b": 0.9764705896377563
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8ff795bd5ddc6b745c4c3dd9f65044a30520842f,",
+      "name": "Main/Accent/Accent 30",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7019608020782471,
+            "g": 0.9058823585510254,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f4e0e9b6a5bc9101d607f9d2254c3c562b166294,",
+      "name": "Main/Accent/Accent 30% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.30000001192092896,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:76a4b6d61695acf134be91a6f17f736aa20f4779,",
+      "name": "Main/Accent/Accent 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.800000011920929,
+            "g": 0.9372549057006836,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:997addc0477c80ac51affc9fcdfe8690e0002433,",
+      "name": "Main/Accent/Accent 10",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9019607901573181,
+            "g": 0.9686274528503418,
+            "b": 0.9921568632125854
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8369c131966b756c7c25731e653890a2f19a55e5,",
+      "name": "Main/Accent/Accent 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8f7ac73d9dd9c8742ff97d10b3f0748477cd7294,",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:af76c9a981aa719c60454d00986a77b329e13f1c,",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b79a42f34bc2c568fb0b3a42a71aa9831e047c11,",
+      "name": "Main/White/White  50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:965f65b9e160160c420495fd0ef173ae39ebb9f2,",
+      "name": "Main/White/White 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e68935890bea57b75919dd532b77740df4c86076,",
+      "name": "Main/White/White 20% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1225ba65c23707a7201a62fe577f2463e7868aaf,",
+      "name": "Main/White/White 5% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:5cff9cab56d7c0ec8498d6e9bc2dc182f23ebc2d,",
+      "name": "Main/Linear/Linear Поступающим",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.1685003638267517,
+                "g": 0.4897441267967224,
+                "b": 0.6490384340286255,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.13725490868091583,
+                "g": 0.6117647290229797,
+                "b": 0.8470588326454163,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.8623676896095276, 0.17590585350990295, -0.007402427028864622],
+            [-0.7596119046211243, 0.8623676896095276, 0.3700515329837799]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:da427b2c5d5f6d781910a21782ef46428aa33eb1,",
+      "name": "Main/Linear/Linear Партнеры",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.027829142287373543,
+                "g": 0.22339986264705658,
+                "b": 0.4134615361690521,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.03921568766236305,
+                "g": 0.3176470696926117,
+                "b": 0.5882353186607361,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.8623676896095276, 0.17590585350990295, -0.007402427028864622],
+            [-0.7596119046211243, 0.8623676896095276, 0.3700515329837799]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:82d3ca336c17f6ff50e4561c80e046ec1f58abb3,",
+      "name": "Main/Linear/Linear Студенты",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.32937315106391907,
+                "g": 0.6617931723594666,
+                "b": 0.7211538553237915,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.5411764979362488,
+                "g": 0.7333333492279053,
+                "b": 0.7803921699523926,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:ef420bc5d2f8c82edd09cefcf47f37a861f446aa,",
+      "name": "Main/Linear/Linear ин студентам",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.5064718723297119,
+                "g": 0.5170757174491882,
+                "b": 0.7980769276618958,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6235294342041016,
+                "g": 0.6235294342041016,
+                "b": 0.8196078538894653,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:c9208c1304d047625945c0c4e162420c2d7b670d,",
+      "name": "Main/Linear/Liner Button",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1.1111111640930176, 0.1111111119389534, -0.1111111119389534],
+            [-0.5555555820465088, 0.4444444477558136, 0.5555555820465088]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:5a7a313f8d48a184c8a160cc3cb9f41359cd0f43,",
+      "name": "Main/Linear/LinearBord",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.20000000298023224
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.800000011920929
+              },
+              "position": 0.7599999904632568,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:67f0d6665696d4849dfedb9cfbdadc528a0a98db,",
+      "name": "Main/Linear/Linear доп сотр",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.27084875106811523,
+                "g": 0.4226793348789215,
+                "b": 0.6057692170143127,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.3764705955982208,
+                "g": 0.48627451062202454,
+                "b": 0.6313725709915161,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:e2a18364b596c4652673846a33ed92b34634f763,",
+      "name": "Blue 5% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c83e7ea60f8bda74c94ccc2428a1a1deb64b54df,",
+      "name": "Accent 15% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.15000000596046448,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "checkedNodes": ["2711:18459", "2711:20470"],
+  "checkedAt": "2026-12-03",
+  "paletteSource": "Existing local paint-style/variable snapshot for the same file, checked against current get_variable_defs and get_design_context for both menu nodes",
+  "cssMappings": [
+    {
+      "figmaName": "Цвета Главной/Blue/BG",
+      "cssName": "--main-blue-bg",
+      "value": "#edf4fa"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 5",
+      "cssName": "--main-blue-blue-5",
+      "value": "#f3f5f6"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 100",
+      "cssName": "--main-blue-blue-100",
+      "value": "#0b2d4e"
+    },
+    {
+      "figmaName": "Main/Blue/Blue 20",
+      "cssName": "--main-blue-blue-20",
+      "value": "#ced5dc"
+    },
+    {
+      "figmaName": "Main/Accent/Accent 100",
+      "cssName": "--main-accent-accent-100",
+      "value": "#00aeef"
+    },
+    {
+      "figmaName": "Main/White/White 100",
+      "cssName": "--main-white-white-100",
+      "value": "#ffffff"
+    },
+    {
+      "figmaName": "Main/White/White 70% Opacity",
+      "cssName": "--main-white-white-700-opacity",
+      "value": "rgba(255,255,255,0.7)"
+    }
+  ],
+  "targetNodeId": "2015:2522",
+  "currentHeaderDefinitions": {
+    "Main/Blue/Blue 100": "#0B2D4E",
+    "Main/Blue/Blue 30": "#B6C0CA",
+    "Main/Accent/Accent 5": "#F2FBFE",
+    "Main/White/White 100": "#FFFFFF",
+    "Main/Accent/Accent 100": "#00AEEF",
+    "Main/White/White 70% Opacity": "rgba(255,255,255,0.7)"
+  },
+  "bindingVerification": {
+    "method": "get_variable_defs + get_design_context; existing project mappings",
+    "limitation": "Direct read-only use_figma rejected: Full seat required; individual boundVariables and codeSyntax cannot be reverified.",
+    "typography": {
+      "style": "Main/Text Body/M 16 Medium",
+      "fontFamily": "Montserrat",
+      "fontWeight": 500,
+      "fontSize": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0
+    },
+    "tokenMappings": {
+      "Main/Blue/Blue 100": "--main-blue-blue-100",
+      "Main/Blue/Blue 30": "--main-blue-blue-30",
+      "Main/White/White 100": "--main-white-white-100",
+      "Main/Accent/Accent 100": "--main-accent-accent-100",
+      "Main/White/White 70% Opacity": "--main-white-white-700-opacity"
+    }
+  }
+}

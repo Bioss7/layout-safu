@@ -1,0 +1,60 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+
+.back-to-top {
+  --back-to-top-gap: 24px;
+  position: fixed;
+  z-index: 90;
+  right: var(--back-to-top-gap);
+  bottom: calc(var(--back-to-top-gap) + var(--back-to-top-footer-offset, 0px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 60px;
+  height: 60px;
+  margin: 0;
+  padding: 18px;
+  border: 0;
+  border-radius: 4px;
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-white-white--500-opacity);
+  box-shadow: 1px 1px 4px 0 rgba(11, 45, 78, 0.15);
+  cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+.back-to-top__icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  mask-image: url("../../img/back-to-top/arrow-up.svg");
+  mask-position: center;
+  mask-size: 24px 24px;
+  mask-repeat: no-repeat;
+  -webkit-mask-image: url("../../img/back-to-top/arrow-up.svg");
+  -webkit-mask-position: center;
+  -webkit-mask-size: 24px 24px;
+  -webkit-mask-repeat: no-repeat;
+}
+
+html.page--header-open .back-to-top,
+html.page--student-panel-open .back-to-top,
+.header--search-open ~ .back-to-top {
+  display: none;
+}
+
+@include breakpoint($bp-768) {
+  .back-to-top {
+    --back-to-top-gap: 16px;
+  }
+}

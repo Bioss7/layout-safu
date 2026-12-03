@@ -1,0 +1,53 @@
+$bp-576: 576px;
+$bp-768: 768px;
+$bp-992: 992px;
+$bp-1200: 1200px;
+$bp-1400: 1400px;
+
+:root {
+  // Именованные стили Forms и Main из Figma; соответствия — в instructions/web-form-figma-colors.json.
+  --forms-navy: #0b2d4e;
+  --forms-white: #ffffff;
+  --forms-border: #c9d5df;
+  --forms-accent: #00aeef;
+  --forms-accent-light: #f2fbfe;
+  --forms-blue-5: rgba(11, 45, 78, 0.05);
+  --forms-blue-10: rgba(11, 45, 78, 0.1);
+  --forms-blue-70: rgba(11, 45, 78, 0.7);
+  --forms-cyan-10: rgba(0, 174, 239, 0.1);
+  --forms-cyan-20: rgba(0, 174, 239, 0.2);
+  --forms-pressed: #234260;
+  --forms-disabled: #b6c0ca;
+  --forms-error-start: #e02b37;
+  --forms-error-end: #fd5c60;
+  --forms-display: "HS_LunaObscura", sans-serif;
+  --forms-body-size: 16px;
+  --forms-body-height: 24px;
+  --forms-label-weight: 600;
+  --forms-h1-size: 40px;
+  --forms-h1-height: 50px;
+  // CSS Web Code Syntax внешней коллекции File upload / Semantic, режим Default.
+  --upload-navy: #0b2d4e;
+  --upload-cyan: #00aeef;
+  --upload-white: #ffffff;
+  --upload-surface: #f3f5f6;
+  --upload-ice: #f2fbfe;
+  --upload-border: #c8d4df;
+  --upload-muted: #3c5771;
+  --upload-error: #bd3434;
+  --upload-errorBg: #fff4f4;
+  --upload-success: #237b57;
+  --upload-space-8: 8px;
+  --upload-space-16: 16px;
+  --upload-space-24: 24px;
+  --upload-radius: 4px;
+  --upload-label-size: 16px;
+  --upload-label-height: 24px;
+  --upload-meta-size: 14px;
+  --upload-meta-height: 20px;
+  // SAFU Content Builder: Web Code Syntax отсутствует, имя сохранено с дефисами.
+  --spacing-0: 0px;
+  --spacing-4: 4px;
+  --color-brand-navy: #0b2d4e;
+  --color-text-muted: #546c83;
+}

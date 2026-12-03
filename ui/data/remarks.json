@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "remarks": [
     {
+      "id": "shared-header-figma-properties",
+      "page": "main",
+      "block": "Общая шапка: проверка Figma",
+      "selector": ".header",
+      "states": [],
+      "fallback": "использованы подтверждённые цвета и стили, сохранены естественные размеры текста и существующая подложка hero",
+      "description": "Источник 2015:2522: геометрия подтверждена get_metadata, заливка 70% и типографика — get_design_context/get_variable_defs. Прямое чтение boundVariables, codeSyntax и эффектов через use_figma недоступно: требуется Full seat. Контекст не содержит значения backdrop blur; новый эффект не придуман. Детализация фона под шапкой отличается от эталона; подложка hero вне этой задачи. Ширина навигации в браузере 771.140625 px вместо целочисленных границ 774 px Figma из-за естественных метрик текста. Сравнение: screenshots/header/comparison-1920.png; данные: assets/figma/header/index.json и instructions/header.md.",
+      "file": "assets/scss/blocks/header.scss"
+    },
+    {
+      "id": "scientists-shared-shell",
+      "page": "scientists",
+      "block": "Общая оболочка каталога",
+      "selector": ".scientists-page",
+      "states": [],
+      "fallback": "подключены текущие общие шапка и подвал без страничных переопределений; содержимое каталога сверяется относительно нижней границы шапки",
+      "description": "Общая оболочка отличается от Figma 926:1575, 926:1643 и 926:1682: при проверке шапка на 1920 px имеет высоту 176 px вместо 168 px, а подвал содержит дополнительную панель и отличается раскладкой. Это даёт вертикальный сдвиг содержимого на 8 px на 1920 px. Правки общих компонентов не входят в задачу. На 768 px поля каталога приведены к макету: 32 px и ширина 704 px. Сравнения сохранены в screenshots/scientists/comparison-1920.png, comparison-768.png и comparison-390.png.",
+      "file": "scientists/assets/scss/reset.scss"
+    },
+    {
+      "id": "back-to-top-figma-properties",
+      "page": "main",
+      "block": "Вернуться вверх",
+      "selector": ".back-to-top",
+      "states": [":hover", ":active"],
+      "fallback": "для hover и active сохранено базовое оформление; добавлен клавиатурный фокус",
+      "description": "Узел 2729:16581: геометрия подтверждена metadata, оформление — get_design_context, цвет Main/Blue/Blue 100 — get_variable_defs. Прямое чтение boundVariables, стилей геометрии и интерактивных состояний через Plugin API заблокировано требованием Full seat. Дополнительные состояния и отсутствие привязок не подтверждены. Источники: assets/figma/back-to-top/context.json и instructions/back-to-top.md",
+      "file": "assets/scss/blocks/back-to-top.scss"
+    },
+    {
       "id": "main-menu-figma-review",
       "page": "main",
       "block": "Меню: фон",
@@ -75,43 +105,23 @@
       "file": "abiturient/assets/scss/blocks/topic-select.scss"
     },
     {
-      "id": "abiturient-hero-description-copy",
-      "page": "abiturient",
-      "block": "Hero абитуриента",
-      "selector": ".applicant-hero__description",
-      "states": [],
-      "description": "в локальных эталонах расходится окончание описания: в 1920 нет финальной точки, в 390 точка есть; требуется согласовать единый текст или отдельные текстовые варианты",
-      "fallback": "до уточнения сохранён текст настольного эталона без финальной точки",
-      "file": "abiturient/assets/scss/blocks/applicant-hero.scss"
-    },
-    {
       "id": "abiturient-contact-map-1440",
       "page": "abiturient",
       "block": "Контакты приёмной комиссии — карта на 1440",
       "selector": ".contact-map",
       "states": [],
-      "description": "Figma 4193:5045: карта 420×422px; имеющиеся групповые экспорты квадратные 560×560px. Сохранено пропорциональное масштабирование до 420×420px; отличие 2px не скрывается растяжением. Контекст повторно прочитан 2026-10-25.",
+      "description": "Figma 4193:5045: карта 420×422px; имеющиеся групповые экспорты квадратные 560×560px. Сохранено пропорциональное масштабирование до 420×420px; отличие 2px не скрывается растяжением. Контекст повторно прочитан 2026-10-25. Новый раздел «Правки 021226» содержит только desktop и 390 px; запись относится к историческому промежуточному кадру.",
       "fallback": "Карта масштабируется до 420×420px без растяжения; тень 4px задаётся отдельно в CSS.",
       "file": "abiturient/assets/scss/blocks/contacts.scss"
     },
     {
-      "id": "abiturient-390-bachelor-copy",
-      "page": "abiturient",
-      "block": "Уровни образования, 390 px",
-      "selector": ".education-card--accent",
-      "states": [],
-      "description": "В Figma 4209:32116 карточка бакалавриата повторяет описание СПО. Сохранён существующий текст про программы: высота242px вместо222px; следующие секции сдвинуты на20px.",
-      "fallback": "Сохранены содержательные данные страницы; высота карточки определяется текстом.",
-      "file": "abiturient/assets/scss/blocks/education-card.scss"
-    },
-    {
       "id": "abiturient-mobile-review-copy",
       "page": "abiturient",
-      "block": "Отзывы, семь адаптивов",
+      "block": "Моя история в САФУ",
       "selector": ".review-card__text",
       "states": [],
-      "description": "С согласия пользователя сохранён содержательный полный текст отзыва вместо повторяющегося демонстрационного текста Figma. Удалены препятствовавшие переносу связка «Арктике —» и неразрывный дефис; последние слова при обрезке могут отличаться.",
-      "fallback": "Единый осмысленный текст на всех ширинах; геометрия и типографика проверяются отдельно.",
+      "description": "Правки 021226: четыре уникальные истории. Удалены случайные повторы имён и текста макета; первая история сохраняет осмысленный полный текст. Последние слова при обрезке могут отличаться. Источники: 4398:6794, 4398:6571.",
+      "fallback": "Единый текст каждой истории на всех ширинах; чтение полного текста сохранено.",
       "file": "abiturient/assets/scss/blocks/reviews.scss"
     },
     {
@@ -120,7 +130,7 @@
       "block": "Уровни образования, различия содержимого адаптивов",
       "selector": ".education-card__count",
       "states": [],
-      "description": "По решению пользователя сохранены единые числа: бакалавриат 24 программы (Figma 1440: 12), магистратура 16 (Figma 390: 12), иностранные граждане 16 (Figma 1200: 12). Источники: 4193:4871, 4209:32116, 4193:7003. Это согласованное отличие содержимого, не ошибка адаптивности.",
+      "description": "Согласованное отличие: магистратура — 16 программ на всех ширинах; мобильный макет 4398:6516 показывает 12. Бакалавриат — 24, иностранные граждане — 16. Источник обновления: 4398:6732, 4398:6511.",
       "fallback": "Данные не меняются в зависимости от ширины экрана.",
       "file": "abiturient/assets/scss/blocks/education-card.scss"
     },
@@ -153,36 +163,6 @@
       "description": "Отдельные наборы логотипов трех дополнительных вкладок не предоставлены",
       "fallback": "По согласованию во всех четырех вкладках повторяется набор из макета",
       "file": "partners/assets/scss/blocks/partner-network.scss"
-    },
-    {
-      "id": "events-detail-glass",
-      "page": "events-detail",
-      "block": "Первый экран",
-      "selector": ".hero__card::before",
-      "states": [],
-      "fallback": "backdrop-filter: blur(25px) и заливка из макета",
-      "description": "Узлы Figma 27:1990 и 70:921 используют Glass (radius 25, refraction 0.8). CSS воспроизводит размытие и заливку; преломление отличается, поскольку прямого аналога Glass в браузере нет.",
-      "file": "events/detail/assets/scss/blocks/hero.scss"
-    },
-    {
-      "id": "events-detail-form-glass",
-      "page": "events-detail",
-      "block": "Форма регистрации",
-      "selector": ".contact-form",
-      "states": [],
-      "description": "Итоговые панели Figma 3473:845 и 3473:983 используют Glass с radius 38 и refraction 0.8 без отдельной обводки. CSS blur(38px) не воспроизводит преломление и световой кант Glass.",
-      "fallback": "Сохранены заливка, размеры и размытие; эффект преломления имеет ограничение браузера.",
-      "file": "events/detail/assets/scss/blocks/contact-form.scss"
-    },
-    {
-      "id": "events-detail-shared-footer",
-      "page": "events-detail",
-      "block": "Общий подвал",
-      "selector": ".footer",
-      "states": [],
-      "description": "Высота общего подвала 417px вместо 416px на 1920 и 1082px вместо 1072.6328125px на 390. Источники: 2002:2487, 2002:2434; начало подвала совпадает.",
-      "fallback": "Общий подвал сохранён согласно границам задачи.",
-      "file": "assets/scss/blocks/footer.scss"
     },
     {
       "id": "international-shared-footer",
@@ -255,6 +235,46 @@
       "file": "science-services/assets/scss/blocks/breadcrumbs.scss"
     },
     {
+      "id": "career-guidance-contacts-glass",
+      "page": "career-guidance",
+      "block": "Контакты: фон",
+      "selector": ".career-contacts__texture",
+      "states": [],
+      "description": "Figma 100:1625/100:1783/100:2010 используют GLASS radius 25/refraction 0.8/depth 20. CSS blur не воспроизводит преломление; вид фона отличается на 1920/768/390. Геометрия и отдельные цвета проверяются независимо. Эталоны и свойства: career-guidance/figma/index.json",
+      "fallback": "сохранены исходный растр и его прозрачность, navy 40% и SVG-свечения color-dodge; blur 25px",
+      "file": "career-guidance/assets/scss/blocks/career-contacts.scss"
+    },
+    {
+      "id": "career-guidance-shared-shell",
+      "page": "career-guidance",
+      "block": "Общая шапка и подвал",
+      "selector": ".section--hero",
+      "states": [],
+      "description": "Общая оболочка сохранена по согласованной границе задачи. Высота шапки 1920: 168 вместо 162; 390: 112 вместо 104. Высота общей нижней оболочки 1920: 505 вместо 416; 768: 906 вместо 776.6327514648438; 390: 1250 вместо 1088.6328125. Источник: 100:1494/100:1910 и 100:1687/100:1845/100:2072. Подробные снимки: screenshots/career-guidance",
+      "fallback": "подключена существующая общая оболочка; положение содержимого соответствует координатам кадров",
+      "file": "career-guidance/assets/scss/blocks/section.scss"
+    },
+    {
+      "id": "career-guidance-tag-tracking-unit",
+      "page": "career-guidance",
+      "block": "Подписи тегов",
+      "selector": ".event-card__tag",
+      "states": [],
+      "description": "Для подписей (например I100:1540;577:34941) Plugin API возвращает letterSpacing unit RAW value 0.5, MCP не задаёт CSS tracking. Единица не подтверждена; RAW не трактуется как PIXELS. Исходные значения сохранены в nodes-*.json",
+      "fallback": "tracking normal по MCP-представлению; минимальные размеры тегов из подтверждённых узлов",
+      "file": "career-guidance/assets/scss/blocks/event-card.scss"
+    },
+    {
+      "id": "faq-shared-shell",
+      "page": "questions-and-answers",
+      "block": "Общая оболочка",
+      "selector": ".questions-and-answers",
+      "states": [],
+      "description": "При 390px штатная шапка выше Figma 26:1132 на 10px; общий подвал отличается высотой и компоновкой. Геометрия содержимого относительно начала hero соответствует исходным кадрам; общая оболочка вне разрешённой области изменений",
+      "fallback": "сохранены штатные шапка и подвал без страничных переопределений",
+      "file": "questions-and-answers/assets/scss/blocks/base.scss"
+    },
+    {
       "id": "science-services-detail-shared-header",
       "page": "science-services-detail",
       "block": "Общая шапка",
@@ -273,6 +293,266 @@
       "fallback": "Общий подвал и панель сохранены без изменений",
       "description": "Начало нижней общей оболочки совпадает с Figma. Её суммарная высота в Chrome: 505 / 906 / 1250 px на ширинах 1920 / 768 / 390; в актуальных кадрах: 368 / 728 / 1026.6328125 px. Отличается также распределение колонок и содержимое общей оболочки. Источники: 1:1293, 16:3056, 8:1137; сверка 2026-12-03, screenshots/science-services-detail/comparison-*.png",
       "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-detail-hero-glass",
+      "page": "events-detail",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/detail/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/detail/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-detail-contacts-glass",
+      "page": "events-detail",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/detail/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/detail/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-detail-shared-shell",
+      "page": "events-detail",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-detail/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-overview-tour-hero-glass",
+      "page": "events-overview-tour",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/overview-tour/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/overview-tour/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-overview-tour-contacts-glass",
+      "page": "events-overview-tour",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/overview-tour/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/overview-tour/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-overview-tour-shared-shell",
+      "page": "events-overview-tour",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-overview-tour/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-university-day-hero-glass",
+      "page": "events-university-day",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/university-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/university-day/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-university-day-contacts-glass",
+      "page": "events-university-day",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/university-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/university-day/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-university-day-shared-shell",
+      "page": "events-university-day",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-university-day/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "events-open-day-hero-glass",
+      "page": "events-open-day",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/open-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/open-day/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "events-open-day-contacts-glass",
+      "page": "events-open-day",
+      "block": "Контакты",
+      "selector": ".contacts::before",
+      "states": [],
+      "description": "Узлы целевых кадров Figma используют GLASS radius25, refraction0.8. CSS blur25px сохраняет размытие, но не воспроизводит преломление и дисперсию Figma; источники и расчёты сохранены в events/open-day/figma/.",
+      "fallback": "Сохранены исходные заливки и геометрия; ограничение CSS Glass учтено при визуальной сверке.",
+      "file": "events/open-day/assets/scss/blocks/contacts.scss"
+    },
+    {
+      "id": "events-open-day-shared-shell",
+      "page": "events-open-day",
+      "block": "Общая оболочка",
+      "selector": ".footer",
+      "states": [],
+      "description": "Расположение колонок и типографика действующего общего подвала отличаются от целевого кадра; различия видны в сравнительных снимках screenshots/events-open-day/compare-1920.png и compare-390.png.",
+      "fallback": "Общая шапка и подвал подключены из единого источника без изменения согласно границам задачи.",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "pro-safu-shared-shell",
+      "page": "events-pro-safu",
+      "block": "Общая оболочка",
+      "selector": ".section--hero",
+      "states": [],
+      "description": "Общая шапка и подвал отличаются от кадров этого файла Figma; их правка вне задачи",
+      "fallback": "использована штатная общая оболочка без изменений",
+      "file": "events/pro-safu/assets/scss/blocks/section.scss"
+    },
+    {
+      "id": "pro-safu-glass",
+      "page": "events-pro-safu",
+      "block": "Первый экран",
+      "selector": ".hero__card::before",
+      "states": [],
+      "description": "Эффект Figma Glass не имеет полного CSS-эквивалента",
+      "fallback": "применены исходная заливка и backdrop-filter blur(25px)",
+      "file": "events/pro-safu/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "pro-safu-detail-glass",
+      "page": "events-pro-safu-detail",
+      "block": "Первый экран",
+      "selector": ".hero__card::after",
+      "states": [],
+      "fallback": "исходный фон и заливка rgba(0,0,0,.2), backdrop-filter blur25px",
+      "description": "Узлы 2069:6704 и 2069:6869 используют эффект Figma GLASS. Его преломление не имеет полного CSS-эквивалента; геометрия, цвета и исходный фон перенесены.",
+      "file": "events/pro-safu/detail/assets/scss/blocks/hero.scss"
+    },
+    {
+      "id": "404-shared-shell",
+      "page": "404",
+      "block": "Общий подвал",
+      "selector": ".footer",
+      "states": [],
+      "fallback": "использован общий подвал сайта",
+      "description": "В локальном шаблоне подвал включает блок «Дополнительные сведения и важные ссылки», которого нет в макете 404. Позиции и отступы колонок определяет общий шаблон",
+      "file": "assets/scss/blocks/footer.scss"
+    },
+    {
+      "id": "404-container-at-992",
+      "page": "404",
+      "block": "Контейнер страницы",
+      "selector": ".container",
+      "states": [],
+      "fallback": "использован общий контейнер 944 px",
+      "description": "На кадре 992 px ширина контента составляет 928 px. Разница боковых полей составляет 8 px с каждой стороны",
+      "file": "assets/scss/blocks/container.scss"
+    },
+    {
+      "id": "web-form-shared-shell",
+      "page": "web-form",
+      "block": "Общая шапка и подвал",
+      "selector": ".contact-form",
+      "states": [],
+      "fallback": "используются общие header/footer без изменений; карточка формы сверена отдельно",
+      "description": "В Figma 1:1843 шапка содержит другие пункты навигации, подвал имеет высоту 368px. Общая оболочка проекта содержит текущую навигацию и дополнительный ряд ссылок подвала; в проверенной сборке при 1920px высота подвала 417px. Верх подвала совпадает: y=2346px. Изменение общей оболочки не входит в эту задачу. Эталоны и сравнения: web-form/figma/index.json и screenshots/web-form/compare-*.png",
+      "file": "web-form/assets/scss/blocks/contact-form.scss"
+    },
+    {
+      "id": "publications-shared-shell",
+      "page": "publications",
+      "block": "Общая шапка и подвал",
+      "selector": ".publications-page",
+      "states": [],
+      "fallback": "подключена существующая общая оболочка без страничных изменений",
+      "description": "Figma 1934:2355/2413 содержит шапку 178 px; общая шапка проекта имеет 176 px. На 1920 px контрольные блоки каталога смещены вверх на 2 px, их размеры совпадают. В общей шапке отличаются названия навигации; подвал содержит дополнительную панель и другие интервалы. Общие компоненты исключены из задачи. Источник: publications/figma/geometry.json; измерения screenshots/publications/measurements.json; сравнения comparison-publications-1920.png и comparison-patents-1920.png.",
+      "file": "publications/assets/scss/reset.scss"
+    },
+    {
+      "id": "publications-tablet-container",
+      "page": "publications",
+      "block": "Контейнер планшетной версии",
+      "selector": ".catalog",
+      "states": [],
+      "fallback": "сохранён обязательный общий контейнер из assets/scss/blocks/container.scss; страничных переопределений нет",
+      "description": "На 768 px Figma 1934:3036/3147 использует контент шириной 704 px с полями 32 px, проектный контейнер — 736 px с полями 16 px. У макета патентов сами фильтры имеют ширину 736 px при x32, выходя за правое поле; вёрстка держит их внутри контейнера. Контрольные высоты и вертикальные положения совпадают; ширина остальных блоков отличается на 32 px. Измерения: screenshots/publications/measurements.json; сравнения comparison-publications-768.png и comparison-patents-768.png.",
+      "file": "publications/assets/scss/blocks/catalog.scss"
+    },
+    {
+      "id": "program-detail-shared-shell",
+      "block": "Общая оболочка",
+      "selector": ".program-detail",
+      "description": "Шапка и подвал подключены из общего источника. Отличия общей оболочки от кадров 16:1898, 16:3264 и 16:2780 находятся вне задачи.",
+      "fallback": "общие компоненты сохранены без страничных переопределений",
+      "file": "programs/assets/scss/blocks/program-detail.scss",
+      "page": "programs-detail",
+      "states": []
+    },
+    {
+      "id": "program-detail-tablet-container",
+      "block": "Планшетный контейнер",
+      "selector": ".program-detail__panel",
+      "description": "На 768 px используется обязательный общий контейнер 736 px вместо блоков 720 px в кадре 16:3264; это согласованное ограничение плана и влияет на переносы и высоты.",
+      "fallback": "сохранён единый контейнер проекта",
+      "file": "programs/assets/scss/blocks/program-detail.scss",
+      "page": "programs-detail",
+      "states": []
+    },
+    {
+      "id": "program-detail-static-pagination",
+      "block": "Ссылки и демонстрационный контент",
+      "selector": ".pagination--detail",
+      "description": "На планшете и телефоне показана первая страница карточек и пагинация 01–04 из макета. Адреса следующих страниц, профилей, документов и форм не предоставлены; используются ссылки #. Содержимое первого экрана, хлебных крошек и профессиональных навыков в макете противоречиво; сохранено как в источнике.",
+      "fallback": "без выдуманных записей и неподтверждённых действий",
+      "file": "programs/assets/scss/blocks/program-teachers.scss",
+      "page": "programs-detail",
+      "states": []
+    },
+    {
+      "id": "program-detail-render-metrics",
+      "page": "programs-detail",
+      "block": "Результаты визуального сравнения",
+      "selector": ".program-detail",
+      "states": [],
+      "description": "Повторная визуальная сверка всех секций 03.12.2026 выполнена после исправления геометрии, переносов, цветов, типографики и режимов смешивания. В навигации восстановлены все6пунктов макета; сравниваются вся полоса и её положение между параметрами программы и поступлением. Остаточные разницы высоты: 1920 px: scores +1.078125 px; related -0.40625 px. 768 px: scores -23.46875 px; related -4.078125 px. 390 px: scores +4.21875 px; practice +2 px; related +14.015625 px. На768px обязательный контейнер736 вместо720px влияет на естественные переносы. Дробные метрики процентных строк и растеризация Figma/Chrome дают оставшиеся отличия; фиксированные высоты текста не добавлялись. Источники: programs/detail/figma/navigation-full-review.json, review-*.json и verification.json. Сравнения: screenshots/programs-detail/.",
+      "fallback": "естественная высота текста, подтверждённые шрифты и единый контейнер; без фиксирования высот текстовых блоков",
+      "file": "programs/assets/scss/blocks/program-detail.scss"
+    },
+    {
+      "id": "programs-shared-shell",
+      "page": "programs",
+      "block": "Общая оболочка и контейнер",
+      "selector": ".programs-catalog-page",
+      "states": [],
+      "fallback": "Подключены общие шапка, подвал и единый контейнер без страничных изменений.",
+      "description": "Шапка и подвал отличаются содержимым и оформлением от кадров 23:2005/23:2354/23:2260; изменения общей оболочки не входят в задачу. На 768 px общий контейнер имеет ширину736 вместо720 Figma (сдвиг8px с каждой стороны), что влияет на переносы и высоты карточек. На1920 выдача уже макета на3.984px из-за согласования колонок с общим контейнером1720.",
+      "file": "programs/assets/scss/blocks/base.scss"
+    },
+    {
+      "id": "program-hero-variants-source-geometry",
+      "page": "programs-detail",
+      "block": "Цветовые варианты первого экрана",
+      "selector": ".program-intro",
+      "states": [],
+      "description": "Отдельные desktop-кадры восьми схем имеют высоту864px, а основной кадр16:1901 —946px. В вариантах описание ограничено78px вместо130px, строки профиля и карточек используют текстовые границы10px вместо20px. По условию задачи меняется только оформление: сохранён основной контент и геометрия946px для всех тем, без обрезки описания и без сдвига остальных секций при переключении. Эталонные adaptivePNG содержат20px renderoverflow: tabletсправа, mobileслева; область viewport подтверждена PluginAPI и обрезается только в сравнительных копиях. Общая шапка остаётся единой и не меняет цвет вместе с темой. Источники и точные свойства: programs/detail/figma/variants/; сравнения screenshots/programs-detail/variants/.",
+      "fallback": "Цветовые схемы поверх существующей страницы; обязательный контейнер736px на768px сохранён",
+      "file": "programs/assets/scss/blocks/program-hero.scss"
     },
     {
       "id": "science-equipment-detail-shared-header",

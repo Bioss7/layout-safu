@@ -1,0 +1,80 @@
+{
+  "viewport": 1920,
+  "method": "PNG pixel scan from source and browser using standard-library PNG decoding; white mask RGB>240 for light glyphs, dark mask R<30/G<70/B<100 for navy; bounds inclusive. No images altered.",
+  "source": "reference-1920.png",
+  "browser": "../../../screenshots/events-university-day/1920.png",
+  "glyphs": [
+    {
+      "selector": ".hero__title",
+      "figma": [
+        162,
+        445,
+        1041,
+        536
+      ],
+      "before": [
+        162,
+        447,
+        1040,
+        538
+      ],
+      "change": "top8px ->6px; move glyphs up2px to target top445"
+    },
+    {
+      "selector": ".event-panel__title",
+      "figma": [
+        130,
+        924,
+        552,
+        947
+      ],
+      "before": [
+        130,
+        923,
+        552,
+        948
+      ],
+      "change": "top6px ->7px; target top924; residual height rasterization differences remain"
+    },
+    {
+      "selector": ".button__text",
+      "figma": [
+        177,
+        710,
+        401,
+        719
+      ],
+      "before": [
+        177,
+        710,
+        402,
+        720
+      ],
+      "change": "retain top3px; glyph top agrees; 1px horizontal/height antialias difference"
+    },
+    {
+      "selector": ".program-cta__title",
+      "figma": [
+        143,
+        1940,
+        893,
+        1967
+      ],
+      "before": [
+        143,
+        1939,
+        893,
+        1968
+      ],
+      "change": "top6px ->7px; target top1940; residual height rasterization difference remains"
+    }
+  ],
+  "ctaAdvanceTolerance": {
+    "sourceButtonWidth": 259,
+    "browserButtonWidth": 259.78125,
+    "sourceCopyWidth": 1381,
+    "browserCopyWidthAfterGapFix": 1380.21875,
+    "tolerance": 1,
+    "policy": "Preserve source padding24px and real glyph advances; no forced button width."
+  }
+}

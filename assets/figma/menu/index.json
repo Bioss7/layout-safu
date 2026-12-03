@@ -1,0 +1,64 @@
+{
+  "fileKey": "N4fItop6UVXdhT63csgPWq",
+  "retrievedAt": "2026-12-03",
+  "context": "context.json",
+  "colors": "../../../instructions/menu-figma-colors.json",
+  "references": [
+    {
+      "nodeId": "2711:18459",
+      "viewport": 1920,
+      "state": "university-expanded",
+      "file": "desktop-1920.png",
+      "width": 1920,
+      "height": 978
+    },
+    {
+      "nodeId": "2711:20470",
+      "viewport": 390,
+      "state": "university-expanded",
+      "file": "mobile-390.png",
+      "width": 390,
+      "height": 984
+    }
+  ],
+  "measurements": {
+    "source": "Figma get_metadata; generated context for styling",
+    "coordinateSystem": "Node xy relative to parent; browser acceptance coordinates relative to viewport",
+    "desktop": {
+      "headerHeight": 142,
+      "menuX": 100,
+      "menuY": 198,
+      "columnWidth": 418,
+      "columnBackgroundHeight": 637,
+      "columnGap": 80,
+      "submenuX": 598,
+      "submenuY": 198,
+      "titleHeight": 40,
+      "titleBottomGap": 40,
+      "linkHeight": 40,
+      "linksGap": 16
+    },
+    "mobile": {
+      "headerHeight": 112,
+      "menuX": 16,
+      "menuY": 144,
+      "columnWidth": 358,
+      "branchesHeight": 57,
+      "universityHeight": 56,
+      "submenuY": 257,
+      "submenuHeight": 410,
+      "linkHeight": 39,
+      "multilineLinkHeight": 72,
+      "linksGap": 12
+    }
+  },
+  "calculations": [
+    {
+      "nodeId": "2711:20475",
+      "property": "CSS padding-block",
+      "value": 7.5,
+      "source": "get_metadata: text y=7.5, height=24; link height=39; (39 - 24) / 2",
+      "reason": "The generated py=12 conflicts with the instance's actual fixed height and child positions; CSS preserves actual geometry without fixing text height."
+    }
+  ]
+}
