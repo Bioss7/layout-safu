@@ -96,3 +96,10 @@ web-form/figma/*
 assets/figma/header/*
 !assets/figma/header/*.json
 /server-secret.txt
+
+!programs/detail/figma/
+programs/detail/figma/*
+!programs/detail/figma/*.json
+!programs/detail/figma/variants/
+programs/detail/figma/variants/*
+!programs/detail/figma/variants/*.json

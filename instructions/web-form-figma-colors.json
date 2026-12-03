@@ -1,7 +1,17 @@
 {
   "fileKey": "T0iwbpV4x4p65sAXOLbAwi",
   "date": "2026-12-03",
-  "sourceNodes": ["1:1848", "1:1890", "1:3945", "1:4293"],
+  "sourceNodes": [
+    "1:1848",
+    "1:1890",
+    "1:3945",
+    "1:4293",
+    "29:1914",
+    "29:1915",
+    "29:1916",
+    "29:1911"
+  ],
+  "checkboxSource": "../web-form/figma/checkbox-properties.json",
   "variables": [
     {
       "id": "VariableID:3ca1f4041f930f97c10b9655cac230db09abb24d/2873:113",
@@ -997,6 +1007,8 @@
     "Forms / Navy": "--forms-navy",
     "Forms / White": "--forms-white",
     "Forms / Border": "--forms-border",
+    "Main/Accent/Accent 100": "--forms-accent",
+    "Main/Accent/Accent 5": "--forms-accent-light",
     "Blue 5% opacity": "--forms-blue-5",
     "Blue 10% opacity": "--forms-blue-10",
     "Blue 70% opacity": "--forms-blue-70",

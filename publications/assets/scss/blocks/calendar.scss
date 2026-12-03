@@ -1,0 +1,397 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+@use "../../../../assets/vendor/air-datepicker/air-datepicker.css";
+
+.calendar {
+  --calendar-color-ink: #0b2d4e;
+  --calendar-color-accent: #00aeef;
+  --calendar-color-surface: #ffffff;
+  --calendar-color-muted: #8596a6;
+  --calendar-color-border: #ced5dc;
+  --calendar-color-range: #e0f5fd;
+  --calendar-radius-control: 4px;
+  position: relative;
+  min-width: 0;
+  color: var(--calendar-color-ink);
+}
+
+.calendar--open {
+  z-index: 20;
+}
+
+.calendar__label {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.calendar__field-label {
+  color: var(--main-blue-blue-90);
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.calendar__fields {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+.calendar__field {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+
+.calendar__input-wrap {
+  position: relative;
+  display: flex;
+  min-width: 0;
+}
+
+.calendar__input {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 14px 36px 14px 12px;
+  border: 1px solid var(--main-blue-blue-100-opacity);
+  border-radius: var(--calendar-radius-control);
+  background-color: var(--main-blue-blue-5);
+  color: var(--calendar-color-ink);
+  font-family: var(--font-family);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+
+  &::placeholder {
+    color: var(--main-blue-blue-500-opacity);
+    opacity: 1;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--calendar-color-accent);
+    outline-offset: 2px;
+  }
+
+  &[aria-invalid="true"] {
+    border-color: var(--calendar-color-accent);
+  }
+}
+
+.calendar__toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--calendar-radius-control);
+  background-color: transparent;
+  color: var(--calendar-color-ink);
+  cursor: pointer;
+
+  &:hover,
+  &[aria-expanded="true"] {
+    color: var(--calendar-color-accent);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--calendar-color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.calendar__error {
+  margin: 8px 0 0;
+  color: var(--calendar-color-ink);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.calendar__popup {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 369px;
+  max-width: calc(100vw - 32px);
+  max-height: var(--calendar-available-height, none);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+  border: 1px solid var(--calendar-color-border);
+  border-radius: var(--calendar-radius-control);
+  background-color: var(--calendar-color-surface);
+  box-shadow: 0 8px 12px rgba(11, 45, 78, 0.14);
+  color: var(--calendar-color-ink);
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.calendar__popup--above {
+  top: auto;
+  bottom: calc(100% + 12px);
+}
+
+.calendar__caption,
+.calendar__modes,
+.calendar__navigation,
+.calendar__picker,
+.calendar__years,
+.calendar__summary {
+  flex-shrink: 0;
+}
+
+.calendar__caption {
+  margin: 0;
+  color: var(--calendar-color-muted);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.calendar__modes {
+  display: flex;
+  gap: 1px;
+  min-width: 0;
+}
+
+.calendar__mode {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 36px;
+  padding: 8px 0;
+  border: 0;
+  border-radius: var(--calendar-radius-control);
+  background-color: var(--calendar-color-surface);
+  color: var(--calendar-color-ink);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  cursor: pointer;
+
+  &[aria-pressed="true"] {
+    background-color: var(--calendar-color-ink);
+    color: var(--calendar-color-surface);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--calendar-color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.calendar__navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+}
+
+.calendar__title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+
+.calendar__arrows {
+  display: flex;
+  gap: 4px;
+}
+
+.calendar__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--calendar-radius-control);
+  background-color: var(--calendar-color-surface);
+  color: var(--calendar-color-ink);
+  cursor: pointer;
+
+  &::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background-color: currentColor;
+    mask-image: url("../../../../assets/vendor/air-datepicker/chevron.svg");
+    mask-position: center;
+    mask-repeat: no-repeat;
+    transform: rotate(-90deg);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--calendar-color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.calendar__arrow--previous::before {
+  transform: rotate(90deg);
+}
+
+.calendar__picker {
+  min-width: 0;
+  height: 268px;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.calendar__datepicker {
+  --adp-font-family: var(--font-family);
+  --adp-font-size: 14px;
+  --adp-width: 100%;
+  --adp-padding: 0;
+  --adp-border-radius: 0;
+  --adp-border-color: transparent;
+  --adp-border-color-inline: transparent;
+  --adp-day-cell-height: 40px;
+  --adp-day-cell-width: 1fr;
+  --adp-month-cell-height: 48px;
+  --adp-color: var(--calendar-color-ink);
+  --adp-color-current-date: var(--calendar-color-ink);
+  --adp-color-other-month: var(--calendar-color-muted);
+  --adp-color-other-month-hover: var(--calendar-color-ink);
+  --adp-day-name-color: var(--calendar-color-muted);
+  --adp-cell-border-radius: var(--calendar-radius-control);
+  --adp-cell-background-color-hover: var(--main-accent-accent-10, #e6f7fd);
+  --adp-cell-background-color-selected: var(--calendar-color-accent);
+  --adp-cell-background-color-selected-hover: var(--calendar-color-accent);
+  --adp-cell-background-color-in-range: var(--main-accent-accent-10, #e6f7fd);
+  --adp-cell-background-color-in-range-hover: var(--main-accent-accent-10, #e6f7fd);
+  --adp-background-color-in-range: var(--main-accent-accent-10, #e6f7fd);
+  --adp-background-color-selected-other-month: var(--calendar-color-accent);
+  --adp-background-color-selected-other-month-focused: var(--calendar-color-accent);
+  --adp-transition-duration: 0ms;
+  width: 100%;
+  border: 0;
+  background-color: var(--calendar-color-surface);
+  font-family: var(--font-family);
+  font-weight: 500;
+
+  .air-datepicker--navigation {
+    display: none;
+  }
+
+  .air-datepicker--content {
+    padding: 0;
+  }
+
+  .air-datepicker-body--day-names {
+    height: 24px;
+    margin: 0 0 4px;
+    gap: 1px;
+  }
+
+  .air-datepicker-body--day-name {
+    font-size: 14px;
+    line-height: 20px;
+    text-transform: none;
+  }
+
+  .air-datepicker-body--cells.-days- {
+    column-gap: 1px;
+  }
+
+  .air-datepicker-body--cells.-months- {
+    gap: 8px 4px;
+  }
+
+  .air-datepicker-cell.-selected- {
+    border-radius: var(--calendar-radius-control);
+  }
+
+  .air-datepicker-cell:focus-visible {
+    outline: 2px solid var(--calendar-color-ink);
+    outline-offset: -2px;
+  }
+}
+
+.calendar__years {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 48px;
+  gap: 8px 6px;
+  height: 268px;
+  padding-right: 10px;
+  padding-bottom: 8px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scrollbar-color: var(--calendar-color-muted) var(--calendar-color-border);
+  scrollbar-width: thin;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.calendar__year {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--calendar-radius-control);
+  background-color: var(--calendar-color-surface);
+  color: var(--calendar-color-ink);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  cursor: pointer;
+
+  &[aria-pressed="true"] {
+    background-color: var(--calendar-color-accent);
+    color: var(--calendar-color-surface);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--calendar-color-ink);
+    outline-offset: -2px;
+  }
+}
+
+.calendar__summary {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--calendar-color-border);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+@include breakpoint($bp-576) {
+  .calendar__popup {
+    max-width: 100%;
+  }
+
+  .calendar__input {
+    padding-left: 8px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

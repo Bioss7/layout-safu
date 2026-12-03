@@ -1,75 +1,169 @@
+@use "../_mixins" as *;
+@use "../_detail-vars" as *;
 .program-teachers__list {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 16px;
   margin-top: 40px;
 }
-
 .teacher-card {
-  background-color: white;
-  padding: 16px;
-  border-radius: 4px;
+  flex: 0 0 calc((100% - 16px) / 2);
   min-width: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  background: var(--program-white);
+  box-shadow: 3px 4px 0 #000;
 }
-
+.teacher-card__profile {
+  flex: 0 0 121px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
 .teacher-card__photo {
   display: block;
-}
-
-.teacher-card__photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
+  width: 120px;
+  height: 120px;
   object-fit: cover;
-  border-radius: 4px;
 }
-
-.teacher-card__name {
-  margin: 16px 0 8px;
-  font-size: 14px;
-  line-height: 22px;
-  font-weight: 600;
+.teacher-card__link {
+  padding: 11px 14px;
+  text-align: center;
+  font: var(--program-font-weight-400) var(--program-font-size-12)/var(--program-line-height-18)
+    var(--program-font-button);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
-
+.teacher-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  min-width: 0;
+}
 .teacher-card__role {
-  font-size: 12px;
-  line-height: 18px;
-  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px 6px 8px;
+  background-color: var(--program-equipment-color-50);
+  box-shadow: 0 2px 4px rgb(0 0 0 / 6%);
+  border-radius: 4px;
+  font-size: var(--program-font-size-12);
+  font-weight: var(--program-font-weight-600);
+  line-height: var(--program-line-height-16);
 }
-
-.teacher-card__description {
-  font-size: 12px;
-  line-height: 18px;
-  color: #0b2d4eb3;
+.teacher-card__name {
   margin-top: 8px;
+  font-size: var(--program-font-size-20);
+  font-weight: var(--program-font-weight-700);
+  line-height: var(--program-line-height-24);
 }
-
-@media (max-width: 1300px) {
-  .program-teachers__list {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    overscroll-behavior-inline: contain;
-    padding-bottom: 8px;
-  }
-
-  .teacher-card {
-    flex: 0 0 300px;
-    scroll-snap-align: start;
-  }
+.teacher-card__details {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--program-font-size-16);
+  font-weight: var(--program-font-weight-600);
+  line-height: var(--program-line-height-24);
 }
-
-@media (max-width: 460px) {
+.teacher-card__details dt {
+  margin-bottom: 4px;
+  font-size: var(--program-font-size-12);
+  font-weight: var(--program-font-weight-500);
+  line-height: normal;
+  letter-spacing: 0.08em;
+  color: var(--program-blue-50-opacity);
+}
+.pagination--detail {
+  display: none;
+}
+.teacher-card__details > div:first-child dd {
+  line-height: var(--program-line-height-16);
+}
+@include breakpoint($bp-992) {
+  .program-teachers > .program-detail__heading {
+    max-width: 326px;
+  }
   .program-teachers__list {
     margin-top: 24px;
   }
-
   .teacher-card {
     flex-basis: 100%;
   }
-
-  .teacher-card__photo img {
-    max-height: 299px;
+  .teacher-card:nth-child(n + 5) {
+    display: none;
+  }
+  .teacher-card__name {
+    max-width: none;
+    font-size: var(--program-font-size-18);
+    line-height: var(--program-line-height-24);
+  }
+  .teacher-card__details {
+    gap: 12px;
+  }
+  .teacher-card__details dt {
+    margin-bottom: 6px;
+  }
+  .teacher-card__details > div:first-child dd {
+    line-height: var(--program-line-height-24);
+  }
+  .pagination--detail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .pagination__pages {
+    display: flex;
+    gap: 4px;
+  }
+  .pagination__button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    background: transparent;
+    font-size: var(--program-font-size-14);
+    line-height: var(--program-line-height-20);
+  }
+  .pagination__button:first-child,
+  .pagination__button:last-child {
+    background: rgb(11 45 78 / 5%);
+  }
+  .pagination__pages .pagination__button {
+    background: transparent;
+  }
+  .pagination__pages .pagination__button[aria-current="page"] {
+    color: var(--program-accent);
+    background: rgb(0 174 239 / 10%);
+  }
+  .pagination__button--previous img {
+    transform: rotate(180deg);
+  }
+}
+@include breakpoint($bp-576) {
+  .teacher-card {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    min-height: 499px;
+  }
+  .teacher-card__profile {
+    flex: none;
+    width: 120px;
+  }
+  .teacher-card__content {
+    flex: none;
+    width: 100%;
+  }
+  .teacher-card__details > div:first-child dd {
+    line-height: var(--program-line-height-24);
   }
 }

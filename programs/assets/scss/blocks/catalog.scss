@@ -1,18 +1,14 @@
 @use "../_mixins" as *;
-
 @use "../_vars" as *;
-
 .catalog {
-  display: grid;
-  grid-template-columns: minmax(280px, 415px) minmax(0, 1fr);
+  display: flex;
+  align-items: flex-start;
   gap: 20px;
-  padding-block: 60px;
 }
-
 .catalog__results {
+  flex: 1;
   min-width: 0;
 }
-
 .catalog__toolbar {
   display: flex;
   justify-content: space-between;
@@ -21,88 +17,138 @@
   min-height: 78px;
   margin-bottom: 28px;
   padding: 16px 24px;
-  border-radius: 4px;
-  background-color: white;
+  background-color: var(--programs-white);
+  box-shadow: var(--programs-shadow);
 }
-
-.catalog__title {
-  font-family: var(--display);
-  font-size: 24px;
-  font-weight: normal;
-  font-style: normal;
-  font-variant: normal;
-  font-stretch: normal;
-  line-height: 36px;
-}
-
 .catalog__count {
   font-size: 16px;
   line-height: 20px;
   font-weight: 500;
 }
-
-.catalog__sort {
-  border: 1px solid #0b2d4e1a;
-  background-color: white;
-  border-radius: 4px;
-  padding: 12px;
-  font-weight: 500;
-  color: var(--navy);
-  max-width: 200px;
+.catalog__sort-wrap {
+  position: relative;
+  flex-shrink: 0;
 }
-
+.catalog__sort-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--navy);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-align: left;
+}
+.catalog__sort-trigger:hover,
+.catalog__sort-trigger[aria-expanded="true"] {
+  color: var(--accent);
+}
+.catalog__sort-trigger[aria-expanded="true"] img {
+  transform: rotate(180deg);
+}
+.catalog__sort-list {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+  margin: 0;
+  padding: 12px;
+  list-style: none;
+  background-color: var(--programs-white);
+  box-shadow: 2px 2px 4.8px rgba(11, 45, 78, 0.05);
+}
+.catalog__sort-option {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  border: 0;
+  background-color: transparent;
+  color: var(--navy);
+  text-align: left;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.catalog__sort-option:hover,
+.catalog__sort-option--active,
+.catalog__sort-option[aria-selected="true"] {
+  background-color: var(--programs-chip);
+  color: var(--navy);
+}
 .catalog__cards {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
-
-.catalog__empty {
-  background-color: white;
+.catalog__state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
   padding: 40px;
-  border-radius: 4px;
+  background-color: var(--programs-white);
   text-align: center;
 }
-
-.catalog__empty h3 {
-  font-size: 20px;
-  margin-bottom: 12px;
+.catalog__state-title {
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 700;
 }
-
-@media (max-width: 1250px) {
-  .catalog {
-    grid-template-columns: 280px minmax(0, 1fr);
-  }
+.catalog__state-text {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
 }
-
+.catalog__state-button {
+  min-height: 48px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 20px;
+}
 @include breakpoint($bp-992) {
   .catalog {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 32px;
-    padding-block: 32px;
   }
-}
-
-@media (max-width: 460px) {
+  .catalog__results {
+    flex: auto;
+    width: 100%;
+  }
   .catalog__toolbar {
-    gap: 12px;
+    min-height: 80px;
     margin-bottom: 24px;
-    min-height: 76px;
     padding: 16px;
   }
-
-  .catalog__count {
-    font-size: 14px;
-    line-height: 22px;
-  }
-
-  .catalog__sort {
-    max-width: 143px;
-    font-size: 14px;
-    padding: 11px 8px;
-  }
-
   .catalog__cards {
     gap: 16px;
+  }
+}
+@include breakpoint($bp-576) {
+  .catalog__toolbar {
+    gap: 8px;
+  }
+  .catalog__count {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  .catalog__sort-trigger {
+    max-width: 150px;
+    padding: 12px 4px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+  .catalog__state {
+    padding: 32px 16px;
   }
 }

@@ -1,14 +1,15 @@
 // Настраивает контактную форму и выбор темы в изолированной области видимости.
 (() => {
   "use strict";
-  const contactForm = document.querySelector("[data-contact-form]");
+  const contactForm = document.querySelector(".js-contact-form");
 
-  if (contactForm) {
+  if (contactForm && contactForm.dataset.initialized !== "true") {
+    contactForm.dataset.initialized = "true";
     const fields = [...contactForm.querySelectorAll("input,select,textarea")];
-    const topic = contactForm.querySelector("[data-topic]");
+    const topic = contactForm.querySelector(".js-contact-form-topic");
     const topicInput = topic.querySelector("[name=topic]");
-    const topicTrigger = topic.querySelector("[role=combobox]");
-    const topicList = topic.querySelector("[role=listbox]");
+    const topicTrigger = topic.querySelector(".js-contact-form-topic-trigger");
+    const topicList = topic.querySelector(".js-contact-form-topic-list");
     const topicOptions = [...topicList.querySelectorAll("[role=option]")];
 
     let activeTopic = -1,
@@ -53,7 +54,8 @@
       const option = topicOptions[index];
 
       topicInput.value = option.dataset.value;
-      topicTrigger.querySelector("[data-topic-label]").textContent = option.textContent;
+      topicTrigger.querySelector(".js-contact-form-topic-label").textContent =
+        option.textContent.trim();
       topicTrigger.classList.add("is-filled");
 
       topicOptions.forEach((item) => item.setAttribute("aria-selected", String(item === option)));
@@ -157,14 +159,18 @@
             : "Заполните это поле.";
       else if (field.type === "email" && field.validity.typeMismatch)
         error = "Укажите корректный адрес электронной почты.";
-      else if (field.name === "phone" && field.value.replace(/\D/g, "").length < 10)
+      else if (
+        field.name === "phone" &&
+        field.value.trim() &&
+        !/^\d{10,15}$/.test(field.value.replace(/\D/g, ""))
+      )
         error = "Укажите номер телефона с кодом города или оператора.";
 
       field.setAttribute("aria-invalid", String(Boolean(error)));
 
       if (field === topicInput) topicTrigger.setAttribute("aria-invalid", String(Boolean(error)));
 
-      const message = document.getElementById("error-" + field.name);
+      const message = contactForm.querySelector('[id="error-' + field.name + '"]');
 
       if (message) message.textContent = error;
 
@@ -180,6 +186,113 @@
       });
     });
 
+    const status = contactForm.querySelector(".contact-form__status");
+    const retry = contactForm.querySelector(".js-contact-form-retry");
+    const fieldsPanel = contactForm.querySelector(".contact-form__fields");
+    const actions = contactForm.querySelector(".contact-form__actions");
+    const submit = contactForm.querySelector('[type="submit"]');
+    const submitLabel = submit.textContent;
+    const topicLabel = topicTrigger.querySelector(".js-contact-form-topic-label");
+    const topicPlaceholder = topicLabel.textContent;
+
+    let submitTimer;
+
+    // Возвращает форму после демонстрации, сохраняя значения в текущей вкладке.
+    function restore() {
+      clearTimeout(submitTimer);
+      closeTopic();
+      fields.forEach((field) => {
+        field.disabled = false;
+      });
+      topicTrigger.disabled = false;
+      submit.disabled = false;
+      submit.textContent = submitLabel;
+      contactForm.removeAttribute("aria-busy");
+      contactForm.classList.remove("contact-form--result", "contact-form--sending");
+      fieldsPanel.hidden = false;
+      actions.hidden = false;
+      status.hidden = true;
+      status.textContent = "";
+
+      if (retry) retry.hidden = true;
+    }
+
+    // Показывает явно обозначенный результат без сетевой отправки данных.
+    function showResult(failed) {
+      restore();
+      contactForm.classList.add("contact-form--result");
+      fieldsPanel.hidden = true;
+      actions.hidden = true;
+      status.textContent = failed
+        ? "Демонстрация ошибки отправки. Данные не отправлялись. Вернитесь к форме и повторите проверку."
+        : "Демонстрация: поля заполнены корректно. Заявка не отправлена. Для обращения напишите на fdp@narfu.ru.";
+      status.hidden = false;
+
+      if (retry) retry.hidden = false;
+    }
+
+    // Имитирует ожидание для проверки оформления отправляемой формы.
+    function showSending() {
+      restore();
+      fields.forEach((field) => {
+        field.disabled = true;
+      });
+      topicTrigger.disabled = true;
+      submit.disabled = true;
+      submit.textContent = "Демонстрация отправки…";
+      contactForm.setAttribute("aria-busy", "true");
+      contactForm.classList.add("contact-form--sending");
+    }
+
+    // Заполняет форму вымышленными данными только для просмотра состояния.
+    function fillExample() {
+      const values = {
+        surname: "Иванова",
+        name: "Анна",
+        patronymic: "Ивановна",
+        phone: "+7 900 000-00-00",
+        email: "example@example.com",
+        message: "Какие документы нужны для поступления?",
+      };
+
+      fields.forEach((field) => {
+        if (field.type === "checkbox") field.checked = true;
+        else if (Object.hasOwn(values, field.name)) field.value = values[field.name];
+      });
+      selectTopic(0);
+    }
+
+    // Переключает состояния из меню; персональные данные не сохраняются.
+    contactForm.addEventListener("programs:demo-form", (event) => {
+      const state = event.detail?.state;
+      restore();
+      contactForm.reset();
+      topicInput.value = "";
+      topicLabel.textContent = topicPlaceholder;
+      topicTrigger.classList.remove("is-filled");
+      topicTrigger.removeAttribute("aria-invalid");
+      topicOptions.forEach((option) => option.setAttribute("aria-selected", "false"));
+      fields.forEach((field) => {
+        field.removeAttribute("aria-invalid");
+        const error = contactForm.querySelector('[id="error-' + field.name + '"]');
+
+        if (error) error.textContent = "";
+      });
+
+      if (["filled", "sending", "success", "error", "retry"].includes(state)) fillExample();
+      if (state === "open") openTopic();
+      if (state === "invalid") fields.forEach(validate);
+      if (state === "sending") showSending();
+      if (state === "success" || state === "error") showResult(state === "error");
+      if (state === "retry") topicTrigger.focus({ preventScroll: true });
+    });
+
+    // Повторно открывает заполненную форму после результата демонстрации.
+    retry?.addEventListener("click", () => {
+      restore();
+      topicTrigger.focus();
+    });
+
     // Обрабатывает отправку формы без стандартного перехода страницы.
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -191,11 +304,8 @@
         return;
       }
 
-      // Этап вёрстки: серверный обработчик не подключён, персональные данные не передаются.
-      const status = contactForm.querySelector(".contact-form__status");
-      status.textContent =
-        "Форма пока не принимает заявки. Ваше сообщение не отправлено. Пожалуйста, напишите на fdp@narfu.ru.";
-      status.hidden = false;
+      showSending();
+      submitTimer = setTimeout(() => showResult(false), 500);
     });
   }
 })();

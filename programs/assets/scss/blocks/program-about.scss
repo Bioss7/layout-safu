@@ -1,176 +1,288 @@
 @use "../_mixins" as *;
-
-@use "../_vars" as *;
-
+@use "../_detail-vars" as *;
 .program-about {
-  display: grid;
-  grid-template-columns: 532fr 1092fr;
-  gap: 60px;
+  min-height: 414px;
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
 }
-
 .program-about__intro {
+  flex: 0 0 32%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 20px;
+  gap: 16px;
 }
-
+.program-about__text {
+  color: var(--brand-navy);
+}
 .program-about__document {
-  font-size: 14px;
-  line-height: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: var(--program-font-size-14);
+  font-weight: var(--program-font-weight-600);
+  line-height: normal;
 }
-
+.program-about__document-icon {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--program-blue-5-opacity);
+}
 .program-about__document small {
   display: block;
   margin-top: 4px;
-  font-size: 12px;
-  color: #0b2d4e80;
+  font-size: var(--program-font-size-12);
+  font-weight: var(--program-font-weight-400);
+  color: var(--program-muted);
 }
-
 .program-about__curriculum {
+  margin-top: 44px;
   width: 100%;
 }
-
 .program-about__skills {
+  flex: 1;
   min-width: 0;
 }
-
 .program-about__skills h3 {
-  margin: 0;
-  padding: 0 0 16px;
-  font-size: 16px;
-  line-height: 26px;
+  font-size: var(--program-font-size-20);
+  font-weight: var(--program-font-weight-600);
+  line-height: normal;
+  margin-bottom: 28px;
 }
-
 .program-about__skills ul {
-  padding: 0;
-  margin: 20px 0 0;
-  list-style: none;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
 }
-
 .program-about__skills li {
-  padding: 16px;
-  background-color: #f2fbfe;
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 22px;
-}
-
-.program-benefits {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 40px;
-  position: relative;
-}
-
-.program-benefits__text {
-  margin-top: 20px;
-}
-
-.program-benefits__image {
-  align-self: end;
-  margin-top: -100px;
-  margin-bottom: -28px;
-}
-
-.program-benefits__image img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.program-practice {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px;
-  padding: 40px;
+  flex: 0 0 calc((100% - 8px) / 2);
+  min-width: 0;
+  padding: 20px;
+  background: var(--program-blue-5-opacity);
+  font-size: var(--program-font-size-16);
+  font-weight: var(--program-font-weight-600);
+  line-height: var(--program-line-height-28);
   border-radius: 4px;
 }
-
-.program-practice__text {
+.program-benefits {
+  position: relative;
+  padding: 28px;
+  color: var(--program-white);
+  background: url("../../img/detail/backgrounds/benefits-1920.webp") center / 100% 100%;
+}
+.program-benefits .program-detail__heading {
+  text-shadow: 3px 4px 0 #000;
+}
+.program-benefits__text {
+  max-width: 900px;
   margin-top: 20px;
 }
-
+.program-benefits__image {
+  position: absolute;
+  right: 40px;
+  bottom: 0;
+  width: 471px;
+  height: 292px;
+  overflow: hidden;
+}
+.program-benefits__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.program-practice {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+}
+.program-practice__intro {
+  flex: 0 1 520px;
+  min-width: 0;
+}
+.program-practice__text {
+  margin-top: 16px;
+}
+.program-practice__column {
+  flex: 0 1 443px;
+  min-width: 0;
+}
 .program-practice__column h3 {
-  margin: 0 0 20px;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 600;
+  font-size: var(--program-font-size-16);
+  font-weight: var(--program-font-weight-700);
+  line-height: var(--program-line-height-20);
+  margin-bottom: 16px;
 }
-
 .program-practice__column ul {
-  padding-left: 20px;
+  padding-left: 0;
+  list-style: none;
   margin: 0;
-  color: #ffffffb3;
-  font-size: 14px;
-  line-height: 22px;
+  font-size: var(--program-font-size-14);
+  font-weight: var(--program-font-weight-500);
+  line-height: var(--program-line-height-20);
 }
-
 .program-practice__column li {
-  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
 }
-
-@media (max-width: 1100px) {
-  .program-about {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-
+.program-practice__column li::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--brand-navy);
+}
+.program-practice__item-text {
+  flex: 1;
+  min-width: 0;
+}
+.program-practice__column:last-child ul {
+  max-width: 440px;
+}
+.program-practice__column:last-child li {
+  margin-bottom: 16px;
+}
+.program-practice__column:last-child li:last-child {
+  margin-bottom: 0;
+}
+.program-practice__column li:last-child {
+  margin-bottom: 0;
+}
+.program-practice__column--partners li:nth-child(6),
+.program-practice__column--partners li:nth-child(10),
+.program-practice__column--partners li:nth-child(11) {
+  white-space: nowrap;
+}
+@include breakpoint($bp-1400) {
   .program-practice {
-    grid-template-columns: 1fr 1fr;
+    flex-direction: column;
   }
-
-  .program-practice > div:first-child {
-    grid-column: 1 / -1;
+  .program-practice__intro,
+  .program-practice__column {
+    flex: auto;
+  }
+  .program-benefits__text {
+    max-width: 58%;
+  }
+  .program-benefits__image {
+    width: 36%;
+    height: auto;
+    aspect-ratio: 471 / 292;
+    right: 20px;
   }
 }
-
 @include breakpoint($bp-992) {
-  .program-benefits {
-    grid-template-columns: 1fr;
-    gap: 24px;
+  .program-practice__column--partners li:nth-child(6),
+  .program-practice__column--partners li:nth-child(10),
+  .program-practice__column--partners li:nth-child(11) {
+    white-space: normal;
   }
-
-  .program-benefits__image {
-    margin: 0 auto -28px;
-    max-width: 471px;
-  }
-}
-
-@media (max-width: 460px) {
-  .program-about__skills h3 {
-    padding: 12px;
-    font-size: 14px;
-    line-height: 22px;
-  }
-
-  .program-about__skills ul {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    margin-top: 16px;
-  }
-
-  .program-about__skills li {
-    padding: 12px;
-    font-size: 14px;
-    line-height: 22px;
-  }
-
-  .program-benefits__image {
-    margin-bottom: -16px;
-  }
-
-  .program-practice {
-    grid-template-columns: 1fr;
+  .program-about {
+    min-height: 0;
+    flex-direction: column;
     gap: 32px;
+  }
+  .program-about__intro {
+    flex: auto;
+    width: 100%;
+  }
+  .program-about__text {
+    color: var(--program-blue-70-opacity);
+    font-size: var(--program-font-size-14);
+    line-height: var(--program-line-height-20);
+  }
+  .program-about__curriculum {
+    min-height: 42px;
+    margin-top: 8px;
+    width: 326px;
+    max-width: 100%;
+  }
+  .program-about__skills {
+    width: 100%;
+  }
+  .program-about__skills h3 {
+    max-width: 292px;
+    font-size: var(--program-font-size-18);
+    margin-bottom: 20px;
+  }
+  .program-about__skills ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .program-about__skills li {
+    padding-bottom: 20px;
+    flex: auto;
+    width: 100%;
+    border-radius: 0;
+  }
+  .program-about__skill-break {
+    display: none;
+  }
+  .program-benefits {
+    padding: 16px 16px 274px;
+    background-image: url("../../img/detail/backgrounds/benefits-768.webp");
+    overflow: hidden;
+  }
+  .program-benefits .program-detail__heading {
+    text-shadow: 2px 2px 0 #000;
+  }
+  .program-benefits__text {
+    max-width: none;
+  }
+  .program-benefits__image {
+    right: 0;
+    width: 380.67120361328125px;
+    height: 236px;
+  }
+  .program-practice {
+    flex-direction: column;
+    gap: 24px;
     padding: 16px;
   }
-
-  .program-practice__column h3 {
-    font-size: 14px;
-    line-height: 22px;
+  .program-practice__intro,
+  .program-practice__column {
+    flex: auto;
+  }
+  .program-practice__intro .program-detail__heading {
+    max-width: 326px;
+  }
+  .program-practice__text {
+    font-size: var(--program-font-size-16);
+    line-height: var(--program-line-height-24);
+  }
+  .program-practice__column:last-child ul {
+    max-width: none;
+  }
+  .program-practice__column:last-child li:nth-child(5),
+  .program-practice__column:last-child li:nth-child(6) {
+    min-height: 39px;
+  }
+}
+@include breakpoint($bp-576) {
+  .program-about__curriculum {
+    width: 100%;
+  }
+  .program-benefits {
+    padding-bottom: 252px;
+    background-image: url("../../img/detail/backgrounds/benefits-390.webp");
+    overflow: visible;
+  }
+  .program-benefits__image {
+    width: min(380.67120361328125px, 100vw);
+    right: calc((100% - min(380.67120361328125px, 100vw)) / 2);
+    height: auto;
+    aspect-ratio: 471 / 292;
   }
 }

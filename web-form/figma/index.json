@@ -5,6 +5,17 @@
   "frames": [
     {
       "fileKey": "T0iwbpV4x4p65sAXOLbAwi",
+      "nodeId": "29:1913",
+      "width": 200,
+      "height": 72,
+      "state": "default / hover / checked",
+      "purpose": "Checkbox component states; exact properties in checkbox-properties.json",
+      "localFile": "checkbox-29-1913.png",
+      "date": "2026-12-03",
+      "active": true
+    },
+    {
+      "fileKey": "T0iwbpV4x4p65sAXOLbAwi",
       "nodeId": "1:1843",
       "width": 1920,
       "height": 2714,
@@ -89,9 +100,19 @@
     "../../instructions/web-form-figma-colors.json",
     "control-details.json",
     "extra-states.json",
-    "list-properties.json"
+    "list-properties.json",
+    "checkbox-properties.json"
   ],
   "assets": [
+    {
+      "name": "checkbox-check",
+      "nodeId": "29:1912",
+      "width": 16,
+      "height": 16,
+      "localFile": "../assets/img/form/checkbox-check.svg",
+      "method": "get_design_context asset URL, downloaded unchanged",
+      "date": "2026-12-03"
+    },
     {
       "name": "upload",
       "nodeId": "1:444",
@@ -168,6 +189,15 @@
     }
   ],
   "verification": {
+    "checkboxUpdate": {
+      "date": "2026-12-03",
+      "browser": "Chrome via Playwright",
+      "widths": [1920, 390, 320],
+      "states": ["default", "hover", "checked"],
+      "controls": 3,
+      "report": "../../screenshots/web-form/checkbox-after-report.json",
+      "comparison": "../../screenshots/web-form/checkbox-comparison.png"
+    },
     "date": "2026-12-03",
     "browser": "Chrome via Playwright",
     "states": 8,

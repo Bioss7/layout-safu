@@ -1,0 +1,18 @@
+@use "../_mixins" as *;
+@use "../_vars" as *;
+.section--hero {
+  padding-top: 32px;
+}
+.section--catalog {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+@include breakpoint($bp-992) {
+  .section--hero {
+    padding-top: 28px;
+  }
+  .section--catalog {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+}

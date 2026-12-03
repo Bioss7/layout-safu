@@ -1,0 +1,1404 @@
+{
+  "fileKey": "bfjgjcC2wnRbVgOjTDJ9By",
+  "retrievedAt": "2026-12-03",
+  "method": "Figma Plugin API direct properties",
+  "localColorVariables": [],
+  "localColorVariablesConfirmedEmpty": true,
+  "paintStyles": [
+    {
+      "id": "S:f2f906c2ac6c2cc3a52292968f7e26b2d80ef16a,",
+      "name": "Цвета Абитуриент/White",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8ac4338adbbf4a22db9291d7d97a66a0828c9c9e,",
+      "name": "Цвета Абитуриент/White 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1d83e3de04d0878b29e41723c3a10ced4a1f18e7,",
+      "name": "Цвета Абитуриент/White 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e024e19e9e1aab6e1fd87961350c5bb492b585a0,",
+      "name": "Цвета Абитуриент/Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:d68d073b0fd09fe1adb1d23d770640e79d496f01,",
+      "name": "Цвета Абитуриент/White 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:900edebfa32fc83e0e95038c66145e73fc8997ab,",
+      "name": "Цвета Абитуриент/Accent",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e3b39a705036f7a32caf798929170a0e1cd90caf,",
+      "name": "Цвета Абитуриент/Gradient",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1.1111111640930176, 0.1111111119389534, -0.1111111119389534],
+            [-0.5555555820465088, 0.4444444477558136, 0.5555555820465088]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:bda0cfabd81a444ab4d3fc54e2f580b9839d7254,",
+      "name": "Цвета Абитуриент/Blue",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2ff00773b6cde5c66b977acb7db0470c63fda675,",
+      "name": "Цвета Абитуриент/Blue 40%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:102b776a58522a59f97e9cb747be79d3a8e058e2,",
+      "name": "Цвета Абитуриент/Blue 60%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.6000000238418579,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:755b727ee7fa4ca980343058be6cbf84770f8271,",
+      "name": "Цвета Абитуриент/Blue 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8d7d2134d1be8cd34b78fcd44dc5c7aeb07a013c,",
+      "name": "Цвета Абитуриент/White 80% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.800000011920929,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:3e7cfadaf6a45928f52031ce7981197e113b71e0,",
+      "name": "Цвета Абитуриент/Blue 30%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9098039269447327,
+            "g": 0.9333333373069763,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:7a04f389a2c46ea54b158d7cb8d3b27b45976328,",
+      "name": "Цвета Абитуриент/Blue 40%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "cssNameSource": "No local color variables; CSS names mapped by matching named paint style values",
+  "notes": [
+    "Target nodes also refer to external paint style IDs; concrete resolved node fills are preserved in programs/figma/geometry.json and measurements.json."
+  ],
+  "externalVariables": [
+    {
+      "id": "VariableID:b8fedf44a77895213bfc96931e4d276f95d79993/6:7",
+      "name": "brand/navy",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "6:0": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987,
+          "a": 1
+        }
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ],
+        "defaultModeId": "6:0"
+      },
+      "cssName": "--brand-navy",
+      "cssNameSource": "Project mapping: Figma variable has no Web code syntax"
+    },
+    {
+      "id": "VariableID:ae26cd0a92e45a6cdb0fb1c99a1ff75d9574616f/1474:86",
+      "name": "White",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "124:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55"
+        }
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:dd48b4e08f57bb76a635f8f25b8f069c810edeeb/1474:83",
+        "name": "Tokens",
+        "modes": [
+          {
+            "name": "Mode 1",
+            "modeId": "124:0"
+          }
+        ],
+        "defaultModeId": "124:0"
+      },
+      "cssName": "--color-white",
+      "cssNameSource": "Project mapping: Figma variable has no Web code syntax"
+    },
+    {
+      "id": "VariableID:88058f02a94dcba59a08d8a17db1fcf4dd96f179/1474:55",
+      "name": "White",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "1474:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:6c31484a8557691ba98320c319df39370e425a71/1474:1",
+        "name": "COLOR",
+        "modes": [
+          {
+            "name": "Mode 1",
+            "modeId": "1474:0"
+          }
+        ],
+        "defaultModeId": "1474:0"
+      },
+      "cssName": "--color-white",
+      "cssNameSource": "Project mapping: Figma variable has no Web code syntax"
+    }
+  ],
+  "referencedPaintStyles": [
+    {
+      "id": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+      "name": "White",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1e630eb518fb88b0a8c9fa698897ba2c5b990e1f,326:8",
+      "name": "Forms / White",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+      "name": "Blue",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b5f84b4f5a27b10bdaecac8d3ceaf9b79d4174ca,220:68",
+      "name": "Accent 5%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+      "name": "Accent",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+      "name": "Blue 5% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f9e772b43f57b2a8da5e10b832f317b5582a43ff,2084:6",
+      "name": "Main/Blue/Blue 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4274509847164154,
+            "g": 0.5058823823928833,
+            "b": 0.5843137502670288
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:602930aa4d70bda967197f0f456f95589557321f,231:112",
+      "name": "Blue 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:46041c4bfc2f483dc28564f166a3d8a9ba0f55e1,233:118",
+      "name": "Blue 5%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9309999942779541,
+            "g": 0.9558656811714172,
+            "b": 0.9800000190734863
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1dbdbeba48dac626e15c35ade9f01368d87ac773,2084:22",
+      "name": "Main/Accent/Accent 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1987a72baba5e4bae9e89ee73d3ea98a47cb740d,228:96",
+      "name": "Linear/Humanities",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 1,
+                "g": 0.5058823823928833,
+                "b": 0.03529411926865578,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 0.7803921699523926,
+                "b": 0.21176470816135406,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:51ad6a9729af3c0bbcce00fe62e591f7e54fe73d,231:109",
+      "name": "Accent 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:872f7b9747f78f80f316d522ec3ac3a99314ed82,228:102",
+      "name": "Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b06544d6a6c59f681e51b057cb0400b17527ff3f,231:115",
+      "name": "Blue 70% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+      "name": "Accent 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:163197c8f21b321011db3fedbb507610586a91f9,228:97",
+      "name": "Linear/Agriculture",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.843137264251709,
+                "g": 0.8823529481887817,
+                "b": 0.3529411852359772,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.2823529541492462,
+                "g": 0.7176470756530762,
+                "b": 0.2862745225429535,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:c22528bf87aa3f89dfdc384bd5182e706276f389,228:99",
+      "name": "Linear/Social Sciences",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 1,
+                "g": 0.32549020648002625,
+                "b": 0.18431372940540314,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.9411764740943909,
+                "g": 0.5882353186607361,
+                "b": 0.10196078568696976,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:e1c615546b00ca4ee32f5566821a868a26d0aa19,228:92",
+      "name": "Linear/Math",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.8784313797950745,
+                "g": 0.16862745583057404,
+                "b": 0.21568627655506134,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.9921568632125854,
+                "g": 0.3607843220233917,
+                "b": 0.3764705955982208,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:ffd6b246276c6d992d6d0dab34911e8eb0524f6b,228:83",
+      "name": "Linear/Med",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.0117647061124444,
+                "g": 0.9411764740943909,
+                "b": 0.6274510025978088,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.8078431487083435,
+                "b": 0.9019607901573181,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "name": "Main/Blue/Blue 5% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:ee95113aee5dd1bd67a249c10ec75a7f1283ecbc,2706:0",
+      "name": "Main/Accent/Accent 15% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.15000000596046448,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1782a64f3466f699c4da3468b7cbea05852ca385,220:71",
+      "name": "White 70%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f2f906c2ac6c2cc3a52292968f7e26b2d80ef16a,",
+      "name": "Цвета Абитуриент/White",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:900edebfa32fc83e0e95038c66145e73fc8997ab,",
+      "name": "Цвета Абитуриент/Accent",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f64d47835a30b4272ace39603c7201f9a310cced,326:4",
+      "name": "Forms / Navy",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2982ab84726a3c9e303bc3f229a88df1690fb1fa,2084:5",
+      "name": "Main/Blue/Blue 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6d719cbfe43060b1db3c20fe27d5afc32d2a2b74,228:98",
+      "name": "Linear/Engineering",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.239215686917305,
+                "g": 0.3764705955982208,
+                "b": 0.7686274647712708,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.5333333611488342,
+                "g": 0.615686297416687,
+                "b": 0.843137264251709,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:b51e0257d86ef3226226b72cd2751f5168c9572b,228:80",
+      "name": "Linear/Ed",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.10979104787111282,
+                "g": 0.48483729362487793,
+                "b": 0.9134615659713745,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.10980392247438431,
+                "g": 0.79313725233078,
+                "b": 0.9137254953384399,
+                "a": 1
+              },
+              "position": 0.9663461446762085,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:45b82c76f2ff4f7944157bb41e125743ed569759,241:11",
+      "name": "Accent 50%",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b66bcac8bb21afcfafd77efb800b8d5a365438a1,46:8",
+      "name": "Service/Inactive paints/svg.site-header__search",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:cb1ad4920cc41c1cb84277dbc0fcf08e3ca8f539,2084:23",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:bd4790ea204be9f1e438678a8293dace6625da04,2084:2",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:af40bca971de3a3263d7d404989e3ce0e98279af,46:53",
+      "name": "Service/Inactive paints/div.site-footer__copy",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2a2feb234953d31e78c8fcf799763b572d0bad05,46:57",
+      "name": "Service/Colors/path.site-footer__shape-02",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0c3e1f43f7c59672aebb96caef5bf494bc9b5aeb,2084:24",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2f999b58ba762473cc7f014e64a1acedb80a51b1,46:61",
+      "name": "Service/Gradients/div.site-footer__information",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        },
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 0.15000000596046448,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.30000001192092896
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "position": 0.47999998927116394,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.30000001192092896
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.9471858739852905, 0.052253834903240204, 0.0005603028694167733],
+            [-0.95745849609375, 0.9473008513450623, 0.5101576447486877]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:c26fc4a6f14702b5187caedff04bacb3e1562867,46:82",
+      "name": "Service/Colors/Rectangle 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:ae26cd0a92e45a6cdb0fb1c99a1ff75d9574616f/1474:86"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "bindingsFile": "../programs/figma/bindings.json",
+  "projectMappings": {
+    "--brand-navy": {
+      "variableName": "brand/navy",
+      "value": "#0B2D4E",
+      "nodeId": "23:2020"
+    },
+    "--programs-white": {
+      "styleId": "S:52532df2b3648b04cfa01b27beff2d9319288c06,220:55",
+      "value": "#FFFFFF",
+      "nodeId": "23:2036"
+    },
+    "--programs-field-bg": {
+      "styleId": "S:55251aba6744870c118e501a090585ba42618d91,241:6",
+      "value": "rgba(11,45,78,0.05)",
+      "nodeId": "23:2023"
+    },
+    "--programs-muted": {
+      "styleId": "S:602930aa4d70bda967197f0f456f95589557321f,231:112",
+      "value": "rgba(11,45,78,0.5)",
+      "nodeId": "23:2049"
+    },
+    "--programs-secondary": {
+      "styleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+      "value": "rgba(11,45,78,0.7)",
+      "nodeId": "23:2054",
+      "nodeOpacity": 0.699999988079071
+    },
+    "--programs-panel": {
+      "styleId": "S:51ad6a9729af3c0bbcce00fe62e591f7e54fe73d,231:109",
+      "value": "rgba(0,174,239,0.1)",
+      "nodeId": "23:2064"
+    },
+    "--programs-chip": {
+      "styleId": "S:e5d5549ccc4d86466a6e3a7f79539537bea8a4ab,228:105",
+      "value": "rgba(0,174,239,0.2)",
+      "nodeId": "23:2061"
+    },
+    "--programs-category-engineering": {
+      "value": "linear-gradient(90deg, #3d60c4, #889dd7)",
+      "nodeId": "I23:2290;239:8601",
+      "styleId": "S:6d719cbfe43060b1db3c20fe27d5afc32d2a2b74,228:98",
+      "styleName": "Linear/Engineering"
+    },
+    "--programs-category-humanities": {
+      "value": "linear-gradient(90deg, #ff8109, #ffc736)",
+      "nodeId": "23:2038"
+    },
+    "--programs-category-agriculture": {
+      "value": "linear-gradient(90deg, #d7e15a, #48b749)",
+      "nodeId": "23:2072",
+      "styleId": "S:163197c8f21b321011db3fedbb507610586a91f9,228:97",
+      "styleName": "Linear/Agriculture"
+    },
+    "--programs-category-society": {
+      "value": "linear-gradient(90deg, #ff532f, #f0961a)",
+      "nodeId": "23:2106",
+      "styleId": "S:c22528bf87aa3f89dfdc384bd5182e706276f389,228:99",
+      "styleName": "Linear/Social Sciences"
+    },
+    "--programs-category-math": {
+      "value": "linear-gradient(90deg, #e02b37, #fd5c60)",
+      "nodeId": "23:2140",
+      "styleId": "S:e1c615546b00ca4ee32f5566821a868a26d0aa19,228:92",
+      "styleName": "Linear/Math"
+    },
+    "--programs-category-health": {
+      "value": "linear-gradient(90deg, #03f0a0, #00cee6)",
+      "nodeId": "23:2174",
+      "styleId": "S:ffd6b246276c6d992d6d0dab34911e8eb0524f6b,228:83",
+      "styleName": "Linear/Med"
+    }
+  },
+  "filtersReview": {
+    "nodeId": "23:2016",
+    "retrievedAt": "2026-12-03",
+    "label": {
+      "styleId": "S:e3bc637c9227af3d576dfc76517ba5284e2ac631,220:62",
+      "token": "--navy",
+      "nodeOpacity": 0.800000011920929
+    },
+    "accentLabel": {
+      "styleId": "S:c6a2f103e117b9fbfa828bf62ecded6c82f4f875,220:61",
+      "token": "--accent",
+      "nodeOpacity": 0.800000011920929
+    },
+    "reset": {
+      "nodeId": "I23:2021;4:4093",
+      "styleId": "S:602930aa4d70bda967197f0f456f95589557321f,231:112",
+      "token": "--programs-muted",
+      "paintOpacity": 0.5
+    },
+    "hover": {
+      "nodeId": "23:1499",
+      "fillToken": "--programs-panel",
+      "strokeToken": "--programs-chip",
+      "arrowToken": "--accent"
+    },
+    "open": {
+      "nodeId": "23:2028",
+      "fillToken": "--programs-open",
+      "strokeToken": "--programs-field-border",
+      "arrowToken": "--accent"
+    },
+    "searchIcon": {
+      "nodeId": "I23:2017;4:5233",
+      "asset": "programs/assets/img/catalog/filter-search.svg",
+      "size": [24, 24],
+      "colorToken": "--main-blue-blue-60"
+    }
+  }
+}

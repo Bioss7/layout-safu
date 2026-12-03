@@ -473,6 +473,86 @@
       "fallback": "используются общие header/footer без изменений; карточка формы сверена отдельно",
       "description": "В Figma 1:1843 шапка содержит другие пункты навигации, подвал имеет высоту 368px. Общая оболочка проекта содержит текущую навигацию и дополнительный ряд ссылок подвала; в проверенной сборке при 1920px высота подвала 417px. Верх подвала совпадает: y=2346px. Изменение общей оболочки не входит в эту задачу. Эталоны и сравнения: web-form/figma/index.json и screenshots/web-form/compare-*.png",
       "file": "web-form/assets/scss/blocks/contact-form.scss"
+    },
+    {
+      "id": "publications-shared-shell",
+      "page": "publications",
+      "block": "Общая шапка и подвал",
+      "selector": ".publications-page",
+      "states": [],
+      "fallback": "подключена существующая общая оболочка без страничных изменений",
+      "description": "Figma 1934:2355/2413 содержит шапку 178 px; общая шапка проекта имеет 176 px. На 1920 px контрольные блоки каталога смещены вверх на 2 px, их размеры совпадают. В общей шапке отличаются названия навигации; подвал содержит дополнительную панель и другие интервалы. Общие компоненты исключены из задачи. Источник: publications/figma/geometry.json; измерения screenshots/publications/measurements.json; сравнения comparison-publications-1920.png и comparison-patents-1920.png.",
+      "file": "publications/assets/scss/reset.scss"
+    },
+    {
+      "id": "publications-tablet-container",
+      "page": "publications",
+      "block": "Контейнер планшетной версии",
+      "selector": ".catalog",
+      "states": [],
+      "fallback": "сохранён обязательный общий контейнер из assets/scss/blocks/container.scss; страничных переопределений нет",
+      "description": "На 768 px Figma 1934:3036/3147 использует контент шириной 704 px с полями 32 px, проектный контейнер — 736 px с полями 16 px. У макета патентов сами фильтры имеют ширину 736 px при x32, выходя за правое поле; вёрстка держит их внутри контейнера. Контрольные высоты и вертикальные положения совпадают; ширина остальных блоков отличается на 32 px. Измерения: screenshots/publications/measurements.json; сравнения comparison-publications-768.png и comparison-patents-768.png.",
+      "file": "publications/assets/scss/blocks/catalog.scss"
+    },
+    {
+      "id": "program-detail-shared-shell",
+      "block": "Общая оболочка",
+      "selector": ".program-detail",
+      "description": "Шапка и подвал подключены из общего источника. Отличия общей оболочки от кадров 16:1898, 16:3264 и 16:2780 находятся вне задачи.",
+      "fallback": "общие компоненты сохранены без страничных переопределений",
+      "file": "programs/assets/scss/blocks/program-detail.scss",
+      "page": "programs-detail",
+      "states": []
+    },
+    {
+      "id": "program-detail-tablet-container",
+      "block": "Планшетный контейнер",
+      "selector": ".program-detail__panel",
+      "description": "На 768 px используется обязательный общий контейнер 736 px вместо блоков 720 px в кадре 16:3264; это согласованное ограничение плана и влияет на переносы и высоты.",
+      "fallback": "сохранён единый контейнер проекта",
+      "file": "programs/assets/scss/blocks/program-detail.scss",
+      "page": "programs-detail",
+      "states": []
+    },
+    {
+      "id": "program-detail-static-pagination",
+      "block": "Ссылки и демонстрационный контент",
+      "selector": ".pagination--detail",
+      "description": "На планшете и телефоне показана первая страница карточек и пагинация 01–04 из макета. Адреса следующих страниц, профилей, документов и форм не предоставлены; используются ссылки #. Содержимое первого экрана, хлебных крошек и профессиональных навыков в макете противоречиво; сохранено как в источнике.",
+      "fallback": "без выдуманных записей и неподтверждённых действий",
+      "file": "programs/assets/scss/blocks/program-teachers.scss",
+      "page": "programs-detail",
+      "states": []
+    },
+    {
+      "id": "program-detail-render-metrics",
+      "page": "programs-detail",
+      "block": "Результаты визуального сравнения",
+      "selector": ".program-detail",
+      "states": [],
+      "description": "Повторная визуальная сверка всех секций 03.12.2026 выполнена после исправления геометрии, переносов, цветов, типографики и режимов смешивания. В навигации восстановлены все6пунктов макета; сравниваются вся полоса и её положение между параметрами программы и поступлением. Остаточные разницы высоты: 1920 px: scores +1.078125 px; related -0.40625 px. 768 px: scores -23.46875 px; related -4.078125 px. 390 px: scores +4.21875 px; practice +2 px; related +14.015625 px. На768px обязательный контейнер736 вместо720px влияет на естественные переносы. Дробные метрики процентных строк и растеризация Figma/Chrome дают оставшиеся отличия; фиксированные высоты текста не добавлялись. Источники: programs/detail/figma/navigation-full-review.json, review-*.json и verification.json. Сравнения: screenshots/programs-detail/.",
+      "fallback": "естественная высота текста, подтверждённые шрифты и единый контейнер; без фиксирования высот текстовых блоков",
+      "file": "programs/assets/scss/blocks/program-detail.scss"
+    },
+    {
+      "id": "programs-shared-shell",
+      "page": "programs",
+      "block": "Общая оболочка и контейнер",
+      "selector": ".programs-catalog-page",
+      "states": [],
+      "fallback": "Подключены общие шапка, подвал и единый контейнер без страничных изменений.",
+      "description": "Шапка и подвал отличаются содержимым и оформлением от кадров 23:2005/23:2354/23:2260; изменения общей оболочки не входят в задачу. На 768 px общий контейнер имеет ширину736 вместо720 Figma (сдвиг8px с каждой стороны), что влияет на переносы и высоты карточек. На1920 выдача уже макета на3.984px из-за согласования колонок с общим контейнером1720.",
+      "file": "programs/assets/scss/blocks/base.scss"
+    },
+    {
+      "id": "program-hero-variants-source-geometry",
+      "page": "programs-detail",
+      "block": "Цветовые варианты первого экрана",
+      "selector": ".program-intro",
+      "states": [],
+      "description": "Отдельные desktop-кадры восьми схем имеют высоту864px, а основной кадр16:1901 —946px. В вариантах описание ограничено78px вместо130px, строки профиля и карточек используют текстовые границы10px вместо20px. По условию задачи меняется только оформление: сохранён основной контент и геометрия946px для всех тем, без обрезки описания и без сдвига остальных секций при переключении. Эталонные adaptivePNG содержат20px renderoverflow: tabletсправа, mobileслева; область viewport подтверждена PluginAPI и обрезается только в сравнительных копиях. Общая шапка остаётся единой и не меняет цвет вместе с темой. Источники и точные свойства: programs/detail/figma/variants/; сравнения screenshots/programs-detail/variants/.",
+      "fallback": "Цветовые схемы поверх существующей страницы; обязательный контейнер736px на768px сохранён",
+      "file": "programs/assets/scss/blocks/program-hero.scss"
     }
   ]
 }

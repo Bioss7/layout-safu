@@ -1,0 +1,68 @@
+$bp-576: 576px;
+$bp-768: 768px;
+$bp-992: 992px;
+$bp-1200: 1200px;
+$bp-1400: 1400px;
+
+.program-detail {
+  --brand-navy: #0b2d4e;
+  --spacing-100: 100px;
+  --program-white: #fff;
+  --program-accent: #00aeef;
+  --program-blue-70-opacity: rgb(11 45 78 / 70%);
+  --program-blue-50-opacity: rgb(11 45 78 / 50%);
+  --program-blue-5-opacity: rgb(11 45 78 / 5%);
+  --program-white-20-opacity: rgb(255 255 255 / 20%);
+  --program-white-70-opacity: rgb(255 255 255 / 70%);
+  --program-white-15-opacity: rgb(255 255 255 / 15%);
+  --program-white-28-opacity: rgb(255 255 255 / 28%);
+  --program-equipment-color-50: rgb(255 255 255 / 93.33333373069763%);
+  --program-muted: #6c757d;
+  --program-font-body: "Montserrat", sans-serif;
+  --program-font-heading: "Unbounded", sans-serif;
+  --program-font-button: "HS_LunaObscura", sans-serif;
+  --navy: var(--brand-navy);
+  --accent: var(--program-accent);
+  --display: var(--program-font-button);
+  --program-heading-size: 32px;
+  --program-heading-height: 48px;
+  --program-body-size: 16px;
+  --program-body-height: 26px;
+}
+
+.program-detail {
+  --program-font-size-16: 16px;
+  --program-line-height-24: 24px;
+  --program-font-weight-500: 500;
+  --program-font-weight-600: 600;
+  --program-font-size-44: 44px;
+  --program-line-height-68: 68px;
+  --program-font-weight-800: 800;
+  --program-font-size-14: 14px;
+  --program-line-height-20: 20px;
+  --program-font-weight-700: 700;
+  --program-line-height-26: 26px;
+  --program-font-weight-400: 400;
+  --program-font-size-24: 24px;
+  --program-line-height-32: 32px;
+  --program-font-size-32: 32px;
+  --program-line-height-48: 48px;
+  --program-font-size-20: 20px;
+  --program-line-height-28: 28px;
+  --program-font-size-18: 18px;
+  --program-line-height-40: 40px;
+  --program-font-size-12: 12px;
+  --program-line-height-18: 18px;
+  --program-line-height-16: 16px;
+  --program-font-size-28: 28px;
+  --program-font-size-22: 22px;
+  --program-font-size-10: 10px;
+  --program-line-height-14: 14px;
+  --program-line-height-15: 15px;
+  --program-line-height-21: 21px;
+  --program-line-height-22: 22px;
+  --program-line-height-23: 23px;
+  --program-line-height-22-4: 22.4px;
+  --program-line-height-25-6: 25.6px;
+  --program-line-height-30: 30px;
+}

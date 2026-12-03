@@ -20,7 +20,7 @@ export async function collectRemarks() {
     const file = resolve(root, entry.file);
     if (
       !file.startsWith(root + sep) ||
-      !/^(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|career-guidance|questions-and-answers|international|foreign-students|science|scientists|science-events|science-services|events\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?)|template-main|template-abiturient|template-international)\/)?assets\/scss\/.+\.scss$/.test(
+      !/^(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|career-guidance|questions-and-answers|international|foreign-students|science|scientists|publications|science-events|science-services|events\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?)|template-main|template-abiturient|template-international)\/)?assets\/scss\/.+\.scss$/.test(
         entry.file,
       )
     )
@@ -72,7 +72,7 @@ export function validateComponentMetadata(entry) {
       if (
         typeof file !== "string" ||
         file.includes("\\") ||
-        !/^(?:(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|scientists|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/|[a-z0-9/-]*index\.html$|science\/research-center\/render-preview\.mjs$)/.test(
+        !/^(?:(?:(?:main|about|404|web-form|programs(?:\/detail)?|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|scientists|publications|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/|[a-z0-9/-]*index\.html$|science\/research-center\/render-preview\.mjs$)/.test(
           file,
         ) ||
         file.split("/").includes("..") ||

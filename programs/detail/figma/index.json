@@ -1,0 +1,70 @@
+{
+  "fileKey": "XLteOfi9zisT98tooDoQol",
+  "receivedAt": "2026-12-03",
+  "frames": [
+    {
+      "nodeId": "16:1898",
+      "width": 1920,
+      "state": "default",
+      "purpose": "Основная детальная страница",
+      "localFile": "reference-1920.png"
+    },
+    {
+      "nodeId": "16:3264",
+      "width": 768,
+      "state": "default",
+      "purpose": "Планшет",
+      "localFile": "reference-768.png"
+    },
+    {
+      "nodeId": "16:2780",
+      "width": 390,
+      "state": "default",
+      "purpose": "Телефон",
+      "localFile": "reference-390.png"
+    }
+  ],
+  "contextPattern": "context-<node-id>.json",
+  "propertiesPattern": "properties-<node-id>.json",
+  "imageTransforms": "fills.json",
+  "backgroundExports": "background-exports.json",
+  "buttonStates": "page-and-button-properties.json",
+  "colorTokens": "../../../instructions/programs-detail-figma-colors.json",
+  "coordinateSystem": "Локальная система каждого узла и его родителя; root-relative координаты проверяются отдельно",
+  "decisions": {
+    "navigation": "Шесть пунктов из актуального макета, включая повтор практики; пять уникальных якорей",
+    "question": "href=#",
+    "container768": "Общий контейнер 736px"
+  },
+  "tokenBindings": "token-bindings.json",
+  "assets": "assets.json",
+  "calculations": "geometry-calculations.json",
+  "repeatReview": {
+    "date": "2026-12-03",
+    "scope": "Все секции трёх кадров, повторная визуальная сверка после исправлений",
+    "reports": [
+      "review-nav-properties.json",
+      "review-nav-adaptive.json",
+      "review-top.json",
+      "review-middle.json",
+      "review-middle-practice.json",
+      "review-bottom.json",
+      "review-contact-background.json",
+      "review-contact-blend.json"
+    ],
+    "verification": "verification.json",
+    "comparisons": "../../../screenshots/programs-detail/",
+    "priorComparisons": "../../../screenshots/programs-detail/before-review/"
+  },
+  "navigationReview": "navigation-full-review.json",
+  "heroVariants": {
+    "index": "variants/variants.json",
+    "properties": "variants/properties-<node-id>.json",
+    "contexts": "variants/context-<node-id>.json",
+    "tokens": "variants/tokens.json",
+    "references": "variants/reference-index.json",
+    "exports": "variants/background-exports.json",
+    "colorVerification": "variants/background-color-verification.json",
+    "default": "arts-culture"
+  }
+}

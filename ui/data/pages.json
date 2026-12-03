@@ -56,15 +56,17 @@
     "id": "programs",
     "name": "Каталог программ",
     "url": "/programs/",
-    "status": "Реализована",
-    "design": null
+    "status": "Обновлена по кадрам 1920 / 768 / 390; проверено 27 ширин, поиск, фильтры, сортировка, пагинация, пустая выдача, ошибка и демоформа. Ограничения общего контейнера и оболочки — в замечаниях.",
+    "design": "https://www.figma.com/design/bfjgjcC2wnRbVgOjTDJ9By/?node-id=23-2005",
+    "remarksReport": "programs/STYLE-REMARKS.md"
   },
   {
     "id": "programs-detail",
     "name": "Страница программы",
     "url": "/programs/detail/",
-    "status": "Реализована",
-    "design": null
+    "status": "Сверены все секции и8цветовых схем первого экрана;224сочетания ширины/схемы и24сравнения, клавиатура и переходы проверены. Ограничения — в отчёте.",
+    "design": "https://www.figma.com/design/XLteOfi9zisT98tooDoQol/?node-id=16-1898",
+    "remarksReport": "programs/detail/STYLE-REMARKS.md"
   },
   {
     "id": "abiturient",
@@ -242,5 +244,13 @@
     "status": "Реализована; сверены семь макетов 1920px и hover, проверены 8 состояний загрузчика и 28 ширин. Демонстрационная отправка; ограничения общей оболочки в замечаниях.",
     "design": "https://www.figma.com/design/T0iwbpV4x4p65sAXOLbAwi/?node-id=1-1843",
     "remarksReport": "web-form/STYLE-REMARKS.md"
+  },
+  {
+    "id": "publications",
+    "name": "Публикации и патенты",
+    "url": "/publications/",
+    "status": "Реализована и визуально сверена на 1920/768/390 px; 26 ширин 320–1920 px, локальные 86/15 демозаписей. Поиск, фильтры, состояния и Air Datepicker проверены; отличия общей оболочки и контейнера зафиксированы.",
+    "design": "https://www.figma.com/design/ZelHmIqd7hrPpHS5sGLgzA/?node-id=1935-9306",
+    "remarksReport": "publications/STYLE-REMARKS.md"
   }
 ]

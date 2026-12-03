@@ -31,6 +31,7 @@ export default defineConfig({
         science: resolve("science/index.html"),
         "science-events": resolve("science-events/index.html"),
         scientists: resolve("scientists/index.html"),
+        publications: resolve("publications/index.html"),
         "science-services": resolve("science-services/index.html"),
         "science-services-detail": resolve("science-services/detail/index.html"),
         "css-science-services-detail": resolve(
@@ -57,6 +58,7 @@ export default defineConfig({
         "ui-catalog": resolve("ui/index.html"),
         "ui-statistics": resolve("ui/statistics/index.html"),
         "programs-detail": resolve("programs/detail/index.html"),
+        "css-programs-detail": resolve("programs/assets/scss/programs-detail.scss"),
         "science-research-center": resolve("science/research-center/index.html"),
         "science-research-center-without-stats": resolve(
           "science/research-center/without-stats/index.html",
@@ -82,6 +84,7 @@ export default defineConfig({
             "science",
             "science-events",
             "scientists",
+            "publications",
             "science-services",
             "events",
             "international",

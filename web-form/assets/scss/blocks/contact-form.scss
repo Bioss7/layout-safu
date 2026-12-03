@@ -88,7 +88,13 @@
   cursor: pointer;
 }
 .contact-form__checkbox {
+  display: grid;
+  place-items: center;
   border-radius: 2px;
+}
+.contact-form__checkbox:hover:not(:checked) {
+  border-color: var(--forms-accent);
+  background-color: var(--forms-accent-light);
 }
 .contact-form__radio {
   border: 0;
@@ -99,12 +105,18 @@
   background-size: 24px 24px;
 }
 .contact-form__checkbox:checked {
-  border-color: var(--upload-cyan);
-  background-color: var(--upload-cyan);
-  background-image: url("../../img/check.svg");
-  background-size: 20px 20px;
-  background-position: center;
-  background-repeat: no-repeat;
+  border-color: var(--forms-navy);
+  background-color: transparent;
+}
+.contact-form__checkbox:checked::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  background-color: var(--forms-accent);
+  mask-image: url("../../img/form/checkbox-check.svg");
+  mask-size: 16px 16px;
+  mask-position: center;
+  mask-repeat: no-repeat;
 }
 .contact-form__radio:checked {
   background-image:

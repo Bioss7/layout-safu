@@ -1,0 +1,54 @@
+@use "../_mixins" as *;
+@use "../_detail-vars" as *;
+.section {
+  padding-top: 0;
+  padding-bottom: 80px;
+}
+.section--program-intro {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+.section--program-nav {
+  padding-top: 108px;
+  padding-bottom: 108px;
+}
+.section--contacts {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+@include breakpoint($bp-992) {
+  .section {
+    padding-top: 0;
+    padding-bottom: 64px;
+  }
+  .section--program-intro {
+    padding-top: 32px;
+    padding-bottom: 0;
+  }
+  .section--program-nav {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .section--contacts {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+@include breakpoint($bp-576) {
+  .section {
+    padding-top: 0;
+    padding-bottom: 70px;
+  }
+  .section--program-intro {
+    padding-top: 28px;
+    padding-bottom: 0;
+  }
+  .section--program-nav {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+  .section--contacts {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}

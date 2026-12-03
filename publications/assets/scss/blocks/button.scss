@@ -1,0 +1,122 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.button {
+  @include display-type(14px, 22px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 4px;
+  text-align: center;
+  transition:
+    background-color 160ms,
+    color 160ms;
+}
+
+.button__text {
+  position: relative;
+  top: 2px;
+}
+
+.button__text--single-line {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.button__icon {
+  flex: 0 0 20px;
+  height: 20px;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.button__icon--arrow-right {
+  mask-image: url("../../img/icons/arrow-right.svg");
+}
+
+.button--primary {
+  color: var(--main-white-white-100);
+  background-color: var(--main-blue-blue-100);
+
+  &:hover {
+    background-color: var(--main-accent-accent-100);
+  }
+
+  &:active {
+    background-color: var(--main-blue-blue-90);
+  }
+}
+
+.button--link {
+  padding: 11px 0;
+  color: var(--main-blue-blue-100);
+  background-color: transparent;
+
+  &:hover {
+    color: var(--main-accent-accent-100);
+  }
+}
+
+.button--link .button__icon {
+  flex-basis: 16px;
+  height: 16px;
+}
+
+.button--request {
+  @include display-type(16px, 24px);
+  padding: 18px 24px;
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-white-white-100);
+
+  &:hover {
+    color: var(--main-white-white-100);
+    background-color: var(--main-accent-accent-100);
+  }
+
+  &:active {
+    color: var(--main-white-white-100);
+    background-color: var(--main-blue-blue-90);
+  }
+}
+
+.button--reset {
+  @include display-type(12px, 20px);
+  width: 100%;
+  padding: 11px 14px;
+  background-color: var(--main-white-white-100);
+  color: var(--main-blue-blue-100);
+
+  &:hover {
+    color: var(--main-accent-accent-100);
+  }
+
+  &:active {
+    color: var(--main-blue-blue-90);
+  }
+}
+
+.button--accent {
+  @include display-type(16px, 24px);
+  flex-shrink: 0;
+  padding: 18px 24px;
+  color: var(--main-white-white-100);
+  background-color: var(--main-accent-accent-100);
+
+  &:hover {
+    background-color: var(--main-blue-blue-90);
+  }
+}
+
+@include breakpoint($bp-576) {
+  .button--request {
+    @include display-type(12px, 18px);
+    width: 100%;
+    padding: 11px 14px;
+  }
+}

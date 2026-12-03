@@ -19,7 +19,10 @@
     "events-pro-safu",
     "events-pro-safu-detail",
     "404",
-    "web-form"
+    "web-form",
+    "publications",
+    "programs-detail",
+    "programs"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
@@ -4815,6 +4818,544 @@
         "web-form/assets/js/file-upload.js"
       ],
       "reuseSource": null
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Первый экран",
+      "files": ["publications/index.html", "publications/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "hero",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Хлебные крошки",
+      "files": ["publications/index.html", "publications/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "breadcrumbs",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Каталог публикаций и патентов",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Каталог публикаций и патентов",
+      "files": [
+        "publications/index.html",
+        "publications/assets/scss/blocks/catalog.scss",
+        "publications/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "catalog",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/catalog.scss"]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Фильтры каталога",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Фильтры каталога",
+      "files": [
+        "publications/index.html",
+        "publications/assets/scss/blocks/filters.scss",
+        "publications/assets/js/filters.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "filters",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Выпадающие списки",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Выпадающие списки",
+      "files": [
+        "publications/index.html",
+        "publications/assets/scss/blocks/topic-select.scss",
+        "publications/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "topic-select",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/topic-select.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Пагинация",
+      "files": [
+        "publications/index.html",
+        "publications/assets/scss/blocks/pagination.scss",
+        "publications/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "pagination",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Кнопки",
+      "files": ["publications/index.html", "publications/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "button",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки состояний",
+      "origin": "existing",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Меню проверки состояний",
+      "files": [
+        "publications/index.html",
+        "publications/assets/scss/blocks/demo-menu.scss",
+        "publications/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "demo-menu",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/demo-menu.scss"]
+      }
+    },
+    {
+      "id": "catalog-banner",
+      "name": "Баннеры научных подразделений",
+      "origin": "new",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Баннеры научных подразделений",
+      "files": ["publications/index.html", "publications/assets/scss/blocks/catalog-banner.scss"]
+    },
+    {
+      "id": "publication-card",
+      "name": "Карточка публикации",
+      "origin": "new",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Карточка публикации",
+      "files": ["publications/index.html", "publications/assets/scss/blocks/publication-card.scss"]
+    },
+    {
+      "id": "patent-card",
+      "name": "Карточка патента",
+      "origin": "new",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Карточка патента",
+      "files": ["publications/index.html", "publications/assets/scss/blocks/patent-card.scss"]
+    },
+    {
+      "id": "calendar",
+      "name": "Календарь диапазона дат",
+      "origin": "new",
+      "page": "publications",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "publications-figma-1935-9306",
+      "purpose": "Календарь диапазона дат",
+      "files": [
+        "publications/index.html",
+        "publications/assets/scss/blocks/calendar.scss",
+        "publications/assets/js/calendar.js"
+      ]
+    },
+    {
+      "id": "program-hero",
+      "name": "Первый экран",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Первый экран программы с восемью цветовыми схемами Figma и общим содержимым",
+      "files": [
+        "programs/detail/index.html",
+        "programs/assets/scss/blocks/program-hero.scss",
+        "programs/assets/scss/blocks/program-hero-variants.scss"
+      ]
+    },
+    {
+      "id": "program-facts",
+      "name": "Параметры программы",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Параметры программы",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-hero.scss"]
+    },
+    {
+      "id": "program-nav",
+      "name": "Навигация по разделам",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Навигация по разделам",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-detail.scss"]
+    },
+    {
+      "id": "program-admission",
+      "name": "Условия поступления",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Условия поступления",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-admission.scss"]
+    },
+    {
+      "id": "program-scores",
+      "name": "Баллы прошлых лет",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Баллы прошлых лет",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-admission.scss"]
+    },
+    {
+      "id": "program-about",
+      "name": "О программе",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; О программе",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-about.scss"]
+    },
+    {
+      "id": "program-benefits",
+      "name": "Преимущества обучения",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Преимущества обучения",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-about.scss"]
+    },
+    {
+      "id": "program-practice",
+      "name": "Практика и трудоустройство",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Практика и трудоустройство",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-about.scss"]
+    },
+    {
+      "id": "program-teachers",
+      "name": "Преподаватели программы",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Преподаватели программы",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-teachers.scss"]
+    },
+    {
+      "id": "teacher-card",
+      "name": "Карточка преподавателя",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Карточка преподавателя",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-teachers.scss"]
+    },
+    {
+      "id": "program-materials",
+      "name": "Полезные материалы",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Полезные материалы",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-materials.scss"]
+    },
+    {
+      "id": "program-related",
+      "name": "Похожие программы",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Похожие программы",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-related.scss"]
+    },
+    {
+      "id": "program-card",
+      "name": "Карточка программы",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Карточка программы",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-related.scss"],
+      "reuseSource": {
+        "page": "programs",
+        "id": "program-card",
+        "files": ["programs/index.html", "programs/assets/scss/blocks/program-card.scss"]
+      }
+    },
+    {
+      "id": "program-contacts",
+      "name": "Контакты программы",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Контакты программы",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-contacts.scss"]
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Пагинация",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-teachers.scss"],
+      "reuseSource": {
+        "page": "programs",
+        "id": "pagination",
+        "files": ["programs/index.html", "programs/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопка",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": null,
+      "phase": "implementation",
+      "taskId": "programs-detail-figma-16-1898",
+      "purpose": "Адаптация существующей детальной страницы по макету программы; Кнопка",
+      "files": ["programs/detail/index.html", "programs/assets/scss/blocks/program-detail.scss"]
+    },
+    {
+      "id": "hero",
+      "name": "Каталог программ: Главный блок",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": ["programs/index.html", "programs/assets/scss/blocks/hero.scss"]
+    },
+    {
+      "id": "catalog",
+      "name": "Каталог программ: Выдача каталога",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": [
+        "programs/index.html",
+        "programs/assets/scss/blocks/catalog.scss",
+        "programs/assets/js/catalog.js"
+      ]
+    },
+    {
+      "id": "filters",
+      "name": "Каталог программ: Фильтры",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": [
+        "programs/index.html",
+        "programs/assets/scss/blocks/filters.scss",
+        "programs/assets/js/filters.js"
+      ]
+    },
+    {
+      "id": "program-card",
+      "name": "Каталог программ: Карточка программы",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": ["programs/index.html", "programs/assets/scss/blocks/program-card.scss"]
+    },
+    {
+      "id": "pagination",
+      "name": "Каталог программ: Пагинация",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": [
+        "programs/index.html",
+        "programs/assets/scss/blocks/pagination.scss",
+        "programs/assets/js/pagination.js"
+      ]
+    },
+    {
+      "id": "contacts",
+      "name": "Каталог программ: Контакты",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": ["programs/index.html", "programs/assets/scss/blocks/contact-form.scss"]
+    },
+    {
+      "id": "contact-form",
+      "name": "Каталог программ: Форма приёмной комиссии",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующий компонент, адаптирован 2026-12-03 по правым кадрам Figma.",
+      "files": [
+        "programs/index.html",
+        "programs/assets/scss/blocks/contact-form.scss",
+        "programs/assets/js/contact-form.js"
+      ]
+    },
+    {
+      "id": "demo-menu",
+      "name": "Каталог программ: меню состояний",
+      "origin": "existing",
+      "page": "programs",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "programs-figma-23-2005",
+      "purpose": "Локальная демонстрация состояний каталога и формы без отправки данных.",
+      "files": [
+        "programs/index.html",
+        "programs/assets/scss/blocks/demo-menu.scss",
+        "programs/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": [
+          "events/index.html",
+          "events/assets/scss/blocks/demo-menu.scss",
+          "events/assets/js/demo-menu.js"
+        ]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Каталог программ: кнопка",
+      "origin": "new",
+      "page": "programs",
+      "addedAt": null,
+      "phase": null,
+      "taskId": null,
+      "purpose": "Существующая базовая кнопка действий каталога и формы. Дата первоначального создания не подтверждена.",
+      "files": ["programs/index.html", "programs/assets/scss/blocks/base.scss"]
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки цветовых схем",
+      "origin": "existing",
+      "page": "programs-detail",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "programs-detail-colors-16-2549",
+      "purpose": "Переключение восьми тем первого экрана без сохранения выбора; клавиатура и Escape",
+      "files": [
+        "programs/detail/index.html",
+        "programs/assets/scss/blocks/demo-menu-detail.scss",
+        "programs/detail/assets/js/hero-variants.js"
+      ],
+      "reuseSource": {
+        "page": "programs",
+        "id": "demo-menu",
+        "files": [
+          "programs/index.html",
+          "programs/assets/scss/blocks/demo-menu.scss",
+          "programs/assets/js/demo-menu.js"
+        ]
+      }
     }
   ],
   "reusableComponents": [

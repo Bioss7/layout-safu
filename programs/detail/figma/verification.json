@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-03",
+  "pass": true,
+  "repeatReview": true,
+  "widths": [
+    320,
+    390,
+    480,
+    575,
+    576,
+    577,
+    640,
+    767,
+    768,
+    769,
+    880,
+    991,
+    992,
+    993,
+    1100,
+    1199,
+    1200,
+    1201,
+    1300,
+    1399,
+    1400,
+    1401,
+    1439,
+    1440,
+    1441,
+    1600,
+    1920,
+    2560
+  ],
+  "checks": [
+    "build",
+    "project data",
+    "28 viewport widths",
+    "no horizontal overflow",
+    "no broken images or console errors",
+    "six navigation links to five anchors",
+    "keyboard quotas",
+    "visible focus",
+    "hover",
+    "catalog to detail",
+    "navigation tracking",
+    "explicit material line breaks",
+    "description color",
+    "contact blend mode"
+  ],
+  "screenshots": "screenshots/programs-detail/",
+  "comparisons": [
+    {
+      "width": 1920,
+      "section": "admission",
+      "sourceNode": "16:1958",
+      "expected": {
+        "y": 1554,
+        "height": 603
+      },
+      "actual": {
+        "y": 1554,
+        "height": 603
+      },
+      "delta": {
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "scores",
+      "sourceNode": "16:2063",
+      "expected": {
+        "y": 2237,
+        "height": 444
+      },
+      "actual": {
+        "y": 2237,
+        "height": 445.078125
+      },
+      "delta": {
+        "y": 0,
+        "height": 1.078125
+      }
+    },
+    {
+      "width": 1920,
+      "section": "about",
+      "sourceNode": "16:2098",
+      "expected": {
+        "y": 2761,
+        "height": 414
+      },
+      "actual": {
+        "y": 2762.078125,
+        "height": 414
+      },
+      "delta": {
+        "y": 1.078125,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "benefits",
+      "sourceNode": "16:2131",
+      "expected": {
+        "y": 3255,
+        "height": 228
+      },
+      "actual": {
+        "y": 3256.078125,
+        "height": 228
+      },
+      "delta": {
+        "y": 1.078125,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "practice",
+      "sourceNode": "16:2138",
+      "expected": {
+        "y": 3563,
+        "height": 456
+      },
+      "actual": {
+        "y": 3564.078125,
+        "height": 456
+      },
+      "delta": {
+        "y": 1.078125,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "teachers",
+      "sourceNode": "16:2209",
+      "expected": {
+        "y": 4099,
+        "height": 879
+      },
+      "actual": {
+        "y": 4100.078125,
+        "height": 879
+      },
+      "delta": {
+        "y": 1.078125,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "materials",
+      "sourceNode": "16:2347",
+      "expected": {
+        "y": 5058,
+        "height": 380
+      },
+      "actual": {
+        "y": 5059.078125,
+        "height": 380
+      },
+      "delta": {
+        "y": 1.078125,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "related",
+      "sourceNode": "16:2374",
+      "expected": {
+        "y": 5518,
+        "height": 850
+      },
+      "actual": {
+        "y": 5519.078125,
+        "height": 849.59375
+      },
+      "delta": {
+        "y": 1.078125,
+        "height": -0.40625
+      }
+    },
+    {
+      "width": 1920,
+      "section": "contacts",
+      "sourceNode": "16:2444",
+      "expected": {
+        "y": 6448,
+        "height": 290
+      },
+      "actual": {
+        "y": 6448.671875,
+        "height": 290
+      },
+      "delta": {
+        "y": 0.671875,
+        "height": 0
+      }
+    },
+    {
+      "width": 1920,
+      "section": "program-nav",
+      "sourceNode": "16:1950",
+      "expected": {
+        "y": 1370,
+        "height": 104
+      },
+      "actual": {
+        "y": 1370,
+        "height": 104
+      },
+      "delta": {
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "program-nav",
+      "sourceNode": "16:3315",
+      "expected": {
+        "y": 1765,
+        "height": 176
+      },
+      "actual": {
+        "y": 1765,
+        "height": 176
+      },
+      "delta": {
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "admission",
+      "sourceNode": "16:3322",
+      "expected": {
+        "y": 2005,
+        "height": 578
+      },
+      "actual": {
+        "y": 2005,
+        "height": 578
+      },
+      "delta": {
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "scores",
+      "sourceNode": "16:3425",
+      "expected": {
+        "y": 2647,
+        "height": 992
+      },
+      "actual": {
+        "y": 2647,
+        "height": 968.53125
+      },
+      "delta": {
+        "y": 0,
+        "height": -23.46875
+      }
+    },
+    {
+      "width": 768,
+      "section": "about",
+      "sourceNode": "16:3475",
+      "expected": {
+        "y": 3703,
+        "height": 862
+      },
+      "actual": {
+        "y": 3679.53125,
+        "height": 862
+      },
+      "delta": {
+        "y": -23.46875,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "benefits",
+      "sourceNode": "16:3507",
+      "expected": {
+        "y": 4629,
+        "height": 480
+      },
+      "actual": {
+        "y": 4605.53125,
+        "height": 480
+      },
+      "delta": {
+        "y": -23.46875,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "practice",
+      "sourceNode": "16:3512",
+      "expected": {
+        "y": 5173,
+        "height": 934
+      },
+      "actual": {
+        "y": 5149.53125,
+        "height": 934
+      },
+      "delta": {
+        "y": -23.46875,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "teachers",
+      "sourceNode": "16:3583",
+      "expected": {
+        "y": 6171,
+        "height": 1316
+      },
+      "actual": {
+        "y": 6147.53125,
+        "height": 1316
+      },
+      "delta": {
+        "y": -23.46875,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "materials",
+      "sourceNode": "16:3676",
+      "expected": {
+        "y": 7551,
+        "height": 476
+      },
+      "actual": {
+        "y": 7527.53125,
+        "height": 476
+      },
+      "delta": {
+        "y": -23.46875,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "section": "related",
+      "sourceNode": "16:3705",
+      "expected": {
+        "y": 8091,
+        "height": 1873
+      },
+      "actual": {
+        "y": 8067.53125,
+        "height": 1868.921875
+      },
+      "delta": {
+        "y": -23.46875,
+        "height": -4.078125
+      }
+    },
+    {
+      "width": 768,
+      "section": "contacts",
+      "sourceNode": "16:3808",
+      "expected": {
+        "y": 10028,
+        "height": 696
+      },
+      "actual": {
+        "y": 10000.453125,
+        "height": 696
+      },
+      "delta": {
+        "y": -27.546875,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "program-nav",
+      "sourceNode": "16:2830",
+      "expected": {
+        "y": 1691,
+        "height": 368
+      },
+      "actual": {
+        "y": 1691,
+        "height": 368
+      },
+      "delta": {
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "admission",
+      "sourceNode": "16:2837",
+      "expected": {
+        "y": 2129,
+        "height": 994
+      },
+      "actual": {
+        "y": 2129,
+        "height": 994
+      },
+      "delta": {
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "scores",
+      "sourceNode": "16:2940",
+      "expected": {
+        "y": 3193,
+        "height": 1630
+      },
+      "actual": {
+        "y": 3193,
+        "height": 1634.21875
+      },
+      "delta": {
+        "y": 0,
+        "height": 4.21875
+      }
+    },
+    {
+      "width": 390,
+      "section": "about",
+      "sourceNode": "16:2990",
+      "expected": {
+        "y": 4893,
+        "height": 1222
+      },
+      "actual": {
+        "y": 4897.21875,
+        "height": 1222
+      },
+      "delta": {
+        "y": 4.21875,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "benefits",
+      "sourceNode": "16:3022",
+      "expected": {
+        "y": 6185,
+        "height": 680
+      },
+      "actual": {
+        "y": 6189.21875,
+        "height": 680
+      },
+      "delta": {
+        "y": 4.21875,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "practice",
+      "sourceNode": "16:3027",
+      "expected": {
+        "y": 6935,
+        "height": 1170
+      },
+      "actual": {
+        "y": 6939.21875,
+        "height": 1172
+      },
+      "delta": {
+        "y": 4.21875,
+        "height": 2
+      }
+    },
+    {
+      "width": 390,
+      "section": "teachers",
+      "sourceNode": "16:3098",
+      "expected": {
+        "y": 8175,
+        "height": 2212
+      },
+      "actual": {
+        "y": 8181.21875,
+        "height": 2212
+      },
+      "delta": {
+        "y": 6.21875,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "materials",
+      "sourceNode": "16:3191",
+      "expected": {
+        "y": 10457,
+        "height": 848
+      },
+      "actual": {
+        "y": 10463.21875,
+        "height": 848
+      },
+      "delta": {
+        "y": 6.21875,
+        "height": 0
+      }
+    },
+    {
+      "width": 390,
+      "section": "related",
+      "sourceNode": "16:3220",
+      "expected": {
+        "y": 11375,
+        "height": 2753
+      },
+      "actual": {
+        "y": 11381.21875,
+        "height": 2767.015625
+      },
+      "delta": {
+        "y": 6.21875,
+        "height": 14.015625
+      }
+    },
+    {
+      "width": 390,
+      "section": "contacts",
+      "sourceNode": "16:3227",
+      "expected": {
+        "y": 14198,
+        "height": 744
+      },
+      "actual": {
+        "y": 14218.234375,
+        "height": 744
+      },
+      "delta": {
+        "y": 20.234375,
+        "height": 0
+      }
+    }
+  ],
+  "navigationReview": "navigation-full-review.json"
+}

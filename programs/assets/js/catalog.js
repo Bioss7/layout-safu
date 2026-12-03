@@ -1,243 +1,223 @@
-// Настраивает каталог и его фильтры в изолированной области видимости.
+// Фильтрует локальные программы, показывает выдачу и обрабатывает отказ чтения данных.
 (() => {
   "use strict";
-  const storage = {
-    // Читает сохранённое значение или возвращает запасное при недоступности хранилища.
-    read(key, fallback) {
-      try {
-        return JSON.parse(localStorage.getItem(key)) ?? fallback;
-      } catch {
-        console.warn(
-          "[programs-catalog] Не удалось прочитать настройки из localStorage; используется значение по умолчанию.",
-        );
 
-        return fallback;
-      }
-    },
+  document.querySelectorAll(".js-catalog").forEach((catalog) => {
+    const cardList = catalog.querySelector(".js-catalog-cards");
+    const results = catalog.querySelector(".js-catalog-results");
+    const countLabel = catalog.querySelector(".js-catalog-count");
+    const toolbar = catalog.querySelector(".js-catalog-toolbar");
+    const sort = catalog.querySelector(".js-catalog-sort");
+    const empty = catalog.querySelector(".js-catalog-empty");
+    const error = catalog.querySelector(".js-catalog-error");
+    const retry = catalog.querySelector(".js-catalog-retry");
 
-    // Сохраняет значение, учитывая возможную недоступность хранилища.
-    write(key, value) {
-      try {
-        localStorage.setItem(key, JSON.stringify(value));
-      } catch {
-        console.warn(
-          "[programs-catalog] Не удалось сохранить настройки в localStorage; изменения действуют до перезагрузки страницы.",
-        );
-      }
-    },
-  };
-  const catalog = document.querySelector("[data-catalog]");
+    if (!cardList || !results || !countLabel || !sort || !empty || !error || !retry) return;
 
-  if (catalog) {
-    const programs = JSON.parse(document.getElementById("programs-data").textContent);
-    const form = document.getElementById("program-filters");
-    const search = document.getElementById("program-search");
-    const clear = form.querySelector("[data-clear-search]");
-    const reset = form.querySelector("[type=reset]");
-    const sort = catalog.querySelector("[data-sort]");
+    if (catalog.dataset.catalogReady) return;
+
+    catalog.dataset.catalogReady = "true";
+
     const cards = new Map(
-      [...catalog.querySelectorAll("[data-program]")].map((card) => [
+      [...cardList.querySelectorAll(".js-program-card")].map((card) => [
         Number(card.dataset.program),
         card,
       ]),
     );
-    const cardList = catalog.querySelector(".catalog__cards");
-    const pagination = catalog.querySelector(".pagination");
-    const pages = pagination.querySelector("[data-pages]");
-    const previous = pagination.querySelector("[data-page-previous]");
-    const next = pagination.querySelector("[data-page-next]");
-    const saved = new Set(storage.read("safu-saved-programs", []));
-    const mobile = matchMedia("(max-width:460px)");
+    const compact = matchMedia("(max-width: 992px)");
 
-    let page = 1,
-      totalPages = 1;
+    let programs = [];
+    let filters = { query: "", selected: {} };
+    let currentPage = 1;
+    let totalPages = 0;
+    let hasError = false;
+    let demoState = "default";
 
-    // Приводит текст к единому виду для поиска и сравнения.
-    const normalize = (text) => String(text).toLocaleLowerCase("ru").replaceAll("ё", "е");
+    // Сравнивает запрос без учёта регистра, крайних пробелов и различия е/ё.
+    function normalize(text) {
+      return String(text).trim().toLocaleLowerCase("ru").replaceAll("ё", "е");
+    }
 
-    search.value = new URLSearchParams(location.search).get("q") || "";
+    // Выбирает корректное склонение для количества найденных программ.
+    function programNoun(count) {
+      const last = count % 10;
+      const lastTwo = count % 100;
 
-    // Обновляет карточки и навигацию с учётом текущих фильтров.
+      if (last === 1 && lastTwo !== 11) return "программа";
+
+      if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return "программы";
+
+      return "программ";
+    }
+
+    // Синхронизирует независимую пагинацию с итогом текущей выдачи.
+    function publishPagination() {
+      catalog.dispatchEvent(
+        new CustomEvent("programs:pagination-render", {
+          detail: { page: currentPage, totalPages },
+        }),
+      );
+    }
+
+    // Применяет OR внутри группы и AND между группами фильтров.
+    function matchesFilters(program) {
+      const query = normalize(filters.query);
+      const searchable = [program.title, program.direction, program.area, program.level].join(" ");
+
+      if (query && !normalize(searchable).includes(query)) return false;
+
+      return Object.entries(filters.selected).every(([key, values]) => {
+        const programValues = Array.isArray(program[key]) ? program[key] : [program[key]];
+
+        return values.some((value) => programValues.includes(value));
+      });
+    }
+
+    // Показывает текущую страницу, пустую выдачу либо сообщение об ошибке.
     function render() {
-      const query = normalize(search.value.trim());
-      const selected = new Map();
+      const filtered = programs.filter(matchesFilters);
 
-      form.querySelectorAll("input[type=checkbox]:checked").forEach((input) => {
-        const key = input.name.replace("[]", "");
-
-        selected.set(key, [...(selected.get(key) || []), input.value]);
-      });
-
-      let filtered = programs.filter((program) => {
-        if (
-          query &&
-          !normalize(
-            program.title + " " + program.direction + " " + program.area + " " + program.level,
-          ).includes(query)
-        )
-          return false;
-
-        return [...selected].every(([key, values]) =>
-          values.some((value) =>
-            Array.isArray(program[key]) ? program[key].includes(value) : program[key] === value,
-          ),
+      if (sort.value === "name") {
+        filtered.sort(
+          (left, right) => left.title.localeCompare(right.title, "ru") || left.id - right.id,
         );
-      });
+      } else if (sort.value === "price") {
+        filtered.sort((left, right) => left.cost - right.cost || left.id - right.id);
+      }
 
-      if (sort.value === "name")
-        filtered.sort((a, b) => a.title.localeCompare(b.title, "ru") || a.id - b.id);
+      const failed = hasError || demoState === "error";
+      const shown = failed || demoState === "empty" ? [] : filtered;
+      const perPage = compact.matches ? 3 : 5;
+      const count = shown.length;
 
-      if (sort.value === "price") filtered.sort((a, b) => a.cost - b.cost || a.id - b.id);
-
-      if (sort.value === "saved") filtered = filtered.filter((program) => saved.has(program.id));
-
-      const perPage = mobile.matches ? 3 : 5;
-
-      totalPages = Math.ceil(filtered.length / perPage);
-      page = Math.min(page, Math.max(1, totalPages));
-
+      totalPages = Math.ceil(count / perPage);
+      currentPage = Math.max(1, Math.min(currentPage, totalPages));
       cards.forEach((card) => {
         card.hidden = true;
       });
-
-      filtered.slice((page - 1) * perPage, page * perPage).forEach((program) => {
+      shown.slice((currentPage - 1) * perPage, currentPage * perPage).forEach((program) => {
         const card = cards.get(program.id);
+
         card.hidden = false;
         cardList.append(card);
       });
 
-      const count = filtered.length,
-        last = count % 10,
-        lastTwo = count % 100;
-      const noun =
-        last === 1 && lastTwo !== 11
-          ? "программа"
-          : last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)
-            ? "программы"
-            : "программ";
+      error.hidden = !failed;
+      empty.hidden = failed || count > 0;
+      cardList.hidden = count === 0;
+      countLabel.textContent = "Найдено: " + count + " " + programNoun(count);
+      let state = "ready";
 
-      catalog.querySelector("[data-results-count]").textContent = "Найдено: " + count + " " + noun;
-      catalog.querySelector(".catalog__empty").hidden = filtered.length > 0;
-      reset.disabled = !query && selected.size === 0;
-      clear.hidden = search.value.length === 0;
-
-      form.querySelectorAll(".filters__group").forEach((group) => {
-        const count = group.querySelectorAll("input:checked").length;
-
-        group.querySelector("[data-filter-count]").textContent = count ? "(" + count + ")" : "";
-      });
-
-      pagination.hidden = totalPages < 2;
-      previous.disabled = page === 1;
-      next.disabled = page >= totalPages;
-      pages.replaceChildren();
-
-      // Четыре последовательных номера позволяют уместить навигацию в экран шириной 320px.
-      const start = Math.max(1, Math.min(page - 1, totalPages - 3));
-
-      for (let number = start; number <= Math.min(totalPages, start + 3); number++) {
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "pagination__button";
-        button.textContent = String(number).padStart(2, "0");
-        button.dataset.page = String(number);
-        button.setAttribute("aria-label", "Страница " + number);
-
-        if (number === page) button.setAttribute("aria-current", "page");
-
-        pages.append(button);
+      if (failed) {
+        state = "error";
+      } else if (count === 0) {
+        state = "empty";
       }
+
+      results.dataset.state = state;
+
+      if (toolbar) toolbar.hidden = count === 0;
+
+      publishPagination();
     }
 
-    // Переключает страницу результатов и обновляет отображение.
-    const changePage = (number) => {
-      page = number;
+    // Повторно читает JSON при каждом восстановлении; повреждённые данные не ломают страницу.
+    function readPrograms() {
+      try {
+        const source = document.getElementById("programs-data");
+        const parsed = JSON.parse(source?.textContent || "");
+        const ids = new Set();
+
+        if (!Array.isArray(parsed)) throw new TypeError("Ожидался массив программ");
+
+        parsed.forEach((program) => {
+          if (
+            !program ||
+            !Number.isInteger(program.id) ||
+            ids.has(program.id) ||
+            !cards.has(program.id) ||
+            typeof program.title !== "string" ||
+            !Number.isFinite(program.cost)
+          ) {
+            throw new TypeError("Некорректная запись программы");
+          }
+
+          ids.add(program.id);
+        });
+
+        programs = parsed;
+        hasError = false;
+      } catch {
+        programs = [];
+        hasError = true;
+        console.error("[programs-catalog] Не удалось прочитать локальные данные программ.");
+      }
+
+      currentPage = 1;
       render();
-      catalog.querySelector('[data-page="' + page + '"]')?.focus({ preventScroll: true });
-      catalog.querySelector(".catalog__results").scrollIntoView({
-        behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth",
+    }
+
+    // Возвращает первую страницу после изменения поискового запроса или категории.
+    catalog.addEventListener("programs:filters-change", (event) => {
+      filters = event.detail;
+      currentPage = 1;
+
+      if (demoState === "empty") demoState = "default";
+
+      render();
+    });
+
+    // Обновляет выдачу при выборе номера и прокручивает её заголовок в область видимости.
+    catalog.addEventListener("programs:page-change", (event) => {
+      const number = event.detail.page;
+
+      if (!Number.isInteger(number) || number < 1 || number > totalPages) return;
+
+      currentPage = number;
+      render();
+      results.scrollIntoView({
+        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
         block: "start",
       });
-    };
-
-    // Показывает страницу с выбранным номером.
-    pagination.addEventListener("click", (event) => {
-      const button = event.target.closest("[data-page]");
-
-      if (button) changePage(Number(button.dataset.page));
     });
 
-    previous.addEventListener("click", () => changePage(Math.max(1, page - 1)));
-
-    next.addEventListener("click", () => changePage(Math.min(totalPages, page + 1)));
-
-    form.addEventListener("submit", (event) => event.preventDefault());
-
-    // Обновляет состояние компонента при вводе значения.
-    form.addEventListener("input", () => {
-      page = 1;
-      render();
-    });
-
-    // Восстанавливает состояние компонента после сброса формы.
-    form.addEventListener("reset", (event) => {
-      event.preventDefault();
-      search.value = "";
-
-      form.querySelectorAll("input[type=checkbox]").forEach((input) => {
-        input.checked = false;
-      });
-
-      page = 1;
-      render();
-    });
-
-    // Очищает поисковый запрос и возвращает первую страницу.
-    clear.addEventListener("click", () => {
-      search.value = "";
-      page = 1;
-      render();
-      search.focus();
-    });
-
-    // Синхронизирует компонент при изменении выбранного значения или адаптива.
+    // Сортировка и смена адаптива начинают показ с первой страницы.
     sort.addEventListener("change", () => {
-      page = 1;
+      currentPage = 1;
+      render();
+    });
+    compact.addEventListener("change", () => {
+      currentPage = 1;
       render();
     });
 
-    // Синхронизирует компонент при изменении выбранного значения или адаптива.
-    mobile.addEventListener("change", () => {
-      page = 1;
-      render();
+    // Повторяет чтение источника после ошибки, сохраняя обычные выбранные фильтры.
+    retry.addEventListener("click", () => {
+      demoState = "default";
+      readPrograms();
+
+      if (!hasError) results.focus({ preventScroll: true });
     });
 
-    catalog.querySelectorAll("[data-save]").forEach((button) => {
-      const id = Number(button.dataset.save);
+    // Переключает только согласованные демонстрационные состояния без сетевых запросов.
+    catalog.addEventListener("programs:demo", (event) => {
+      const state = event.detail?.state;
 
-      // Обновляет состояние кнопки сохранения программы.
-      const update = () => {
-        const on = saved.has(id);
+      if (!["default", "empty", "error"].includes(state)) return;
 
-        button.setAttribute("aria-pressed", String(on));
-        button.setAttribute(
-          "aria-label",
-          on ? "Удалить программу из избранного" : "Добавить программу в избранное",
-        );
-      };
+      demoState = state;
+      currentPage = 1;
 
-      update();
-
-      // Переключает сохранение программы и обновляет список при необходимости.
-      button.addEventListener("click", () => {
-        saved.has(id) ? saved.delete(id) : saved.add(id);
-        storage.write("safu-saved-programs", [...saved]);
-        update();
-
-        if (sort.value === "saved") render();
-      });
+      if (state === "default") {
+        sort.value = "default";
+        readPrograms();
+      } else {
+        render();
+      }
     });
 
-    render();
-  }
+    catalog.addEventListener("programs:pagination-request", publishPagination);
+    readPrograms();
+    catalog.dispatchEvent(new CustomEvent("programs:filters-request"));
+  });
 })();

@@ -1,0 +1,30 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.section--hero {
+  padding-block: 30.5px 137px;
+}
+
+.section--catalog {
+  padding-block: 60px;
+}
+
+.section--catalog-no-results {
+  padding-bottom: 92px;
+}
+
+.section--catalog-patents-no-results {
+  padding-bottom: 88px;
+}
+
+@include breakpoint($bp-992) {
+  .section--hero {
+    padding-block: 32px 40px;
+  }
+
+  .section--catalog,
+  .section--catalog-no-results,
+  .section--catalog-patents-no-results {
+    padding-block: 32px 40px;
+  }
+}

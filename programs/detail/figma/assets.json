@@ -1,0 +1,127 @@
+{
+  "fileKey": "XLteOfi9zisT98tooDoQol",
+  "receivedAt": "2026-12-03",
+  "entries": [
+    {
+      "file": "programs/assets/img/detail/hero/background.png",
+      "contextNode": "16:1901",
+      "constant": "img",
+      "selector": ".program-intro",
+      "method": "Исходная заливка FILL; CSS cover подтверждён сравнением фоновых пикселей с эталоном"
+    },
+    {
+      "file": "programs/assets/img/detail/hero/classroom.png",
+      "contextNode": "16:1901",
+      "constant": "img1",
+      "selector": ".program-hero__photo img",
+      "designNode": "16:1928"
+    },
+    {
+      "file": "programs/assets/img/detail/teachers/profile-crop.png",
+      "designNode": "16:2215",
+      "selector": ".teacher-card__photo",
+      "method": "exportAsync PNG, SCALE 1",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "file": "programs/assets/img/detail/benefits/students.png",
+      "contextNode": "16:2131",
+      "constant": "img1",
+      "designNode": "16:2137",
+      "selector": ".program-benefits__image img"
+    },
+    {
+      "file": "programs/assets/img/detail/admission/chevron.svg",
+      "contextNode": "16:1958",
+      "constant": "imgChevronIcon",
+      "selector": ".program-admission__score img"
+    },
+    {
+      "file": "programs/assets/img/detail/teachers/check.svg",
+      "contextNode": "16:2209",
+      "constant": "imgIconCheck",
+      "selector": ".teacher-card__role img",
+      "width": 14,
+      "height": 14
+    },
+    {
+      "file": "programs/assets/img/detail/materials/arrow-up-right.svg",
+      "contextNode": "16:2347",
+      "constant": "imgArrowUpRight",
+      "selector": ".program-materials__arrow-desktop",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "file": "programs/assets/img/detail/materials/arrow-up-right-small.svg",
+      "contextNode": "16:3191",
+      "constant": "imgArrowUpRight",
+      "selector": ".program-materials__arrow-mobile",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "programs/assets/img/detail/about/file.svg",
+      "contextNode": "16:2990",
+      "constant": "imgFile",
+      "selector": ".program-about__document-icon img",
+      "width": 20,
+      "height": 20
+    },
+    {
+      "file": "programs/assets/img/detail/related/accreditation.svg",
+      "contextNode": "16:2374",
+      "constant": "imgIcon",
+      "selector": ".program-card__accreditation img",
+      "width": 13.2,
+      "height": 13.2
+    },
+    {
+      "file": "programs/assets/img/detail/related/chevron-down.svg",
+      "contextNode": "16:2374",
+      "constant": "imgIconChevronDown",
+      "selector": ".program-card__quota-icon",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "file": "programs/assets/img/detail/contacts/vk.svg",
+      "contextNode": "16:2445",
+      "constant": "imgIconElement",
+      "selector": ".program-contacts__tile--community img",
+      "width": 19,
+      "height": 12
+    },
+    {
+      "file": "programs/assets/img/detail/contacts/max.svg",
+      "contextNode": "16:2445",
+      "constant": "imgIconElement1",
+      "selector": ".program-contacts__tile--community img",
+      "width": 18,
+      "height": 18
+    },
+    {
+      "file": "programs/assets/img/detail/contacts/arrow.svg",
+      "contextNode": "16:2445",
+      "constant": "imgArrowRight",
+      "selector": ".program-contacts__arrow",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "file": "programs/assets/img/detail/contacts/glow.svg",
+      "contextNode": "16:2445",
+      "constant": "imgAuroraGlowLeft",
+      "selector": ".program-contacts::before, .program-contacts::after",
+      "width": 1362,
+      "height": 1362
+    },
+    {
+      "files": "programs/assets/img/detail/backgrounds/*.webp",
+      "sources": "background-exports.json",
+      "selector": ".program-document, .program-admission__more, .program-scores, .program-benefits, .program-contacts",
+      "method": "Матрицы заливок Figma, прозрачность, текстура и отражение; не снимки страницы"
+    }
+  ]
+}
