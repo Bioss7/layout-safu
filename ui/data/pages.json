@@ -1,5 +1,13 @@
 [
   {
+    "id": "scientists",
+    "name": "Каталог ученых САФУ",
+    "url": "/scientists/",
+    "status": "Каталог проверен на 27 ширинах; визуальная сверка 1920/768/390, поиск, фильтры, сортировка и пагинация. 36 локальных демозаписей. Отличия общей оболочки — в замечаниях.",
+    "design": "https://www.figma.com/design/aGu9M5odzkInCNIp1z74Aa/?node-id=926-4448",
+    "remarksReport": "scientists/STYLE-REMARKS.md"
+  },
+  {
     "id": "career-guidance",
     "name": "Профориентация",
     "url": "/career-guidance/",
@@ -218,5 +226,21 @@
     "status": "Реализована; сверены 1920/390, геометрия секций с допуском 1px; проверены 28 ширин, пагинация и переходы каталога. Единый desktop-контент; CTA — ссылки #; ограничения GLASS и общей оболочки.",
     "design": "https://www.figma.com/design/RmpdAzpdydrCq3TrKyzoTD/?node-id=2069-6700",
     "remarksReport": "events/pro-safu/detail/STYLE-REMARKS.md"
+  },
+  {
+    "id": "404",
+    "name": "Страница 404",
+    "url": "/404/",
+    "status": "Сверены 390/768/992/1200/1440/1920 px, проверены 23 ширины, ссылки и клавиатурный фокус. Отличия общего шаблона указаны в замечаниях.",
+    "design": "https://www.figma.com/design/AyN401BgRiXnzZGf7nXE3E/?node-id=1-678",
+    "remarksReport": "404/STYLE-REMARKS.md"
+  },
+  {
+    "id": "web-form",
+    "name": "Заявка на консультацию",
+    "url": "/web-form/",
+    "status": "Реализована; сверены семь макетов 1920px и hover, проверены 8 состояний загрузчика и 28 ширин. Демонстрационная отправка; ограничения общей оболочки в замечаниях.",
+    "design": "https://www.figma.com/design/T0iwbpV4x4p65sAXOLbAwi/?node-id=1-1843",
+    "remarksReport": "web-form/STYLE-REMARKS.md"
   }
 ]

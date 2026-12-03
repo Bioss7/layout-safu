@@ -1,3 +1,4 @@
+// Инициализирует интерактивные блоки главной страницы после загрузки разметки.
 document.addEventListener("DOMContentLoaded", () => {
   // Круг
   const progress = document.querySelector(".pulse-circle__progress");
@@ -17,12 +18,15 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const DURATION = 800;
+
+  // Вычисляет плавное замедление анимации к её завершению.
   const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
 
   let currentProgress = 0;
   let currentAngle = 27;
   let rafId = null;
 
+  // Анимирует заполнение круга и положение указателя.
   function animateCircle(toProgress, toAngle, duration = DURATION) {
     if (rafId !== null) cancelAnimationFrame(rafId);
 
@@ -30,6 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const fromAngle = currentAngle;
     const start = performance.now();
 
+    // Обновляет прогресс и угол указателя на очередном кадре анимации.
     function frame(now) {
       const t = Math.min((now - start) / duration, 1);
       const eased = easeOutCubic(t);
@@ -45,11 +50,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
       rafId = t < 1 ? requestAnimationFrame(frame) : null;
     }
+
     rafId = requestAnimationFrame(frame);
   }
 
   let activeTabKey = null;
 
+  // Переключает вкладку и запускает соответствующую анимацию круга.
   function switchTab(key) {
     if (key === activeTabKey) return;
 
@@ -61,6 +68,7 @@ document.addEventListener("DOMContentLoaded", () => {
     activeTabKey = key;
   }
 
+  // Выделяет выбранную карточку и связанный индикатор.
   function activate(key) {
     if (!TARGETS[key]) return;
 
@@ -77,6 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // круг
     const t = TARGETS[key];
+
     animateCircle(t.progress, t.angle);
 
     // панель
@@ -84,6 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   dots.forEach((dot) => {
+    // Активирует карточку, связанную с выбранной точкой круга.
     dot.addEventListener("click", (e) => {
       e.preventDefault();
       activate(dot.dataset.tab);
@@ -91,6 +101,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   cards.forEach((card) => {
+    // Активирует выбранную карточку и связанный индикатор.
     card.addEventListener("click", (e) => {
       e.preventDefault();
       activate(card.dataset.tab);
@@ -123,8 +134,10 @@ document.addEventListener("DOMContentLoaded", () => {
     </svg>
     `;
 
+  // Выделяет выбранную точку и связанную с ней карточку.
   function setActive(activePoint) {
     const target = activePoint.dataset.target;
+
     if (!target) return;
 
     // Сбрасываем все точки
@@ -137,6 +150,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Полностью заменяем SVG на обычный
       if (dot) dot.outerHTML = dotDefault;
+
       if (yearEl) yearEl.classList.remove("history-timeline__year--active");
     });
 
@@ -146,9 +160,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Полностью заменяем SVG на активный
     const activeDot = activePoint.querySelector(".history-timeline__dot");
+
     if (activeDot) activeDot.outerHTML = dotActive;
 
     const activeYear = activePoint.querySelector(".history-timeline__year");
+
     if (activeYear) activeYear.classList.add("history-timeline__year--active");
 
     // Переключаем карточки
@@ -159,7 +175,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   points.forEach((point) => {
     point.setAttribute("tabindex", "0");
+
     point.addEventListener("click", () => setActive(point));
+
+    // Обрабатывает клавиатурную навигацию и управляющие клавиши.
     point.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();

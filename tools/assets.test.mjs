@@ -53,8 +53,10 @@ test("Ресурсы страниц и общая оболочка собира�
         [
           "assets/css/common.css",
           "assets/js/header.js",
+          "assets/js/header-search.js",
           "assets/js/footer.js",
           "assets/js/cookie-banner.js",
+          "assets/js/back-to-top.js",
         ].includes(name),
     ),
   );
@@ -68,6 +70,7 @@ test("Ресурсы страниц и общая оболочка собира�
     assert.equal((html.match(/<header\b/g) || []).length, 1);
     assert.equal((html.match(/<footer\b/g) || []).length, 1);
     assert.equal((html.match(/assets\/js\/header\.js/g) || []).length, 1);
+    assert.equal((html.match(/assets\/js\/header-search\.js/g) || []).length, 1);
     assert.equal((html.match(/assets\/js\/footer\.js/g) || []).length, 1);
     assert.ok(!html.includes("/src/") && !html.includes("<!-- safu:"));
     const css = await readFile(resolve(dist, `${page}/assets/css/${page}.css`), "utf8");

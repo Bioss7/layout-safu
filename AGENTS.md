@@ -36,7 +36,8 @@
 | HTML, семантика, изображения | [bem-component](.agents/skills/bem-component/SKILL.md) |
 | SCSS, адаптивы, состояния | [scss-architecture](.agents/skills/scss-architecture/SKILL.md) |
 | Контекст Figma, измерения, кэш, экспорт | [figma-mcp](.agents/skills/figma-mcp/SKILL.md) |
-| JS-компоненты и взаимодействия | [javascript](.agents/skills/javascript/SKILL.md) |
+| JavaScript: читаемость, ошибки, компоненты и взаимодействия | [javascript](.agents/skills/javascript/SKILL.md) |
 | Визуальная и функциональная проверка | [interface-review](.agents/skills/interface-review/SKILL.md) |
-| PHP и импорт при явном разрешении | [Правила интеграции](../docs/bitrix-integration.md) |
+| PHP: читаемость и комментарии при разрешённой правке | [Правила PHP](../docs/php.md) |
+| PHP-интеграция и импорт при явном разрешении | [Правила интеграции](../docs/bitrix-integration.md) |
 | Учёт журналов и токенов — только по запросу | [.agents/statistics.md](.agents/statistics.md) |

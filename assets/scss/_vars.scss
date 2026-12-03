@@ -27,7 +27,7 @@ $bp-1200: 1200px;
 $bp-1440: 1440px;
 
 // CSS Custom Properties
-:is(.header, .header-panels, .footer, .cookie-banner) {
+:is(.header, .header-panels, .footer, .cookie-banner, .back-to-top) {
   // fonts
   --font-family: #{$font-family};
   --second-family: #{$second-family};
@@ -49,6 +49,7 @@ $bp-1440: 1440px;
   --main-accent-accent-10: #e6f7fd;
   --main-accent-accent-5: #f2fbfe;
   --main-blue-blue-100: #0b2d4e;
+  --main-blue-bg: #edf4fa;
   --main-blue-blue-90: #234260;
   --main-blue-blue-80: #3c5771;
   --main-blue-blue-70: #546c83;

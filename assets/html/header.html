@@ -126,7 +126,13 @@
           aria-expanded="false"
         >
           <span class="header__menu-btn-text">Меню</span
-          ><img class="header__close-icon" src="/assets/img/header/header-close.svg" alt="" />
+          ><img
+            class="header__close-icon"
+            src="/assets/img/header/menu-toggle-close.svg"
+            width="16"
+            height="16"
+            alt=""
+          />
           <svg
             width="16"
             height="16"
@@ -153,15 +159,23 @@
           >
         </a>
 
-        <nav class="header__nav">
+        <nav class="header__nav" aria-label="Аудитории">
           <ul class="header__nav-list">
-            <li class="header__nav-item"><a class="header__nav-link" href="#">Университет</a></li>
-            <li class="header__nav-item"><a class="header__nav-link" href="#">Наука</a></li>
-            <li class="header__nav-item"><a class="header__nav-link" href="#">Образование</a></li>
             <li class="header__nav-item">
-              <a class="header__nav-link" href="#">Студенческая жизнь</a>
+              <a class="header__nav-link" href="/abiturient/">Абитуриенту</a>
             </li>
-            <li class="header__nav-item"><a class="header__nav-link" href="#">Новости</a></li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="/career-guidance/">Школьнику</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="/students/">Студенту</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="/partners/">Партнеру</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="/international/">International</a>
+            </li>
           </ul>
         </nav>
       </div>
@@ -177,7 +191,7 @@
         type="button"
         aria-label="Закрыть меню"
       >
-        <span class="header-panels__menu-close-icon" aria-hidden="true"></span>
+        <img src="/assets/img/header/menu-close.svg" width="20" height="20" alt="" />
       </button>
       <h2 class="header-panels__menu-heading">Меню сайта</h2>
       <nav class="header-panels__menu-list" aria-label="Разделы сайта">
@@ -190,8 +204,16 @@
             aria-expanded="false"
           >
             Филиалы<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
@@ -210,15 +232,23 @@
         </div>
         <div class="header-panels__menu-item">
           <button
-            class="js-header-section header-panels__section-btn header-panels__section-btn--active"
+            class="js-header-section header-panels__section-btn header-panels__section-btn--first header-panels__section-btn--active"
             type="button"
             data-header-section="university"
             aria-controls="header-university"
             aria-expanded="true"
           >
             Университет<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
@@ -227,8 +257,15 @@
             id="header-university"
             data-header-submenu="university"
           >
-            <h3 class="header-panels__submenu-title">Университет</h3>
-            <ul class="header-panels__submenu-list">
+            <h3 class="header-panels__submenu-title">
+              <a class="header-panels__submenu-heading-link" href="#"
+                >Университет<span
+                  class="header-panels__submenu-heading-icon"
+                  aria-hidden="true"
+                ></span
+              ></a>
+            </h3>
+            <ul class="header-panels__submenu-list header-panels__submenu-list--desktop">
               <li>
                 <a class="header-panels__submenu-link" href="#"
                   >О САФУ: миссия и история<span
@@ -239,6 +276,65 @@
               </li>
               <li>
                 <a class="header-panels__submenu-link" href="#"
+                  >Руководство<span class="header-panels__submenu-icon" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >Структура университета<span
+                    class="header-panels__submenu-icon"
+                    aria-hidden="true"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >Программа развития САФУ / Стратегический технологический проект<span
+                    class="header-panels__submenu-icon"
+                    aria-hidden="true"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >Документы<span class="header-panels__submenu-icon" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >Сведения об образовательной организации<span
+                    class="header-panels__submenu-icon"
+                    aria-hidden="true"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >Контакты и справочная информация<span
+                    class="header-panels__submenu-icon"
+                    aria-hidden="true"
+                  ></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="header-panels__submenu-list header-panels__submenu-list--mobile">
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >Университет<span class="header-panels__submenu-icon" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a class="header-panels__submenu-link" href="#"
+                  >О САФУ: миссия и история<span
+                    class="header-panels__submenu-icon"
+                    aria-hidden="true"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="header-panels__submenu-link header-panels__submenu-link--multiline"
+                  href="#"
                   >Стратегический технологический проект<span
                     class="header-panels__submenu-icon"
                     aria-hidden="true"
@@ -283,8 +379,16 @@
             aria-expanded="false"
           >
             Наука<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
@@ -294,7 +398,11 @@
             data-header-submenu="science"
             hidden
           >
-            <h3 class="header-panels__submenu-title">Наука</h3>
+            <h3 class="header-panels__submenu-title">
+              <a class="header-panels__submenu-heading-link" href="#"
+                >Наука<span class="header-panels__submenu-heading-icon" aria-hidden="true"></span
+              ></a>
+            </h3>
             <ul class="header-panels__submenu-list">
               <li>
                 <a class="header-panels__submenu-link" href="#"
@@ -356,8 +464,16 @@
             aria-expanded="false"
           >
             Образование<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
@@ -367,7 +483,14 @@
             data-header-submenu="education"
             hidden
           >
-            <h3 class="header-panels__submenu-title">Образование</h3>
+            <h3 class="header-panels__submenu-title">
+              <a class="header-panels__submenu-heading-link" href="#"
+                >Образование<span
+                  class="header-panels__submenu-heading-icon"
+                  aria-hidden="true"
+                ></span
+              ></a>
+            </h3>
             <ul class="header-panels__submenu-list">
               <li>
                 <a class="header-panels__submenu-link" href="#"
@@ -422,14 +545,29 @@
             aria-controls="header-life"
             aria-expanded="false"
           >
-            Жизнь САФУ<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+            Студенческая жизнь<img
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
           <div class="header-panels__submenu" id="header-life" data-header-submenu="life" hidden>
-            <h3 class="header-panels__submenu-title">Жизнь САФУ</h3>
+            <h3 class="header-panels__submenu-title">
+              <a class="header-panels__submenu-heading-link" href="#"
+                >Студенческая жизнь<span
+                  class="header-panels__submenu-heading-icon"
+                  aria-hidden="true"
+                ></span
+              ></a>
+            </h3>
             <ul class="header-panels__submenu-list">
               <li>
                 <a class="header-panels__submenu-link" href="#"
@@ -482,8 +620,16 @@
             aria-expanded="false"
           >
             International<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
@@ -493,7 +639,14 @@
             data-header-submenu="international"
             hidden
           >
-            <h3 class="header-panels__submenu-title">International</h3>
+            <h3 class="header-panels__submenu-title">
+              <a class="header-panels__submenu-heading-link" href="#"
+                >International<span
+                  class="header-panels__submenu-heading-icon"
+                  aria-hidden="true"
+                ></span
+              ></a>
+            </h3>
             <ul class="header-panels__submenu-list">
               <li>
                 <a class="header-panels__submenu-link" href="#"
@@ -555,8 +708,16 @@
             aria-expanded="false"
           >
             САФУ для всех<img
-              class="header-panels__section-arrow"
-              src="/assets/img/header/header-chevron-down.svg"
+              class="header-panels__section-arrow header-panels__section-arrow--collapsed"
+              src="/assets/img/header/menu-down.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><img
+              class="header-panels__section-arrow header-panels__section-arrow--expanded"
+              src="/assets/img/header/menu-up.svg"
+              width="24"
+              height="24"
               alt=""
             />
           </button>
@@ -566,7 +727,14 @@
             data-header-submenu="forall"
             hidden
           >
-            <h3 class="header-panels__submenu-title">САФУ для всех</h3>
+            <h3 class="header-panels__submenu-title">
+              <a class="header-panels__submenu-heading-link" href="#"
+                >САФУ для всех<span
+                  class="header-panels__submenu-heading-icon"
+                  aria-hidden="true"
+                ></span
+              ></a>
+            </h3>
             <ul class="header-panels__submenu-list">
               <li>
                 <a class="header-panels__submenu-link" href="#"
@@ -604,27 +772,44 @@
       </nav>
     </div>
   </div>
-  <div
+  <section
     class="js-header-panel header-panels__search"
     id="header-search"
     data-header-panel="search"
+    aria-labelledby="header-search-title"
     aria-busy="false"
     hidden
   >
     <div class="container">
       <div class="header-panels__search-header">
-        <h2 class="header-panels__search-title">Поиск</h2>
+        <h2 class="header-panels__search-title" id="header-search-title">
+          <span class="header-panels__search-label">Поиск</span
+          ><span class="header-panels__search-label header-panels__search-label--expanded"
+            >Поиск по сайту</span
+          >
+        </h2>
         <button
           class="js-header-close header-panels__search-close"
           type="button"
           aria-label="Закрыть поиск"
         >
-          <span class="header-panels__search-close-icon" aria-hidden="true"></span>
+          <img src="/assets/img/header/search-close.svg" width="20" height="20" alt="" />
         </button>
       </div>
-      <form data-header-search-form role="search" aria-label="Поиск по сайту">
-        <div class="search-input">
-          <img class="search-input__icon" src="/assets/img/header/header-search.svg" alt="" />
+      <form
+        class="js-header-search-form header-panels__search-form"
+        data-header-search-form
+        role="search"
+        aria-label="Поиск по сайту"
+      >
+        <div class="search-input search-input--header">
+          <img
+            class="search-input__icon"
+            src="/assets/img/header/search-icon.svg"
+            width="24"
+            height="24"
+            alt=""
+          />
           <input
             class="js-header-query search-input__field"
             data-header-query
@@ -642,48 +827,415 @@
             type="button"
             aria-label="Очистить поиск"
           >
-            <img src="/assets/img/header/header-clear.svg" alt="" />
+            <img
+              class="search-input__clear-icon search-input__clear-icon--desktop"
+              src="/assets/img/header/search-clear.svg"
+              width="24"
+              height="24"
+              alt=""
+            />
+            <img
+              class="search-input__clear-icon search-input__clear-icon--mobile"
+              src="/assets/img/header/search-clear-mobile.svg"
+              width="20"
+              height="20"
+              alt=""
+            />
           </button>
         </div>
+        <button class="js-header-search-submit header-panels__search-submit" type="submit">
+          Найти
+        </button>
       </form>
-      <p
-        class="js-header-search-count header-panels__search-count"
-        id="header-search-count"
-        data-header-search-count
-        role="status"
-        aria-live="polite"
-        aria-atomic="true"
-      ></p>
-      <div class="header-panels__search-results" id="header-search-results">
-        <a class="js-header-result header-panels__result" data-header-result href="#"
-          ><span class="header-panels__result-title">Поступление 2027</span
-          ><span class="header-panels__result-text"
-            >Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!</span
-          ></a
-        >
-        <a class="js-header-result header-panels__result" data-header-result href="#"
-          ><span class="header-panels__result-title">Поступление 2027</span
-          ><span class="header-panels__result-text"
-            >Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!</span
-          ></a
-        >
-        <a class="js-header-result header-panels__result" data-header-result href="#"
-          ><span class="header-panels__result-title">Поступление 2027</span
-          ><span class="header-panels__result-text"
-            >Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!</span
-          ></a
-        >
-        <a class="js-header-result header-panels__result" data-header-result href="#"
-          ><span class="header-panels__result-title">Поступление 2027</span
-          ><span class="header-panels__result-text"
-            >Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!</span
-          ></a
-        >
+      <div class="header-panels__search-body" hidden>
+        <div class="header-panels__search-toolbar">
+          <p
+            class="js-header-search-count header-panels__search-count"
+            id="header-search-count"
+            data-header-search-count
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          ></p>
+          <div class="filters__sort filters__sort--search js-search-sort">
+            <button
+              class="js-sort-trigger filters__sort-trigger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="header-search-sort"
+            >
+              <span class="js-sort-label">Сортировка</span
+              ><img src="/assets/img/header/search-sort.svg" width="16" height="16" alt="" />
+            </button>
+            <div
+              class="js-sort-menu filters__sort-menu"
+              id="header-search-sort"
+              role="group"
+              aria-label="Сортировка результатов"
+              hidden
+            >
+              <button
+                class="js-sort-option filters__sort-option"
+                type="button"
+                data-search-sort="relevance"
+                aria-pressed="true"
+              >
+                По релевантности
+              </button>
+              <button
+                class="js-sort-option filters__sort-option"
+                type="button"
+                data-search-sort="date"
+                aria-pressed="false"
+              >
+                Сначала новые
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="header-panels__search-results" id="header-search-results">
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title"
+                >В ВШППиФК прошел конкурс рисунков на тему «Спорт — ДА! Наркотики — НЕТ!»</span
+              ><span class="header-panels__result-text"
+                >С 26 ноября по 1 декабря 2026 года в высшей школе педагогики, психологии и
+                физической культуры проходил конкурс рисунков на тему «Спорт — ДА! Наркотики —
+                НЕТ!». С 26 ноября по 1 декабря 2026 года в высшей школе педагогики, психологии и
+                физической культуры проходил конкурс рисунков на тему «Спорт ...</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Изменен</span><time datetime="2026-12-12">12.12.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title">Образования</span
+              ><span class="header-panels__result-text"
+                >... программы; Основы профориентологии и самоопределения; Тренинг
+                профессионально-важных качеств педагога-психолога; Здоровьесберегающие технологии в
+                образовании и семейном воспитании; Педагогическая конфликтология; Психологическая
+                готовность ребенка к школе; Обучение и воспитание одаренных детей. Учебная практика,
+                практикум по курсу психология детей и подростков; Учебная практика,
+                научно-исследовательская работа (получение первичных навыков
+                научно-исследовательской работы); Производственная практика,...</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-12-02">02.12.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Филиал САФУ в г. Северодвинске</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb"
+                    >Сведения об образовательной организации</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Образование</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title"
+                >Студенты САФУ узнали о карьерных возможностях в проекте «Сахалин-1»</span
+              ><span class="header-panels__result-text"
+                >... конкурс СНО и СНК «Сияние» — праздник студенческой науки, объединяющий
+                активистов, поддерживающий смелые идеи и дающий научным сообществам университета
+                возможность обменяться опытом. Студенты, входящие в состав студенческого научного
+                общества высшей школы педагогики, психологии и физической культуры — Варлачева
+                Елена, Каштанов Игорь, Корельская Ксения, Шумова Екатерина — достойно представили
+                результаты и итоги своей работы в 2026 году и заняли в конкурсе почетное третье
+                место. Поздравляем команду ...</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-12-01">01.12.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title"
+                >«Чистота и порядок»: Российские студенческие отряды провели субботник для школы
+                № 17</span
+              ><span class="header-panels__result-text"
+                >30 ноября участники студенческих отрядов Архангельской области провели субботник в
+                кабинете русского и литературы школы № 17. 30 ноября участники студенческих отрядов
+                Архангельской области провели субботник в кабинете русского и литературы школы № 17.
+                В ходе уборки была проделана большая и кропотливая работа. Организаторы тщательно
+                протёрли все полки от пыли, ...</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-12-01">01.12.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title"
+                >Высшая школа педагогики, психологии и физической культуры</span
+              ><span class="header-panels__result-text"
+                >Школа объединяет образовательные программы, научную работу и студенческие
+                проекты.</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-11-30">30.11.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title">Школа будущего абитуриента</span
+              ><span class="header-panels__result-text"
+                >Подготовка к поступлению, знакомство с университетом и встречи с
+                преподавателями.</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-12-03">03.12.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title">Научная школа САФУ</span
+              ><span class="header-panels__result-text"
+                >Исследовательские проекты и встречи молодых ученых. Научная школа приглашает
+                студентов к участию.</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-11-29">29.11.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="школа"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title">Зимняя школа для студентов</span
+              ><span class="header-panels__result-text"
+                >Образовательные встречи, практические занятия и новые проекты.</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-11-28">28.11.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+          <a
+            class="js-header-result header-panels__result"
+            data-header-result
+            data-search-keywords="поступление"
+            href="#"
+            hidden
+          >
+            <span class="header-panels__result-content"
+              ><span class="header-panels__result-title">Поступление 2027</span
+              ><span class="header-panels__result-text"
+                >Прием заявок на 2027 год открыт — начните свой путь к успеху уже сегодня!</span
+              ></span
+            >
+            <span class="header-panels__result-meta"
+              ><span class="header-panels__result-date"
+                ><span>Дата</span><time datetime="2026-12-02">02.12.2026</time></span
+              >
+              <span class="header-panels__result-path"
+                ><span>Путь:</span
+                ><span class="header-panels__result-crumbs"
+                  ><span class="header-panels__result-crumb header-panels__result-crumb--root"
+                    >Северный (Арктический) федеральный университет имени М.В. Ломоносова</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Жизнь САФУ</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Пресс-центр</span
+                  ><span aria-hidden="true">/</span
+                  ><span class="header-panels__result-crumb">Новости университета</span></span
+                ></span
+              ></span
+            ></a
+          >
+        </div>
+        <div class="header-panels__search-empty" hidden>
+          <h3 class="header-panels__search-empty-title">
+            <span>Ничего не найдено</span><span class="js-search-empty-query"></span>
+          </h3>
+          <p class="header-panels__search-empty-text">Попробуйте изменить запрос</p>
+        </div>
       </div>
-      <div class="header-panels__search-empty">
-        <p class="header-panels__search-empty-title">Ничего не найдено</p>
-        <p class="header-panels__search-empty-text">Попробуйте изменить запрос</p>
-      </div>
+      <nav class="pagination pagination--search" aria-label="Страницы результатов поиска" hidden>
+        <button
+          class="js-search-previous pagination__arrow pagination__arrow--previous"
+          type="button"
+          aria-label="Предыдущая страница"
+        >
+          <img src="/assets/img/header/search-chevron.svg" width="24" height="24" alt="" />
+        </button>
+        <div class="js-search-pages pagination__pages"></div>
+        <button
+          class="js-search-next pagination__arrow"
+          type="button"
+          aria-label="Следующая страница"
+        >
+          <img src="/assets/img/header/search-chevron.svg" width="24" height="24" alt="" />
+        </button>
+      </nav>
     </div>
-  </div>
+  </section>
 </div>
+<script defer src="/assets/js/header-search.js"></script>

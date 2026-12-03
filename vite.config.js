@@ -18,6 +18,8 @@ export default defineConfig({
       input: {
         index: resolve("index.html"),
         about: resolve("about/index.html"),
+        404: resolve("404/index.html"),
+        "web-form": resolve("web-form/index.html"),
         programs: resolve("programs/index.html"),
         abiturient: resolve("abiturient/index.html"),
         students: resolve("students/index.html"),
@@ -28,6 +30,7 @@ export default defineConfig({
         "questions-and-answers": resolve("questions-and-answers/index.html"),
         science: resolve("science/index.html"),
         "science-events": resolve("science-events/index.html"),
+        scientists: resolve("scientists/index.html"),
         "science-services": resolve("science-services/index.html"),
         "science-services-detail": resolve("science-services/detail/index.html"),
         "css-science-services-detail": resolve(
@@ -66,6 +69,8 @@ export default defineConfig({
           [
             "main",
             "about",
+            "404",
+            "web-form",
             "programs",
             "abiturient",
             "students",
@@ -76,6 +81,7 @@ export default defineConfig({
             "questions-and-answers",
             "science",
             "science-events",
+            "scientists",
             "science-services",
             "events",
             "international",

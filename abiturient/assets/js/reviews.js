@@ -1,8 +1,13 @@
+// Настраивает слайдер отзывов в изолированной области видимости.
 (() => {
+  // Инициализирует слайдер отзывов и его адаптивное поведение.
   function initReviews() {
     const root = document.querySelector(".js-reviews");
+
     if (!root || root.dataset.reviewsInitialized) return;
+
     root.dataset.reviewsInitialized = "true";
+
     const viewport = root.querySelector(".js-reviews-viewport");
     const cards = [...viewport.querySelectorAll(".review-card")];
     const dots = root.querySelector(".js-reviews-dots");
@@ -12,16 +17,20 @@
     const queries = [1200, 992, 768, 390].map((width) =>
       window.matchMedia(`(max-width: ${width}px)`),
     );
+
     let swiper;
     let groupSize = 4;
     let maxDots = 5;
 
+    // Определяет слайд, соответствующий выбранному индикатору.
     function targetSlide(index, slideCount) {
       return slideCount <= maxDots ? index : Math.round((index * (slideCount - 1)) / (maxDots - 1));
     }
 
+    // Обновляет активный индикатор слайдера.
     function updateDots() {
       if (!swiper) return;
+
       const count = swiper.snapGrid.length;
       const active =
         count <= maxDots
@@ -29,9 +38,11 @@
           : Math.round((swiper.snapIndex * (maxDots - 1)) / (count - 1));
       const dotCount = Math.min(maxDots, count);
       const displayActive = (active + Math.floor(dotCount / 2)) % dotCount;
+
       dots.querySelectorAll(".js-review-dot").forEach((dot, index) => {
         const logicalIndex = (index + dotCount - Math.floor(dotCount / 2)) % dotCount;
         const slideIndex = targetSlide(logicalIndex, count);
+
         dot.dataset.reviewSlide = String(slideIndex);
         dot.setAttribute("aria-label", `Слайд ${slideIndex + 1}`);
         dot.classList.toggle("slider-dots__dot--active", index === displayActive);
@@ -43,25 +54,32 @@
       });
     }
 
+    // Пересобирает группы слайдов при изменении ширины экрана.
     function regroup() {
       // Сохраняем первую видимую карточку при изменении числа колонок.
       const firstCard = (swiper?.realIndex || 0) * groupSize;
+
       swiper?.destroy(true, true);
       swiper = undefined;
       groupSize = queries[2].matches ? 1 : queries[1].matches ? 2 : queries[0].matches ? 3 : 4;
       maxDots = 5;
       viewport.replaceChildren();
+
       for (let index = 0; index < cards.length; index += groupSize) {
         const slide = document.createElement("div");
         slide.className = "reviews-slider__slide swiper-slide";
+
         const group = document.createElement("div");
         group.className = "reviews-slider__group";
         group.append(...cards.slice(index, index + groupSize));
         slide.append(group);
         viewport.append(slide);
       }
+
       dots.replaceChildren();
+
       const slideCount = Math.ceil(cards.length / groupSize);
+
       swiper = new Swiper(root, {
         slidesPerView: queries[2].matches ? "auto" : 1,
         // Зазор совпадает с местом под тень в reviews.scss: соседний слайд её не перекрывает.
@@ -73,25 +91,33 @@
         a11y: { enabled: true },
         on: { snapIndexChange: updateDots },
       });
+
       const dotCount = Math.min(maxDots, swiper.snapGrid.length);
+
       for (let index = 0; index < dotCount; index += 1) {
         const item = document.createElement("li");
         const dot = document.createElement("button");
         dot.type = "button";
         dot.className = "slider-dots__dot js-review-dot";
-        // The first slide is the center item in Figma; neighboring items wrap like rewind.
+
+        // Первый слайд соответствует центральной карточке в Figma; соседние элементы циклически переходят через границу списка.
         dot.addEventListener("click", () => swiper.slideTo(Number(dot.dataset.reviewSlide)));
+
         item.append(dot);
         dots.append(item);
       }
+
       updateDots();
       pagination.hidden = swiper.snapGrid.length <= 1;
       root.classList.toggle("reviews-slider--static", pagination.hidden);
     }
 
     previous.addEventListener("click", () => swiper.slidePrev());
+
     next.addEventListener("click", () => swiper.slideNext());
+
     queries.forEach((query) => query.addEventListener("change", regroup));
+
     regroup();
   }
 

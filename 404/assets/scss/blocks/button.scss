@@ -1,0 +1,80 @@
+@use "../vars" as *;
+@use "../../../../assets/scss/mixins" as *;
+
+.button {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 24px;
+  border-radius: 4px;
+  font-family: $second-family;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 300ms ease-in-out;
+
+  img {
+    flex: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--main-blue-blue-100);
+    outline-offset: 3px;
+  }
+}
+
+.button__text {
+  position: relative;
+  top: 3px;
+  white-space: nowrap;
+}
+
+.button--webmaster {
+  flex: 0 0 auto;
+  width: 400px;
+  max-width: 100%;
+  color: var(--main-white-white-100);
+  background-color: var(--main-blue-blue-100);
+
+  &:hover {
+    background-color: var(--main-accent-accent-100);
+  }
+
+  &:active {
+    background-color: var(--main-blue-blue-90);
+  }
+}
+
+@include breakpoint($bp-1440) {
+  .button--webmaster {
+    line-height: 20px;
+  }
+}
+
+@include breakpoint($bp-768) {
+  .button--webmaster {
+    line-height: 22px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .button__text {
+    white-space: normal;
+  }
+
+  .button--webmaster {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

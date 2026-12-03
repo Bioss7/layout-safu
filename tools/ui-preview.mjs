@@ -3,8 +3,11 @@ import { resolve } from "node:path";
 import { collectRemarks } from "./project-data.mjs";
 export { collectRemarks } from "./project-data.mjs";
 import { collectStatistics, privateDirectory } from "./ai-statistics.mjs";
+import { collectPageDates } from "./ui-page-dates.mjs";
 
 export function uiPreview() {
+  let projectRoot;
+
   function install(server) {
     server.middlewares.use(async (request, response, next) => {
       const path = request.url?.split("?")[0];
@@ -54,5 +57,29 @@ export function uiPreview() {
       }
     });
   }
-  return { name: "local-ui-report", configureServer: install, configurePreviewServer: install };
+  return {
+    name: "local-ui-report",
+    configResolved(config) {
+      projectRoot = config.root;
+    },
+    resolveId(id) {
+      if (id === "virtual:ui-pages") return "\0virtual:ui-pages";
+    },
+    async load(id) {
+      if (id !== "\0virtual:ui-pages") return;
+
+      const registry = resolve(projectRoot, "ui/data/pages.json");
+      const pages = JSON.parse(await readFile(registry, "utf8"));
+
+      this.addWatchFile(registry);
+
+      for (const page of pages) {
+        this.addWatchFile(resolve(projectRoot, `${page.url.slice(1)}index.html`));
+      }
+
+      return `export default ${JSON.stringify(await collectPageDates(projectRoot, pages))};`;
+    },
+    configureServer: install,
+    configurePreviewServer: install,
+  };
 }

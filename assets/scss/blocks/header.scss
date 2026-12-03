@@ -35,14 +35,16 @@
 .header__separator {
   display: inline-block;
   width: 0;
-  height: 20px;
+  height: 23px;
   flex-shrink: 0;
 
   &::before {
     content: "";
     display: block;
-    width: 1.5px;
-    height: 100%;
+    width: 2px;
+    height: calc(100% + 2px);
+    border-radius: 1px;
+    transform: translate(-1px, -1px);
     background-color: var(--main-blue-blue-30);
   }
 }
@@ -60,7 +62,7 @@
   font-weight: 500;
   font-size: 16px;
   line-height: 150%;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   text-align: center;
   color: var(--main-blue-blue-100);
 
@@ -91,7 +93,7 @@
 
   &--lang {
     justify-content: center;
-    width: 80px;
+    width: 79px;
     padding: 11px 14px;
   }
 }
@@ -182,7 +184,7 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  width: 108px;
+  width: 105px;
   height: 46px;
   padding: 11px 14px;
   background: var(--main-blue-blue-100);
@@ -192,7 +194,7 @@
   font-weight: 500;
   font-size: 16px;
   line-height: 150%;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   text-align: center;
   color: var(--main-white-white-100);
   cursor: pointer;
@@ -213,15 +215,15 @@
 
 .header__bottom {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
-  padding: 0;
+  padding: 8px 0 0;
   min-height: 58px;
 }
 
 .header__logo {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-end;
   gap: 16px;
   flex-shrink: 0;
   color: var(--main-blue-blue-100);
@@ -255,7 +257,7 @@
 .header__nav-list {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 40px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -270,7 +272,7 @@
   font-weight: 500;
   font-size: 16px;
   line-height: 150%;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   text-align: center;
   color: var(--main-blue-blue-100);
   text-decoration: none;
@@ -278,6 +280,44 @@
   &:hover {
     color: var(--main-accent-accent-100);
   }
+}
+
+// Открытые панели сохраняют геометрию собственных макетов.
+.header--open .header__separator,
+.header--search-open .header__separator {
+  height: 20px;
+
+  &::before {
+    width: 1.5px;
+    height: 100%;
+    border-radius: 0;
+    transform: none;
+  }
+}
+
+.header--open .header__control,
+.header--search-open .header__control,
+.header--search-open .header__menu-btn {
+  letter-spacing: 0.06em;
+}
+
+.header--open .header__control--lang,
+.header--search-open .header__control--lang {
+  width: 80px;
+}
+
+.header--search-open .header__menu-btn {
+  width: 108px;
+}
+
+.header--open .header__logo,
+.header--search-open .header__logo {
+  align-items: center;
+}
+
+.header--search-open .header__bottom {
+  align-items: center;
+  padding: 0;
 }
 
 .header--open {
@@ -294,16 +334,11 @@
 }
 
 .header--menu-open {
-  background-color: transparent;
-  box-shadow: none;
+  background-color: var(--main-white-white-700-opacity);
 }
 
 .header--menu-open .header__inner {
-  padding-top: 44px;
-
-  @include breakpoint($bp-1440) {
-    padding-top: 60px;
-  }
+  padding-top: 60px;
 
   @include breakpoint($bp-768) {
     padding-top: 50px;
@@ -311,6 +346,7 @@
 }
 
 .header--open .header__bottom {
+  padding: 0;
   min-height: 58px;
   align-items: flex-end;
 }
@@ -343,7 +379,14 @@
 }
 
 .header--menu-open .header__close-icon {
-  display: block;
+  display: none;
+}
+
+.header--menu-open .header__menu-btn {
+  width: auto;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
 }
 
 .header__dropdown--open .header__dropdown-list {
@@ -375,13 +418,40 @@ html.page--header-open body > footer {
   display: none;
 }
 
-@include breakpoint($bp-1440) {
-  .header__nav-list {
-    gap: 28px;
-  }
-}
-
 @include breakpoint($bp-1200) {
+  .header__separator {
+    height: 20px;
+
+    &::before {
+      width: 1.5px;
+      height: 100%;
+      border-radius: 0;
+      transform: none;
+    }
+  }
+
+  .header__control,
+  .header__menu-btn {
+    letter-spacing: 0.06em;
+  }
+
+  .header__control--lang {
+    width: 80px;
+  }
+
+  .header__menu-btn {
+    width: 108px;
+  }
+
+  .header__bottom {
+    align-items: center;
+    padding: 0;
+  }
+
+  .header__logo {
+    align-items: center;
+  }
+
   .header__nav-list {
     display: none;
   }
@@ -468,7 +538,8 @@ html.page--header-open body > footer {
     padding-inline: 12px;
   }
 
-  .header__menu-btn {
+  .header__menu-btn,
+  .header--search-open .header__menu-btn {
     width: 44px;
     height: 44px;
     justify-content: center;
@@ -476,6 +547,10 @@ html.page--header-open body > footer {
 
   .header__menu-btn-text {
     display: none;
+  }
+
+  .header--menu-open .header__close-icon {
+    display: block;
   }
 }
 

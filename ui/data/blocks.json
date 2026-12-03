@@ -17,10 +17,204 @@
     "events-university-day",
     "events-open-day",
     "events-pro-safu",
-    "events-pro-safu-detail"
+    "events-pro-safu-detail",
+    "404",
+    "web-form"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
+    {
+      "id": "hero",
+      "name": "Первый экран",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Первый экран",
+      "files": ["scientists/index.html", "scientists/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "hero",
+        "files": ["science-services/index.html", "science-services/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Хлебные крошки",
+      "files": ["scientists/index.html", "scientists/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "breadcrumbs",
+        "files": [
+          "science-services/index.html",
+          "science-services/assets/scss/blocks/breadcrumbs.scss"
+        ]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Каталог ученых",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Каталог ученых",
+      "files": [
+        "scientists/index.html",
+        "scientists/assets/scss/blocks/catalog.scss",
+        "scientists/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "catalog",
+        "files": ["science-services/index.html", "science-services/assets/scss/blocks/catalog.scss"]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Фильтры",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Фильтры",
+      "files": [
+        "scientists/index.html",
+        "scientists/assets/scss/blocks/filters.scss",
+        "scientists/assets/js/filters.js"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "filters",
+        "files": ["science-services/index.html", "science-services/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Селект",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Селект",
+      "files": [
+        "scientists/index.html",
+        "scientists/assets/scss/blocks/topic-select.scss",
+        "scientists/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "topic-select",
+        "files": [
+          "science-services/index.html",
+          "science-services/assets/scss/blocks/topic-select.scss"
+        ]
+      }
+    },
+    {
+      "id": "person-card",
+      "name": "Карточка ученого",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Карточка ученого",
+      "files": ["scientists/index.html", "scientists/assets/scss/blocks/person-card.scss"],
+      "reuseSource": {
+        "page": "science",
+        "id": "person-card",
+        "files": ["science/index.html", "science/assets/scss/blocks/person-card.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Кнопки",
+      "files": ["scientists/index.html", "scientists/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "button",
+        "files": ["science-services/index.html", "science-services/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Пагинация",
+      "files": [
+        "scientists/index.html",
+        "scientists/assets/scss/blocks/pagination.scss",
+        "scientists/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "pagination",
+        "files": [
+          "science-services/index.html",
+          "science-services/assets/scss/blocks/pagination.scss"
+        ]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки состояний",
+      "origin": "existing",
+      "page": "scientists",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "scientists-figma-926-4448",
+      "purpose": "Меню проверки состояний",
+      "files": [
+        "scientists/index.html",
+        "scientists/assets/scss/blocks/demo-menu.scss",
+        "scientists/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "demo-menu",
+        "files": [
+          "science-services/index.html",
+          "science-services/assets/scss/blocks/demo-menu.scss"
+        ]
+      }
+    },
+    {
+      "id": "back-to-top",
+      "name": "Вернуться вверх",
+      "origin": "new",
+      "page": "main",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "back-to-top-figma-2729-16581",
+      "purpose": "Общая кнопка публичных страниц со второго экрана с остановкой над всем подвалом",
+      "files": [
+        "assets/html/back-to-top.html",
+        "assets/scss/blocks/back-to-top.scss",
+        "assets/js/back-to-top.js"
+      ],
+      "reuseSource": null
+    },
     {
       "id": "school-hero",
       "name": "Первый экран профориентации",
@@ -4356,6 +4550,271 @@
         "id": "catalog",
         "files": ["events/pro-safu/index.html", "events/pro-safu/assets/scss/blocks/catalog.scss"]
       }
+    },
+    {
+      "id": "error-hero",
+      "name": "Сообщение об ошибке",
+      "origin": "new",
+      "page": "404",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "404-figma-1-678",
+      "purpose": "Иллюстрация и пояснение для отсутствующей страницы.",
+      "files": ["404/index.html", "404/assets/scss/blocks/error-hero.scss"]
+    },
+    {
+      "id": "quick-links",
+      "name": "Быстрые переходы",
+      "origin": "new",
+      "page": "404",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "404-figma-1-678",
+      "purpose": "Ссылки на основные разделы САФУ.",
+      "files": ["404/index.html", "404/assets/scss/blocks/quick-links.scss"]
+    },
+    {
+      "id": "webmaster-help",
+      "name": "Помощь веб-мастера",
+      "origin": "new",
+      "page": "404",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "404-figma-1-678",
+      "purpose": "Обращение по поводу недоступной страницы.",
+      "files": ["404/index.html", "404/assets/scss/blocks/webmaster-help.scss"]
+    },
+    {
+      "id": "button",
+      "name": "Кнопка веб-мастера",
+      "origin": "existing",
+      "page": "404",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "404-figma-1-678",
+      "purpose": "Адаптация основной кнопки для почтовой ссылки.",
+      "files": ["404/index.html", "404/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "id": "button",
+        "page": "events-overview-tour",
+        "files": [
+          "events/overview-tour/index.html",
+          "events/overview-tour/assets/scss/blocks/button.scss"
+        ]
+      }
+    },
+    {
+      "id": "header-search",
+      "name": "Общий поиск по сайту",
+      "origin": "existing",
+      "page": "main",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "header-search-02122026",
+      "purpose": "Компактная форма и полноразмерная выдача на текущем URL; локальные демонстрационные данные, сортировка, четыре записи на страницу, доступный общий подвал.",
+      "files": [
+        "assets/html/header.html",
+        "assets/js/header-search.js",
+        "assets/js/header.js",
+        "assets/scss/blocks/header-search.scss"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "header-panels",
+        "files": [
+          "assets/html/header.html",
+          "assets/js/header.js",
+          "assets/scss/blocks/header-panels.scss"
+        ]
+      }
+    },
+    {
+      "id": "pagination-search",
+      "name": "Пагинация общего поиска",
+      "origin": "existing",
+      "page": "main",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "header-search-02122026",
+      "purpose": "Модификатор pagination--search с вычисляемым числом страниц и состояниями стрелок.",
+      "files": [
+        "assets/html/header.html",
+        "assets/js/header-search.js",
+        "assets/scss/blocks/header-search.scss"
+      ],
+      "reuseSource": {
+        "page": "questions-and-answers",
+        "id": "pagination",
+        "files": [
+          "questions-and-answers/assets/scss/blocks/pagination.scss",
+          "questions-and-answers/assets/js/pagination.js"
+        ]
+      }
+    },
+    {
+      "id": "header-menu",
+      "name": "Общее меню сайта",
+      "origin": "existing",
+      "page": "main",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "header-menu-2711-18458",
+      "purpose": "Обновление двухколоночного меню и мобильного аккордеона по Figma; отдельный состав ссылок университета для 1920 и 390 px.",
+      "files": [
+        "assets/html/header.html",
+        "assets/scss/blocks/header-panels.scss",
+        "assets/scss/blocks/header.scss",
+        "assets/js/header.js"
+      ],
+      "reuseSource": {
+        "page": "abiturient",
+        "id": "header-panels",
+        "files": [
+          "assets/html/header.html",
+          "assets/scss/blocks/header-panels.scss",
+          "assets/js/header.js"
+        ]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Хлебные крошки",
+      "files": ["web-form/index.html", "web-form/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "breadcrumbs",
+        "files": ["events/index.html"]
+      }
+    },
+    {
+      "id": "contact-form",
+      "name": "Форма консультации",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Форма консультации",
+      "files": [
+        "web-form/index.html",
+        "web-form/assets/scss/blocks/contact-form.scss",
+        "web-form/assets/js/question-form.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "contact-form",
+        "files": ["events/index.html"]
+      }
+    },
+    {
+      "id": "form-field",
+      "name": "Поле формы",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Поле формы",
+      "files": ["web-form/index.html", "web-form/assets/scss/blocks/form-field.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "form-field",
+        "files": ["events/index.html"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Выпадающий список",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Выпадающий список",
+      "files": [
+        "web-form/index.html",
+        "web-form/assets/scss/blocks/topic-select.scss",
+        "web-form/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "topic-select",
+        "files": ["events/index.html"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопка",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Кнопка",
+      "files": ["web-form/index.html", "web-form/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "events",
+        "id": "button",
+        "files": ["events/index.html"]
+      }
+    },
+    {
+      "id": "document-link",
+      "name": "Ссылка на согласие",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Ссылка на согласие",
+      "files": ["web-form/index.html", "web-form/assets/scss/blocks/document-link.scss"],
+      "reuseSource": {
+        "page": "science-services-detail",
+        "id": "document-link",
+        "files": ["science-services/detail/assets/scss/blocks/document-link.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки состояний",
+      "origin": "existing",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Меню проверки состояний",
+      "files": [
+        "web-form/index.html",
+        "web-form/assets/scss/blocks/demo-menu.scss",
+        "web-form/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "demo-menu",
+        "files": ["events/index.html"]
+      }
+    },
+    {
+      "id": "file-upload",
+      "name": "Прикрепление файлов",
+      "origin": "new",
+      "page": "web-form",
+      "addedAt": "2026-12-03",
+      "phase": "implementation",
+      "taskId": "web-form-figma-1-1843",
+      "purpose": "Прикрепление файлов",
+      "files": [
+        "web-form/index.html",
+        "web-form/assets/scss/blocks/file-upload.scss",
+        "web-form/assets/js/file-upload.js"
+      ],
+      "reuseSource": null
     }
   ],
   "reusableComponents": [

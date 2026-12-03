@@ -7,6 +7,8 @@ const owners = [
   "",
   "main",
   "about",
+  "404",
+  "web-form",
   "programs",
   "abiturient",
   "students",
@@ -17,6 +19,7 @@ const owners = [
   "questions-and-answers",
   "science",
   "science-events",
+  "scientists",
   "science-services",
   "science-services/detail",
   "events",
@@ -86,7 +89,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|scientists|science-events|science-services(?:\/detail)?|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -117,6 +120,10 @@ export function pageAssets() {
         );
         const science = posix(context.filename) === posix(resolve(root, "science/index.html"));
         html = renderSharedHtml(html, overlay, schoolchildren, science);
+        if (!local(context.filename).startsWith("ui/") && !html.includes("js-back-to-top")) {
+          const button = readFileSync(resolve(root, "assets/html/back-to-top.html"), "utf8");
+          html = html.replace(/<\/body>/i, `${button}\n</body>`);
+        }
         if (
           !local(context.filename).startsWith("ui/") &&
           !html.includes('class="cookie-banner js-cookie-banner"')
@@ -145,7 +152,7 @@ export function pageAssets() {
         if (!building) return html;
         // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
         if (
-          /[\\/](?:science|science-events|science-services(?:[\\/]detail)?)[\\/]index\.html$/.test(
+          /[\\/](?:scientists|science|science-events|science-services(?:[\\/]detail)?)[\\/]index\.html$/.test(
             context.filename,
           )
         ) {

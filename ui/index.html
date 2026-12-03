@@ -7,19 +7,22 @@
     <link rel="stylesheet" href="/ui/ui.css" />
   </head>
   <body>
-    <main class="service">
+    <main class="service service--catalog">
       <nav class="service__nav">
         <a href="/ui/" aria-current="page">Каталог</a><a href="/ui/statistics/">Статистика</a>
       </nav>
       <h1>Каталог страниц</h1>
       <p>Локальные страницы вёрстки и замечания к состояниям из макета.</p>
+      <p class="catalog-total">
+        Всего страниц вёрстки: <strong class="js-catalog-total">—</strong>
+      </p>
       <div class="catalog js-catalog"></div>
-      <section>
-        <h2>Замечания к стилям</h2>
+      <details class="catalog-remarks">
+        <summary>Замечания к стилям</summary>
         <p>Единый источник: ui/data/remarks.json. <a href="/__ui/remarks">Данные JSON</a></p>
         <p class="js-remarks-status" role="status">Загрузка…</p>
         <ul class="remarks js-remarks"></ul>
-      </section>
+      </details>
     </main>
     <script type="module" src="/ui/catalog.js"></script>
   </body>

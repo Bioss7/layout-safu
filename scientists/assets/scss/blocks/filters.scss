@@ -1,0 +1,76 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.filters {
+  flex: 0 0 calc((100% - 60px) / 4);
+  min-width: 0;
+  padding: 24px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+}
+
+.filters__form,
+.filters__fields {
+  display: flex;
+  flex-direction: column;
+}
+
+.filters__form {
+  gap: 28px;
+}
+
+.filters__fields {
+  gap: 12px;
+}
+
+.filters__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.filters__title {
+  @include display-type(18px, 26px);
+  position: relative;
+  top: 4px;
+  color: var(--main-blue-blue-100);
+}
+
+@include breakpoint($bp-992) {
+  .filters {
+    flex-basis: auto;
+    padding: 24px;
+  }
+}
+
+.filters__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--main-accent-accent-100);
+}
+
+.filters__chevron {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  mask: url("../../img/icons/filter-chevron.svg") center / 20px 20px no-repeat;
+  transform: rotate(180deg);
+}
+
+.filters__toggle[aria-expanded="false"] .filters__chevron {
+  transform: none;
+}
+
+@include breakpoint($bp-576) {
+  .filters {
+    padding: 16px;
+  }
+}
