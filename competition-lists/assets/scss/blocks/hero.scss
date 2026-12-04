@@ -1,0 +1,55 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.hero__title {
+  font-family: "Unbounded", sans-serif;
+  font-size: var(--unbounded-title-2-font-size);
+  font-weight: var(--unbounded-title-2-font-weight);
+  line-height: var(--unbounded-title-2-line-height);
+  letter-spacing: var(--unbounded-title-2-letter-spacing);
+  overflow-wrap: break-word;
+}
+
+.hero__group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.hero__description {
+  color: var(--main-blue-blue-80);
+  font-size: var(--montserrat-xxl-20-semibold-font-size);
+  font-weight: var(--montserrat-xxl-20-semibold-font-weight);
+  line-height: var(--montserrat-xxl-20-semibold-line-height);
+}
+
+@include breakpoint($bp-1200) {
+  .hero__inner {
+    gap: 32px;
+  }
+
+  .hero__title {
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: var(--unbounded-title-5-letter-spacing);
+  }
+}
+
+@include breakpoint($bp-576) {
+  .hero__inner {
+    gap: 24px;
+  }
+
+  .hero__title {
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: var(--unbounded-subtitle-2-letter-spacing);
+  }
+}

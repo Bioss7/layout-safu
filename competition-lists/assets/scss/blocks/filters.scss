@@ -1,0 +1,65 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 28px;
+}
+
+.filters__heading {
+  flex: 0 0 120px;
+  font-size: var(--montserrat-m-16-semibold-font-size);
+  font-weight: var(--montserrat-m-16-semibold-font-weight);
+  line-height: var(--montserrat-m-16-semibold-line-height);
+}
+
+.filters__option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding-block: 8px;
+  font-size: var(--montserrat-m-16-semibold-font-size);
+  line-height: var(--montserrat-m-16-semibold-line-height);
+  cursor: pointer;
+}
+
+.filters__checkbox {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  appearance: none;
+  border: 0;
+  border-radius: 0;
+  background-image: url("../../img/icons/checkbox.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  &:checked {
+    background-image: url("../../img/icons/checkbox-checked.svg");
+  }
+}
+
+.filters__option:has(:checked) {
+  font-weight: 600;
+}
+
+@include breakpoint($bp-1200) {
+  .filters {
+    column-gap: 24px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .filters {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .filters__heading {
+    flex-basis: auto;
+  }
+}

@@ -1,0 +1,53 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.admission-context {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 24px;
+  padding: var(--spacing-24);
+  border: 2px solid var(--main-white-white-100);
+  background-color: var(--main-white-white-100);
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.admission-context__item {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 8px;
+  padding: 16px 8px;
+}
+
+.admission-context__label {
+  color: var(--main-blue-blue-70);
+  font-size: var(--montserrat-s-14-medium-font-size);
+  font-weight: var(--montserrat-s-14-medium-font-weight);
+  line-height: var(--montserrat-s-14-medium-line-height);
+}
+
+.admission-context__value {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: var(--montserrat-m-16-semibold-font-size);
+  font-weight: var(--montserrat-m-16-semibold-font-weight);
+  line-height: var(--montserrat-m-16-semibold-line-height);
+}
+
+@include breakpoint($bp-576) {
+  .admission-context {
+    padding: 16px;
+    gap: 0;
+  }
+
+  .admission-context__item {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .admission-context__item--direction {
+    width: 100%;
+  }
+}

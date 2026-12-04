@@ -1,0 +1,84 @@
+{
+  "method": "Figma reference pixels compared with Chrome raster, same loaded font, CSS line boxes preserved; optical offsets shift glyphs only.",
+  "sourceNodes": {
+    "hero": [
+      "25:1399",
+      "25:1437",
+      "25:1475"
+    ],
+    "card": [
+      "I25:1424;25:1545",
+      "I25:1462;25:1513",
+      "I25:1500;25:1529"
+    ],
+    "filters": "25:1411",
+    "buttons": [
+      "25:1405",
+      "I25:1424;25:1556"
+    ]
+  },
+  "offsets": {
+    "hero": {
+      "390": 4.5,
+      "768": 5.5,
+      "1920": 6
+    },
+    "card": 4.5,
+    "filters": 3.5,
+    "button": 2,
+    "details": 3.5
+  },
+  "initialInkBounds": {
+    "hero": {
+      "reference": [
+        24,
+        70
+      ],
+      "chrome": [
+        18,
+        64
+      ],
+      "relativeCropTop": -20
+    },
+    "card": {
+      "reference": [
+        10,
+        30
+      ],
+      "chrome": [
+        5,
+        26
+      ]
+    },
+    "filters": {
+      "reference": [
+        8,
+        21
+      ],
+      "chrome": [
+        4,
+        18
+      ]
+    },
+    "details": {
+      "reference": [
+        8,
+        21
+      ],
+      "chrome": [
+        4,
+        18
+      ]
+    },
+    "searchButton": {
+      "reference": [
+        5,
+        17
+      ],
+      "chrome": [
+        3,
+        15
+      ]
+    }
+  }
+}

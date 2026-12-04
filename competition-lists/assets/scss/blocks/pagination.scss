@@ -1,0 +1,106 @@
+@use "../vars" as *;
+@use "../mixins" as *;
+
+.pagination,
+.pagination__pages {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination {
+  gap: 12px;
+}
+
+.pagination__pages {
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pagination__button,
+.pagination__ellipsis,
+.pagination__arrow {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  transition: background-color 160ms;
+}
+
+.pagination__button:hover:not([aria-current="page"]) {
+  color: var(--main-white-white-100);
+  background-color: var(--main-accent-accent-100);
+}
+
+.pagination__button[aria-current="page"] {
+  color: var(--main-accent-accent-100);
+  font-weight: 600;
+  background-color: rgba(0, 174, 239, 0.15);
+}
+
+.pagination__arrow {
+  position: relative;
+  background-color: var(--competition-blue-5-opacity);
+
+  &::after {
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background-image: var(--scientists-linear-bord);
+    mask-image: linear-gradient(white 0 0), linear-gradient(white 0 0);
+    mask-clip: content-box, border-box;
+    mask-composite: exclude;
+    pointer-events: none;
+    content: "";
+  }
+
+  &:hover:not(:disabled) {
+    background-color: var(--main-accent-accent-100);
+  }
+
+  &:active:not(:disabled) {
+    background-color: var(--main-accent-accent-20);
+  }
+
+  &:is(:hover, :active):not(:disabled) img {
+    filter: brightness(0) invert(1);
+  }
+
+  &:disabled {
+    cursor: default;
+  }
+}
+
+.pagination__arrow--prev img {
+  transform: rotate(180deg);
+}
+
+@include breakpoint($bp-576) {
+  .pagination {
+    width: 100%;
+    max-width: 320px;
+    gap: 12px;
+  }
+
+  .pagination__pages {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+  }
+
+  .pagination__button,
+  .pagination__ellipsis {
+    flex: 0 1 40px;
+    min-width: 0;
+  }
+}

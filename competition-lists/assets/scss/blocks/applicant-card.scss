@@ -1,0 +1,69 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.applicant-card {
+  position: relative;
+  flex: 0 0 calc((100% - 20px) / 2);
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--main-blue-blue-10);
+  background-color: var(--main-white-white-100);
+  transition: background-color 160ms;
+  &:hover,
+  &.applicant-card--hover {
+    background-color: var(--main-accent-accent-10);
+  }
+}
+
+.applicant-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 8px;
+}
+
+.applicant-card__number {
+  color: var(--main-blue-blue-70);
+  font-size: var(--montserrat-s-14-medium-font-size);
+  font-weight: var(--montserrat-s-14-medium-font-weight);
+  line-height: var(--montserrat-s-14-medium-line-height);
+}
+
+.applicant-card__code {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--montserrat-l-18-semibold-font-size);
+  font-weight: var(--montserrat-l-18-semibold-font-weight);
+  line-height: var(--montserrat-l-18-semibold-line-height);
+}
+
+.applicant-card__row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-block: 12px;
+  border-top: 1px solid var(--main-blue-blue-10);
+}
+
+.applicant-card__label {
+  flex: 1;
+  min-width: 0;
+  color: var(--main-blue-blue-70);
+  font-size: var(--montserrat-s-14-medium-font-size);
+  font-weight: var(--montserrat-s-14-medium-font-weight);
+  line-height: var(--montserrat-s-14-medium-line-height);
+}
+
+.applicant-card__value {
+  flex-shrink: 0;
+  font-size: var(--montserrat-m-16-semibold-font-size);
+  font-weight: var(--montserrat-m-16-semibold-font-weight);
+  line-height: var(--montserrat-m-16-semibold-line-height);
+}
+
+@include breakpoint($bp-576) {
+  .applicant-card {
+    flex-basis: 100%;
+  }
+}

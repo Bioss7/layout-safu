@@ -1,0 +1,751 @@
+{
+  "fileKey": "fTEAvSZVlkAqHsYI23vGrE",
+  "retrievedAt": "2026-12-04",
+  "local": {
+    "styles": [],
+    "variables": [],
+    "collections": []
+  },
+  "referenced": {
+    "styles": [
+      {
+        "id": "S:6fff2c6923671fe796e2fda5a62e7e9b598c73a2,2925:80",
+        "name": "Цвета Главной/Blue/BG",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.929411768913269,
+              "g": 0.95686274766922,
+              "b": 0.9803921580314636
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "name": "Цвета Главной/Blue/Blue 100",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "name": "Цвета Главной/White/White 100",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "S:e68f68090391ebb38ee2813e74520ab7721756c0,2738:23",
+        "name": "Цвета Главной/White/White 70% Opacity",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.699999988079071,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "S:7b1b84c507879a285d7d375fdc91f9164a95a35b,2738:32",
+        "name": "Цвета Главной/White/White  50% opacity",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.5,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "name": "Цвета Главной/Blue/Blue 80",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "S:f80973bd8ae05c22a25ce805b154b2f1be53edb6,2738:36",
+        "name": "Цвета Главной/Blue/Blue 20% opacity",
+        "paints": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.20000000298023224,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "boundVariables": {}
+          }
+        ]
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36",
+        "name": "spacing/32",
+        "valuesByMode": {
+          "8:0": 32
+        },
+        "codeSyntax": {},
+        "collection": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0"
+      },
+      {
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34",
+        "name": "spacing/24",
+        "valuesByMode": {
+          "8:0": 24
+        },
+        "codeSyntax": {},
+        "collection": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0"
+      },
+      {
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23",
+        "name": "spacing/0",
+        "valuesByMode": {
+          "8:0": 0
+        },
+        "codeSyntax": {},
+        "collection": "VariableCollectionId:fdc5b764f5376d1ff0ffc0590884f65255ea6c96/8:0"
+      }
+    ]
+  },
+  "fileReferencedStyles": [
+    {
+      "id": "S:6fff2c6923671fe796e2fda5a62e7e9b598c73a2,2925:80",
+      "name": "Цвета Главной/Blue/BG",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.929411768913269,
+            "g": 0.95686274766922,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+      "name": "Цвета Главной/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+      "name": "Цвета Главной/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e68f68090391ebb38ee2813e74520ab7721756c0,2738:23",
+      "name": "Цвета Главной/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2679465b5aa00581e6cd333e62ca82a910871799,2919:7",
+      "name": "Цвета Главной/Оборудование/Цвет 43",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8999999761581421,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1dbdbeba48dac626e15c35ade9f01368d87ac773,2084:22",
+      "name": "Main/Accent/Accent 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:fc1fdb74f66ffc5b10d7bb164001bedc7294e151,2738:1",
+      "name": "Цвета Главной/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b53c5f45a4722352b92193040c955d7f16a739b9,2738:5",
+      "name": "Цвета Главной/Blue/Blue 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4274509847164154,
+            "g": 0.5058823823928833,
+            "b": 0.5843137502670288
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8e6412413e6e4c2411489a78109e4dd570214904,2738:39",
+      "name": "Цвета Главной/Blue/Blue 5% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:d421abc793dc12754d076125455a766107a137ef,2738:21",
+      "name": "Цвета Главной/Accent/Accent 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:7b1b84c507879a285d7d375fdc91f9164a95a35b,2738:32",
+      "name": "Цвета Главной/White/White  50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+      "name": "Цвета Главной/Blue/Blue 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f80973bd8ae05c22a25ce805b154b2f1be53edb6,2738:36",
+      "name": "Цвета Главной/Blue/Blue 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:32bfcc06c971bd32172cd768bff99cab9b3ddbd0,2706:1",
+      "name": "Main/Blue/Blue 5% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:ee95113aee5dd1bd67a249c10ec75a7f1283ecbc,2706:0",
+      "name": "Main/Accent/Accent 15% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.15000000596046448,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1bd2c1148fb4733962e9a42a1a1a626142363954,2084:2",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2982ab84726a3c9e303bc3f229a88df1690fb1fa,2084:5",
+      "name": "Main/Blue/Blue 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:71eb35a0e696b445ef9b1eedc26bd3774d024864,2919:71",
+      "name": "Цвета Главной/Оборудование/Цвет 52",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8d6b94641970c806b154efb6afd8eb6439291fd7,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b66bcac8bb21afcfafd77efb800b8d5a365438a1,46:8",
+      "name": "Service/Inactive paints/svg.site-header__search",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:cb1ad4920cc41c1cb84277dbc0fcf08e3ca8f539,2084:23",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:bd4790ea204be9f1e438678a8293dace6625da04,2084:2",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:af40bca971de3a3263d7d404989e3ce0e98279af,46:53",
+      "name": "Service/Inactive paints/div.site-footer__copy",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2a2feb234953d31e78c8fcf799763b572d0bad05,46:57",
+      "name": "Service/Colors/path.site-footer__shape-02",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0c3e1f43f7c59672aebb96caef5bf494bc9b5aeb,2084:24",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2f999b58ba762473cc7f014e64a1acedb80a51b1,46:61",
+      "name": "Service/Gradients/div.site-footer__information",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        },
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 0.15000000596046448,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.30000001192092896
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "position": 0.47999998927116394,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.30000001192092896
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.9471858739852905, 0.052253834903240204, 0.0005603028694167733],
+            [-0.95745849609375, 0.9473008513450623, 0.5101576447486877]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:c26fc4a6f14702b5187caedff04bacb3e1562867,46:82",
+      "name": "Service/Colors/Rectangle 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:ae26cd0a92e45a6cdb0fb1c99a1ff75d9574616f/1474:86"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "cssMappings": {
+    "Цвета Главной/Blue/BG": "--vacancies-bg",
+    "Цвета Главной/Blue/Blue 100": "--main-blue-blue-100",
+    "Цвета Главной/Blue/Blue 80": "--main-blue-blue-80",
+    "Цвета Главной/White/White 100": "--main-white-white-100",
+    "Цвета Главной/White/White 70% Opacity": "--main-white-white-700-opacity",
+    "Цвета Главной/White/White  50% opacity": "--vacancies-white-50-opacity",
+    "spacing/0": "--spacing-0",
+    "spacing/16": "--spacing-16",
+    "spacing/24": "--spacing-24",
+    "spacing/32": "--spacing-32"
+  }
+}

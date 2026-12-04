@@ -1,0 +1,178 @@
+@use "./_vars" as *;
+@use "./_mixins" as *;
+
+body {
+  margin: 0;
+}
+
+.competition-page {
+  --competition-background-header: 168px;
+  --competition-background-footer: 368px;
+  --unbounded-title-2-font-size: 52px;
+  --unbounded-title-2-line-height: 66px;
+  --unbounded-title-2-font-weight: 800;
+  --unbounded-title-2-letter-spacing: 0.04em;
+  --unbounded-title-5-font-size: 32px;
+  --unbounded-title-5-line-height: 40px;
+  --unbounded-title-5-font-weight: 800;
+  --unbounded-title-5-letter-spacing: 0.04em;
+  --unbounded-subtitle-2-font-size: 24px;
+  --unbounded-subtitle-2-line-height: 32px;
+  --unbounded-subtitle-2-font-weight: 800;
+  --unbounded-subtitle-2-letter-spacing: 0.04em;
+  --montserrat-xxl-20-semibold-font-size: 20px;
+  --montserrat-xxl-20-semibold-line-height: 28px;
+  --montserrat-xxl-20-semibold-font-weight: 600;
+  --montserrat-l-18-semibold-font-size: 18px;
+  --montserrat-l-18-semibold-line-height: 26px;
+  --montserrat-l-18-semibold-font-weight: 600;
+  --montserrat-m-16-semibold-font-size: 16px;
+  --montserrat-m-16-semibold-line-height: 24px;
+  --montserrat-m-16-semibold-font-weight: 600;
+  --montserrat-m-16-medium-font-size: 16px;
+  --montserrat-m-16-medium-line-height: 24px;
+  --montserrat-m-16-medium-font-weight: 500;
+  --montserrat-m-16-regular-font-size: 16px;
+  --montserrat-m-16-regular-line-height: 24px;
+  --montserrat-m-16-regular-font-weight: 400;
+  --montserrat-s-14-medium-font-size: 14px;
+  --montserrat-s-14-medium-line-height: 20px;
+  --montserrat-s-14-medium-font-weight: 500;
+  --montserrat-s-14-regular-font-size: 14px;
+  --montserrat-s-14-regular-line-height: 20px;
+  --montserrat-s-14-regular-font-weight: 400;
+  --montserrat-xs-12-semibold-font-size: 12px;
+  --montserrat-xs-12-semibold-line-height: 16px;
+  --montserrat-xs-12-semibold-font-weight: 600;
+  --montserrat-xs-12-medium-font-size: 12px;
+  --montserrat-xs-12-medium-line-height: 16px;
+  --montserrat-xs-12-medium-font-weight: 500;
+  --luna-accent-14-font-size: 14px;
+  --luna-accent-14-line-height: 22px;
+  --luna-accent-14-font-weight: 400;
+  --luna-accent-14-letter-spacing: 0.06em;
+  --luna-subtitle-1-font-size: 24px;
+  --luna-subtitle-1-line-height: 32px;
+  --luna-subtitle-1-font-weight: 400;
+  --luna-subtitle-1-letter-spacing: 0.06em;
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "HS_LunaObscura", sans-serif;
+  --main-blue-blue-100: #0b2d4e;
+  --main-blue-blue-90: #234260;
+  --main-blue-blue-80: #3c5771;
+  --main-blue-blue-70: #546c83;
+  --main-blue-blue-60: #6d8195;
+  --main-blue-blue-10: #e7eaed;
+  --main-blue-blue-5: #f3f5f6;
+  --main-white-white-100: #ffffff;
+  --main-accent-accent-100: #00aeef;
+  --main-accent-accent-20: #cceffc;
+  --main-accent-accent-10: #e6f7fd;
+  --main-accent-accent-5: #f2fbfe;
+  --brand-navy: var(--main-blue-blue-100);
+  --colors-orange: #ff9500;
+  --colors-red: #ff3b30;
+  --spacing-24: 24px;
+  --radius-12: 12px;
+  --competition-blue-5-opacity: rgba(11, 45, 78, 0.05);
+  --competition-blue-15-opacity: rgba(11, 45, 78, 0.15);
+  --competition-white-20-opacity: rgba(255, 255, 255, 0.2);
+  position: relative;
+  isolation: isolate;
+  background-color: var(--main-white-white-100);
+  color: var(--main-blue-blue-100);
+  font-family: var(--font-family);
+  font-size: var(--montserrat-m-16-medium-font-size);
+  font-weight: var(--montserrat-m-16-medium-font-weight);
+  line-height: var(--montserrat-m-16-medium-line-height);
+}
+
+.competition-page::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: calc(0px - var(--competition-background-header)) 0
+    calc(0px - var(--competition-background-footer));
+  background-image: url("../img/background-rotated.png");
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  opacity: 0.2;
+}
+
+.competition-page,
+.competition-page *,
+.competition-page *::before,
+.competition-page *::after {
+  box-sizing: border-box;
+}
+
+.competition-page :where(h1, h2, h3, p, ul, dl, dd, fieldset) {
+  margin: 0;
+}
+
+.competition-page :where(ul, fieldset) {
+  padding: 0;
+  border: 0;
+  list-style: none;
+  min-width: 0;
+}
+
+.competition-page :where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.competition-page :where(button, input) {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.competition-page button {
+  cursor: pointer;
+}
+
+.competition-page :where(img) {
+  display: block;
+}
+
+.competition-page [hidden] {
+  display: none;
+}
+
+.competition-page :focus-visible {
+  outline: 2px solid var(--main-accent-accent-100);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .competition-page :where(a, button, input, article) {
+    transition: none;
+  }
+}
+
+@include breakpoint($bp-1200) {
+  .competition-page {
+    --competition-background-header: 112px;
+    --competition-background-footer: 728px;
+  }
+}
+
+@include breakpoint($bp-576) {
+  .competition-page {
+    --competition-background-footer: 1024.6328125px;
+  }
+}

@@ -1,0 +1,102 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.vacancy-card {
+  padding: var(--spacing-24);
+  border-radius: var(--spacing-0);
+  background-color: var(--vacancies-white-50-opacity);
+}
+.vacancy-card__inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+.vacancy-card__content,
+.vacancy-card__heading {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.vacancy-card__content {
+  flex: 1 1 0;
+  gap: 16px;
+}
+.vacancy-card__heading {
+  gap: 12px;
+}
+.vacancy-card__title {
+  position: relative;
+  top: 4.5px;
+  @include display-type(24px, 32px);
+  overflow-wrap: anywhere;
+}
+.vacancy-card__meta,
+.vacancy-card__location {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.vacancy-card__meta {
+  flex-wrap: wrap;
+  color: var(--main-blue-blue-80);
+  font-size: 16px;
+  line-height: 24px;
+}
+.vacancy-card__employer {
+  min-width: 0;
+}
+.vacancy-card__separator,
+.vacancy-card__divider {
+  color: var(--vacancies-blue-20-opacity);
+}
+.vacancy-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.vacancy-card__tag {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.062745101749897);
+  padding: 6px 12px;
+  border-radius: 4px;
+  background-color: var(--main-white-white-100);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  white-space: nowrap;
+}
+.vacancy-card__link {
+  flex-shrink: 0;
+}
+@include breakpoint($bp-992) {
+  .vacancy-card__inner {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .vacancy-card__content {
+    flex-basis: 100%;
+  }
+  .vacancy-card__meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .vacancy-card__separator {
+    display: none;
+  }
+}
+@include breakpoint($bp-576) {
+  .vacancy-card {
+    padding: var(--spacing-16);
+  }
+}
+
+.vacancy-card__tag--salary {
+  min-width: 115px;
+}
+.vacancy-card__tag--employment {
+  min-width: 101px;
+}
+.vacancy-card__tag--date {
+  min-width: 83px;
+}

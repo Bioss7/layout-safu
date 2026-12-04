@@ -23,7 +23,9 @@
     "publications",
     "programs-detail",
     "programs",
-    "science-equipment-detail"
+    "science-equipment-detail",
+    "competition-lists",
+    "vacancies"
   ],
   "definition": "Самостоятельный БЭМ-компонент. Повторения, элементы, модификаторы и структурные обёртки не увеличивают счётчик. Перенесённые и адаптированные готовые компоненты учитываются отдельно.",
   "entries": [
@@ -5598,6 +5600,353 @@
           "science/research-center/assets/scss/blocks/reviews-slider.scss",
           "science/research-center/assets/js/center-gallery.js"
         ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Баннер каталога",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Баннер каталога",
+      "files": ["vacancies/index.html", "vacancies/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "hero",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Хлебные крошки",
+      "files": ["vacancies/index.html", "vacancies/assets/scss/blocks/breadcrumbs.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "breadcrumbs",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Поиск и выдача вакансий",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Поиск и выдача вакансий",
+      "files": [
+        "vacancies/index.html",
+        "vacancies/assets/scss/blocks/catalog.scss",
+        "vacancies/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "catalog",
+        "files": ["science-services/index.html", "science-services/assets/scss/blocks/catalog.scss"]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Фильтры",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Фильтры",
+      "files": [
+        "vacancies/index.html",
+        "vacancies/assets/scss/blocks/filters.scss",
+        "vacancies/assets/js/filters.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "filters",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "topic-select",
+      "name": "Селекты фильтров и сортировки",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Селекты фильтров и сортировки",
+      "files": [
+        "vacancies/index.html",
+        "vacancies/assets/scss/blocks/topic-select.scss",
+        "vacancies/assets/js/topic-select.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "topic-select",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/topic-select.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Кнопки",
+      "files": ["vacancies/index.html", "vacancies/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "science-services",
+        "id": "button",
+        "files": ["science-services/index.html", "science-services/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Пагинация",
+      "files": [
+        "vacancies/index.html",
+        "vacancies/assets/scss/blocks/pagination.scss",
+        "vacancies/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "publications",
+        "id": "pagination",
+        "files": ["publications/index.html", "publications/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки",
+      "origin": "existing",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Меню проверки",
+      "files": [
+        "vacancies/index.html",
+        "vacancies/assets/scss/blocks/demo-menu.scss",
+        "vacancies/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "demo-menu",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/demo-menu.scss"]
+      }
+    },
+    {
+      "id": "vacancy-card",
+      "name": "Карточка вакансии",
+      "origin": "new",
+      "page": "vacancies",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "vacancies-figma-25-1393",
+      "purpose": "Карточка вакансии",
+      "files": ["vacancies/index.html", "vacancies/assets/scss/blocks/vacancy-card.scss"]
+    },
+    {
+      "id": "admission-context",
+      "name": "Контекст поступления",
+      "origin": "new",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Контекст поступления",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/admission-context.scss"
+      ]
+    },
+    {
+      "id": "competition-table",
+      "name": "Таблица конкурсного списка",
+      "origin": "new",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Таблица конкурсного списка",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/competition-table.scss"
+      ]
+    },
+    {
+      "id": "applicant-card",
+      "name": "Карточка поступающего",
+      "origin": "new",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Карточка поступающего",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/applicant-card.scss"
+      ]
+    },
+    {
+      "id": "tooltip",
+      "name": "Закрываемые подсказки",
+      "origin": "new",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Закрываемые подсказки",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/tooltip.scss",
+        "competition-lists/assets/js/tooltips.js"
+      ]
+    },
+    {
+      "id": "hero",
+      "name": "Первый экран",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Первый экран",
+      "files": ["competition-lists/index.html", "competition-lists/assets/scss/blocks/hero.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "hero",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/hero.scss"]
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Хлебные крошки",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Хлебные крошки",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/breadcrumbs.scss"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "breadcrumbs",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/breadcrumbs.scss"]
+      }
+    },
+    {
+      "id": "catalog",
+      "name": "Поиск и локальная выдача",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Поиск и локальная выдача",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/catalog.scss",
+        "competition-lists/assets/js/catalog.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "catalog",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/catalog.scss"]
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Четыре булевых фильтра",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Четыре булевых фильтра",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/filters.scss",
+        "competition-lists/assets/js/filters.js"
+      ],
+      "reuseSource": {
+        "page": "programs",
+        "id": "filters",
+        "files": ["programs/index.html", "programs/assets/scss/blocks/filters.scss"]
+      }
+    },
+    {
+      "id": "button",
+      "name": "Кнопки",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Кнопки",
+      "files": ["competition-lists/index.html", "competition-lists/assets/scss/blocks/button.scss"],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "button",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/button.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Постраничная навигация",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Постраничная навигация",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/pagination.scss",
+        "competition-lists/assets/js/pagination.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "pagination",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/pagination.scss"]
+      }
+    },
+    {
+      "id": "demo-menu",
+      "name": "Меню проверки состояний",
+      "origin": "existing",
+      "page": "competition-lists",
+      "addedAt": "2026-12-04",
+      "phase": "implementation",
+      "taskId": "competition-lists-34-5600",
+      "purpose": "Меню проверки состояний",
+      "files": [
+        "competition-lists/index.html",
+        "competition-lists/assets/scss/blocks/demo-menu.scss",
+        "competition-lists/assets/js/demo-menu.js"
+      ],
+      "reuseSource": {
+        "page": "scientists",
+        "id": "demo-menu",
+        "files": ["scientists/index.html", "scientists/assets/scss/blocks/demo-menu.scss"]
       }
     }
   ],

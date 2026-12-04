@@ -1,0 +1,38 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.section--hero {
+  padding-top: 56px;
+  padding-bottom: 124px;
+}
+.section--catalog {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+@include breakpoint($bp-992) {
+  .section--hero {
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+  .section--catalog {
+    padding-top: 32px;
+    padding-bottom: 46px;
+  }
+  // 704px в кадре 25:1432; общая оболочка использует исходный контейнер.
+  .container--vacancies {
+    width: calc(100% - 64px);
+    max-width: 928px;
+  }
+}
+@include breakpoint($bp-576) {
+  .section--hero {
+    padding-top: 24px;
+    padding-bottom: 28px;
+  }
+  .section--catalog {
+    padding-bottom: 48px;
+  }
+  .container--vacancies {
+    width: calc(100% - 32px);
+    max-width: 544px;
+  }
+}

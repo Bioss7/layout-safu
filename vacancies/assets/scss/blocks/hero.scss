@@ -1,0 +1,57 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.hero {
+  color: var(--main-white-white-100);
+  background-color: var(--main-blue-blue-100);
+  background-image: url("../../img/hero/banner-1920.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero__inner,
+.hero__text {
+  display: flex;
+  flex-direction: column;
+}
+.hero__inner {
+  gap: 56px;
+}
+.hero__text {
+  gap: 16px;
+  max-width: 1000px;
+}
+.hero__title {
+  position: relative;
+  top: 6px;
+  @include display-type(48px, 56px);
+}
+.hero__description {
+  color: var(--main-white-white-700-opacity);
+  font-size: 20px;
+  line-height: 28px;
+}
+@include breakpoint($bp-992) {
+  .hero {
+    background-image: url("../../img/hero/banner-768.png");
+  }
+  .hero__inner {
+    gap: 24px;
+  }
+  .hero__title {
+    @include display-type(32px, 52px);
+    top: 5.5px;
+  }
+  .hero__description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@include breakpoint($bp-576) {
+  .hero {
+    background-image: url("../../img/hero/banner-390.png");
+  }
+  .hero__title {
+    @include display-type(24px, 32px);
+    top: 4.5px;
+  }
+}

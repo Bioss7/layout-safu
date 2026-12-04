@@ -1,0 +1,161 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.tooltip {
+  display: inline;
+}
+
+.tooltip__trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  font-weight: inherit;
+  vertical-align: middle;
+}
+
+.tooltip__icon {
+  display: inline-block;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  background-color: var(--main-blue-blue-100);
+  mask-image: url("../../img/icons/info.svg");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.tooltip__icon--award {
+  background-color: var(--colors-red);
+  mask-image: url("../../img/icons/award.svg");
+}
+
+.tooltip__icon--award-accent {
+  background-color: var(--main-accent-accent-100);
+}
+
+.tooltip__icon--award-muted {
+  background-color: var(--main-blue-blue-60);
+}
+
+.tooltip__icon--chevron {
+  mask-image: url("../../img/icons/chevron-down.svg");
+}
+
+.tooltip__icon--expanded {
+  transform: rotate(180deg);
+}
+
+.tooltip__panel {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 8px);
+  left: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 330px;
+  max-width: calc(100vw - 32px);
+  padding: 10px;
+  border: 2px solid var(--main-accent-accent-100);
+  border-radius: 4px;
+  background-color: var(--main-accent-accent-5);
+  box-shadow: 5px 4px 2px var(--competition-blue-15-opacity);
+  color: var(--main-blue-blue-100);
+  font-size: var(--montserrat-s-14-regular-font-size);
+  font-weight: var(--montserrat-s-14-regular-font-weight);
+  line-height: var(--montserrat-s-14-regular-line-height);
+  text-align: left;
+  white-space: normal;
+}
+
+.tooltip__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.tooltip__text[data-field="subjects"] {
+  white-space: pre-line;
+}
+
+.tooltip__close {
+  display: flex;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  background-color: var(--main-blue-blue-100);
+  mask-image: url("../../img/icons/tooltip-close.svg");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.tooltip--table {
+  position: relative;
+}
+
+.tooltip__panel--award {
+  width: 202px;
+}
+
+.tooltip__panel--scores {
+  left: auto;
+  right: 0;
+}
+
+// Одновременные пояснения исходного кадра доступны только в режиме сверки.
+.tooltip--reference {
+  position: static;
+}
+
+.tooltip__panel--reference-passing {
+  top: 84px;
+  left: calc(100% * 899 / 1720);
+  width: 539px;
+}
+
+.tooltip__panel--reference-award {
+  top: 155px;
+  left: calc(100% * 232 / 1720);
+}
+
+.tooltip__panel--reference-scores {
+  top: 263px;
+  left: calc(100% * 1270 / 1720);
+  right: auto;
+  width: 253px;
+}
+
+@include breakpoint($bp-1200) {
+  .tooltip__panel {
+    // Рамка карточки 1 px входит в координаты Figma, но не в padding box CSS.
+    left: 15px;
+    width: calc(100% - 26px);
+    max-width: 330px;
+  }
+
+  .tooltip__panel--main {
+    top: 192px;
+  }
+
+  .tooltip__panel--passing {
+    top: 241px;
+  }
+
+  .tooltip__panel--award {
+    top: 70px;
+    width: 202px;
+  }
+
+  .tooltip__panel--scores {
+    top: 371px;
+    left: 15px;
+    right: auto;
+  }
+}

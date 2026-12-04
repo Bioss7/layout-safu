@@ -1,0 +1,23 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.section--competition-hero {
+  padding-top: 40px;
+  padding-bottom: 0;
+}
+
+.section--competition-catalog {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@include breakpoint($bp-1200) {
+  .section--competition-hero {
+    padding-top: 24px;
+  }
+
+  .section--competition-catalog {
+    padding-top: 32px;
+    padding-bottom: 48px;
+  }
+}

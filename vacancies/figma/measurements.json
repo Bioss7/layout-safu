@@ -1,0 +1,3172 @@
+[
+  {
+    "id": "25:1393",
+    "name": "1920 Каталог вакансий",
+    "type": "FRAME",
+    "x": 200,
+    "y": 100,
+    "width": 1920,
+    "height": 2438,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 60,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "S:6fff2c6923671fe796e2fda5a62e7e9b598c73a2,2925:80",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.929411768913269,
+          "g": 0.95686274766922,
+          "b": 0.9803921580314636
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1394",
+    "name": "Главный экран",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 544,
+    "layoutMode": "NONE",
+    "itemSpacing": 0,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1399",
+    "name": "Каталог вакансий",
+    "type": "TEXT",
+    "x": 0,
+    "y": 0,
+    "width": 794,
+    "height": 56,
+    "characters": "Каталог вакансий\r",
+    "fontName": {
+      "family": "HS_LunaObscura",
+      "style": "Regular"
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 6
+    },
+    "textStyleId": "S:0743689578b9fc8479f4e99dfd0142edafe8b8a4,6:1",
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1400",
+    "name": "Описание",
+    "type": "TEXT",
+    "x": 0,
+    "y": 72,
+    "width": 1000,
+    "height": 28,
+    "characters": "Вакансии для студентов и выпускников от проверенных работодателей",
+    "fontName": {
+      "family": "Montserrat",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textStyleId": "S:d340dc6e1bd303818362f22f5b3e3124aad2d5cd,6:15",
+    "fillStyleId": "S:e68f68090391ebb38ee2813e74520ab7721756c0,2738:23",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 0.699999988079071
+      }
+    ]
+  },
+  {
+    "id": "25:1404",
+    "name": "Input Search",
+    "type": "INSTANCE",
+    "x": 0,
+    "y": 0,
+    "width": 1600,
+    "height": 48,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 16,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "",
+    "boundVariables": {},
+    "fills": []
+  },
+  {
+    "id": "25:1405",
+    "name": "Button Accent",
+    "type": "INSTANCE",
+    "x": 1612,
+    "y": 0,
+    "width": 108,
+    "height": 48,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 13,
+    "paddingRight": 16,
+    "paddingBottom": 13,
+    "paddingLeft": 16,
+    "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1408",
+    "name": "Фильтры",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 415,
+    "height": 338,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1419",
+    "name": "Панель результатов",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 1285,
+    "height": 78,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 40,
+    "paddingTop": 16,
+    "paddingRight": 24,
+    "paddingBottom": 16,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1424",
+    "name": "Карточка вакансии",
+    "type": "INSTANCE",
+    "x": 0,
+    "y": 0,
+    "width": 1285,
+    "height": 160,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 32,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:7b1b84c507879a285d7d375fdc91f9164a95a35b,2738:32",
+    "boundVariables": {
+      "itemSpacing": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36"
+      },
+      "paddingLeft": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "paddingTop": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "paddingRight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "paddingBottom": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "topLeftRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "topRightRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "bottomLeftRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "bottomRightRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      }
+    },
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 0.5
+      }
+    ],
+    "children": [
+      {
+        "id": "I25:1424;25:1545",
+        "name": "Название вакансии",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 1015,
+        "height": 32,
+        "characters": "Педагог-организатор",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1547",
+        "name": "Работодатель",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 563,
+        "height": 24,
+        "characters": "ГБПОУ АО «Архангельский техникум строительства и экономики»",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1548",
+        "name": "Разделитель",
+        "type": "TEXT",
+        "x": 579,
+        "y": 0,
+        "width": 5,
+        "height": 24,
+        "characters": "|",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:f80973bd8ae05c22a25ce805b154b2f1be53edb6,2738:36",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.20000000298023224
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1549",
+        "name": "ОКВЭД",
+        "type": "TEXT",
+        "x": 600,
+        "y": 0,
+        "width": 61,
+        "height": 24,
+        "characters": "ОКВЭД",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1550",
+        "name": "Разделитель",
+        "type": "TEXT",
+        "x": 677,
+        "y": 0,
+        "width": 5,
+        "height": 24,
+        "characters": "|",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:f80973bd8ae05c22a25ce805b154b2f1be53edb6,2738:36",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.20000000298023224
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1551",
+        "name": "Город",
+        "type": "TEXT",
+        "x": 698,
+        "y": 0,
+        "width": 50,
+        "height": 24,
+        "characters": "Город",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1553",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 0,
+        "y": 0,
+        "width": 115,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1553;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 91,
+        "height": 16,
+        "characters": "от 40 000 руб.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1554",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 127,
+        "y": 0,
+        "width": 101,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1554;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 77,
+        "height": 16,
+        "characters": "Постоянная",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1555",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 240,
+        "y": 0,
+        "width": 83,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1555;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 59,
+        "height": 16,
+        "characters": "12.12.2026",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1556",
+        "name": "Подробнее",
+        "type": "INSTANCE",
+        "x": 1031,
+        "y": 33,
+        "width": 206,
+        "height": 46,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 11,
+        "paddingRight": 14,
+        "paddingBottom": 11,
+        "paddingLeft": 14,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1556;2011:988",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 14,
+        "y": 11,
+        "width": 152,
+        "height": 24,
+        "characters": "Подробнее",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:80f5c9c36052998aa303fecf0b454fbe792ed74d,6:8",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1424;25:1556;2011:2015",
+        "name": "Icon / arrow-up-right",
+        "type": "INSTANCE",
+        "x": 176,
+        "y": 15,
+        "width": 16,
+        "height": 16,
+        "layoutMode": "NONE",
+        "itemSpacing": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "fillStyleId": "",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1430",
+    "name": "Pagination",
+    "type": "INSTANCE",
+    "x": 460.5,
+    "y": 1258,
+    "width": 364,
+    "height": 40,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 12,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "",
+    "boundVariables": {},
+    "fills": []
+  },
+  {
+    "id": "25:1432",
+    "name": "768 Каталог вакансий",
+    "type": "FRAME",
+    "x": 2320,
+    "y": 100,
+    "width": 768,
+    "height": 3486,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 0,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "S:6fff2c6923671fe796e2fda5a62e7e9b598c73a2,2925:80",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.929411768913269,
+          "g": 0.95686274766922,
+          "b": 0.9803921580314636
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1433",
+    "name": "Главный экран",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 768,
+    "height": 336,
+    "layoutMode": "NONE",
+    "itemSpacing": 0,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1437",
+    "name": "Каталог вакансий",
+    "type": "TEXT",
+    "x": 0,
+    "y": 0,
+    "width": 519,
+    "height": 52,
+    "characters": "Каталог вакансий",
+    "fontName": {
+      "family": "HS_LunaObscura",
+      "style": "Regular"
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 52
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 6
+    },
+    "textStyleId": "S:ec9ec26a7813ba7e2b4f1494a200dd36b479b614,",
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1438",
+    "name": "Описание",
+    "type": "TEXT",
+    "x": 0,
+    "y": 68,
+    "width": 704,
+    "height": 24,
+    "characters": "Вакансии для студентов и выпускников от проверенных работодателей",
+    "fontName": {
+      "family": "Montserrat",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+    "fillStyleId": "S:e68f68090391ebb38ee2813e74520ab7721756c0,2738:23",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 0.699999988079071
+      }
+    ]
+  },
+  {
+    "id": "25:1446",
+    "name": "Фильтры",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 704,
+    "height": 338,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1457",
+    "name": "Панель результатов",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 704,
+    "height": 78,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 40,
+    "paddingTop": 16,
+    "paddingRight": 16,
+    "paddingBottom": 16,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1462",
+    "name": "Карточка вакансии",
+    "type": "INSTANCE",
+    "x": 0,
+    "y": 0,
+    "width": 704,
+    "height": 250,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 32,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:7b1b84c507879a285d7d375fdc91f9164a95a35b,2738:32",
+    "boundVariables": {
+      "itemSpacing": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:aa1c4654d9cd6e02d0b44e0e628661461bb61f3e/8:36"
+      },
+      "paddingLeft": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "paddingTop": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "paddingRight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "paddingBottom": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fc045699f2279893d7c5dc7c60a1205fb4c0b946/8:34"
+      },
+      "topLeftRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "topRightRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "bottomLeftRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "bottomRightRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      }
+    },
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 0.5
+      }
+    ],
+    "children": [
+      {
+        "id": "I25:1462;25:1513",
+        "name": "Название вакансии",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 656,
+        "height": 32,
+        "characters": "Педагог-организатор",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1515",
+        "name": "Работодатель",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 656,
+        "height": 24,
+        "characters": "ГБПОУ АО «Архангельский техникум строительства и экономики»",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1517",
+        "name": "ОКВЭД",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 61,
+        "height": 24,
+        "characters": "ОКВЭД",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1518",
+        "name": "Разделитель",
+        "type": "TEXT",
+        "x": 77,
+        "y": 0,
+        "width": 5,
+        "height": 24,
+        "characters": "|",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:f80973bd8ae05c22a25ce805b154b2f1be53edb6,2738:36",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.20000000298023224
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1519",
+        "name": "Город",
+        "type": "TEXT",
+        "x": 98,
+        "y": 0,
+        "width": 50,
+        "height": 24,
+        "characters": "Город",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1521",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 0,
+        "y": 0,
+        "width": 115,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1521;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 91,
+        "height": 16,
+        "characters": "от 40 000 руб.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1522",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 127,
+        "y": 0,
+        "width": 101,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1522;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 77,
+        "height": 16,
+        "characters": "Постоянная",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1523",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 240,
+        "y": 0,
+        "width": 83,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1523;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 59,
+        "height": 16,
+        "characters": "12.12.2026",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1524",
+        "name": "Подробнее",
+        "type": "INSTANCE",
+        "x": 0,
+        "y": 156,
+        "width": 206,
+        "height": 46,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 11,
+        "paddingRight": 14,
+        "paddingBottom": 11,
+        "paddingLeft": 14,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1524;2011:988",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 14,
+        "y": 11,
+        "width": 152,
+        "height": 24,
+        "characters": "Подробнее",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:80f5c9c36052998aa303fecf0b454fbe792ed74d,6:8",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1462;25:1524;2011:2015",
+        "name": "Icon / arrow-up-right",
+        "type": "INSTANCE",
+        "x": 176,
+        "y": 15,
+        "width": 16,
+        "height": 16,
+        "layoutMode": "NONE",
+        "itemSpacing": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "fillStyleId": "",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1468",
+    "name": "Pagination",
+    "type": "INSTANCE",
+    "x": 170,
+    "y": 1854,
+    "width": 364,
+    "height": 40,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 12,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "",
+    "boundVariables": {},
+    "fills": []
+  },
+  {
+    "id": "25:1470",
+    "name": "390 Каталог вакансий",
+    "type": "FRAME",
+    "x": 3288,
+    "y": 100,
+    "width": 390,
+    "height": 4200.6328125,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 0,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "S:6fff2c6923671fe796e2fda5a62e7e9b598c73a2,2925:80",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.929411768913269,
+          "g": 0.95686274766922,
+          "b": 0.9803921580314636
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1471",
+    "name": "Главный экран",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 396,
+    "layoutMode": "NONE",
+    "itemSpacing": 0,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 0.04313725605607033,
+          "g": 0.1764705926179886,
+          "b": 0.30588236451148987
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1475",
+    "name": "Каталог вакансий",
+    "type": "TEXT",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 64,
+    "characters": "Каталог вакансий",
+    "fontName": {
+      "family": "HS_LunaObscura",
+      "style": "Regular"
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 6
+    },
+    "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1476",
+    "name": "Описание",
+    "type": "TEXT",
+    "x": 0,
+    "y": 80,
+    "width": 358,
+    "height": 48,
+    "characters": "Вакансии для студентов и выпускников от проверенных работодателей",
+    "fontName": {
+      "family": "Montserrat",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+    "fillStyleId": "S:e68f68090391ebb38ee2813e74520ab7721756c0,2738:23",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 0.699999988079071
+      }
+    ]
+  },
+  {
+    "id": "25:1484",
+    "name": "Фильтры",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 322,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 16,
+    "paddingRight": 16,
+    "paddingBottom": 16,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1495",
+    "name": "Панель результатов",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 114,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 40,
+    "paddingTop": 16,
+    "paddingRight": 16,
+    "paddingBottom": 16,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1500",
+    "name": "Карточка вакансии",
+    "type": "INSTANCE",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 290,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 16,
+    "paddingTop": 16,
+    "paddingRight": 16,
+    "paddingBottom": 16,
+    "paddingLeft": 16,
+    "fillStyleId": "S:7b1b84c507879a285d7d375fdc91f9164a95a35b,2738:32",
+    "boundVariables": {
+      "topLeftRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "topRightRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "bottomLeftRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      },
+      "bottomRightRadius": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fd0ea994c60e1c15c59e9b9ce26746c17515d49a/8:23"
+      }
+    },
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 0.5
+      }
+    ],
+    "children": [
+      {
+        "id": "I25:1500;25:1529",
+        "name": "Название вакансии",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 326,
+        "height": 64,
+        "characters": "Педагог-организатор",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1531",
+        "name": "Работодатель",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 326,
+        "height": 48,
+        "characters": "ГБПОУ АО «Архангельский техникум строительства и экономики»",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1533",
+        "name": "ОКВЭД",
+        "type": "TEXT",
+        "x": 0,
+        "y": 0,
+        "width": 61,
+        "height": 24,
+        "characters": "ОКВЭД",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1534",
+        "name": "Разделитель",
+        "type": "TEXT",
+        "x": 77,
+        "y": 0,
+        "width": 5,
+        "height": 24,
+        "characters": "|",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:f80973bd8ae05c22a25ce805b154b2f1be53edb6,2738:36",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 0.20000000298023224
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1535",
+        "name": "Город",
+        "type": "TEXT",
+        "x": 98,
+        "y": 0,
+        "width": 50,
+        "height": 24,
+        "characters": "Город",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:d5d9221361f92f8effb5548b03b77ab81738659c,6:21",
+        "fillStyleId": "S:b015f4ea607f33ac81c6728e25eb909562cacc57,2738:3",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.23529411852359772,
+              "g": 0.34117648005485535,
+              "b": 0.4431372582912445
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1537",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 0,
+        "y": 0,
+        "width": 115,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1537;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 91,
+        "height": 16,
+        "characters": "от 40 000 руб.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1538",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 127,
+        "y": 0,
+        "width": 101,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1538;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 77,
+        "height": 16,
+        "characters": "Постоянная",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1539",
+        "name": "Tag",
+        "type": "INSTANCE",
+        "x": 240,
+        "y": 0,
+        "width": 83,
+        "height": 28,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 4,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12,
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1539;577:34941",
+        "name": "Научный руководитель аспирантов",
+        "type": "TEXT",
+        "x": 12,
+        "y": 6,
+        "width": 59,
+        "height": 16,
+        "characters": "12.12.2026",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:ec1e9d98e8d4545e02364b60dfe0df00dea7ab9c,6:26",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1540",
+        "name": "Подробнее",
+        "type": "INSTANCE",
+        "x": 0,
+        "y": 212,
+        "width": 206,
+        "height": 46,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 11,
+        "paddingRight": 14,
+        "paddingBottom": 11,
+        "paddingLeft": 14,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1540;2011:988",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 14,
+        "y": 11,
+        "width": 152,
+        "height": 24,
+        "characters": "Подробнее",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:80f5c9c36052998aa303fecf0b454fbe792ed74d,6:8",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1500;25:1540;2011:2015",
+        "name": "Icon / arrow-up-right",
+        "type": "INSTANCE",
+        "x": 176,
+        "y": 15,
+        "width": 16,
+        "height": 16,
+        "layoutMode": "NONE",
+        "itemSpacing": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "fillStyleId": "",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1506",
+    "name": "Pagination",
+    "type": "INSTANCE",
+    "x": 19,
+    "y": 2174,
+    "width": 320,
+    "height": 40,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 12,
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "fillStyleId": "",
+    "boundVariables": {},
+    "fills": []
+  },
+  {
+    "id": "25:1583",
+    "name": "Пустая выдача",
+    "type": "FRAME",
+    "x": 435,
+    "y": 0,
+    "width": 1285,
+    "height": 200,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 24,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ],
+    "children": [
+      {
+        "id": "25:1584",
+        "name": "Заголовок",
+        "type": "TEXT",
+        "x": 24,
+        "y": 24,
+        "width": 1237,
+        "height": 32,
+        "characters": "Ничего не найдено",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1585",
+        "name": "Описание",
+        "type": "TEXT",
+        "x": 24,
+        "y": 80,
+        "width": 1237,
+        "height": 24,
+        "characters": "Попробуйте изменить запрос или сбросить фильтры.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:4781fa451d82e7dcf58563d9f7c5dd414687a7d1,6:22",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1586",
+        "name": "Сбросить",
+        "type": "INSTANCE",
+        "x": 24,
+        "y": 128,
+        "width": 260,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 13,
+        "paddingRight": 16,
+        "paddingBottom": 13,
+        "paddingLeft": 16,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1586;4:3689",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 71,
+        "y": 13,
+        "width": 118,
+        "height": 22,
+        "characters": "Сбросить",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:b4d483fc62c649224da3cd74eace061e4a13653c,6:9",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1612",
+    "name": "Ошибка загрузки",
+    "type": "FRAME",
+    "x": 435,
+    "y": 0,
+    "width": 1285,
+    "height": 200,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 24,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ],
+    "children": [
+      {
+        "id": "25:1613",
+        "name": "Заголовок",
+        "type": "TEXT",
+        "x": 24,
+        "y": 24,
+        "width": 1237,
+        "height": 32,
+        "characters": "Не удалось загрузить каталог",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1614",
+        "name": "Описание",
+        "type": "TEXT",
+        "x": 24,
+        "y": 80,
+        "width": 1237,
+        "height": 24,
+        "characters": "Проверьте подключение к интернету и попробуйте ещё раз.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:4781fa451d82e7dcf58563d9f7c5dd414687a7d1,6:22",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1615",
+        "name": "Попробовать снова",
+        "type": "INSTANCE",
+        "x": 24,
+        "y": 128,
+        "width": 275,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 13,
+        "paddingRight": 16,
+        "paddingBottom": 13,
+        "paddingLeft": 16,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1615;4:3689",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 16,
+        "y": 13,
+        "width": 243,
+        "height": 22,
+        "characters": "Попробовать снова",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:b4d483fc62c649224da3cd74eace061e4a13653c,6:9",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1699",
+    "name": "Пустая выдача",
+    "type": "FRAME",
+    "x": 0,
+    "y": 346,
+    "width": 358,
+    "height": 256,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 24,
+    "paddingTop": 24,
+    "paddingRight": 16,
+    "paddingBottom": 24,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ],
+    "children": [
+      {
+        "id": "25:1700",
+        "name": "Заголовок",
+        "type": "TEXT",
+        "x": 16,
+        "y": 24,
+        "width": 326,
+        "height": 64,
+        "characters": "Ничего не найдено",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1701",
+        "name": "Описание",
+        "type": "TEXT",
+        "x": 16,
+        "y": 112,
+        "width": 326,
+        "height": 48,
+        "characters": "Попробуйте изменить запрос или сбросить фильтры.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:4781fa451d82e7dcf58563d9f7c5dd414687a7d1,6:22",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1702",
+        "name": "Сбросить",
+        "type": "INSTANCE",
+        "x": 16,
+        "y": 184,
+        "width": 326,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 13,
+        "paddingRight": 16,
+        "paddingBottom": 13,
+        "paddingLeft": 16,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1702;4:3689",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 104,
+        "y": 13,
+        "width": 118,
+        "height": 22,
+        "characters": "Сбросить",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:b4d483fc62c649224da3cd74eace061e4a13653c,6:9",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1728",
+    "name": "Ошибка загрузки",
+    "type": "FRAME",
+    "x": 0,
+    "y": 346,
+    "width": 358,
+    "height": 288,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 24,
+    "paddingTop": 24,
+    "paddingRight": 16,
+    "paddingBottom": 24,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ],
+    "children": [
+      {
+        "id": "25:1729",
+        "name": "Заголовок",
+        "type": "TEXT",
+        "x": 16,
+        "y": 24,
+        "width": 326,
+        "height": 96,
+        "characters": "Не удалось загрузить каталог",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:f8cce06899d2858675d66a854ad3f29c62bcba1c,6:5",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1730",
+        "name": "Описание",
+        "type": "TEXT",
+        "x": 16,
+        "y": 144,
+        "width": 326,
+        "height": 48,
+        "characters": "Проверьте подключение к интернету и попробуйте ещё раз.",
+        "fontName": {
+          "family": "Montserrat",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textStyleId": "S:4781fa451d82e7dcf58563d9f7c5dd414687a7d1,6:22",
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "25:1731",
+        "name": "Попробовать снова",
+        "type": "INSTANCE",
+        "x": 16,
+        "y": 216,
+        "width": 326,
+        "height": 48,
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 10,
+        "paddingTop": 13,
+        "paddingRight": 16,
+        "paddingBottom": 13,
+        "paddingLeft": 16,
+        "fillStyleId": "S:88f42d7d07bf6eeaac7be4f0b426bef95d986b33,2738:0",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.04313725605607033,
+              "g": 0.1764705926179886,
+              "b": 0.30588236451148987
+            },
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "id": "I25:1731;4:3689",
+        "name": "Button",
+        "type": "TEXT",
+        "x": 41.5,
+        "y": 13,
+        "width": 243,
+        "height": 22,
+        "characters": "Попробовать снова",
+        "fontName": {
+          "family": "HS_LunaObscura",
+          "style": "Regular"
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "textStyleId": "S:b4d483fc62c649224da3cd74eace061e4a13653c,6:9",
+        "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+        "boundVariables": {},
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25:1734",
+    "name": "Сортировка раскрыта",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 208,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": 8,
+    "paddingTop": 24,
+    "paddingRight": 16,
+    "paddingBottom": 24,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1742",
+    "name": "Фильтры свёрнуты",
+    "type": "FRAME",
+    "x": 0,
+    "y": 0,
+    "width": 415,
+    "height": 74,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 16,
+    "paddingRight": 16,
+    "paddingBottom": 16,
+    "paddingLeft": 16,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1761",
+    "name": "768 / Фильтры свёрнуты",
+    "type": "FRAME",
+    "x": 533,
+    "y": 0,
+    "width": 736,
+    "height": 74,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "25:1780",
+    "name": "Фильтры / Свернуто",
+    "type": "FRAME",
+    "x": 1387,
+    "y": 0,
+    "width": 358,
+    "height": 74,
+    "layoutMode": "HORIZONTAL",
+    "itemSpacing": 10,
+    "paddingTop": 24,
+    "paddingRight": 24,
+    "paddingBottom": 24,
+    "paddingLeft": 24,
+    "fillStyleId": "S:791e9918a6375eede8e9dffa1a8c105cf409b5a6,2738:22",
+    "boundVariables": {},
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "opacity": 1
+      }
+    ]
+  }
+]

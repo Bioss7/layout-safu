@@ -1,0 +1,79 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+
+.competition-table {
+  width: 100%;
+  table-layout: fixed;
+  border: 1px solid var(--main-blue-blue-80);
+  border-spacing: 0;
+  background-color: var(--main-white-white-100);
+  font-size: var(--montserrat-s-14-medium-font-size);
+  font-weight: var(--montserrat-s-14-medium-font-weight);
+  line-height: var(--montserrat-s-14-medium-line-height);
+  text-align: center;
+}
+
+.competition-table__number-column {
+  width: 76px;
+}
+
+.competition-table__heading {
+  height: 49px;
+  padding: 0 12px;
+  background-color: var(--main-blue-blue-5);
+  font-size: var(--montserrat-xs-12-semibold-font-size);
+  font-weight: var(--montserrat-xs-12-semibold-font-weight);
+  line-height: var(--montserrat-xs-12-semibold-line-height);
+}
+
+.competition-table__cell {
+  height: 53px;
+  padding: 8px 12px;
+}
+
+.competition-table__heading,
+.competition-table__cell {
+  border-right: 1px solid var(--main-blue-blue-80);
+  border-bottom: 1px solid var(--main-blue-blue-80);
+  &:last-child {
+    border-right: 0;
+  }
+}
+
+.competition-table__row:last-child .competition-table__cell {
+  border-bottom: 0;
+}
+
+.competition-table__row {
+  background-color: var(--main-white-white-100);
+  transition: background-color 160ms;
+}
+
+.competition-table__row:nth-child(even) {
+  background-color: var(--main-blue-blue-5);
+}
+
+.competition-table__row:hover,
+.competition-table__row:focus-within,
+.competition-table__row--hover {
+  --competition-priority-fill: var(--main-accent-accent-20);
+  background-color: var(--main-accent-accent-20);
+}
+
+.competition-table__cell--priority {
+  background-color: var(--competition-priority-fill, var(--main-accent-accent-5));
+}
+
+.competition-table__code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-weight: 600;
+}
+
+@include breakpoint($bp-1200) {
+  .competition-table {
+    display: none;
+  }
+}

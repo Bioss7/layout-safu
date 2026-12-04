@@ -20,7 +20,9 @@ const owners = [
   "science",
   "science-events",
   "scientists",
+  "competition-lists",
   "publications",
+  "vacancies",
   "science-services",
   "science-services/detail",
   "science-equipment/detail",
@@ -93,7 +95,7 @@ export function assetFileName({ names = [], originalFileNames = [] }) {
     .map(posix)
     .map((file) => (file.startsWith(posix(root) + "/") ? file.slice(posix(root).length + 1) : file))
     .find((file) =>
-      /^(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|scientists|publications|science-events|science-services(?:\/detail)?|science-equipment\/detail|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
+      /^(?:(?:main|about|404|web-form|programs|abiturient|students|partners|stp|schoolchildren|career-guidance|questions-and-answers|events(?:\/(?:detail|overview-tour|university-day|open-day|pro-safu(?:\/detail)?))?|international|foreign-students|science(?:\/research-center)?|scientists|competition-lists|publications|vacancies|science-events|science-services(?:\/detail)?|science-equipment\/detail|template-main|template-abiturient|template-international)\/)?assets\/(?:img|fonts|vendor)\//.test(
         file,
       ),
     );
@@ -156,7 +158,7 @@ export function pageAssets() {
         if (!building) return html;
         // Сохраняем пути изображений научных страниц при объединении одинаковых ресурсов Vite.
         if (
-          /[\\/](?:scientists|publications|science|science-events|science-services(?:[\\/]detail)?|science-equipment[\\/]detail)[\\/]index\.html$/.test(
+          /[\\/](?:scientists|publications|vacancies|science|science-events|science-services(?:[\\/]detail)?|science-equipment[\\/]detail)[\\/]index\.html$/.test(
             context.filename,
           )
         ) {

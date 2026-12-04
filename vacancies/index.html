@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Вакансии для студентов и выпускников САФУ от проверенных работодателей."
+    />
+    <title>Каталог вакансий | САФУ</title>
+    <link rel="icon" type="image/png" href="/assets/img/footer/logo.png" />
+    <link rel="stylesheet" href="/assets/scss/common.scss" />
+    <link rel="stylesheet" href="/vacancies/assets/scss/vacancies.scss" />
+  </head>
+  <body>
+    <!-- safu:header -->
+    <main id="main" class="vacancies-page">
+      <div class="demo-menu-anchor">
+        <details class="demo-menu js-demo-menu">
+          <summary class="demo-menu__toggle">Тест состояний</summary>
+          <div class="demo-menu__body">
+            <div class="demo-menu__group" role="group" aria-label="Состояния каталога">
+              <button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="default"
+                aria-pressed="false"
+              >
+                Исходная выдача</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="filled"
+                aria-pressed="false"
+              >
+                Заполненный поиск</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="select"
+                aria-pressed="false"
+              >
+                Открытый фильтр</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="sort"
+                aria-pressed="false"
+              >
+                Открытая сортировка</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="filters-collapsed"
+                aria-pressed="false"
+              >
+                Фильтры свёрнуты</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="results"
+                aria-pressed="false"
+              >
+                Поиск и фильтры применены</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="empty"
+                aria-pressed="false"
+              >
+                Пустая выдача</button
+              ><button
+                class="demo-menu__button js-demo-state"
+                type="button"
+                data-state="error"
+                aria-pressed="false"
+              >
+                Ошибка загрузки
+              </button>
+            </div>
+            <p class="demo-menu__note">
+              Каталог использует демонстрационные данные. Данные не отправляются и не сохраняются.
+            </p>
+          </div>
+        </details>
+      </div>
+      <section class="section section--hero hero" aria-labelledby="vacancies-title">
+        <div class="container container--vacancies hero__inner">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="/">Главная</a
+            ><img
+              src="/vacancies/assets/img/icons/breadcrumb-chevron.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><a class="breadcrumbs__link" href="/students/">Студенту</a
+            ><img
+              src="/vacancies/assets/img/icons/breadcrumb-chevron.svg"
+              width="24"
+              height="24"
+              alt=""
+            /><span class="breadcrumbs__current" aria-current="page"
+              >Каталог вакансий для выпускников</span
+            >
+          </nav>
+          <div class="hero__text">
+            <h1 class="hero__title" id="vacancies-title">Каталог вакансий</h1>
+            <p class="hero__description">
+              Вакансии для студентов и выпускников от проверенных работодателей
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section section--catalog" aria-label="Каталог вакансий">
+        <div class="container container--vacancies catalog js-catalog">
+          <div class="catalog__search-group">
+            <form
+              class="catalog__search js-search-form"
+              role="search"
+              aria-label="Поиск по каталогу"
+            >
+              <div class="catalog__search-field">
+                <span class="catalog__search-icon" aria-hidden="true"></span
+                ><label class="sr-only" for="vacancy-search">Поиск по названию вакансии</label
+                ><input
+                  class="catalog__input js-search"
+                  id="vacancy-search"
+                  type="search"
+                  name="q"
+                  placeholder="Поиск по названию вакансии"
+                  maxlength="200"
+                /><button
+                  class="catalog__clear js-search-clear"
+                  type="button"
+                  aria-label="Очистить поиск"
+                  hidden
+                >
+                  <img src="/vacancies/assets/img/icons/close.svg" width="24" height="24" alt="" />
+                </button>
+              </div>
+              <button class="button button--primary catalog__submit" type="submit">
+                <span class="button__text">Найти</span>
+              </button>
+            </form>
+            <div class="catalog__active js-catalog-active" hidden>
+              <p class="js-catalog-parameters"></p>
+              <button class="button button--reset js-catalog-reset" type="button">
+                <span class="button__text">Сбросить</span>
+              </button>
+            </div>
+          </div>
+          <div class="catalog__layout">
+            <aside class="filters" aria-labelledby="vacancies-filters">
+              <form class="filters__form js-filters">
+                <h2 class="filters__heading">
+                  <button
+                    class="filters__toggle js-filters-toggle"
+                    type="button"
+                    aria-expanded="true"
+                    aria-label="Свернуть фильтры"
+                    aria-controls="vacancies-filter-fields"
+                  >
+                    <span class="filters__title" id="vacancies-filters">Фильтры</span
+                    ><span class="filters__chevron" aria-hidden="true"></span>
+                  </button>
+                </h2>
+                <div class="filters__body" id="vacancies-filter-fields">
+                  <div class="filters__fields">
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                      <input class="js-field-input" type="hidden" name="employment" /><button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="vacancies-employment-list"
+                        aria-label="Тип занятости"
+                      >
+                        <span class="topic-select__value js-topic-value">Тип занятости</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="vacancies-employment-list"
+                        role="listbox"
+                        aria-label="Тип занятости"
+                        aria-multiselectable="true"
+                        hidden
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-employment-0"
+                          role="option"
+                          aria-selected="false"
+                          data-value="permanent"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Постоянная</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-employment-1"
+                          role="option"
+                          aria-selected="false"
+                          data-value="temporary"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Временная</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-employment-2"
+                          role="option"
+                          aria-selected="false"
+                          data-value="internship"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Стажировка</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                      <input class="js-field-input" type="hidden" name="city" /><button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="vacancies-city-list"
+                        aria-label="Город"
+                      >
+                        <span class="topic-select__value js-topic-value">Город</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="vacancies-city-list"
+                        role="listbox"
+                        aria-label="Город"
+                        aria-multiselectable="true"
+                        hidden
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-city-0"
+                          role="option"
+                          aria-selected="false"
+                          data-value="arkhangelsk"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Архангельск</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-city-1"
+                          role="option"
+                          aria-selected="false"
+                          data-value="severodvinsk"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Северодвинск</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-city-2"
+                          role="option"
+                          aria-selected="false"
+                          data-value="naryan-mar"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Нарьян-Мар</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="topic-select topic-select--filter js-topic" data-multiple="true">
+                      <input class="js-field-input" type="hidden" name="direction" /><button
+                        class="topic-select__trigger js-topic-trigger"
+                        type="button"
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-haspopup="listbox"
+                        aria-controls="vacancies-direction-list"
+                        aria-label="Направление"
+                      >
+                        <span class="topic-select__value js-topic-value">Направление</span
+                        ><span class="topic-select__chevron" aria-hidden="true"></span>
+                      </button>
+                      <ul
+                        class="topic-select__list js-topic-list"
+                        id="vacancies-direction-list"
+                        role="listbox"
+                        aria-label="Направление"
+                        aria-multiselectable="true"
+                        hidden
+                      >
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-direction-0"
+                          role="option"
+                          aria-selected="false"
+                          data-value="education"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Образование</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-direction-1"
+                          role="option"
+                          aria-selected="false"
+                          data-value="engineering"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Инженерия</span>
+                        </li>
+                        <li
+                          class="topic-select__option js-topic-option"
+                          id="vacancies-direction-2"
+                          role="option"
+                          aria-selected="false"
+                          data-value="it"
+                        >
+                          <span class="topic-select__check" aria-hidden="true"></span
+                          ><span class="topic-select__option-text">Информационные технологии</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <button class="button button--reset js-catalog-reset" type="reset">
+                    <span class="button__text">Сбросить</span>
+                  </button>
+                </div>
+              </form>
+            </aside>
+            <div class="catalog__results">
+              <div class="catalog__regular js-catalog-regular">
+                <div class="catalog__toolbar">
+                  <p class="catalog__count js-catalog-count" role="status" tabindex="-1">
+                    Найдено: 86 вакансий
+                  </p>
+                  <div class="topic-select topic-select--sort js-topic" data-multiple="false">
+                    <input class="js-field-input" type="hidden" name="sort" /><button
+                      class="topic-select__trigger js-topic-trigger"
+                      type="button"
+                      role="combobox"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls="vacancies-sort-list"
+                      aria-label="Сортировка"
+                    >
+                      <span class="topic-select__value js-topic-value">Сортировка</span
+                      ><span class="topic-select__chevron" aria-hidden="true"></span>
+                    </button>
+                    <ul
+                      class="topic-select__list js-topic-list"
+                      id="vacancies-sort-list"
+                      role="listbox"
+                      aria-label="Сортировка"
+                      hidden
+                    >
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="vacancies-sort-0"
+                        role="option"
+                        aria-selected="false"
+                        data-value="default"
+                      >
+                        <span class="topic-select__option-text">По умолчанию</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="vacancies-sort-1"
+                        role="option"
+                        aria-selected="false"
+                        data-value="newest"
+                      >
+                        <span class="topic-select__option-text">Сначала новые</span>
+                      </li>
+                      <li
+                        class="topic-select__option js-topic-option"
+                        id="vacancies-sort-2"
+                        role="option"
+                        aria-selected="false"
+                        data-value="salary"
+                      >
+                        <span class="topic-select__option-text">По зарплате</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <ul class="catalog__cards js-catalog-cards">
+                  <li
+                    class="vacancy-card js-vacancy-card"
+                    data-salary="40000"
+                    data-date="2026-12-12"
+                  >
+                    <article class="vacancy-card__inner" aria-labelledby="vacancy-0">
+                      <div class="vacancy-card__content">
+                        <div class="vacancy-card__heading">
+                          <h2 class="vacancy-card__title js-vacancy-title" id="vacancy-0">
+                            Педагог-организатор
+                          </h2>
+                          <div class="vacancy-card__meta">
+                            <p class="vacancy-card__employer">
+                              ГБПОУ АО «Архангельский техникум строительства и экономики»
+                            </p>
+                            <span class="vacancy-card__separator" aria-hidden="true">|</span>
+                            <p class="vacancy-card__location">
+                              <span>ОКВЭД</span
+                              ><span class="vacancy-card__divider" aria-hidden="true">|</span
+                              ><span class="js-vacancy-city">Город</span>
+                            </p>
+                          </div>
+                        </div>
+                        <ul class="vacancy-card__tags" aria-label="Условия вакансии">
+                          <li class="vacancy-card__tag vacancy-card__tag--salary js-vacancy-salary">
+                            от 40 000 руб.
+                          </li>
+                          <li
+                            class="vacancy-card__tag vacancy-card__tag--employment js-vacancy-employment"
+                          >
+                            Постоянная
+                          </li>
+                          <li class="vacancy-card__tag vacancy-card__tag--date">
+                            <time class="js-vacancy-date" datetime="2026-12-12">12.12.2026</time>
+                          </li>
+                        </ul>
+                      </div>
+                      <a class="button button--primary button--details vacancy-card__link" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li
+                    class="vacancy-card js-vacancy-card"
+                    data-salary="40000"
+                    data-date="2026-12-12"
+                  >
+                    <article class="vacancy-card__inner" aria-labelledby="vacancy-1">
+                      <div class="vacancy-card__content">
+                        <div class="vacancy-card__heading">
+                          <h2 class="vacancy-card__title js-vacancy-title" id="vacancy-1">
+                            Специалист по навигационно-коммерческим расчетам (аналитик)
+                          </h2>
+                          <div class="vacancy-card__meta">
+                            <p class="vacancy-card__employer">
+                              ГБПОУ АО «Архангельский техникум строительства и экономики»
+                            </p>
+                            <span class="vacancy-card__separator" aria-hidden="true">|</span>
+                            <p class="vacancy-card__location">
+                              <span>ОКВЭД</span
+                              ><span class="vacancy-card__divider" aria-hidden="true">|</span
+                              ><span class="js-vacancy-city">Город</span>
+                            </p>
+                          </div>
+                        </div>
+                        <ul class="vacancy-card__tags" aria-label="Условия вакансии">
+                          <li class="vacancy-card__tag vacancy-card__tag--salary js-vacancy-salary">
+                            от 40 000 руб.
+                          </li>
+                          <li
+                            class="vacancy-card__tag vacancy-card__tag--employment js-vacancy-employment"
+                          >
+                            Постоянная
+                          </li>
+                          <li class="vacancy-card__tag vacancy-card__tag--date">
+                            <time class="js-vacancy-date" datetime="2026-12-12">12.12.2026</time>
+                          </li>
+                        </ul>
+                      </div>
+                      <a class="button button--primary button--details vacancy-card__link" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li
+                    class="vacancy-card js-vacancy-card"
+                    data-salary="40000"
+                    data-date="2026-12-12"
+                  >
+                    <article class="vacancy-card__inner" aria-labelledby="vacancy-2">
+                      <div class="vacancy-card__content">
+                        <div class="vacancy-card__heading">
+                          <h2 class="vacancy-card__title js-vacancy-title" id="vacancy-2">
+                            Педагог-организатор
+                          </h2>
+                          <div class="vacancy-card__meta">
+                            <p class="vacancy-card__employer">
+                              ГБПОУ АО «Архангельский техникум строительства и экономики»
+                            </p>
+                            <span class="vacancy-card__separator" aria-hidden="true">|</span>
+                            <p class="vacancy-card__location">
+                              <span>ОКВЭД</span
+                              ><span class="vacancy-card__divider" aria-hidden="true">|</span
+                              ><span class="js-vacancy-city">Город</span>
+                            </p>
+                          </div>
+                        </div>
+                        <ul class="vacancy-card__tags" aria-label="Условия вакансии">
+                          <li class="vacancy-card__tag vacancy-card__tag--salary js-vacancy-salary">
+                            от 40 000 руб.
+                          </li>
+                          <li
+                            class="vacancy-card__tag vacancy-card__tag--employment js-vacancy-employment"
+                          >
+                            Постоянная
+                          </li>
+                          <li class="vacancy-card__tag vacancy-card__tag--date">
+                            <time class="js-vacancy-date" datetime="2026-12-12">12.12.2026</time>
+                          </li>
+                        </ul>
+                      </div>
+                      <a class="button button--primary button--details vacancy-card__link" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li
+                    class="vacancy-card js-vacancy-card"
+                    data-salary="40000"
+                    data-date="2026-12-12"
+                  >
+                    <article class="vacancy-card__inner" aria-labelledby="vacancy-3">
+                      <div class="vacancy-card__content">
+                        <div class="vacancy-card__heading">
+                          <h2 class="vacancy-card__title js-vacancy-title" id="vacancy-3">
+                            Специалист по навигационно-коммерческим расчетам (аналитик)
+                          </h2>
+                          <div class="vacancy-card__meta">
+                            <p class="vacancy-card__employer">
+                              ГБПОУ АО «Архангельский техникум строительства и экономики»
+                            </p>
+                            <span class="vacancy-card__separator" aria-hidden="true">|</span>
+                            <p class="vacancy-card__location">
+                              <span>ОКВЭД</span
+                              ><span class="vacancy-card__divider" aria-hidden="true">|</span
+                              ><span class="js-vacancy-city">Город</span>
+                            </p>
+                          </div>
+                        </div>
+                        <ul class="vacancy-card__tags" aria-label="Условия вакансии">
+                          <li class="vacancy-card__tag vacancy-card__tag--salary js-vacancy-salary">
+                            от 40 000 руб.
+                          </li>
+                          <li
+                            class="vacancy-card__tag vacancy-card__tag--employment js-vacancy-employment"
+                          >
+                            Постоянная
+                          </li>
+                          <li class="vacancy-card__tag vacancy-card__tag--date">
+                            <time class="js-vacancy-date" datetime="2026-12-12">12.12.2026</time>
+                          </li>
+                        </ul>
+                      </div>
+                      <a class="button button--primary button--details vacancy-card__link" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li
+                    class="vacancy-card js-vacancy-card"
+                    data-salary="40000"
+                    data-date="2026-12-12"
+                  >
+                    <article class="vacancy-card__inner" aria-labelledby="vacancy-4">
+                      <div class="vacancy-card__content">
+                        <div class="vacancy-card__heading">
+                          <h2 class="vacancy-card__title js-vacancy-title" id="vacancy-4">
+                            Педагог-организатор
+                          </h2>
+                          <div class="vacancy-card__meta">
+                            <p class="vacancy-card__employer">
+                              ГБПОУ АО «Архангельский техникум строительства и экономики»
+                            </p>
+                            <span class="vacancy-card__separator" aria-hidden="true">|</span>
+                            <p class="vacancy-card__location">
+                              <span>ОКВЭД</span
+                              ><span class="vacancy-card__divider" aria-hidden="true">|</span
+                              ><span class="js-vacancy-city">Город</span>
+                            </p>
+                          </div>
+                        </div>
+                        <ul class="vacancy-card__tags" aria-label="Условия вакансии">
+                          <li class="vacancy-card__tag vacancy-card__tag--salary js-vacancy-salary">
+                            от 40 000 руб.
+                          </li>
+                          <li
+                            class="vacancy-card__tag vacancy-card__tag--employment js-vacancy-employment"
+                          >
+                            Постоянная
+                          </li>
+                          <li class="vacancy-card__tag vacancy-card__tag--date">
+                            <time class="js-vacancy-date" datetime="2026-12-12">12.12.2026</time>
+                          </li>
+                        </ul>
+                      </div>
+                      <a class="button button--primary button--details vacancy-card__link" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                  <li
+                    class="vacancy-card js-vacancy-card"
+                    data-salary="40000"
+                    data-date="2026-12-12"
+                  >
+                    <article class="vacancy-card__inner" aria-labelledby="vacancy-5">
+                      <div class="vacancy-card__content">
+                        <div class="vacancy-card__heading">
+                          <h2 class="vacancy-card__title js-vacancy-title" id="vacancy-5">
+                            Педагог-организатор
+                          </h2>
+                          <div class="vacancy-card__meta">
+                            <p class="vacancy-card__employer">
+                              ГБПОУ АО «Архангельский техникум строительства и экономики»
+                            </p>
+                            <span class="vacancy-card__separator" aria-hidden="true">|</span>
+                            <p class="vacancy-card__location">
+                              <span>ОКВЭД</span
+                              ><span class="vacancy-card__divider" aria-hidden="true">|</span
+                              ><span class="js-vacancy-city">Город</span>
+                            </p>
+                          </div>
+                        </div>
+                        <ul class="vacancy-card__tags" aria-label="Условия вакансии">
+                          <li class="vacancy-card__tag vacancy-card__tag--salary js-vacancy-salary">
+                            от 40 000 руб.
+                          </li>
+                          <li
+                            class="vacancy-card__tag vacancy-card__tag--employment js-vacancy-employment"
+                          >
+                            Постоянная
+                          </li>
+                          <li class="vacancy-card__tag vacancy-card__tag--date">
+                            <time class="js-vacancy-date" datetime="2026-12-12">12.12.2026</time>
+                          </li>
+                        </ul>
+                      </div>
+                      <a class="button button--primary button--details vacancy-card__link" href="#"
+                        ><span class="button__text">Подробнее</span
+                        ><span
+                          class="button__icon button__icon--arrow-right"
+                          aria-hidden="true"
+                        ></span
+                      ></a>
+                    </article>
+                  </li>
+                </ul>
+                <nav class="pagination js-pagination" aria-label="Навигация по страницам каталога">
+                  <button
+                    class="pagination__arrow pagination__arrow--prev js-page-prev"
+                    type="button"
+                    aria-label="Предыдущая страница"
+                  >
+                    <img
+                      src="/vacancies/assets/img/icons/page-chevron.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                    />
+                  </button>
+                  <div class="pagination__pages js-page-list"></div>
+                  <button
+                    class="pagination__arrow js-page-next"
+                    type="button"
+                    aria-label="Следующая страница"
+                  >
+                    <img
+                      src="/vacancies/assets/img/icons/page-chevron.svg"
+                      width="24"
+                      height="24"
+                      alt=""
+                    />
+                  </button>
+                </nav>
+              </div>
+              <div class="catalog__state js-catalog-empty" role="status" hidden>
+                <h2 class="catalog__state-title">Ничего не найдено</h2>
+                <p class="catalog__state-text">Попробуйте изменить запрос или сбросить фильтры.</p>
+                <button
+                  class="button button--primary catalog__state-reset js-catalog-reset"
+                  type="button"
+                >
+                  <span class="button__text">Сбросить</span>
+                </button>
+              </div>
+              <div class="catalog__state js-catalog-error" role="alert" hidden>
+                <h2 class="catalog__state-title">Не удалось загрузить каталог</h2>
+                <p class="catalog__state-text">
+                  Проверьте подключение к интернету и попробуйте ещё раз.
+                </p>
+                <button class="button button--primary js-catalog-retry" type="button">
+                  <span class="button__text">Попробовать снова</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- safu:footer -->
+    <script defer src="/assets/js/header.js"></script>
+    <script defer src="/assets/js/footer.js"></script>
+    <script defer src="/vacancies/assets/js/topic-select.js"></script>
+    <script defer src="/vacancies/assets/js/filters.js"></script>
+    <script defer src="/vacancies/assets/js/catalog.js"></script>
+    <script defer src="/vacancies/assets/js/pagination.js"></script>
+    <script defer src="/vacancies/assets/js/demo-menu.js"></script>
+  </body>
+</html>

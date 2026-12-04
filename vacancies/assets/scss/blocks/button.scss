@@ -1,0 +1,72 @@
+@use "../_vars" as *;
+@use "../_mixins" as *;
+.button {
+  @include display-type(14px, 22px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 100%;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 4px;
+  text-align: center;
+  transition:
+    background-color 160ms,
+    color 160ms;
+}
+.button__text {
+  top: 2px;
+  position: relative;
+}
+.button__icon {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+.button__icon--arrow-right {
+  mask-image: url("../../img/icons/arrow-right.svg");
+}
+.button--primary {
+  color: var(--main-white-white-100);
+  background-color: var(--main-blue-blue-100);
+  &:hover {
+    background-color: var(--main-accent-accent-100);
+  }
+  &:active {
+    background-color: var(--main-blue-blue-90);
+  }
+}
+.button--details {
+  @include display-type(16px, 24px);
+  padding: 11px 14px;
+  &:hover {
+    background-color: var(--main-blue-blue-90);
+  }
+  &:active {
+    background-color: var(--main-accent-accent-100);
+  }
+}
+.button--reset {
+  @include display-type(12px, 20px);
+  width: 100%;
+  padding: 10px 14px;
+  color: var(--main-blue-blue-100);
+  background-color: var(--main-white-white-100);
+  &:hover {
+    color: var(--main-white-white-100);
+    background-color: var(--main-blue-blue-30);
+  }
+  &:active {
+    color: var(--main-white-white-100);
+    background-color: var(--main-blue-blue-90);
+  }
+}
+
+.button--details .button__text {
+  top: 3.5px;
+}
