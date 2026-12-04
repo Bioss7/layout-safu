@@ -1,0 +1,30 @@
+// Компоновка reviews-slider главной адаптирована под карточки предприятий.
+.reviews-slider--companies {
+  width: 100%;
+  min-width: 0;
+  overflow: clip;
+  // Пагинация Figma 364px выступает на 6px за мобильный контейнер 358px.
+  overflow-clip-margin: 6px;
+}
+.reviews-slider__viewport {
+  height: auto;
+}
+.reviews-slider__slide {
+  height: auto;
+  flex-shrink: 0;
+}
+.reviews-slider__group {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+.reviews-slider--ready .reviews-slider__group {
+  flex-wrap: nowrap;
+}
+.reviews-slider--companies .swiper-notification {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

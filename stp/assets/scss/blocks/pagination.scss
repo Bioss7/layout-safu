@@ -1,0 +1,105 @@
+@use "../mixins" as *;
+@use "../vars" as *;
+
+// Адаптация pagination мероприятий к именованным стилям тёмной секции Figma.
+.pagination--companies {
+  width: 364px;
+  max-width: 100%;
+  margin-left: auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  // Figma: ряд 1:749 имеет высоту 259px при карточках 260px; до пагинации остаётся 39px.
+  margin-top: 39px;
+}
+.pagination__pages--companies {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+.pagination__button--companies,
+.pagination__arrow--companies {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 1 40px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0.06em;
+  color: var(--stp-pagination-text);
+  background-color: transparent;
+}
+.pagination__button--companies[aria-current] {
+  color: var(--stp-accent);
+  font-weight: 600;
+  letter-spacing: 0;
+  background-color: var(--stp-pagination-active);
+}
+.pagination__arrow--companies {
+  flex-shrink: 0;
+  color: var(--stp-white);
+  background-color: var(--stp-white-20);
+  transition: background-color 0.3s ease-in-out;
+}
+.pagination__arrow--companies::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background-image: var(--stp-pagination-border);
+  mask-image: linear-gradient(#fff, #fff), linear-gradient(#fff, #fff);
+  mask-clip: content-box, border-box;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.pagination__arrow--companies:not(:disabled):hover {
+  background-color: var(--stp-accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pagination__arrow--companies {
+    transition: none;
+  }
+}
+.pagination__arrow--companies:disabled {
+  cursor: default;
+}
+.pagination__button--companies:focus-visible,
+.pagination__arrow--companies:focus-visible {
+  outline-offset: -4px;
+}
+.pagination__icon--companies {
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  mask-image: url("../../img/icons/pagination-chevron.svg");
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+.pagination__icon--previous-companies {
+  transform: rotate(180deg);
+}
+@include breakpoint($bp-576) {
+  .pagination--companies {
+    max-width: calc(100vw - 26px);
+    margin-left: 0;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .pagination__pages--companies {
+    flex: 0 1 260px;
+  }
+  .pagination__button--companies {
+    min-width: 0;
+  }
+}

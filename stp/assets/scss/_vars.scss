@@ -7,7 +7,16 @@ $bp-1400: 1400px;
   --stp-muted: #546c83;
   --stp-caption: #6d8195;
   --stp-accent: #00aeef;
-  --stp-background: #d6eaf8;
+  --stp-background: #edf4fa;
   --stp-border: #c2d7e8;
   --stp-white: #fff;
+  --stp-pagination-text: #ced5dc;
+  --stp-pagination-active: rgba(0, 174, 239, 0.15);
+  --stp-white-20: rgba(255, 255, 255, 0.2);
+  --stp-pagination-border: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.2),
+    rgba(255, 255, 255, 0.8) 76%,
+    rgba(255, 255, 255, 0.1)
+  );
 }

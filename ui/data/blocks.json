@@ -1440,15 +1440,24 @@
       "files": ["stp/index.html", "stp/assets/scss/blocks/stp-dashboard.scss"]
     },
     {
-      "id": "stp-chart",
-      "name": "График публикаций",
-      "origin": "new",
+      "id": "stat-card",
+      "name": "Графики публикаций и финансирования",
+      "origin": "existing",
       "page": "stp",
-      "addedAt": "2026-10-29",
+      "addedAt": "2026-12-04",
       "phase": "verification",
-      "taskId": "stp-layout",
-      "purpose": "График публикаций",
-      "files": ["stp/index.html", "stp/assets/scss/blocks/stp-dashboard.scss"]
+      "taskId": null,
+      "purpose": "Canvas-графики Chart.js из stat-card главной: анимация, подписи значений, подсказки; данные и оформление СТП",
+      "files": [
+        "stp/index.html",
+        "stp/assets/scss/blocks/stat-card.scss",
+        "stp/assets/js/charts.js"
+      ],
+      "reuseSource": {
+        "page": "main",
+        "id": "stat-card",
+        "files": ["index.html", "main/assets/scss/blocks/stats.scss", "main/assets/js/charts.js"]
+      }
     },
     {
       "id": "stp-funding",
@@ -1482,6 +1491,46 @@
       "taskId": "stp-layout",
       "purpose": "Карточка компетенции",
       "files": ["stp/index.html", "stp/assets/scss/blocks/stp-competencies.scss"]
+    },
+    {
+      "id": "reviews-slider",
+      "name": "Карусель предприятий",
+      "origin": "existing",
+      "page": "stp",
+      "addedAt": "2026-12-04",
+      "phase": "verification",
+      "taskId": null,
+      "purpose": "Адаптация слайдера отзывов: шесть повторяющихся страниц, 4/3/2/1 карточки, клавиатура и перетаскивание",
+      "files": [
+        "stp/index.html",
+        "stp/assets/scss/blocks/reviews-slider.scss",
+        "stp/assets/js/reviews-slider.js"
+      ],
+      "reuseSource": {
+        "page": "main",
+        "id": "reviews-slider",
+        "files": ["main/assets/js/reviews-slider.js", "abiturient/assets/scss/blocks/reviews.scss"]
+      }
+    },
+    {
+      "id": "pagination",
+      "name": "Пагинация карусели предприятий",
+      "origin": "existing",
+      "page": "stp",
+      "addedAt": "2026-12-04",
+      "phase": "verification",
+      "taskId": null,
+      "purpose": "Адаптация pagination мероприятий к тёмной секции Figma с шестью страницами, aria-current и граничными disabled-стрелками",
+      "files": [
+        "stp/index.html",
+        "stp/assets/scss/blocks/pagination.scss",
+        "stp/assets/js/reviews-slider.js"
+      ],
+      "reuseSource": {
+        "page": "events",
+        "id": "pagination",
+        "files": ["events/index.html", "events/assets/scss/blocks/pagination.scss"]
+      }
     },
     {
       "id": "stp-companies",

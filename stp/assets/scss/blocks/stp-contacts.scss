@@ -22,16 +22,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  min-height: 120px;
-}
-.stp-contact__tag {
-  padding: 4px 10px;
-  border-radius: 100px;
-  background-color: rgba(11, 45, 78, 0.1);
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 20px;
-  margin-bottom: 12px;
+  min-height: 80px;
 }
 .stp-contact__title {
   font-family: var(--second-family);
@@ -70,7 +61,6 @@
   font-size: 18px;
   font-weight: 600;
   line-height: 26px;
-  margin-bottom: 4px;
 }
 .stp-contact__list {
   display: flex;
@@ -82,9 +72,11 @@
   line-height: 17px;
 }
 .stp-contact__list dt {
-  color: var(--stp-caption);
-  line-height: 20px;
-  margin-bottom: 6px;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 .stp-contact__list a:hover {
   text-decoration: underline;

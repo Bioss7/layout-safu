@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "remarks": [
     {
+      "id": "stp-retained-shared-shell",
+      "page": "stp",
+      "block": "Общая оболочка СТП",
+      "selector": ".stp-hero",
+      "states": [],
+      "fallback": "используются общие шапка, подвал и панели проекта без изменения их исходников",
+      "description": "Сохранены согласованные отличия общей оболочки от Figma 1:446/1:939: навигация и фон шапки, содержимое подвала, cookie-панель и общая кнопка возврата вверх. Cookie-панель скрыта выбором necessary только в изолированном тестовом профиле. Общие элементы вне области доработки; сравнения семи секций: screenshots/stp/comparisons/.",
+      "file": "stp/assets/scss/blocks/stp-hero.scss"
+    },
+    {
       "id": "shared-header-figma-properties",
       "page": "main",
       "block": "Общая шапка: проверка Figma",
