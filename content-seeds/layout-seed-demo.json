@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "entity": {
+        "NAME": "Проверка наполнения из вёрстки",
+        "CODE": "layout_seed_demo",
+        "API_CODE": "LayoutSeedDemo",
+        "IBLOCK_TYPE_ID": "content",
+        "VERSION": 2
+      },
+      "type": {
+        "ID": "content",
+        "SECTIONS": "Y",
+        "LANG": {
+          "ru": { "NAME": "Контент" },
+          "en": { "NAME": "Content" }
+        }
+      },
+      "fields": [
+        {
+          "NAME": "Галерея",
+          "CODE": "GALLERY",
+          "PROPERTY_TYPE": "F",
+          "MULTIPLE": "Y",
+          "WITH_DESCRIPTION": "Y",
+          "FILE_TYPE": "jpg,jpeg,png,gif,webp,avif,pdf"
+        }
+      ],
+      "records": [
+        {
+          "values": {
+            "NAME": "Карьера и профессии",
+            "CODE": "career",
+            "PREVIEW_TEXT": "Центр карьеры: вакансии и работодатели. Истории успеха выдающихся выпускников университета.",
+            "PREVIEW_PICTURE": { "$asset": "students/assets/img/opportunities/career.webp" },
+            "DETAIL_PICTURE": { "$asset": "students/assets/img/opportunities/career.webp" }
+          },
+          "properties": {
+            "GALLERY": [
+              { "VALUE": { "$asset": "students/assets/img/opportunities/career.webp" }, "DESCRIPTION": "Карьера и профессии" },
+              { "VALUE": { "$asset": "students/assets/img/opportunities/additional-education.webp" }, "DESCRIPTION": "Дополнительное образование" }
+            ]
+          }
+        },
+        {
+          "values": {
+            "NAME": "Военный учебный центр",
+            "CODE": "military",
+            "PREVIEW_TEXT": "Подготовка студентов по военно-учётным специальностям и обучение в рамках программ военной подготовки",
+            "PREVIEW_PICTURE": { "$asset": "students/assets/img/opportunities/military.webp" },
+            "DETAIL_PICTURE": { "$asset": "students/assets/img/opportunities/military.webp" }
+          }
+        },
+        {
+          "values": {
+            "NAME": "Дополнительное образование",
+            "CODE": "additional-education",
+            "PREVIEW_TEXT": "Центр карьеры: вакансии и работодатели. Истории успеха выдающихся выпускников университета.",
+            "PREVIEW_PICTURE": { "$asset": "students/assets/img/opportunities/additional-education.webp" },
+            "DETAIL_PICTURE": { "$asset": "students/assets/img/opportunities/additional-education.webp" }
+          }
+        }
+      ]
+    }
+  ]
+}
