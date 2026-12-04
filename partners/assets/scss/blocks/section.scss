@@ -27,8 +27,8 @@
 }
 
 .section--cta {
-  padding-top: 120px;
-  padding-bottom: 120px;
+  padding-top: 50px;
+  padding-bottom: 50px;
 }
 
 @include breakpoint($bp-1400) {
@@ -42,10 +42,6 @@
   }
   .section--partners {
     padding-bottom: 100px;
-  }
-  .section--cta {
-    padding-top: 80px;
-    padding-bottom: 80px;
   }
 }
 
@@ -89,11 +85,11 @@
     padding-bottom: 60px;
   }
   .section--partners {
-    // Дети кадра 9:1014 выступают на 4px: сохраняем видимый интервал до CTA.
-    padding-bottom: 66px;
+    // Дети кадра 9:1014 выступают на 2px: сохраняем видимый интервал до CTA.
+    padding-bottom: 68px;
   }
   .section--cta {
-    padding-top: 24px;
-    padding-bottom: 24px;
+    padding-top: 32px;
+    padding-bottom: 32px;
   }
 }

@@ -29,7 +29,7 @@
     "check:assets:runtime": "node tools/check-assets-runtime.mjs",
     "check:assets:panel": "node tools/check-assets-panel.mjs",
     "check:templates": "node tools/check-templates.mjs",
-    "check:partners": "node tools/check-partners.mjs",
+    "check:partners": "node tools/check-partners.mjs && node tools/check-partners-cta.mjs",
     "check:stp": "node tools/check-stp.mjs",
     "check:events": "node tools/check-events.mjs",
     "check:events-detail": "node tools/check-events-detail.mjs",

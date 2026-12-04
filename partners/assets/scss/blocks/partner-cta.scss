@@ -1,6 +1,14 @@
 @use "../mixins" as *;
 @use "../vars" as *;
+
 .partner-cta {
+  --partner-cta-description-size: 20px;
+  --partner-cta-description-line: 28px;
+  --partner-cta-description-weight: 400;
+  --partner-cta-card-size: 18px;
+  --partner-cta-card-line: 26px;
+  --partner-cta-title-weight: 600;
+  --partner-cta-copy-weight: 500;
   position: relative;
   overflow: hidden;
   color: var(--main-white-white-100);
@@ -13,141 +21,177 @@
 .partner-cta__inner {
   position: relative;
   display: flex;
-  justify-content: space-between;
-  align-items: stretch;
-  gap: 48px;
+  flex-direction: column;
+  gap: 40px;
 }
 .partner-cta__copy {
   display: flex;
-  flex: 0 1 700px;
   flex-direction: column;
-  justify-content: space-between;
   align-items: flex-start;
-  gap: 40px;
+  gap: 20px;
+  max-width: 897px;
+}
+.partner-cta .partner-title::before {
+  flex-basis: 12px;
+  height: 12px;
+  margin-top: 18px;
 }
 .partner-cta__description {
-  padding-top: 20px;
-  font-size: 20px;
-  line-height: 28px;
-}
-.partner-cta__text--mobile {
-  display: none;
+  font-size: var(--partner-cta-description-size);
+  font-weight: var(--partner-cta-description-weight);
+  line-height: var(--partner-cta-description-line);
 }
 .partner-cta__benefits {
-  display: flex;
-  flex: 0 1 700px;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  padding: 16px 0;
   margin: 0;
+  padding: 0;
   list-style: none;
 }
 .partner-cta__benefit {
+  position: relative;
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
-  font-size: 18px;
-  line-height: 24px;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  padding: var(--spacing-24);
+  border-radius: var(--radius-4);
+  background-color: var(--partner-white-5);
+  font-size: var(--partner-cta-card-size);
+  line-height: var(--partner-cta-card-line);
+  // В Figma внутренняя обводка не уменьшает ширину текстовой области.
+  &::before {
+    position: absolute;
+    inset: 0;
+    border-left: 2px solid var(--partner-white-40);
+    border-radius: inherit;
+    content: "";
+    pointer-events: none;
+  }
+}
+.partner-cta__benefit-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 .partner-cta__benefit-title {
   margin-bottom: 4px;
-  font-weight: 600;
+  font-size: inherit;
+  font-weight: var(--partner-cta-title-weight);
 }
 .partner-cta__benefit-text {
   color: var(--partner-white-80);
-  font-weight: 500;
+  font-weight: var(--partner-cta-copy-weight);
+}
+.partner-cta__link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-block: 8px;
+  color: var(--main-white-white-100);
+  font-size: var(--partner-cta-card-size);
+  font-weight: var(--partner-cta-copy-weight);
+  line-height: var(--partner-cta-card-line);
+  text-decoration: none;
+  transition:
+    color 0.3s ease,
+    gap 0.3s ease;
+  &:hover {
+    gap: 12px;
+    color: var(--main-accent-accent-100);
+  }
+}
+.partner-cta__arrow {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  mask-image: url("../../img/cta/chevron-right.svg");
+  mask-size: contain;
+  mask-position: center;
+  mask-repeat: no-repeat;
 }
 .partner-cta__icon {
-  display: flex;
   flex: 0 0 40px;
-  align-items: center;
-  justify-content: center;
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background-color: rgba(0, 174, 239, 0.5);
-  &::before {
-    content: "";
-    width: 18px;
-    height: 18px;
-    background-color: currentColor;
-    mask-size: contain;
-    mask-position: center;
-    mask-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  &--briefcase {
+    background-image: url("../../img/cta/briefcase.png");
   }
-  &--briefcase::before {
-    mask-image: url("../../img/cta/briefcase.svg");
+  &--users {
+    background-image: url("../../img/cta/users.png");
   }
-  &--users::before {
-    mask-image: url("../../img/cta/users.svg");
-  }
-  &--trending-up::before {
-    mask-image: url("../../img/cta/trending-up.svg");
+  &--trending-up {
+    background-image: url("../../img/cta/trending-up.png");
   }
 }
 @include breakpoint($bp-1400) {
-  .partner-cta__description {
-    font-size: 18px;
-    line-height: 26px;
+  .partner-cta {
+    --partner-cta-description-size: 18px;
+    --partner-cta-description-line: 26px;
+    --partner-cta-card-size: 16px;
+    --partner-cta-card-line: 24px;
   }
-  .partner-cta__benefit {
-    font-size: 16px;
-    line-height: 24px;
-    gap: 16px;
+  .partner-cta .partner-title::before {
+    margin-top: 14px;
   }
 }
 @include breakpoint($bp-992) {
-  .partner-cta__inner {
-    flex-direction: column;
-    gap: 40px;
-  }
-  .partner-cta__copy {
-    flex-basis: auto;
-    gap: 32px;
-  }
   .partner-cta__benefits {
-    flex-basis: auto;
-    padding: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .partner-cta .partner-title::before {
+    margin-top: 12px;
+  }
+}
+@include breakpoint($bp-768) {
+  .partner-cta .partner-title::before {
+    margin-top: 10px;
   }
 }
 @include breakpoint($bp-576) {
-  .partner-cta__text--mobile {
-    display: inline;
-  }
-  .partner-cta__text--desktop {
-    display: none;
-  }
   .partner-cta {
+    --partner-cta-description-size: 16px;
+    --partner-cta-description-line: 24px;
+    --partner-cta-description-weight: 500;
+    --partner-cta-detail-size: 14px;
+    --partner-cta-detail-line: 20px;
     background-image: url("../../img/cta/background-mobile.webp");
   }
   .partner-cta__inner {
-    gap: 16px;
+    gap: 24px;
   }
-  .partner-cta__copy {
-    gap: 16px;
-  }
-  .partner-cta__copy > .partner-button {
-    width: 100%;
-  }
-  .partner-cta__description {
-    font-size: 16px;
-    font-weight: 500;
-    line-height: 24px;
-  }
-  .partner-cta__benefits {
-    padding-top: 16px;
-    padding-bottom: 16px;
+  .partner-cta .partner-title::before {
+    flex-basis: 10px;
+    height: 10px;
+    margin-top: 13px;
   }
   .partner-cta__benefit {
-    flex-direction: column;
+    padding: 16px;
+  }
+  .partner-cta__benefit-copy {
     gap: 8px;
   }
   .partner-cta__benefit-text {
-    font-size: 14px;
-    line-height: 20px;
-    color: rgba(255, 255, 255, 0.7);
+    font-size: var(--partner-cta-detail-size);
+    line-height: var(--partner-cta-detail-line);
+    color: var(--partner-white-70);
   }
   .partner-cta__icon {
-    background-color: rgba(0, 174, 239, 0.3);
+    &--briefcase {
+      background-image: url("../../img/cta/briefcase-mobile.png");
+    }
+    &--users {
+      background-image: url("../../img/cta/users-mobile.png");
+    }
+    &--trending-up {
+      background-image: url("../../img/cta/trending-up-mobile.png");
+    }
   }
 }

@@ -1,0 +1,1679 @@
+{
+  "fileKey": "CGbmxuN7RRy1plfxfak9U1",
+  "retrievedAt": "2026-12-04",
+  "source": "Figma Plugin API",
+  "collections": [
+    {
+      "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+      "name": "САФУ / Foundations",
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": "6:0"
+        }
+      ],
+      "defaultModeId": "6:0"
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37",
+      "name": "spacing/24",
+      "valuesByMode": {
+        "6:0": 24
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ],
+        "defaultModeId": "6:0"
+      },
+      "cssName": "--spacing-24",
+      "cssNameSource": "Project mapping: Figma variable has no Web Code Syntax"
+    },
+    {
+      "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29",
+      "name": "radius/4",
+      "valuesByMode": {
+        "6:0": 4
+      },
+      "codeSyntax": {},
+      "collection": {
+        "id": "VariableCollectionId:98ee185d0fd53627ca1113f2b42ab735205f132a/6:2",
+        "name": "САФУ / Foundations",
+        "modes": [
+          {
+            "name": "Default",
+            "modeId": "6:0"
+          }
+        ],
+        "defaultModeId": "6:0"
+      },
+      "cssName": "--radius-4",
+      "cssNameSource": "Project mapping: Figma variable has no Web Code Syntax"
+    }
+  ],
+  "localPaintStyles": [
+    {
+      "id": "S:7eedebfda92ca938705818a181982a108017dcbc,",
+      "name": "Main/Accent/Accent 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2856663dcc77b8112badfc10ab9336eb5e8de59e,",
+      "name": "Main/Accent/Accent 90",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.10196078568696976,
+            "g": 0.7137255072593689,
+            "b": 0.9450980424880981
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f864bebe6e6ae0715f92a664442b43ac7e2913a7,",
+      "name": "Main/Accent/Accent 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.20000000298023224,
+            "g": 0.7450980544090271,
+            "b": 0.9490196108818054
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:066cc9212d64567b1c2e482597abbbe88c8c7b42,",
+      "name": "Main/Accent/Accent 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3019607961177826,
+            "g": 0.7764706015586853,
+            "b": 0.95686274766922
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b30f116b4e75feb18d6b948419b1b68a6605cdec,",
+      "name": "Main/Accent/Accent 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4000000059604645,
+            "g": 0.8078431487083435,
+            "b": 0.9607843160629272
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:4ea54241bb759749443a9eb8001ef1fbcb484c99,",
+      "name": "Main/Accent/Accent 50",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.501960813999176,
+            "g": 0.8392156958580017,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:73a707ea3ac8b97cfa511818bea4326e9d850a20,",
+      "name": "Main/Accent/Accent 40",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.6000000238418579,
+            "g": 0.8745098114013672,
+            "b": 0.9764705896377563
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:a48b4ceae30b560b9fa2991bf07b420985f13ef8,",
+      "name": "Main/Accent/Accent 30",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7019608020782471,
+            "g": 0.9058823585510254,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:a7f688344ace6052a01cedcb66cc03247dae3410,",
+      "name": "Main/Accent/Accent 30% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.30000001192092896,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:aa6fbe6e1f487d58a7b7108fb5909f1c5fe9a322,",
+      "name": "Main/Accent/Accent 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.800000011920929,
+            "g": 0.9372549057006836,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c028292f0967345db02c3d297dc7333bf07a76a4,",
+      "name": "Main/Accent/Accent 10",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9019607901573181,
+            "g": 0.9686274528503418,
+            "b": 0.9921568632125854
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:8c868af7ed21f8281b8812cacb01e13b7e91d8fa,",
+      "name": "Main/Accent/Accent 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9490196108818054,
+            "g": 0.9843137264251709,
+            "b": 0.9960784316062927
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:04d52094020e9baf848cfac42be2be591994053f,",
+      "name": "Main/Blue/Blue 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e21a64e3bd3c0f111c1401af39dd5519a6dddddd,",
+      "name": "Main/Blue/Blue 90",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.13725490868091583,
+            "g": 0.25882354378700256,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:59df14a1ae98285e5f692bbb914134dadbfd50ad,",
+      "name": "Main/Blue/Blue 80",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.23529411852359772,
+            "g": 0.34117648005485535,
+            "b": 0.4431372582912445
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:688b0b301bdb82e5b15c4e7cbd4937e04be39f21,",
+      "name": "Main/Blue/Blue 70",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:23ccedb4e2c461c7d0cef21b9cf9b75ba6fbea2c,",
+      "name": "Main/Blue/Blue 60",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.4274509847164154,
+            "g": 0.5058823823928833,
+            "b": 0.5843137502670288
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0165c783077e23e1c2d85ce28b533a0b1132e964,",
+      "name": "Main/Blue/Blue 50",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.5215686559677124,
+            "g": 0.5882353186607361,
+            "b": 0.6509804129600525
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0490ffa1e0dfff6285cf5552eee47004e9c1d695,",
+      "name": "Main/Blue/Blue 50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:abc2c1eaf0099b82e5a43f566d4be464a1072468,",
+      "name": "Main/Blue/Blue 40",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2218d02a3a7977dfb126de3a2cf22876258dc74e,",
+      "name": "Main/Blue/Blue 30",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7137255072593689,
+            "g": 0.7529411911964417,
+            "b": 0.7921568751335144
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:fa0eb442d3fabbd456475d2578156bab5f22a388,",
+      "name": "Main/Blue/Blue 20",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8078431487083435,
+            "g": 0.8352941274642944,
+            "b": 0.8627451062202454
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:90510349d9c510bd927e3eed8086f6e5db034f64,",
+      "name": "Main/Blue/Blue 20% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:4302131a516e0fbf18d4be5e717f3a424e41f8d9,",
+      "name": "Main/Blue/Blue 10",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9058823585510254,
+            "g": 0.9176470637321472,
+            "b": 0.929411768913269
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:883f0447c1422a231903c0db5f8eca4d7d0c56fe,",
+      "name": "Main/Blue/Blue 10% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.10000000149011612,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:21eb819dfab6bf305337a6687443f3133ddec2e8,",
+      "name": "Main/Blue/Blue 5",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9529411792755127,
+            "g": 0.9607843160629272,
+            "b": 0.9647058844566345
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:b5172a1aa43aa0a483dc4f5dfb2d4a60db41b03d,",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:a652f68f746a06280686a1a3d693a2c45d696c8c,",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:4b0b073e54c5a309ec1ea9857415926688c257a0,",
+      "name": "Main/White/White  50% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f6613c25e2d06679ba0001f228e45271977712f7,",
+      "name": "Main/White/White 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:13271d7a3b4299bc120e6e0c3b5131231cceede1,",
+      "name": "Main/White/White 20% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.20000000298023224,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c032a8aafe625fb455d3b2311adbbd6af4eaf64f,",
+      "name": "Main/White/White 5% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:829bb6b03e05c5fcd26f94ef87c9dae5c558a5f8,",
+      "name": "Main/Linear/Linear Поступающим",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.1685003638267517,
+                "g": 0.4897441267967224,
+                "b": 0.6490384340286255,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.13725490868091583,
+                "g": 0.6117647290229797,
+                "b": 0.8470588326454163,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.8623676896095276, 0.17590585350990295, -0.007402427028864622],
+            [-0.7596119046211243, 0.8623676896095276, 0.3700515329837799]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:d724ed0ca579d197e47e7c4534bef39fe0736807,",
+      "name": "Main/Linear/Linear Партнеры",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.027829142287373543,
+                "g": 0.22339986264705658,
+                "b": 0.4134615361690521,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.03921568766236305,
+                "g": 0.3176470696926117,
+                "b": 0.5882353186607361,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [0.8623676896095276, 0.17590585350990295, -0.007402427028864622],
+            [-0.7596119046211243, 0.8623676896095276, 0.3700515329837799]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:c46aa621e58d05d1c9229929abe5851673ce0aa3,",
+      "name": "Main/Linear/Linear Студенты",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.32937315106391907,
+                "g": 0.6617931723594666,
+                "b": 0.7211538553237915,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.5411764979362488,
+                "g": 0.7333333492279053,
+                "b": 0.7803921699523926,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:6e228cd1498477ed98ff7d086913b0537c5c4606,",
+      "name": "Main/Linear/Linear ин студентам",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.5064718723297119,
+                "g": 0.5170757174491882,
+                "b": 0.7980769276618958,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6235294342041016,
+                "g": 0.6235294342041016,
+                "b": 0.8196078538894653,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:5e397bb82a9987cd8d94ede868e88661d405ae26,",
+      "name": "Main/Linear/Liner Button",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0,
+                "g": 0.4000000059604645,
+                "b": 0.800000011920929,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0,
+                "g": 0.20000000298023224,
+                "b": 0.4000000059604645,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1.1111111640930176, 0.1111111119389534, -0.1111111119389534],
+            [-0.5555555820465088, 0.4444444477558136, 0.5555555820465088]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:213eb55d85c96de4f21dde6923fcefda4137f0d1,",
+      "name": "Main/Linear/LinearBord",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.20000000298023224
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.800000011920929
+              },
+              "position": 0.7599999904632568,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0.10000000149011612
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:1bd99dc6f3e90542a01f942125e78ef9b0b97218,",
+      "name": "Main/Linear/Linear доп сотр",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.27084875106811523,
+                "g": 0.4226793348789215,
+                "b": 0.6057692170143127,
+                "a": 1
+              },
+              "position": 0,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.3764705955982208,
+                "g": 0.48627451062202454,
+                "b": 0.6313725709915161,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [1, 0, 0],
+            [0, 1, 0]
+          ]
+        }
+      ]
+    }
+  ],
+  "externalPaintStyles": [
+    {
+      "id": "S:8ff02124c73aa16a7d7ba6cbbdb970ea7a2b8103,2084:23",
+      "name": "Main/White/White 100",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:cce6d495b0c2f4c57e192d84ceb0aab40b963d8b,2084:31",
+      "name": "Main/White/White 5% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:19dfbbbe3be3a70c1a7cc46e41cebc0c26a92c89,2084:36",
+      "name": "Main/Accent/Accent 30% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.30000001192092896,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f8dcc7106b3a7f614b85b752568f911aa80e7868,2084:24",
+      "name": "Main/White/White 70% Opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:0c19001af7cf3052f4aa729c7c3bdefa8bdbb893,56:10",
+      "name": "Main/Blue/Blue 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6f2ed42e290101caff8d4ee528197cb373d5144a,56:11",
+      "name": "Main/Accent/Accent 40% opacity",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "usedStyles": [
+    {
+      "id": "S:da8a30e5e7c932e0705562f15ecd06d4469b1237,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:1631d65d72fd191f7cfa4538de9faa33289a8b0c,147:3",
+      "name": "HS_LunaObscura/Title 1",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:82970712187d6fa59bab0397c359f29527a1d076,147:14",
+      "name": "Montserrat/Large 24 Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:ef47a57acd6f50acf84c9cc431e18b36b7393a88,2084:5",
+      "name": "Main/Blue/Blue 70",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3294117748737335,
+            "g": 0.42352941632270813,
+            "b": 0.5137255191802979
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:686fe36fcd6004138922ce8e8857275c0328a05c,147:18",
+      "name": "Montserrat/XXL 20 Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:8ff02124c73aa16a7d7ba6cbbdb970ea7a2b8103,2084:23",
+      "name": "Main/White/White 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e267f8216d4761c45181e7de45825136050e9d5d,2084:45",
+      "name": "Main/Text Body/M 16 Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:c2d5899a1a27a3c7819ca6f727d8b0f08d8f65fc,2084:58",
+      "name": "Main/Text Body/M 16  Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:9c74dd485598c0c17c3068b80829795f28d1b9f8,147:8",
+      "name": "HS_LunaObscura/SubTitle 1",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:665034ced24f5ba34a469ff27d9841935f98beff,2084:1",
+      "name": "Main/Blue/Blue 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:862a949423c8a961ed498017e1c9fbef7d0c2367,2084:41",
+      "name": "Main/Title/Title 2",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:63594c444f17958156c5a47e34d117245f409008,147:17",
+      "name": "Montserrat/XXL 20 Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:672880821cd3085f9c6ff788805a12dd05d0dc0e,147:5",
+      "name": "HS_LunaObscura/Title 3",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:8a3b2ac7d03cb12a4980cd8a2498062610e08535,147:11",
+      "name": "HS_LunaObscura/Text Accent  16",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:b494bede3f0b1eed95a8f701a7424d271b6ace7b,147:7",
+      "name": "HS_LunaObscura/Title 5",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:7ba53d64dcc04f27a8261a6816e1b6cfe41a8871,147:21",
+      "name": "Montserrat/L 18 Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:bb1155227e05acad58471656e548ec5eb39bde6f,147:22",
+      "name": "Montserrat/L 18 Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:86b3b3807757ca00d74ae030818ee75f724fdf94,2084:23",
+      "name": "Main/White/White 100",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6d7a55bb4c5200664ed12c7c1dd1357112af8813,2084:43",
+      "name": "Main/Component/Button L",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:52ae42747c24900604893f1d609a70942db5a8f8,2084:8",
+      "name": "Main/Blue/Blue 40",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7607843279838562,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:9069874d7c297ccafedfd15031dbac8cff2c9476,2084:33",
+      "name": "Main/White/White  50% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:2d35318a21a6289817b4e2fede34cf10e0250462,147:19",
+      "name": "Montserrat/XXL 20 Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:cce6d495b0c2f4c57e192d84ceb0aab40b963d8b,2084:31",
+      "name": "Main/White/White 5% Opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.05000000074505806,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:3259b6b7147f97362528a2f75cf13fd3620eccb8,2084:32",
+      "name": "Main/White/White 40% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:05c4dd4c67dae252b27b71bf7ed0e203fb8456f6,",
+      "name": "Montserrat/L 18 Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:a501e11c3315cfd008757bfed09c46af5d7d9a14,",
+      "name": "Montserrat/L 18 Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:7c257ede62cfb4d2e624749c956d6efab25cffec,147:20",
+      "name": "Montserrat/L 18 Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:c16d6a90bbd6f49afbbf348913992dbb0876a3ce,147:24",
+      "name": "Montserrat/M 16 Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:764b0f52505525a7a6e4f69e90b33e7982aedaea,147:13",
+      "name": "HS_LunaObscura/Text Accent 12",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:9890443addf445f0b5fd85f4b9d7962e82131bc6,147:9",
+      "name": "HS_LunaObscura/SubTitle 2",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:d965ae4bde62b329739764933a9066f070ec5321,147:27",
+      "name": "Montserrat/S 14 Medium",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:d69e378d5c949b343018f1bccd47f6d388b5ae43,147:10",
+      "name": "HS_LunaObscura/SubTitle3",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:a5b3168db3974e525e94bfaf45d2bd83cf083ebd,147:25",
+      "name": "Montserrat/M 16 Regular",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:61a5a7e3e407fc236e16d8edb47484496ce296e5,147:12",
+      "name": "HS_LunaObscura/Text Accent 14",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:0c19001af7cf3052f4aa729c7c3bdefa8bdbb893,56:10",
+      "name": "Main/Blue/Blue 40% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.04313725605607033,
+            "g": 0.1764705926179886,
+            "b": 0.30588236451148987
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6f2ed42e290101caff8d4ee528197cb373d5144a,56:11",
+      "name": "Main/Accent/Accent 40% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:19dfbbbe3be3a70c1a7cc46e41cebc0c26a92c89,2084:36",
+      "name": "Main/Accent/Accent 30% opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.30000001192092896,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6823529601097107,
+            "b": 0.9372549057006836
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e3196c7acb7e587b17782383a0f98d5eba5dcea9,147:23",
+      "name": "Montserrat/M 16 Semibold",
+      "type": "TEXT"
+    },
+    {
+      "id": "S:f8dcc7106b3a7f614b85b752568f911aa80e7868,2084:24",
+      "name": "Main/White/White 70% Opacity",
+      "type": "PAINT",
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.699999988079071,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:25d31082f81342446dcb645646fd549dc434a372,",
+      "name": "Montserrat/M 16 Medium",
+      "type": "TEXT"
+    }
+  ],
+  "nodeBindings": [
+    {
+      "nodeId": "57:784",
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        }
+      }
+    },
+    {
+      "nodeId": "57:874",
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        }
+      }
+    },
+    {
+      "nodeId": "57:904",
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:db34542425d6385fe46fee1719db0ac808a63404/6:37"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        }
+      }
+    },
+    {
+      "nodeId": "57:1007",
+      "boundVariables": {
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        }
+      }
+    },
+    {
+      "nodeId": "57:1017",
+      "boundVariables": {
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        }
+      }
+    },
+    {
+      "nodeId": "57:1027",
+      "boundVariables": {
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:edcf8044a3aed15871e1d4a4b876716f157c1963/6:29"
+        }
+      }
+    }
+  ],
+  "cssMappings": [
+    {
+      "style": "Main/White/White 100",
+      "cssName": "--main-white-white-100",
+      "value": "#ffffff"
+    },
+    {
+      "style": "Main/White/White 5% Opacity",
+      "cssName": "--partner-white-5",
+      "value": "rgba(255,255,255,0.05)"
+    },
+    {
+      "style": "Main/White/White 40% opacity",
+      "cssName": "--partner-white-40",
+      "value": "rgba(255,255,255,0.4)"
+    },
+    {
+      "style": "Main/White/White 70% Opacity",
+      "cssName": "--partner-white-70",
+      "value": "rgba(255,255,255,0.7)"
+    },
+    {
+      "style": "Main/White/White 80% Opacity",
+      "cssName": "--partner-white-80",
+      "value": "rgba(255,255,255,0.8)"
+    },
+    {
+      "style": "Main/Blue/Blue 100",
+      "cssName": "--main-blue-blue-100",
+      "value": "#0b2d4e"
+    },
+    {
+      "style": "Main/Accent/Accent 100",
+      "cssName": "--main-accent-accent-100",
+      "value": "#00aeef"
+    }
+  ],
+  "typographyMappings": [
+    {
+      "nodes": ["57:902"],
+      "style": "Montserrat/XXL 20 Regular",
+      "properties": {
+        "--partner-cta-description-size": "20px",
+        "--partner-cta-description-line": "28px",
+        "--partner-cta-description-weight": 400
+      }
+    },
+    {
+      "nodes": ["57:1005"],
+      "style": "Montserrat/M 16 Medium",
+      "properties": {
+        "--partner-cta-description-size": "16px",
+        "--partner-cta-description-line": "24px",
+        "--partner-cta-description-weight": 500
+      }
+    },
+    {
+      "nodes": ["57:864", "57:895", "57:925"],
+      "style": "Montserrat/L 18 Semibold",
+      "properties": {
+        "--partner-cta-card-size": "18px",
+        "--partner-cta-card-line": "26px",
+        "--partner-cta-title-weight": 600
+      }
+    },
+    {
+      "nodes": ["57:865", "57:896", "57:926"],
+      "style": "Montserrat/L 18 Medium",
+      "properties": {
+        "--partner-cta-card-size": "18px",
+        "--partner-cta-card-line": "26px",
+        "--partner-cta-copy-weight": 500
+      }
+    },
+    {
+      "nodes": ["57:1054", "57:1061", "57:1068"],
+      "style": "Montserrat/M 16 Semibold",
+      "properties": {
+        "--partner-cta-card-size": "16px",
+        "--partner-cta-card-line": "24px",
+        "--partner-cta-title-weight": 600
+      }
+    },
+    {
+      "nodes": ["57:1055", "57:1062", "57:1069"],
+      "style": "Montserrat/S 14 Medium",
+      "properties": {
+        "--partner-cta-detail-size": "14px",
+        "--partner-cta-detail-line": "20px",
+        "--partner-cta-copy-weight": 500
+      }
+    }
+  ]
+}

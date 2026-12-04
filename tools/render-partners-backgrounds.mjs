@@ -14,6 +14,17 @@ const imageUrl = `data:image/png;base64,${image.toString("base64")}`;
 const browser = await chromium.launch({ headless: true, channel: "chrome" });
 try {
   for (const node of recipe.nodes) {
+    if (process.argv.includes("--cta") && !node.output.startsWith("cta/")) continue;
+
+    const source = node.sourceImage ? await readFile(new URL(node.sourceImage, root)) : image;
+
+    if (node.sourceSha256) {
+      assert.equal(createHash("sha256").update(source).digest("hex"), node.sourceSha256);
+    }
+
+    const sourceUrl = node.sourceImage
+      ? `data:image/png;base64,${source.toString("base64")}`
+      : imageUrl;
     const page = await browser.newPage({
       viewport: { width: node.width, height: node.height },
       deviceScaleFactor: recipe.scale,
@@ -40,11 +51,21 @@ try {
         `<img src="${src}" style="left:${left}px;top:${top}px;width:${width}px;height:${height}px;transform:scale(${a},${d});mix-blend-mode:${glow.blendMode}">`,
       );
     }
+    let overlayLayer = "";
+
+    if (node.overlay) {
+      const { color, opacity, blur = 0 } = node.overlay;
+      const channels = [1, 3, 5].map((offset) => parseInt(color.slice(offset, offset + 2), 16));
+
+      // Преломление Figma GLASS не переносится; ограничение описано в отчёте страницы.
+      overlayLayer = `<div style="position:absolute;inset:0;background-color:rgba(${channels.join(",")},${opacity});backdrop-filter:blur(${blur}px)"></div>`;
+    }
+
     await page.setContent(`<!doctype html><style>
       *{box-sizing:border-box}html,body{margin:0}
       .art{position:relative;width:${node.width}px;height:${node.height}px;overflow:hidden;isolation:isolate;background-color:${node.backgroundColor};transform:scaleX(${node.mirror ? -1 : 1})}
       img{position:absolute;max-width:none}
-      </style><div class="art"><img src="${imageUrl}" style="${mapStyle}opacity:${node.image.opacity}">${layers.join("")}</div>`);
+      </style><div class="art"><img src="${sourceUrl}" style="${mapStyle}opacity:${node.image.opacity}">${overlayLayer}${layers.join("")}</div>`);
     await page.evaluate(() => Promise.all([...document.images].map((img) => img.decode())));
     const png = await page.screenshot();
     const output = new URL(node.output, root);

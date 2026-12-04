@@ -36,6 +36,11 @@ try {
       errors.push(`${response.status()} ${response.url()}`);
   });
   await page.goto(`${base}/partners/`, { waitUntil: "networkidle" });
+  // Баннер общей оболочки не должен перекрывать проверяемые логотипы.
+  const cookieChoice = page.locator('[data-cookie-consent="necessary"]');
+
+  if (await cookieChoice.isVisible()) await cookieChoice.click();
+
   assert.equal(await page.locator("h1").textContent(), "Станьте партнером САФУ");
   await mkdir(output, { recursive: true });
   const tabs = page.getByRole("tab");
@@ -157,16 +162,16 @@ try {
     metrics.push(result);
     assert.equal(result.overflow, false, `Переполнение на ${width}px`);
     assert.deepEqual(result.missingImages, []);
-    // Эталоны сохраняют прежнюю геометрию планшета и десктопа при мобильной доработке.
+    // Геометрия прежних секций сохраняется; CTA обновлён по кадрам 57:766 и 57:932.
     if (width === 768)
       assert.deepEqual(
         result.sections.map((s) => s.height),
-        [659, 64, 768, 294, 1556, 816, 690],
+        [659, 64, 768, 294, 1556, 816, 1030],
       );
     if (width === 1920)
       assert.deepEqual(
         result.sections.map((s) => s.height),
-        [802, 90, 1284, 368, 1512, 1102, 540],
+        [802, 90, 1284, 368, 1512, 1102, 538],
       );
     if (width === 390) {
       // Кадр 9:941: семантические секции включают межсекционные padding.
@@ -179,7 +184,7 @@ try {
           [2553, 368],
           [2921, 2736],
           [5657, 914],
-          [6571, 806],
+          [6571, 1028],
         ],
       );
       const mobile = await page.evaluate(() => {

@@ -603,6 +603,16 @@
       "fallback": "Сохранена существующая заливка White 20%; эффект GLASS не имитируется другим оформлением",
       "description": "В Figma 1:1174 и 8:1031 задан GLASS: radius 38, refraction 0.8, depth 20, lightAngle -45, lightIntensity 0.8, dispersion 0.5. В CSS эффект не воспроизводится: на снимках отличается преломление фона и светлая кромка. Свойства подтверждены Figma MCP 2026-12-03, outline-effects-current.json; comparisons intro-*.png. Геометрия и цвета заливки сохранены",
       "file": "science-services/detail/assets/scss/blocks/service-hero.scss"
+    },
+    {
+      "id": "partners-cta-glass",
+      "page": "partners",
+      "block": "Стать партнёром: стеклянный фон",
+      "selector": ".partner-cta",
+      "states": [],
+      "fallback": "фон собран из актуальной карты, заливки 40%, размытия 25 px и исходных свечений; текст и ссылки остаются HTML",
+      "description": "В узлах 57:767 и 57:933 используется Figma GLASS (refraction 0.8, depth 20, dispersion 0.5). Браузерная композиция передаёт заливку и размытие, но не воспроизводит преломление Figma; рисунок мягких бликов отличается от эталона. Измерения геометрии CTA подтверждены отдельно. Сравнения: screenshots/partners/cta-comparison-1920.png и cta-comparison-390.png.",
+      "file": "partners/assets/scss/blocks/partner-cta.scss"
     }
   ]
 }
