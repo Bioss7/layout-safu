@@ -12,7 +12,15 @@ const { values, positionals } = parseArgs({
 const output = resolve(positionals[0] || resolve(root, "../.cache/static-preview"));
 const cache = resolve(root, "../.cache");
 const prefix = "/layout-preview";
-const supportedPages = ["programs", "programs/detail", "publications", "web-form", "partners"];
+const supportedPages = [
+  "programs",
+  "programs/detail",
+  "publications",
+  "web-form",
+  "partners",
+  "competition-lists",
+  "vacancies",
+];
 const pages = values.page ?? supportedPages;
 
 if (positionals.length > 1 || pages.some((page) => !supportedPages.includes(page)))
